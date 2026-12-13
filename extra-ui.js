@@ -48,7 +48,8 @@
     if (!total) return exit();
     let score = session?.score ?? 0;
     function show(index) {
-      const { mode, q } = entries[index];
+      const { mode } = entries[index];
+      const q = window.tenseChoices(entries[index].q,mode);
       const lesson = window.lessons?.find(item => item.name === q.skill);
       const hints = clues(q, lesson);
       let used = 0, checked = false;

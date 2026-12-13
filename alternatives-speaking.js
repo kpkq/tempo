@@ -98,8 +98,40 @@
     ]
   };
 
+  const extraChoices = {
+    situation: {
+      0: ["will be leaving", "This would describe departures expected during a coming period, such as next season. The tourist wants the standard timetable in force now."],
+      2: ["have been losing", "This suggests a series of incidents, as if you keep misplacing your keys. One missing set is keeping you outside right now."],
+      4: ["will be getting", "This sounds like an activity you already expect to be doing. The doorbell prompts a new offer to help."],
+      6: ["am baking", "This could describe your plan for the whole morning. The flour on your hands points to the time you have already spent baking."],
+      8: ["had walked", "Had walked would look back from another moment in the past, such as the day you moved away. Here the walks themselves are the story."],
+      10: ["am finishing", "This would describe a current activity or an arrangement to finish the report. You want to look back from two and say the report will already be done."]
+    },
+    qa: {
+      0: ["Did you ever go", "You might ask this about a finished period, such as the years your friend lived in Portugal. Have you ever been makes the whole period up to today clear."],
+      2: ["were you holding", "This asks about an earlier moment. You can still see the ticket right next to your friend's face."],
+      4: ["had you done", "This asks what was already complete by midnight. Your friend still had a suitcase to finish packing."],
+      6: ["was leaving", "This would put you in the middle of leaving the wallet behind. At lunch the wallet was already at home."],
+      8: ["Will you have used", "This asks whether a use of the car will be over by ten. You need to know if the other person will be using it at ten itself."],
+      10: ["will be meeting", "This also works for an expected event in tomorrow's schedule. We're meeting puts the emphasis on the appointment you have already made."]
+    },
+    same: {
+      0: ["have been working", "This looks back at a series of Saturdays leading up to today. Here you're stating your permanent work schedule."],
+      2: ["had been working", "This stresses how long you had been doing the job when graduation came. The point here is to sum up the entire two-year job as a finished event."],
+      4: ["had written", "This places the completed novel before the power cut. Maya was still halfway through chapter three."],
+      6: ["was writing", "This shows Maya at work at some past moment. It leaves the reader wondering whether she ever finished the book."],
+      8: ["had taken", "This could look back from the move at a record of earlier journeys. The order is already clear from before, and you're simply telling us about your old routine."],
+      10: ["will be taking", "This sounds like an update on an expected journey. You're making the choice as you speak, before you even know the schedule."]
+    }
+  };
   for (const [id, contrasts] of Object.entries(rows)) {
     const mode = window.extraModes.find(m => m.id === id);
-    mode.questions.forEach((q, i) => { q.contrasts = contrasts[i]; });
+    mode.questions.forEach((q, i) => {
+      q.contrasts = contrasts[i];
+      if (!q.options) return;
+      const [choice, reason] = extraChoices[id][i];
+      q.options.push(choice);
+      q.contrasts[choice] = reason;
+    });
   }
 })();

@@ -6,6 +6,7 @@ for (const file of ["theory","skills","stories","speaking","visual-drills","corr
 test("Each distractor has its own explanation",()=>{
   for (const mode of extraModes) for (const q of mode.questions) {
     if (q.options) {
+      assert.ok(q.options.length>=4,q.prompt);
       assert.equal(new Set(q.options).size,q.options.length);
       assert.ok(q.options.includes(q.answer));
       assert.deepEqual(Object.keys(q.contrasts).sort(),q.options.filter(o=>o!==q.answer).sort(),q.prompt);

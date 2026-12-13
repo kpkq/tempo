@@ -45,7 +45,12 @@
     function order(options) {
       if (!Array.isArray(state.order) || state.order.length !== options.length ||
           new Set(state.order).size !== options.length || !state.order.every(v => options.includes(v))) {
+        const old = state.order;
         state.order = window.optionOrder(options);
+        if (state.draft && Array.isArray(old)) {
+          const values = state.draft.values;
+          state.draft.values = [...state.order.map(v=>values[old.indexOf(v)] === true), ...values.slice(old.length)];
+        }
       }
       if (!previous || resume || state.index > 0) save();
       return state.order;

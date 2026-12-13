@@ -27,6 +27,9 @@
       const q = a.retry;
       if (!str(q.sentence) || !str(q.skill) || !str(q.why) || !Array.isArray(q.forms) ||
           !Array.isArray(q.note) || !q.errors || !optional(q.options, o=>list(o,str))) return false;
+      // Meaning questions keep three parallel arrays in the original shuffled order.
+      if (q.tenses !== undefined && (!list(q.tenses,str) || q.tenses.length !== q.options?.length ||
+          q.forms.length !== q.tenses.length || !number(q.answer) || q.answer >= q.tenses.length)) return false;
     }
     if (a.extraRetry) {
       const q = a.extraRetry;

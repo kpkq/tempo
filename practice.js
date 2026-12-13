@@ -24,7 +24,7 @@
       ]
     },
     {
-      id: "battle", title: "Tense Battle", description: "Compare commonly confused pairs, two tenses at a time.",
+      id: "battle", title: "Tense Battle", description: "Practise commonly confused pairs with four choices per question.",
       questions: [
         { sentence: "We ___ (meet) at a concert last Friday.", options: battle, skill: "Past Simple",
           clue: "last Friday", forms: ["met","have met"],
@@ -98,19 +98,23 @@
       id: "meaning", title: "Meaning Difference", description: "See how a change of tense changes the meaning.",
       questions: [
         { sentence: "Which sentence says I still live in Rome?", skill: "Past Simple vs Present Perfect",
-          options: ["I lived in Rome for six years.", "I have lived in Rome for six years."], answer: 1,
-          clue: "still live", forms: ["lived","have lived"], tenses: ["Past Simple", "Present Perfect"],
+          options: ["I lived in Rome for six years.", "I have lived in Rome for six years.", "I had lived in Rome for six years before moving away.", "I will live in Rome for six years starting next summer."], answer: 1,
+          clue: "still live", forms: ["lived","have lived","had lived","will live"], tenses: ["Past Simple", "Present Perfect","Past Perfect","Future Simple"],
           why: "“Have lived” means the six years lead up to now. Rome is still my home.",
           errors: {
-            "lived": "“Lived” presents those six years as a finished period in my life."
+            "lived": "“Lived” presents those six years as a finished period in my life.",
+            "had lived": "The six years ended before I moved away.",
+            "will live": "The stay begins next summer. It has not started yet."
           },
           note: ["Remember","A period that continues","Use the Present Perfect with for to say how long a situation has lasted so far.","We’ve lived here for ten years."] },
         { sentence: "Which sentence says dinner was already cooking when I got home?", skill: "Past Simple vs Past Continuous",
-          options: ["Dad was cooking dinner when I got home.", "Dad cooked dinner when I got home."], answer: 0,
-          clue: "already cooking", forms: ["was cooking","cooked"], tenses: ["Past Continuous", "Past Simple"],
+          options: ["Dad was cooking dinner when I got home.", "Dad cooked dinner when I got home.", "Dad had cooked dinner by the time I got home.", "Dad is cooking dinner now that I’m home."], answer: 0,
+          clue: "already cooking", forms: ["was cooking","cooked","had cooked","is cooking"], tenses: ["Past Continuous", "Past Simple","Past Perfect","Present Continuous"],
           why: "“Was cooking” means Dad started before I arrived and was still cooking when I came in.",
           errors: {
-            "cooked": "“Cooked” suggests Dad started cooking when I arrived."
+            "cooked": "“Cooked” suggests Dad started cooking when I arrived.",
+            "had cooked": "Dinner was already finished when I arrived.",
+            "is cooking": "This describes what Dad is doing now. It does not say he was cooking at the moment I arrived."
           },
           note: ["Rule","Two past actions","Use the Past Continuous for the action in progress and the Past Simple for the event that happens during it.","I was reading when the phone rang."] }
       ]
@@ -186,7 +190,8 @@
     if (!total) return onExit();
     let score = session?.score ?? 0;
     function show(index) {
-      const { mode, q } = queue[index];
+      const { mode } = queue[index];
+      const q = window.tenseChoices(queue[index].q,mode);
       root.replaceChildren();
       const panel = add(root, "section", "practice card");
       const bar = add(panel, "div", "practice-bar");

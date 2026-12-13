@@ -135,10 +135,49 @@
     }
   ];
 
+  const extra = {
+    story: [
+      ["has been fixing", "This connects recent work to the present. The interruption took place last Saturday."],
+      ["will never have seen", "This predicts someone's experience by a future point. Rosa is looking back from a moment last Saturday."],
+      ["has shown", "This reports a result now. The story follows what Rosa did next after walking into the room."],
+      ["has been playing", "This suggests a routine continuing until recently. Grandma left the band in 1974."],
+      ["had had", "This would count years of ownership up to a past point. Grandma is counting up to the moment she speaks."],
+      ["worked", "This could report a complete four-hour shift. Here the blackout interrupts work already in progress."],
+      ["had already been taking", "This focuses on an ongoing or repeated action. The single batch was completely out of the oven."],
+      ["had been calling", "This would look back on calls leading up to a past moment. The narrator is describing two actions side by side."],
+      ["will have switched", "This predicts completion by a future deadline. The owner is offering to do something immediately."],
+      ["was arriving", "This would show the delivery in progress. The story gives the exact point when the box reached the hotel."],
+      ["has been watering", "This could describe a recent pattern continuing up to now. The speaker is stating a permanent routine."],
+      ["had taken", "This looks back from a later past event. You are covering for your brother at present."],
+      ["have dug", "This would focus on a result such as a pile of potatoes. The question is what activity left soil on your clothes."],
+      ["will have collected", "This would count the harvest up to a future point. 'So far' sets the endpoint at the present."],
+      ["had dug up", "This looks back from a past event. The Sunday cooking is still ahead."]
+    ],
+    dialogue: [
+      ["has", "A perfect question would need 'left' after the subject. Here 'leave' asks about the regular schedule."],
+      ["will have met", "This would look back at a completed meeting from a future point. Nine is the appointment time itself."],
+      ["Have you been working", "This asks about recent work leading up to now. You want to check a shift tomorrow evening."],
+      ["take", "This could describe which ticket you usually buy. Hearing the price prompts a new choice."],
+      ["will have appeared", "This predicts the email's arrival by a future time. You can already read it."],
+      ["will never have been", "This would look back from a future first appearance. The guest is already on air now."],
+      ["was starting", "This would put the club launch in progress. The host asks for the date the club began."],
+      ["was teaching", "This describes classes during a past period. The guest is counting six months up to today."],
+      ["have been putting", "This would focus on work leading up to now. The host asks for a live snapshot of the action."],
+      ["came", "This reports an earlier visit. The promise concerns next month."],
+      ["have been waiting", "This connects the wait to the present. You left the belt yesterday evening."],
+      ["had already been taking", "This suggests an ongoing or repeated activity. The camera recorded a single completed event at 5:50."],
+      ["will find", "This suggests the search is still ahead. The photo confirms the agent already has the case."],
+      ["will have been working", "This would look back at time spent working by noon. The question asks what you will be doing at noon itself."],
+      ["had finished", "This would fit a past delivery. The driver is coming tomorrow evening."]
+    ]
+  };
+
   for (const [id, rows] of [["story", story], ["dialogue", dialogue]]) {
     const mode = window.extraModes.find(item => item.id === id);
     mode.questions.forEach((question, index) => {
-      question.contrasts = rows[index];
+      const [option, reason] = extra[id][index];
+      question.options.push(option);
+      question.contrasts = {...rows[index], [option]: reason};
     });
   }
 })();

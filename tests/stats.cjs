@@ -13,7 +13,8 @@ function setup() {
   const app={extraModes:[],usageBank:{},localStorage,structuredClone};
   app.window=app;
   for (const id of ["theory","present","past","future","uses-present","uses-perfect",
-                    "uses-past","uses-future","speaking","stories","visual-drills","stats","backup"]) {
+                    "uses-past","uses-future","speaking","stories","visual-drills","alternatives-speaking",
+                    "alternatives-stories","alternatives-visual-drills","stats","backup"]) {
     vm.runInNewContext(fs.readFileSync(require.resolve("../"+id+".js"),"utf8"),app);
   }
   return {app,data};
@@ -39,8 +40,32 @@ test("the heatmap and smart practice recover archived form choices without rewri
   }
   assert.equal(history.find(a=>a.response==="were walking").chosen,"Past Continuous");
   assert.equal(history.find(a=>a.response==="will have been digging up").chosen,"Future Perfect Continuous");
-  assert.equal(history.find(a=>a.response==="did").chosen,"Past Simple");
+  assert.equal(history.find(a=>a.response==="will never have seen").chosen,"Future Perfect");
+  assert.equal(history.find(a=>/^did you ever go$/i.test(a.response)).chosen,"Past Simple");
   assert.equal(data.get(key),JSON.stringify(rows));
+});
+test("meaning answers use the saved option order, including choices three and four",()=>{
+  const {app,data}=setup();
+  const retry={
+    skill:"Past Simple vs Present Perfect", sentence:"Which event comes first?", answer:3,
+    options:["It rained.","It has rained.","It is raining.","It had rained."],
+    forms:["rained","has rained","is raining","had rained"],
+    tenses:["Past Simple","Present Perfect","Present Continuous","Past Perfect"],
+    why:"The event happened before another past event.",note:[],errors:{}
+  };
+  const row={modeId:"meaning",at:1,correct:false,skill:retry.skill,retry,response:retry.options[2]};
+  data.set(key,JSON.stringify([row]));
+  const api=app.tempoBackup;
+  const backup=api.parse(JSON.stringify(api.read()));
+  api.apply(backup,"replace");
+  const [a]=app.tenseHistory();
+  assert.equal(a.expected,"Past Perfect");
+  assert.equal(a.skill,a.expected);
+  assert.equal(a.chosen,"Present Continuous");
+  for (const invalid of [{answer:4},{tenses:retry.tenses.slice(1)},{forms:[]}]) {
+    backup.data.tenses[0].retry={...retry,...invalid};
+    assert.throws(()=>api.apply(backup,"replace"),/damaged progress/);
+  }
 });
 test("recorded tense mix-ups include known typed forms and exclude typos",()=>{
   const {app,data}=setup();

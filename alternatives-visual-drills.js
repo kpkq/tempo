@@ -50,8 +50,25 @@
     }
   ];
 
+  const extraChoices = [
+    ["Present Perfect", "'I've swum every Monday' counts a run of Mondays up to today. Here the Mondays are part of my normal schedule."],
+    ["Past Perfect", "'I had swum' would look back from a later past event. Yesterday's swim is the only event on this timeline."],
+    ["Present Simple", "'I swim tomorrow' could describe a scheduled race. There's no timetable here, just a prediction."],
+    ["Present Perfect", "'I've swum' reports a swim or a distance already covered. The live view shows what I'm doing this very second."],
+    ["Past Perfect", "'I had swum by eight' puts the swim before eight. The bar continues past eight."],
+    ["Future Perfect", "'I'll have swum by eight' looks back at a swim already completed by eight. I'll still be in the water then."],
+    ["Present Perfect Continuous", "'I've been swimming' can explain why my hair is wet now. It leaves open whether the swim is over."],
+    ["Past Perfect Continuous", "'I had been swimming' shows activity leading up to a past point. I could still have been in the pool when it closed."],
+    ["Future Perfect Continuous", "'I'll have been swimming' stresses the time spent in the water before noon. It doesn't tell us that I'll be out by then."],
+    ["Past Continuous", "'I was swimming an hour ago' describes a single moment in the past. It leaves out the stretch from then to now."],
+    ["Present Perfect Continuous", "'I've been swimming for an hour' measures time up to now. The end of the hour in this story was yesterday, when the pool closed."],
+    ["Present Perfect Continuous", "'I've been swimming for an hour' counts back from the moment I speak. Here we need to count back from noon tomorrow."]
+  ];
   const mode = window.extraModes.find(mode => mode.id === "visual");
   mode.questions.forEach((question, index) => {
     question.contrasts = rows[index];
+    const [choice, reason] = extraChoices[index];
+    question.options.push(choice);
+    question.contrasts[choice] = reason;
   });
 })();

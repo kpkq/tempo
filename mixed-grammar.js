@@ -29,11 +29,12 @@
     for (const a of history.slice(-60)) {
       if (a.modeId === choose.id && a.retry?.options?.includes(a.skill)) questions.set(a.retry.sentence, a.retry);
     }
-    for (const q of questions.values()) {
+    for (const original of questions.values()) {
+      const q = window.tenseChoices(original,choose);
       const questionId = choose.id + "-" + q.sentence;
       add({
         module:"tenses", label:"Tenses", prompt:q.sentence, options:q.options, answer:q.skill, why:q.why,
-        skill:q.skill, forms:q.forms, errors:q.errors, solution:q.forms?.[q.options.indexOf(q.skill)],
+        skill:q.skill, forms:q.forms, errors:q.errors, extraChoices:q.extraChoices, solution:q.forms?.[q.options.indexOf(q.skill)],
         save(correct, chosen) {
           return window.recordAttempt({ modeId:choose.id, skill:q.skill, correct, at:Date.now(),
             expected:q.skill, chosen, questionId, use:q.use ?? null, hints:0,

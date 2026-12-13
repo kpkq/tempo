@@ -36,6 +36,34 @@
 
   const bank = Object.entries(cases).flatMap(([skill, rows]) => rows.map(data => ({ skill, data })));
   const expanded = new Set(["choose", "combine", "build"]);
+  // Keep the authored rival and fill the remaining slots from the same
+  // time frames and aspects. Rank by the whole pair so either can be correct.
+  window.tenseChoices = (q,mode) => {
+    if (!q.options || q.options.length >= 4) return q;
+    if (!q.options.includes(q.skill)) {
+      // Older drafts and saved mistakes can contain a previous option set.
+      const source = [...window.modes,...(window.extraModes || [])].find(m=>m.id===mode.id);
+      return source?.questions.find(item=>item.options?.length >= 4 &&
+        (q.sentence ? item.sentence===q.sentence : item.prompt===q.prompt && item.answer===q.answer)) || q;
+    }
+    const options = [...q.options];
+    const extraChoices = {};
+    function score(name) {
+      const [time,...aspect] = name.split(" ");
+      return q.options.reduce((total,option)=>{
+        const [other,...parts] = option.split(" ");
+        return total + (time===other ? 3 : 0) + (aspect.join()===parts.join() ? 2 : 0)
+          + aspect.filter(word=>parts.includes(word)).length;
+      },0);
+    }
+    const candidates = window.lessons.filter(l=>!options.includes(l.name))
+      .sort((a,b)=>score(b.name)-score(a.name));
+    for (const other of candidates.slice(0,4-options.length)) {
+      options.push(other.name);
+      extraChoices[other.name] = other.summary + " Here the focus is different. " + lesson(q.skill).summary;
+    }
+    return {...q,options,extraChoices};
+  };
   window.roundCount = modes => modes.length ? Math.min(...modes.map(mode =>
     expanded.has(mode.id) || mode.id === "battle" ? 6 : mode.questions.length)) : 0;
 
@@ -54,7 +82,7 @@
             used.add(q.sentence);
           }
         }
-        return {...mode, questions: shuffle(questions)};
+        return {...mode, questions: shuffle(questions).map(q=>window.tenseChoices(q,mode))};
       }
       if (!expanded.has(mode.id)) return mode;
       const pool = [...mode.questions, ...bank.map(({ skill, data }) => question(skill, data, mode.id))];
@@ -67,7 +95,7 @@
         skills.add(q.skill);
         if (questions.length === rounds) break;
       }
-      return { ...mode, questions };
+      return { ...mode, questions:questions.map(q=>window.tenseChoices(q,mode)) };
     });
   };
 

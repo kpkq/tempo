@@ -83,6 +83,7 @@
         const name = q.tenses?.[i] || q.options?.[i] || q.review?.[1];
         rivals.push([name || f,error,f]);
       });
+      rivals.push(...Object.entries(q.extraChoices || {}));
     } else if (q.errors && q.options) {
       q.options.forEach((o,i)=>{ if (q.errors[i] && i!==q.answer) rivals.push([o,q.errors[i]]); });
     }

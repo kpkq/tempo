@@ -31,10 +31,11 @@ for (let mask = 1; mask < 2 ** modes.length; mask++) {
   for (const mode of set) {
     assert.equal(mode.questions.length, roundCount(selected));
     if (mode.id === "battle") {
-      const pairs = new Set(mode.questions.map(q=>q.options.slice().sort().join("|")));
+      const pairs = new Set(mode.questions.map(q=>q.options.slice(0,2).sort().join("|")));
       assert.equal(pairs.size,mode.questions.length/2);
     }
     for (const q of mode.questions) {
+      if (q.options) assert.equal(new Set(q.options).size,4);
       assert.ok(!seen.has(q.sentence), q.sentence);
       seen.add(q.sentence);
       if (q.options && q.answer === undefined) {

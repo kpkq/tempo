@@ -9,16 +9,16 @@
   // Only for curated alternatives, never guess from arbitrary user text.
   function optionTense(form) {
     if (/\bgoing to\b/.test(form)) return;
-    if (/^(shows|plays|arrives|start|do you hold|work|stay|don't tell|take|meet|am never)$/.test(form)) return "Present Simple";
-    if (/^(had|took|met|came|lost|did|did you do|left|wrote|swam)$/.test(form) || /^\w+ed$/.test(form)) return "Past Simple";
+    if (/^(do|does) /.test(form) || /^(shows|plays|arrives|start|work|stay|don't tell|take|meet|am never)$/.test(form)) return "Present Simple";
+    if (/^did( |$)/.test(form) || /^(had|took|met|came|lost|left|wrote|swam|\w+ed)$/.test(form)) return "Past Simple";
     if (/^(am|is|are) .*ing$/.test(form)) return "Present Continuous";
     if (/^(was|were) .*ing$/.test(form)) return "Past Continuous";
     if (/^will (you )?be .*ing( up)?$/.test(form)) return "Future Continuous";
     const continuous = /\bbeen .*ing( up)?$/.test(form);
-    if (/^will (you )?have /.test(form)) return continuous ? "Future Perfect Continuous" : "Future Perfect";
+    if (/^will (you |never )?have /.test(form)) return continuous ? "Future Perfect Continuous" : "Future Perfect";
     if (/^will( |$)/.test(form)) return "Future Simple";
     if (/^had /.test(form)) return continuous ? "Past Perfect Continuous" : "Past Perfect";
-    if (/^(has |have |haven't$)/.test(form)) return continuous ? "Present Perfect Continuous" : "Present Perfect";
+    if (/^(has( |$)|have |haven't$)/.test(form)) return continuous ? "Present Perfect Continuous" : "Present Perfect";
   }
 
   // Only infer a typed contrast from the same verb's known forms. Don't turn
@@ -51,6 +51,19 @@
   }
 
   function identify(a) {
+    // Meaning Difference presents full sentences. Recover archived mistakes
+    // by their original option order, even after the question bank changes.
+    if (a.modeId === "meaning") {
+      const q = a.retry;
+      const names = q?.tenses;
+      if (!a.correct && Array.isArray(names) && Array.isArray(q.options) &&
+          names.length === q.options.length && names.every(name => window.lessons.some(l => l.name === name))) {
+        const expected = names[q.answer];
+        const chosen = names[q.options.indexOf(a.response)];
+        if (expected && chosen) return {...a, skill:expected, expected, chosen};
+      }
+      if (window.lessons.some(l => l.name === a.expected)) return {...a, skill:a.expected};
+    }
     if (a.correct || a.chosen || typeof a.response !== "string") return a;
     const q = a.extraRetry || a.retry;
     if (!q || !window.lessons.some(l => l.name === a.skill)) return a;
@@ -165,8 +178,9 @@
       add(cell, "span", "eyebrow", label);
       add(cell, "strong", "", value);
     }
-    window.renderHeatmap(page, attempts.map(identify));
-    if (location.hash === "#stats/grammar") window.skillStats(page, attempts);
+    const history = attempts.map(identify);
+    window.renderHeatmap(page, history);
+    if (location.hash === "#stats/grammar") window.skillStats(page, history);
     add(page, "p", "ts-note", "Lowest accuracy first. Results can change quickly after just a few answers.");
 
     function list(title, rows) {
@@ -199,7 +213,7 @@
     }));
     if (byMode.length) list("By mode", byMode);
     const skills = new Map();
-    for (const a of attempts) {
+    for (const a of history) {
       if (!skills.has(a.skill)) skills.set(a.skill, []);
       skills.get(a.skill).push(a);
     }

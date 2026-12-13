@@ -127,7 +127,7 @@
           "This week I ___ (work) at the café.", "am working",
           "This week's job is temporary.",
           { accept: ["'m working"] }),
-        item("Past Simple", 0, "I left the caf? when I graduated in 2022. Sum up the whole job as a finished chapter of my life.",
+        item("Past Simple", 0, "I left the café when I graduated in 2022. Sum up the whole job as a finished chapter of my life.",
           "I ___ at the café for two years before graduation.", "worked",
           "Both years belong to a finished period in the past.",
           { options: ["was working", "have worked", "worked"] }),

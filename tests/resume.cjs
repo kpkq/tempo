@@ -41,6 +41,18 @@ test("reload keeps order, score and next unanswered question without copying mod
   assert.equal(values.size, 0);
 });
 
+test("expanding a saved pair preserves the selected option, typed form and confidence", () => {
+  const {values,load} = device();
+  const api = load("#train/smart");
+  api.open("extra",queue).order([0,1]);
+  const key = [...values.keys()][0];
+  const state = JSON.parse(values.get(key));
+  state.draft = {values:[true,false,"has saved",false,true,false],hints:1};
+  values.set(key,JSON.stringify(state));
+  api.open("extra",queue).order([0,1,2,3]);
+  assert.deepEqual(JSON.parse(values.get(key)).draft.values,[false,false,true,false,"has saved",false,true,false]);
+});
+
 test("previewing a different mode preserves progress, clearing it removes the checkpoint", () => {
   const {load} = device();
   const api = load("#train/smart");
