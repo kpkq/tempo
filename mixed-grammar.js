@@ -29,7 +29,7 @@
     for (const a of history.slice(-60)) {
       if (a.modeId === choose.id && a.retry?.options?.includes(a.skill)) questions.set(a.retry.sentence, a.retry);
     }
-    for (const original of questions.values()) {
+    for (const original of window.irregularFilter([...questions.values()])) {
       const q = window.tenseChoices(original,choose);
       const questionId = choose.id + "-" + q.sentence;
       add({

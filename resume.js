@@ -6,6 +6,9 @@
       const state = JSON.parse(localStorage.getItem(key));
       if (!state || typeof state.hash !== "string" || !route.test(state.hash)) return;
       const {queue, index, score, kind} = state;
+      if ((state.filter || "mixed") !== (window.irregularMode?.() || "mixed")) return;
+      if (queue?.some?.(item=>["build","verbs","same"].includes(item?.mode?.id))) return;
+      if (!state.version && queue?.some?.(item=>["visual","situation"].includes(item?.mode?.id))) return;
       if (!["extra", "practice"].includes(kind) || !Array.isArray(queue) ||
           !Number.isInteger(index) || index < 0 || index >= queue.length ||
           !Number.isInteger(score) || score < 0 || score > index) return;
@@ -29,7 +32,7 @@
     const resume = previous?.hash === hash && previous.kind === kind;
     // Each mode holds a whole question bank. Save its display fields only.
     const state = resume ? previous : {
-      hash, kind, score: 0, index: 0,
+      hash, kind, version: 2, filter:window.irregularMode?.() || "mixed", score: 0, index: 0,
       queue: entries.map(({mode: {id, title, description}, q}) => ({mode: {id, title, description}, q}))
     };
     function save() {

@@ -70,9 +70,10 @@
     const value = normalize(a.response);
     let chosen;
     if (Array.isArray(q.options)) {
-      const option = a.response.split(" · ")[0];
+      const option = q.options.includes(a.response) ? a.response : a.response.split(" · ")[0];
       if (!q.options.includes(option)) return a;
-      chosen = window.lessons.find(l => l.name === option)?.name || optionTense(value);
+      chosen = q.optionTenses ? q.optionTenses[option]
+        : window.lessons.find(l => l.name === option)?.name || optionTense(value);
     } else if (a.modeId === "build" && Array.isArray(q.review) && q.review.length === 2 &&
                Object.keys(q.errors || {}).some(form => normalize(form) === value)) {
       chosen = q.review.find(name => name !== a.skill);

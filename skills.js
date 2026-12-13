@@ -34,7 +34,7 @@ window.extraModes = [];
     return cases;
   }
   const key = a => a.skill+"-"+a.use;
-  const rank = a => !a.correct ? 0 : a.hints || /guess/i.test(a.confidence) ? .35 : /sure/i.test(a.confidence) ? .7 : 1;
+  const rank = a => !a.correct ? 0 : a.hints ? .35 : 1;
   function metrics(rows) {
     return catalogue().map(c=>{
       const all = rows.filter(a=>key(a)===key(c));
@@ -48,7 +48,7 @@ window.extraModes = [];
     const latest = new Map(rows.filter(a=>a.questionId).map(a=>[a.questionId,a]));
     const out = [], ids = new Set();
     function take(pool,n) {
-      for (const q of pool) {
+      for (const q of window.irregularFilter(pool)) {
         if (!n || out.length===10) break;
         if (ids.has(q.id)) continue;
         ids.add(q.id);
@@ -56,7 +56,7 @@ window.extraModes = [];
         n--;
       }
     }
-    const all = shuffle(groups.flatMap(g=>g.questions));
+    const all = shuffle(window.irregularFilter(groups.flatMap(g=>g.questions)));
     const time = q=>latest.get(q.id)?.at || 0;
     const pairs = new Map();
     for(const a of rows) {
@@ -67,7 +67,7 @@ window.extraModes = [];
     const pair = [...pairs].sort((a,b)=>b[1]-a[1])[0];
     if (pair) {
       const mode = makePairMode(...pair[0].split("|"));
-      for(const q of mode.questions.slice(0,2)) {
+      for(const q of window.irregularFilter(mode.questions).slice(0,2)) {
         out.push({mode,q:{...q,id:"pair-"+q.sentence,prompt:q.sentence,answer:q.skill}});
       }
     }
@@ -89,7 +89,7 @@ window.extraModes = [];
   };
   window.skillHome = root => {
     root.querySelector(".hero").insertAdjacentHTML("afterend",`
-      <section class="skill-start card"><div><h2>Smart Practice</h2><p>10 questions based on your mistakes, confidence and review history.</p></div>
+      <section class="skill-start card"><div><h2>Smart Practice</h2><p>10 questions based on mistakes, hints and review history.</p></div>
       <a class="primary" href="#train/smart">Start →</a></section>
       <div class="skill-nav"><a href="#train">Explore all uses →</a><a href="#formats">More exercises →</a></div>`);
     const section = document.createElement("section");
@@ -101,9 +101,8 @@ window.extraModes = [];
     const section = document.createElement("section");
     section.className="card skill-summary";
     const groups=metrics(rows);
-    const rated=rows.filter(a=>a.confidence);
     section.innerHTML=`<h2>By use</h2><p>Weakest first, based on the last 10 attempts per use. Hints and guesses reduce the practice score. Counts show all correct answers.</p>
-      <p>${rows.filter(a=>a.hints).length} with hints · ${rated.filter(a=>/guess/i.test(a.confidence)).length} guesses · ${rated.filter(a=>/^confident$/i.test(a.confidence)&&!a.correct).length} confident mistakes</p>`;
+      <p>${rows.filter(a=>a.hints).length} with hints</p>`;
     for (const l of [...lessons].sort((a,b)=>groups.findIndex(g=>g.skill===a.name)-groups.findIndex(g=>g.skill===b.name))) {
       const list=groups.filter(g=>g.skill===l.name);
       const n=list.filter(g=>g.all.length).length;
@@ -119,7 +118,8 @@ window.extraModes = [];
       const target = q.answer ?? q.options?.indexOf(q.skill);
       const solution = a.extraRetry ? q.answer : [q.options?.[target],q.form].filter(Boolean).join(" · ");
       const card=document.createElement("div");
-      for (const line of [q.context,q.prompt||q.sentence,"Your answer · "+a.response,"Answer · "+solution,q.why].filter(Boolean)) {
+      if (q.timeline) card.append(window.timeline(q.timeline,{challenge:true}));
+      for (const line of [q.context,q.timeline ? null : q.prompt||q.sentence,"Your answer · "+a.response,"Answer · "+solution,q.why].filter(Boolean)) {
         const p=document.createElement("p");
         p.textContent=line;
         card.append(p);
@@ -127,7 +127,7 @@ window.extraModes = [];
       const link=document.createElement("a");
       link.href="#train/retry/"+i;
       link.textContent="Try again →";
-      card.append(link);
+      if (!["verbs","same"].includes(a.modeId)) card.append(link);
       mistakes.append(card);
     }
     if(location.hash==="#stats/grammar") parent.append(mistakes);
@@ -136,12 +136,16 @@ window.extraModes = [];
     const [id,name,num] = parts;
     if(id==="retry") {
       const a=window.tenseHistory()[Number(name)];
-      const mode=statsModes.find(m=>m.id===a?.modeId);
+      const mode=statsModes.find(m=>m.id===(a?.modeId==="build"?"combine":a?.modeId));
       if(!mode)return home();
       const done=(s,t)=>finish(mode.title,s,t);
       const back=()=>{location.hash="stats/grammar";};
+      if(a.modeId==="build") return window.startDrill(root,"#drill/"+encodeURIComponent(a.skill)+"/combine",record,finish,back);
       if(a.retry) return renderPractice(root,{...mode,questions:[a.retry]},record,done,back);
-      if(a.extraRetry)return renderExtra(root,[{mode,q:a.extraRetry}],record,done,back);
+      if(a.extraRetry) {
+        const updated=["situation","visual"].includes(mode.id) && mode.questions?.find(q=>q.id===a.questionId);
+        return renderExtra(root,[{mode,q:updated||a.extraRetry}],record,done,back);
+      }
       return home();
     }
     const group=catalogue().find(c=>encodeURIComponent(c.skill)===name && String(c.use)===num);
@@ -165,6 +169,8 @@ window.extraModes = [];
       } else qs=shuffle(qs);
       entries=qs.map(q=>({mode,q}));title=mode.title;
     }
+    entries=window.irregularFilter(entries);
+    if (!entries.length) return window.noVerbMatches(root);
     window.renderExtra(root,entries,record,(score,total)=>finish(title,score,total),home);
   };
 })();

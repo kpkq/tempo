@@ -27,7 +27,7 @@
     const options = shuffle([skill, rival]);
     return {
       sentence, clue, skill, why, use:caseUses[skill][cases[skill].indexOf(data)], note: note(lesson(skill)),
-      options: mode === "build" ? undefined : options,
+      options,
       form: mode === "choose" ? undefined : form,
       forms: options.map(name => name === skill ? form : other),
       errors: { [other]: contrast }, review: [skill, rival]
@@ -35,7 +35,7 @@
   }
 
   const bank = Object.entries(cases).flatMap(([skill, rows]) => rows.map(data => ({ skill, data })));
-  const expanded = new Set(["choose", "combine", "build"]);
+  const expanded = new Set(["choose", "combine"]);
   // Keep the authored rival and fill the remaining slots from the same
   // time frames and aspects. Rank by the whole pair so either can be correct.
   window.tenseChoices = (q,mode) => {
@@ -64,14 +64,27 @@
     }
     return {...q,options,extraChoices};
   };
+  const filter = pool => window.irregularFilter ? window.irregularFilter(pool) : pool;
   window.roundCount = modes => modes.length ? Math.min(...modes.map(mode =>
-    expanded.has(mode.id) || mode.id === "battle" ? 6 : mode.questions.length)) : 0;
+    expanded.has(mode.id) || mode.id === "battle" ? 6 : filter(mode.questions).length)) : 0;
 
   window.practiceSet = modes => {
     const rounds = window.roundCount(modes);
     const used = new Set();
     return modes.map(mode => {
       if (mode.id === "battle") {
+        if (window.irregularMode && window.irregularMode() !== "mixed") {
+          const pool = filter([...mode.questions,...window.comparisons.flatMap(battle),
+            ...bank.map(({skill,data})=>question(skill,data,"choose"))]);
+          const questions = [];
+          for (const q of shuffle(pool)) {
+            if (used.has(q.sentence)) continue;
+            questions.push(window.tenseChoices(q,mode));
+            used.add(q.sentence);
+            if (questions.length===rounds) break;
+          }
+          return {...mode,questions};
+        }
         const questions = [];
         for (const pair of shuffle(window.comparisons).slice(0, rounds / 2)) {
           const pool = [...battle(pair), ...mode.questions.filter(q =>
@@ -84,26 +97,23 @@
         }
         return {...mode, questions: shuffle(questions).map(q=>window.tenseChoices(q,mode))};
       }
-      if (!expanded.has(mode.id)) return mode;
+      if (!expanded.has(mode.id)) return {...mode,questions:shuffle(filter(mode.questions)).slice(0,rounds)};
       const pool = [...mode.questions, ...bank.map(({ skill, data }) => question(skill, data, mode.id))];
       const questions = [];
       const skills = new Set();
-      for (const q of shuffle(pool)) {
-        if (used.has(q.sentence) || skills.has(q.skill)) continue;
-        questions.push(q);
-        used.add(q.sentence);
-        skills.add(q.skill);
-        if (questions.length === rounds) break;
+      const eligible = shuffle(filter(pool));
+      for (const preferNew of [true,false]) {
+        for (const q of eligible) {
+          if (questions.length === rounds) break;
+          if (used.has(q.sentence) || (preferNew && skills.has(q.skill))) continue;
+          questions.push(q);
+          used.add(q.sentence);
+          skills.add(q.skill);
+        }
       }
       return { ...mode, questions:questions.map(q=>window.tenseChoices(q,mode)) };
     });
   };
-
-  function build(item) {
-    const q = item.drill;
-    const drillUse = item.name === "Present Perfect" ? 3 : item.name === "Past Continuous" ? 1 : 0;
-    return { ...q, drillUse, skill: item.name, forms: [], errors: {}, note: note(item) };
-  }
 
   function battle(pair) {
     const options = [pair.a, pair.b];
@@ -120,20 +130,17 @@
     const item = window.lessons.find(l => encoded === encodeURIComponent(l.name));
     if (!pair && !item) return home();
     const title = pair ? pair.a + " vs " + pair.b : item.name;
-    const id = pair ? "battle" : expanded.has(requested) ? requested : "build";
+    const id = pair ? "battle" : expanded.has(requested) ? requested : "combine";
     const mode = { ...window.modes.find(m => m.id === id) };
     if (pair) {
       mode.title = title;
       mode.description = "Choose the tense that fits the sentence.";
-      mode.questions = battle(pair);
+      mode.questions = filter(battle(pair));
     } else {
-      const questions = cases[item.name].map(data => question(item.name, data, id));
-      if (id === "build") questions.push(build(item));
-      else {
-        const contrasts = bank.filter(({ data }) => data[3] === item.name);
-        for (const { skill, data } of shuffle(contrasts).slice(0, 3)) {
-          questions.push(question(skill, data, id));
-        }
+      const questions = filter(cases[item.name].map(data => question(item.name, data, id)));
+      if (questions.length) {
+        const contrasts = filter(bank.filter(({data})=>data[3]===item.name));
+        for (const {skill,data} of shuffle(contrasts).slice(0,3)) questions.push(question(skill,data,id));
       }
       mode.questions = shuffle(questions);
     }
@@ -141,6 +148,7 @@
       location.hash = pair ? "learn/compare/" + window.comparisons.indexOf(pair)
         : "learn/tense/" + encodeURIComponent(item.name);
     };
+    if (!mode.questions.length) return window.noVerbMatches(root);
     window.renderPractice(root, mode, attempt => record({ ...attempt,
       drill: pair || attempt.skill === item.name ? hash : undefined }),
       (score, total) => finish(title, score, total), back);

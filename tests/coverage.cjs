@@ -70,8 +70,8 @@ const ids = new Map();
 const sources = {
   corrections: ["transform"],
   stories: ["story", "dialogue"],
-  speaking: ["situation", "qa", "same"],
-  "visual-drills": ["visual", "verbs"]
+  speaking: ["situation", "qa"],
+  "visual-drills": ["visual"]
 };
 for (const [file, required] of Object.entries(sources)) {
   const start = extraModes.length;
@@ -90,14 +90,10 @@ for (const mode of extraModes) {
     if (!check(q && [q.prompt, q.answer, q.why].every(filled), where, "missing prompt, answer or explanation")) continue;
     unique(seen, q.prompt, where);
     const lesson = lessons.find(l => l.name === q.skill);
-    if (id === "verbs") {
-      check(q.skill === "Irregular verbs" && q.use === null, where, "invalid verb category");
-    } else {
-      check(lesson && Number.isInteger(q.use) && lesson.uses[q.use], where, "invalid skill/use " + q.skill + "/" + q.use);
-    }
+    check(lesson && Number.isInteger(q.use) && lesson.uses[q.use], where, "invalid skill/use " + q.skill + "/" + q.use);
     if (q.accept !== undefined) check(Array.isArray(q.accept) && q.accept.every(filled), where, "invalid alternatives");
     if (id === "visual") check(q.timeline === q.skill && q.answer === q.skill, where, "timeline mismatch");
-    if (["story", "dialogue", "same"].includes(id)) check(filled(q.group), where, "missing group");
+    if (["story", "dialogue"].includes(id)) check(filled(q.group), where, "missing group");
     if (id !== "visual") check(filled(q.context), where, "missing context");
     if (["story", "dialogue", "visual"].includes(id) || q.options !== undefined) {
       check(Array.isArray(q.options) && q.options.length >= 2 && q.options.every(filled) &&

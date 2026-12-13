@@ -1,74 +1,66 @@
-﻿(() => {
-  const rows = [
-    {
-      "Present Continuous": "'I'm swimming every Monday' suggests a temporary arrangement. This is my usual weekly routine.",
-      "Present Perfect Continuous": "'I've been swimming every Monday' looks back at a series of recent swims. Here I'm describing a steady habit."
+(() => {
+  const contrasts = {
+    "Present Simple": {
+      "Present Continuous": "One bar crossing Now would show a single activity happening at this moment.",
+      "Past Simple": "An isolated past event would sit entirely to the left of Now. This pattern continues into the future.",
+      "Present Perfect": "A link back from Now would highlight a result or experience up to the present. The repeated dots extend beyond Now."
     },
-    {
-      "Past Continuous": "'I was swimming' takes us inside the activity. The single dot represents the whole swim.",
-      "Present Perfect": "'I've swum' can describe experience up to now. Yesterday gives a specific, finished past time."
+    "Past Simple": {
+      "Past Continuous": "A bar crossing a marked past moment would show an action in progress.",
+      "Present Perfect": "A dashed curve to Now would link the past event to a present result.",
+      "Past Perfect": "That would need another point in the past from which to look back at the event."
     },
-    {
-      "Present Continuous": "'I'm swimming tomorrow' suggests I've made a plan. So far I'm only guessing.",
-      "Future Continuous": "'I'll be swimming tomorrow' presents the swim as part of the expected course of the day. Here I'm simply guessing whether it will happen."
+    "Future Simple": {
+      "Future Continuous": "A bar crossing a future point would show an activity in progress then.",
+      "Future Perfect": "That would place the dot before a second future point and link the two.",
+      "Present Simple": "The routine diagram has repeated dots on both sides of Now. Here there is just one future event."
     },
-    {
-      "Present Simple": "'I swim' usually tells you what I do regularly. You're watching one swim live.",
-      "Present Perfect Continuous": "'I've been swimming' looks back at recent activity. I could even be out of the water already."
+    "Present Continuous": {
+      "Present Simple": "A regular habit would have repeated dots. This is a snapshot of one activity.",
+      "Present Perfect Continuous": "A duration measured up to Now would have a dashed curve ending there.",
+      "Past Continuous": "A past snapshot would put the whole bar and its reference point to the left of Now."
     },
-    {
-      "Past Simple": "'I swam at eight' could mean I started at eight. The bar shows I was already in the water.",
-      "Past Perfect Continuous": "'I had been swimming' looks back at the time before eight. The question asks what was happening at eight itself."
+    "Past Continuous": {
+      "Past Simple": "A single dot would present the event as a whole. The marked time falls inside an activity.",
+      "Past Perfect Continuous": "A dashed curve and a bar leading up to the past marker would emphasise duration before that moment.",
+      "Present Continuous": "A present snapshot would place Now inside the bar. This activity lies entirely in the past."
     },
-    {
-      "Present Continuous": "'I'm swimming at eight tomorrow' describes an arrangement. It could mean eight is my start time.",
-      "Future Simple": "'I'll swim at eight' can be a decision to start at eight. The chart puts eight halfway through my swim."
+    "Future Continuous": {
+      "Future Simple": "One dot would present a whole future event. The marker here falls partway through it.",
+      "Present Continuous": "A snapshot of what is happening now would put the bar across Now. Here the bar starts later.",
+      "Future Perfect Continuous": "That diagram measures duration up to a future point. Here the marker falls in the middle of the activity."
     },
-    {
-      "Past Simple": "'I finished my swim' reports a past event. The listener needs the context to see why it matters now.",
-      "Present Continuous": "'I'm finishing my swim' means I'm still on the last part. I'm already free to go home."
+    "Present Perfect": {
+      "Past Simple": "An isolated dot in the past would describe when the event happened. The curve adds a link to Now.",
+      "Present Continuous": "A bar crossing Now would mean the action is happening as we speak.",
+      "Present Perfect Continuous": "A bar would show time spent on an activity leading up to Now. The dot shows a result."
     },
-    {
-      "Past Simple": "'I finished before the pool closed' works because 'before' gives the order. 'Finished' alone doesn't show which event came first.",
-      "Past Continuous": "'I was finishing my swim when the pool closed' puts me on the last part of the swim at closing time. I was already done."
+    "Past Perfect": {
+      "Past Simple": "A single past dot would report an event without looking back from another past point.",
+      "Present Perfect": "The curve would end at Now. This one ends earlier.",
+      "Past Perfect Continuous": "A bar would emphasise how long an activity lasted before the past marker. Here the earlier event is a dot."
     },
-    {
-      "Future Simple": "'I'll finish by noon' can promise the same deadline. It predicts the finish from now instead of looking back from noon.",
-      "Future Continuous": "'I'll be finishing my swim at noon' puts the final part of the swim at noon. The chart shows an earlier finish."
+    "Future Perfect": {
+      "Future Simple": "One future dot would simply predict an event. Here another future point sets a deadline.",
+      "Future Continuous": "A bar crossing the future marker would show an activity still in progress at that time.",
+      "Future Perfect Continuous": "A bar leading to the marker would measure time spent on an activity. The dot highlights completion."
     },
-    {
-      "Present Continuous": "'I'm swimming' describes this moment. 'I'm swimming for an hour' can give my planned session length, even if I've just started.",
-      "Present Perfect": "'I've swum for an hour' can sound like I've reached my target and stopped. Here the activity is still going on."
+    "Present Perfect Continuous": {
+      "Present Continuous": "A bar crossing Now without a curve would show what is happening this instant.",
+      "Present Perfect": "A dot linked to Now would highlight a result. The bar focuses on time spent on an activity.",
+      "Past Perfect Continuous": "A duration measured up to a past point would end to the left of Now."
     },
-    {
-      "Past Continuous": "'I was swimming when the pool closed' says what I was doing then. It leaves out the hour leading up to closing time.",
-      "Past Perfect": "'I had swum for an hour' gives a total and could describe a completed session. I was still swimming when the pool closed."
+    "Past Perfect Continuous": {
+      "Past Continuous": "A bar crossing the marker would show what was happening then. Here the curve measures the duration leading up to it.",
+      "Past Perfect": "A dot linked to a past marker would highlight a completed result. The bar highlights an ongoing activity.",
+      "Present Perfect Continuous": "The curve would reach Now. Here its endpoint is in the past."
     },
-    {
-      "Future Continuous": "'I'll be swimming at noon' shows what I'll be doing then. I could have started just a minute earlier.",
-      "Future Perfect": "'I'll have swum for an hour by noon' can give a total across several swims. The bar shows one continuous effort still in progress at noon."
+    "Future Perfect Continuous": {
+      "Future Continuous": "A bar crossing the marker would show what will be happening then. The curve measures the duration leading up to it.",
+      "Future Perfect": "A dot linked to a future marker would emphasise a completed result. The bar shows time spent on the activity.",
+      "Present Perfect Continuous": "That duration would reach Now. Here the entire interval lies to the right of Now."
     }
-  ];
-
-  const extraChoices = [
-    ["Present Perfect", "'I've swum every Monday' counts a run of Mondays up to today. Here the Mondays are part of my normal schedule."],
-    ["Past Perfect", "'I had swum' would look back from a later past event. Yesterday's swim is the only event on this timeline."],
-    ["Present Simple", "'I swim tomorrow' could describe a scheduled race. There's no timetable here, just a prediction."],
-    ["Present Perfect", "'I've swum' reports a swim or a distance already covered. The live view shows what I'm doing this very second."],
-    ["Past Perfect", "'I had swum by eight' puts the swim before eight. The bar continues past eight."],
-    ["Future Perfect", "'I'll have swum by eight' looks back at a swim already completed by eight. I'll still be in the water then."],
-    ["Present Perfect Continuous", "'I've been swimming' can explain why my hair is wet now. It leaves open whether the swim is over."],
-    ["Past Perfect Continuous", "'I had been swimming' shows activity leading up to a past point. I could still have been in the pool when it closed."],
-    ["Future Perfect Continuous", "'I'll have been swimming' stresses the time spent in the water before noon. It doesn't tell us that I'll be out by then."],
-    ["Past Continuous", "'I was swimming an hour ago' describes a single moment in the past. It leaves out the stretch from then to now."],
-    ["Present Perfect Continuous", "'I've been swimming for an hour' measures time up to now. The end of the hour in this story was yesterday, when the pool closed."],
-    ["Present Perfect Continuous", "'I've been swimming for an hour' counts back from the moment I speak. Here we need to count back from noon tomorrow."]
-  ];
-  const mode = window.extraModes.find(mode => mode.id === "visual");
-  mode.questions.forEach((question, index) => {
-    question.contrasts = rows[index];
-    const [choice, reason] = extraChoices[index];
-    question.options.push(choice);
-    question.contrasts[choice] = reason;
-  });
+  };
+  const mode = window.extraModes.find(item => item.id === "visual");
+  for (const q of mode.questions) q.contrasts = contrasts[q.skill];
 })();

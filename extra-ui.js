@@ -69,14 +69,14 @@
       add(bar, "button", "practice-exit", "Exit").onclick = () => exit();
       add(panel, "h1", "", mode.title);
       const tiles = mode.id === "transform" && window.transformBank[q.prompt];
+      const visual = mode.id === "visual";
       const instruction = tiles ? "Tap or drag tiles in order. Tap again to remove. Keep the details in their original order. Some tiles are extra."
-        : mode.id === "build" ? "Build a sentence using the " + q.skill + " tense."
         : mode.description;
-      add(panel, "p", "practice-hint", instruction);
-      if (q.group) add(panel, "h2", "extra-group", q.group);
-      if (q.context) add(panel, "p", "extra-context", q.context);
+      if (!visual) add(panel, "p", "practice-hint", instruction);
+      if (!visual && q.group) add(panel, "h2", "extra-group", q.group);
+      if (!visual && q.context) add(panel, "p", "extra-context", q.context);
       if (q.timeline && window.timeline) {
-        const chart = window.timeline(q.timeline);
+        const chart = window.timeline(q.timeline,{challenge:visual});
         chart.querySelector("figcaption")?.remove();
         const svg = chart.querySelector("svg");
         if (svg) {
@@ -84,11 +84,13 @@
           panel.append(chart);
         }
       }
-      const prompt = add(panel, "p", "practice-prompt");
-      q.prompt.split("___").forEach((part, i) => {
-        if (i) add(prompt, "span", "gap", "___");
-        prompt.append(part);
-      });
+      if (!visual) {
+        const prompt = add(panel, "p", "practice-prompt");
+        q.prompt.split("___").forEach((part, i) => {
+          if (i) add(prompt, "span", "gap", "___");
+          prompt.append(part);
+        });
+      }
       const form = add(panel, "form");
       const choices = q.options?.length;
       const order = session?.order ?? window.optionOrder;
@@ -113,16 +115,7 @@
       const tools = add(form, "div", "extra-tools");
       const hint = add(tools, "button", "secondary", "Hint 1 of " + hints.length);
       hint.type = "button";
-      const confidence = add(tools, "fieldset");
-      add(confidence, "legend", "", "How sure are you? (optional)");
-      for (const value of ["Guessed", "Not sure", "Confident"]) {
-        const label = add(confidence, "label");
-        const radio = add(label, "input");
-        radio.type = "radio";
-        radio.name = "confidence";
-        radio.value = value;
-        label.append(value);
-      }
+      if (visual) tools.remove();
       const list = add(form, "ol", "extra-hints");
       list.setAttribute("aria-live", "polite");
       hint.onclick = () => {
@@ -151,11 +144,11 @@
         });
         tools.remove();
         check.remove();
-        window.showAnswer(feedback,q,correct,value,q.answer,lesson?.name);
+        window.showAnswer(feedback,q,correct,value,q.answer,visual ? undefined : lesson?.name);
         if (lesson) window.addRuleReview?.(feedback, q);
         const attempt = {
           modeId: mode.id, questionId: q.id, skill: q.skill, use: q.use ?? null,
-          response:value, correct, at: Date.now(), hints: used, confidence: data.get("confidence") || "",
+          response:value, correct, at: Date.now(), hints: used,
           extraRetry: correct ? undefined : q
         };
         if (choices && q.options.every(option => window.lessons?.some(item => item.name === option))) {

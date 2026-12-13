@@ -20,6 +20,8 @@
     const [a, b] = parts.map(id => window.lessons.find(l => encodeURIComponent(l.name) === id)?.name);
     if (!a || !b || a === b) return back();
     const mode = window.makePairMode(a, b);
+    mode.questions = window.irregularFilter(mode.questions);
+    if (!mode.questions.length) return window.noVerbMatches(root);
     const drill = location.hash;
     window.renderPractice(root, mode, attempt => record({ ...attempt, drill }), (score, total) => {
       finish(mode.title, score, total);
@@ -30,6 +32,11 @@
   }
   const selected = new Set();
   const chosenModes = () => window.modes.filter(mode => selected.has(mode.id));
+
+  window.noVerbMatches = parent => {
+    parent.innerHTML = '<section class="card practice"><h1>No matching exercises</h1><p>Change the irregular verb setting to practise this topic.</p><a href="#practice">Back to practice</a></section>';
+    window.irregularSettings(parent,render);
+  };
 
   function showHome() {
     root.append(document.getElementById("home").content.cloneNode(true));
@@ -60,6 +67,12 @@
       };
       list.append(row);
     });
+    const settings = window.irregularSettings(root,()=>{
+      updateStart();
+      root.querySelector(".tense-resume")?.remove();
+      window.tenseResume.offer(root);
+    });
+    root.querySelector("#mode-title").before(settings);
     updateStart();
     window.skillHome(root);
     window.tenseResume.offer(root);
@@ -191,6 +204,7 @@
     }
     const drill = page === "drill" || page === "pair" || page === "confusion";
     const ids = page === "mode" ? (parts[0] || "").split(",") : [];
+    if (ids.includes("build")) ids.push("combine");
     const modes = window.modes.filter(m => ids.includes(encodeURIComponent(m.id)));
     const tab = page === "stats" ? "stats" :
       drill || page === "practice" || page === "mode" ? "practice" : "learn";

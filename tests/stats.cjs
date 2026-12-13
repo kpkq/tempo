@@ -28,6 +28,7 @@ test("the heatmap and smart practice recover archived form choices without rewri
   for (const mode of app.extraModes) for (const q of mode.questions) {
     for (const form of q.options || []) if (q.answer!==form) rows.push(miss(mode.id,q,form));
   }
+  rows.push(miss("situation",{skill:"Past Simple",answer:"walked",options:["walked","were walking"]},"were walking"));
   data.set(key,JSON.stringify(rows));
   const history=app.tenseHistory();
   for (const a of history) {
@@ -36,6 +37,7 @@ test("the heatmap and smart practice recover archived form choices without rewri
       assert.equal(a.expected,a.skill,a.response);
       assert.ok(app.lessons.some(l=>l.name===a.chosen),a.response);
       assert.notEqual(a.expected,a.chosen);
+      if (a.extraRetry.optionTenses) assert.equal(a.chosen,a.extraRetry.optionTenses[a.response]);
     }
   }
   assert.equal(history.find(a=>a.response==="were walking").chosen,"Past Continuous");

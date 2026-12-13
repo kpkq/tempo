@@ -43,31 +43,6 @@
       ]
     },
     {
-      id: "build", title: "Build the Tense", description: "Write the verb in the given tense.",
-      questions: [
-        { sentence: "They ___ (swim) when it started to rain.", skill: "Past Continuous", form: "were swimming",
-          clue: "when it started to rain", forms: ["were swimming","was swimming","swam","were swiming","swimming"],
-          why: "They were in the water before the rain started. The Past Continuous shows the action in progress.",
-          errors: {
-            "was swimming": "Use “were” with “they”.",
-            "swam": "“Swam” is Past Simple. We need the action in progress when the rain started.",
-            "were swiming": "Double the m before adding -ing.",
-            "swimming": "Add “were” before “swimming” to show past time."
-          },
-          note: ["Spelling","Swim → swimming","Double the final m in swim before adding -ing.","We were swimming in the lake."] },
-        { sentence: "Sara ___ (write) three books so far.", skill: "Present Perfect", form: "has written",
-          clue: "so far", forms: ["has written","has wrote","wrote","have written","written"],
-          why: "“So far” counts Sara’s books up to now. Use the Present Perfect for this total.",
-          errors: {
-            "has wrote": "“Wrote” is Past Simple. After “has”, use “written”.",
-            "wrote": "“Wrote” places the books in a finished past period. The total is up to now.",
-            "have written": "Sara is one person, so use “has”.",
-            "written": "Add “has” before the past participle."
-          },
-          note: ["Irregular verb","Write → wrote → written","Use the third form after has or have.","He has written two emails today."] }
-      ]
-    },
-    {
       id: "combine", title: "Choose & Build", description: "Choose a tense, then write the verb form.",
       questions: [
         { sentence: "Look! The dog ___ (chase) its tail right now.", options: present,
@@ -97,7 +72,7 @@
     {
       id: "meaning", title: "Meaning Difference", description: "See how a change of tense changes the meaning.",
       questions: [
-        { sentence: "Which sentence says I still live in Rome?", skill: "Past Simple vs Present Perfect",
+        { verb:"live", sentence: "Which sentence says I still live in Rome?", skill: "Past Simple vs Present Perfect",
           options: ["I lived in Rome for six years.", "I have lived in Rome for six years.", "I had lived in Rome for six years before moving away.", "I will live in Rome for six years starting next summer."], answer: 1,
           clue: "still live", forms: ["lived","have lived","had lived","will live"], tenses: ["Past Simple", "Present Perfect","Past Perfect","Future Simple"],
           why: "“Have lived” means the six years lead up to now. Rome is still my home.",
@@ -107,7 +82,7 @@
             "will live": "The stay begins next summer. It has not started yet."
           },
           note: ["Remember","A period that continues","Use the Present Perfect with for to say how long a situation has lasted so far.","We’ve lived here for ten years."] },
-        { sentence: "Which sentence says dinner was already cooking when I got home?", skill: "Past Simple vs Past Continuous",
+        { verb:"cook", sentence: "Which sentence says dinner was already cooking when I got home?", skill: "Past Simple vs Past Continuous",
           options: ["Dad was cooking dinner when I got home.", "Dad cooked dinner when I got home.", "Dad had cooked dinner by the time I got home.", "Dad is cooking dinner now that I’m home."], answer: 0,
           clue: "already cooking", forms: ["was cooking","cooked","had cooked","is cooking"], tenses: ["Past Continuous", "Past Simple","Past Perfect","Present Continuous"],
           why: "“Was cooking” means Dad started before I arrived and was still cooking when I came in.",
@@ -116,7 +91,19 @@
             "had cooked": "Dinner was already finished when I arrived.",
             "is cooking": "This describes what Dad is doing now. It does not say he was cooking at the moment I arrived."
           },
-          note: ["Rule","Two past actions","Use the Past Continuous for the action in progress and the Past Simple for the event that happens during it.","I was reading when the phone rang."] }
+          note: ["Rule","Two past actions","Use the Past Continuous for the action in progress and the Past Simple for the event that happens during it.","I was reading when the phone rang."] },
+        { verb:"write", sentence:"Which sentence says the email was finished before the call?", skill:"Past Perfect vs Past Continuous",
+          options:["I was writing the email when she called.","I had written the email by the time she called.","I wrote the email after she called.","I will write the email when she calls."],
+          answer:1, clue:"before the call", forms:["was writing","had written","wrote","will write"], tenses:["Past Continuous","Past Perfect","Past Simple","Future Simple"],
+          why:"The call is a past reference point. Had written places the finished email before it.",
+          errors:{"was writing":"The work was still in progress.","wrote":"After places the writing later than the call.","will write":"The writing is still in the future."},
+          note:["Rule","Earlier event","Use had and the past participle for an earlier completed action.","We had left by the time the rain started."] },
+        { verb:"run", sentence:"Which sentence puts us in the middle of a run at noon tomorrow?", skill:"Future Continuous vs Future Perfect",
+          options:["I will have run five miles by noon tomorrow.","I ran five miles at noon yesterday.","I will start running at noon tomorrow.","I will be running at noon tomorrow."],
+          answer:3, clue:"in the middle", forms:["will have run","ran","will start running","will be running"], tenses:["Future Perfect","Past Simple","Future Simple","Future Continuous"],
+          why:"Will be running shows the activity in progress at the future moment.",
+          errors:{"will have run":"The five miles are a completed total by noon.","ran":"The run happened yesterday.","will start running":"This puts the start of the run at noon."},
+          note:["Rule","Future activity","Use will be and the -ing form for an activity in progress.","At six we will be eating dinner."] }
       ]
     }
   ];
@@ -242,14 +229,6 @@
         add(tools,"p","",hints[used++]);
         hint.disabled = used === hints.length;
       };
-      for (const value of ["Guessed","Not sure","Confident"]) {
-        const label = add(tools,"label");
-        const radio = add(label,"input");
-        radio.name = "confidence";
-        radio.type = "radio";
-        radio.value = value;
-        label.append(" "+value);
-      }
       const feedback = add(form, "div", "practice-feedback");
       feedback.setAttribute("role", "status");
       const check = add(form, "button", "primary", "Check answer");
@@ -281,7 +260,7 @@
         next.focus({ preventScroll: true });
         prompt.scrollIntoView({ block: "start" });
         const attempt = { modeId: mode.id, skill: q.skill, correct, at: Date.now(),
-          hints:used,confidence:tools.querySelector(":checked")?.value||"",use:q.use??null,
+          hints:used,use:q.use??null,
           questionId:mode.id+"-"+q.sentence };
         if (!correct) {
           attempt.retry = q;

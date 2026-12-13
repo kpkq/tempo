@@ -16,7 +16,17 @@
     "Future Perfect Continuous": ["By noon tomorrow, I ", "will have been swimming", " for an hour.", "1 hour", [159, 236], 236, "Noon"]
   };
 
-  window.timeline = function timeline(name) {
+  function describeShape(points, ref) {
+    const side = x => x === 132 ? "at Now" : x < 132 ? "before Now" : "after Now";
+    if (points.length > 2) return "Four evenly spaced dots, two before and two after Now.";
+    const end = points.at(-1);
+    if (ref && ref === end) return "A dashed curve follows a bar up to a marker " + side(ref) + ".";
+    if (ref && points.length === 1) return "A dashed curve joins a dot to a later marker " + side(ref) + ".";
+    if (points.length === 2) return "A bar crosses a marker " + side(ref || 132) + ".";
+    return "A single dot " + side(end) + ".";
+  }
+
+  window.timeline = function timeline(name, {challenge = false} = {}) {
     const figure = document.createElement("figure");
     figure.className = "tense-timeline";
     if (!Object.prototype.hasOwnProperty.call(charts, name)) return figure;
@@ -37,7 +47,7 @@
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("viewBox", "0 0 264 96");
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", `${name}. ${description}`);
+    svg.setAttribute("aria-label", challenge ? describeShape(points, ref) : `${name}. ${description}`);
     function draw(tag, attrs, content) {
       const el = document.createElementNS(svg.namespaceURI, tag);
       for (const [key, value] of Object.entries(attrs)) el.setAttribute(key, value);
@@ -60,10 +70,14 @@
     }
     if (refLabel) {
       draw("path", {d: `M${ref} 33V55`, class: "tt-now"});
-      text(ref, 68, refLabel, "tt-current");
+      if (!challenge) text(ref, 68, refLabel, "tt-current");
     }
     for (const cx of new Set([132, ref || 132])) {
       draw("circle", {cx, cy: 44, r: 4, class: "tt-pin"});
+    }
+    if (challenge) {
+      figure.append(svg);
+      return figure;
     }
     text((start + end) / 2, 17, label, "tt-label");
     const caption = document.createElement("figcaption");
