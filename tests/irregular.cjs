@@ -6,13 +6,30 @@ const code=id=>fs.readFileSync(require.resolve("../"+id+".js"),"utf8");
 function load(mode) {
   const app={extraModes:[],usageBank:{},localStorage:{getItem:key=>key==="tempo.tenses.irregular.v1"?mode:null}};
   app.window=app;
-  for (const id of ["irregular","practice","theory","present","past","future","comparisons","integration",
-    "uses-present","uses-perfect","uses-past","uses-future","speaking","stories","corrections","visual-drills"]) {
+  for (const id of ["irregular","practice","theory","present","past","future","comparisons","integration","skills",
+    "uses-present","uses-perfect","uses-past","uses-future","corrections","speaking","visual-drills"]) {
     vm.runInNewContext(code(id),app);
   }
   return app;
 }
 const mixed=load(null),off=load("off"),only=load("only");
+test("all eight modes rotate in a single session for each verb filter",()=>{
+  for (const app of [load("mixed"),load("only"),load("off")]) {
+    app.tenseHistory=()=>[];
+    app.prepareSkills();
+    const modes=app.practiceModes;
+    assert.deepEqual(Array.from(modes,m=>m.id),["battle","combine","meaning","transform","situation","qa","visual","smart"]);
+    app.runTenseQueue=(_,queue)=>{
+      assert.equal(queue.length,app.roundCount(modes)*modes.length);
+      queue.forEach(({mode,q},i)=>{
+        const id=modes[i%modes.length].id;
+        assert.equal(mode.id,id==="smart"?"use":id);
+        assert.equal(app.irregularFilter([q]).length,1);
+      });
+    };
+    app.renderPractice(null,app.practiceSet(modes));
+  }
+});
 test("verb filtering follows the main verb and preserves order",()=>{
   assert.equal(mixed.irregularMode(),"mixed");
   assert.equal(load("unknown").irregularMode(),"mixed");

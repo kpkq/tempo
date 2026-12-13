@@ -28,14 +28,14 @@
     return {
       sentence, clue, skill, why, use:caseUses[skill][cases[skill].indexOf(data)], note: note(lesson(skill)),
       options,
-      form: mode === "choose" ? undefined : form,
+      form: mode === "combine" ? form : undefined,
       forms: options.map(name => name === skill ? form : other),
       errors: { [other]: contrast }, review: [skill, rival]
     };
   }
 
   const bank = Object.entries(cases).flatMap(([skill, rows]) => rows.map(data => ({ skill, data })));
-  const expanded = new Set(["choose", "combine"]);
+  const expanded = new Set(["combine"]);
   // Keep the authored rival and fill the remaining slots from the same
   // time frames and aspects. Rank by the whole pair so either can be correct.
   window.tenseChoices = (q,mode) => {
@@ -66,16 +66,17 @@
   };
   const filter = pool => window.irregularFilter ? window.irregularFilter(pool) : pool;
   window.roundCount = modes => modes.length ? Math.min(...modes.map(mode =>
-    expanded.has(mode.id) || mode.id === "battle" ? 6 : filter(mode.questions).length)) : 0;
+    mode.id==="smart" ? 10 : expanded.has(mode.id) || mode.id === "battle" ? 6 : filter(mode.questions).length)) : 0;
 
   window.practiceSet = modes => {
     const rounds = window.roundCount(modes);
     const used = new Set();
     return modes.map(mode => {
+      if (mode.id==="smart") return {...mode,questions:mode.entries().slice(0,rounds)};
       if (mode.id === "battle") {
         if (window.irregularMode && window.irregularMode() !== "mixed") {
           const pool = filter([...mode.questions,...window.comparisons.flatMap(battle),
-            ...bank.map(({skill,data})=>question(skill,data,"choose"))]);
+            ...bank.map(({skill,data})=>question(skill,data,"battle"))]);
           const questions = [];
           for (const q of shuffle(pool)) {
             if (used.has(q.sentence)) continue;
@@ -86,7 +87,7 @@
           return {...mode,questions};
         }
         const questions = [];
-        for (const pair of shuffle(window.comparisons).slice(0, rounds / 2)) {
+        for (const pair of shuffle(window.comparisons).slice(0, Math.ceil(rounds / 2))) {
           const pool = [...battle(pair), ...mode.questions.filter(q =>
             q.options.includes(pair.a) && q.options.includes(pair.b))];
           for (const name of [pair.a, pair.b]) {
@@ -95,7 +96,7 @@
             used.add(q.sentence);
           }
         }
-        return {...mode, questions: shuffle(questions).map(q=>window.tenseChoices(q,mode))};
+        return {...mode, questions: shuffle(questions).slice(0,rounds).map(q=>window.tenseChoices(q,mode))};
       }
       if (!expanded.has(mode.id)) return {...mode,questions:shuffle(filter(mode.questions)).slice(0,rounds)};
       const pool = [...mode.questions, ...bank.map(({ skill, data }) => question(skill, data, mode.id))];

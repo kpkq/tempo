@@ -22,21 +22,21 @@
       pool.push(item);
     }
 
-    const choose = window.modes.find(m => m.id === "choose");
+    const battle = window.modes.find(m => m.id === "battle");
     const history = window.tenseHistory();
-    const questions = new Map(choose.questions.map(q => [q.sentence, q]));
-    for (const q of window.practiceSet([choose])[0].questions) questions.set(q.sentence, q);
+    const questions = new Map(battle.questions.map(q => [q.sentence, q]));
+    for (const q of window.practiceSet([battle])[0].questions) questions.set(q.sentence, q);
     for (const a of history.slice(-60)) {
-      if (a.modeId === choose.id && a.retry?.options?.includes(a.skill)) questions.set(a.retry.sentence, a.retry);
+      if (a.modeId === battle.id && a.retry?.options?.includes(a.skill)) questions.set(a.retry.sentence, a.retry);
     }
     for (const original of window.irregularFilter([...questions.values()])) {
-      const q = window.tenseChoices(original,choose);
-      const questionId = choose.id + "-" + q.sentence;
+      const q = window.tenseChoices(original,battle);
+      const questionId = battle.id + "-" + q.sentence;
       add({
         module:"tenses", label:"Tenses", prompt:q.sentence, options:q.options, answer:q.skill, why:q.why,
         skill:q.skill, forms:q.forms, errors:q.errors, extraChoices:q.extraChoices, solution:q.forms?.[q.options.indexOf(q.skill)],
         save(correct, chosen) {
-          return window.recordAttempt({ modeId:choose.id, skill:q.skill, correct, at:Date.now(),
+          return window.recordAttempt({ modeId:battle.id, skill:q.skill, correct, at:Date.now(),
             expected:q.skill, chosen, questionId, use:q.use ?? null, hints:0,
             ...(!correct && { retry:q, response:chosen }) });
         }

@@ -1,6 +1,6 @@
 ﻿.skill-start,.skill-nav,.skill-summary a {display:flex;align-items:center;justify-content:space-between;gap:12px}
 .skill-start,.skill-summary {margin:18px auto;padding:clamp(14px,3vw,24px)}
-.skill-start,.skill-nav {flex-wrap:wrap}
+.skill-nav {margin:0 0 14px;font-size:14px}
 .skill-start p,.skill-summary p,.skill-menu small {display:block;color:var(--muted);font-size:14px;margin:6px 0}
 .skill-start a,.skill-summary a,.skill-nav a,.skill-menu a {text-decoration:none;font-weight:600}
 .skill-summary a,.skill-nav a {color:var(--accent)}

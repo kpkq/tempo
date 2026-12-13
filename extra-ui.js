@@ -51,14 +51,10 @@
   }
 
   window.renderExtra = (root, entries, record, finish, exit) => {
-    const session = window.tenseResume?.open("extra", entries);
-    if (session) entries = session.queue;
-    const total = entries.length;
-    if (!total) return exit();
-    let score = session?.score ?? 0;
-    function show(index) {
-      const { mode } = entries[index];
-      const q = window.tenseChoices(entries[index].q,mode);
+    window.runTenseQueue(root,entries,record,finish,exit,"extra");
+  };
+  window.showExtraQuestion = (root,{mode,q:original},index,total,session,exit,record,nextQuestion) => {
+      const q = window.tenseChoices(original,mode);
       const lesson = window.lessons?.find(item => item.name === q.skill);
       const hints = clues(q, lesson);
       let used = 0, checked = false;
@@ -135,7 +131,6 @@
         const value = data.get("answer").trim();
         const accepted = [q.answer, ...(q.accept || [])];
         const correct = choices ? accepted.includes(value) : accepted.some(answer => matches(value, answer));
-        if (correct) score++;
         if (board) board.finish(correct);
         inputs.forEach(input => {
           input.disabled = true;
@@ -157,9 +152,8 @@
         }
         const last = index + 1 === total;
         const next = add(panel, "button", "primary", last ? "See results" : "Next question");
-        next.onclick = () => last ? finish(score, total) : show(index + 1);
+        next.onclick = nextQuestion;
         record(attempt);
-        session?.advance(score);
         next.focus({ preventScroll: true });
         feedback.scrollIntoView({ block: "nearest" });
       };
@@ -169,7 +163,5 @@
         panel.focus({ preventScroll: true });
         panel.scrollIntoView({ block: "start" });
       }
-    }
-    show(session?.index ?? 0);
   };
 })();

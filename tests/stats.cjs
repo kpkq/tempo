@@ -13,8 +13,8 @@ function setup() {
   const app={extraModes:[],usageBank:{},localStorage,structuredClone};
   app.window=app;
   for (const id of ["theory","present","past","future","uses-present","uses-perfect",
-                    "uses-past","uses-future","speaking","stories","visual-drills","alternatives-speaking",
-                    "alternatives-stories","alternatives-visual-drills","stats","backup"]) {
+                    "uses-past","uses-future","speaking","visual-drills","alternatives-speaking",
+                    "alternatives-visual-drills","stats","backup"]) {
     vm.runInNewContext(fs.readFileSync(require.resolve("../"+id+".js"),"utf8"),app);
   }
   return {app,data};
@@ -23,12 +23,14 @@ const miss=(modeId,q,response)=>({modeId,skill:q.skill,at:1,correct:false,extraR
 test("the heatmap and smart practice recover archived form choices without rewriting backups",()=>{
   const {app,data}=setup();
   const rows=[];
-  const excluded=new Set(["is watered","water","do","is","is putting","put","Have you just been",
-    "am going to get","Are you going to use","are going to meet","are going to take"]);
+  const excluded=new Set(["Have you just been","Are you going to use","are going to meet"]);
   for (const mode of app.extraModes) for (const q of mode.questions) {
     for (const form of q.options || []) if (q.answer!==form) rows.push(miss(mode.id,q,form));
   }
   rows.push(miss("situation",{skill:"Past Simple",answer:"walked",options:["walked","were walking"]},"were walking"));
+  const archived={skill:"Future Continuous",answer:"will be working",options:[
+    "will be working","will have been working","will never have worked","will work"]};
+  for (const response of archived.options.slice(1)) rows.push(miss("situation",archived,response));
   data.set(key,JSON.stringify(rows));
   const history=app.tenseHistory();
   for (const a of history) {
@@ -41,8 +43,8 @@ test("the heatmap and smart practice recover archived form choices without rewri
     }
   }
   assert.equal(history.find(a=>a.response==="were walking").chosen,"Past Continuous");
-  assert.equal(history.find(a=>a.response==="will have been digging up").chosen,"Future Perfect Continuous");
-  assert.equal(history.find(a=>a.response==="will never have seen").chosen,"Future Perfect");
+  assert.equal(history.find(a=>a.response==="will have been working").chosen,"Future Perfect Continuous");
+  assert.equal(history.find(a=>a.response==="will never have worked").chosen,"Future Perfect");
   assert.equal(history.find(a=>/^did you ever go$/i.test(a.response)).chosen,"Past Simple");
   assert.equal(data.get(key),JSON.stringify(rows));
 });

@@ -31,7 +31,7 @@
     }, back);
   }
   const selected = new Set();
-  const chosenModes = () => window.modes.filter(mode => selected.has(mode.id));
+  const chosenModes = () => window.practiceModes.filter(mode => selected.has(mode.id));
 
   window.noVerbMatches = parent => {
     parent.innerHTML = '<section class="card practice"><h1>No matching exercises</h1><p>Change the irregular verb setting to practise this topic.</p><a href="#practice">Back to practice</a></section>';
@@ -51,7 +51,7 @@
     start.onclick = () => {
       location.hash = "mode/" + chosenModes().map(mode => encodeURIComponent(mode.id)).join(",");
     };
-    window.modes.forEach((mode, i) => {
+    window.practiceModes.forEach((mode, i) => {
       const row = document.createElement("label");
       row.className = "mode-row";
       row.innerHTML = icon(paths[i % paths.length]) +
@@ -205,7 +205,8 @@
     const drill = page === "drill" || page === "pair" || page === "confusion";
     const ids = page === "mode" ? (parts[0] || "").split(",") : [];
     if (ids.includes("build")) ids.push("combine");
-    const modes = window.modes.filter(m => ids.includes(encodeURIComponent(m.id)));
+    if (page==="mode" && !window.practiceModes.some(m=>ids.includes(m.id))) return home();
+    const modes = window.practiceModes.filter(m => ids.includes(encodeURIComponent(m.id)));
     const tab = page === "stats" ? "stats" :
       drill || page === "practice" || page === "mode" ? "practice" : "learn";
     const training = page === "train" || page === "formats";
@@ -229,7 +230,7 @@
     window.scrollTo(0, 0);
     if (page === "formats") {
       showHome();
-      root.querySelector("#formats").scrollIntoView();
+      root.querySelector("#mode-title").scrollIntoView();
     } else if (training) window.trainSkills(root,parts,record,finish,home);
     else if (topic === vocabulary) window.renderChunks(root, tab==="stats" ? "stats" :
       parts[0]==="library" ? "library" : "session", parts[1]);

@@ -1,8 +1,8 @@
 const assert = require("node:assert/strict");
 const {test} = require("node:test");
 global.window = global;
-for (const file of ["theory","skills","stories","speaking","visual-drills","corrections",
-  "alternatives-stories","alternatives-speaking","alternatives-visual-drills","alternatives-corrections","use-contrast"]) require("../"+file);
+for (const file of ["theory","skills","speaking","visual-drills","corrections",
+  "alternatives-speaking","alternatives-visual-drills","alternatives-corrections","use-contrast"]) require("../"+file);
 test("Each distractor has its own explanation",()=>{
   for (const mode of extraModes) for (const q of mode.questions) {
     if (q.options) {

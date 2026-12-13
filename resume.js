@@ -7,7 +7,7 @@
       if (!state || typeof state.hash !== "string" || !route.test(state.hash)) return;
       const {queue, index, score, kind} = state;
       if ((state.filter || "mixed") !== (window.irregularMode?.() || "mixed")) return;
-      if (queue?.some?.(item=>["build","verbs","same"].includes(item?.mode?.id))) return;
+      if (queue?.some?.(item=>["build","verbs","same","choose","story","dialogue"].includes(item?.mode?.id))) return;
       if (!state.version && queue?.some?.(item=>["visual","situation"].includes(item?.mode?.id))) return;
       if (!["extra", "practice"].includes(kind) || !Array.isArray(queue) ||
           !Number.isInteger(index) || index < 0 || index >= queue.length ||
@@ -15,7 +15,7 @@
       if (!queue.every(item => {
         const {mode, q} = item || {};
         return typeof mode?.title === "string" && typeof q?.skill === "string" &&
-          (!q.options || Array.isArray(q.options)) && (kind === "extra"
+          (!q.options || Array.isArray(q.options)) && (typeof q.prompt === "string"
             ? typeof q.prompt === "string" && typeof q.answer === "string"
             : typeof q.sentence === "string" && Array.isArray(q.note) && Array.isArray(q.forms));
       })) return;
@@ -101,7 +101,7 @@
     row.className = "card tense-resume";
     row.innerHTML = '<div><strong></strong><p></p></div><a class="primary">Continue →</a>';
     row.querySelector("strong").textContent = "Tenses · " +
-      (state.hash === "#train/smart" ? "Smart Practice" : state.queue[state.index].mode.title);
+      (state.hash.includes(",") ? "Mixed practice" : ["#train/smart","#mode/smart"].includes(state.hash) ? "Smart Practice" : state.queue[state.index].mode.title);
     row.querySelector("p").textContent = "Question " + (state.index + 1) + " of " + state.queue.length;
     row.querySelector("a").href = state.hash;
     const recent = root.querySelector(".gc-resume");

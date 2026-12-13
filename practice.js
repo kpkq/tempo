@@ -3,27 +3,6 @@
   const present = ["Present Simple", "Present Continuous", "Present Perfect"];
   window.modes = [
     {
-      id: "choose", title: "Choose the Tense", description: "Pick the tense that fits the context.",
-      questions: [
-        { sentence: "Mia can’t come to the phone. She ___ (pack) her bag right now.", options: present, skill: "Present Continuous",
-          clue: "right now", forms: ["packs","is packing","has packed"],
-          why: "Mia is busy at this moment, so we use the Present Continuous.",
-          errors: {
-            "packs": "“Packs” describes a habit. Here we can see what Mia is doing now.",
-            "has packed": "“Has packed” suggests the bag is ready. Mia is still busy packing it."
-          },
-          note: ["Rule","Actions in progress","Use am, is or are with the -ing form.","I’m making lunch right now."] },
-        { sentence: "My brother lives near a bus stop. He ___ (take) the bus every morning.", options: present, skill: "Present Simple",
-          clue: "every morning", forms: ["takes","is taking","has taken"],
-          why: "The Present Simple describes his regular morning bus ride.",
-          errors: {
-            "is taking": "“Is taking” suggests a temporary change. The sentence describes his usual routine.",
-            "has taken": "“Has taken” would look back over a period up to now. We want his usual routine."
-          },
-          note: ["Remember","He, she and it","Add -s to most verbs in the Present Simple after he, she or it.","She walks to school every day."] }
-      ]
-    },
-    {
       id: "battle", title: "Tense Battle", description: "Practise commonly confused pairs with four choices per question.",
       questions: [
         { sentence: "We ___ (meet) at a concert last Friday.", options: battle, skill: "Past Simple",
@@ -168,17 +147,32 @@
     for (let round = 0; round < rounds; round++) {
       for (const mode of modes) {
         const q = mode.questions[round];
-        if (q) queue.push({ mode, q });
+        if (q) queue.push(mode.id === "smart" ? q : { mode, q });
       }
     }
-    const session = window.tenseResume?.open("practice", queue);
+    window.runTenseQueue(root,queue,record,onFinish,onExit,"practice");
+  };
+
+  window.runTenseQueue = (root,queue,record,onFinish,onExit,kind) => {
+    const session = window.tenseResume?.open(kind, queue);
     if (session) queue = session.queue;
     const total = queue.length;
     if (!total) return onExit();
     let score = session?.score ?? 0;
     function show(index) {
-      const { mode } = queue[index];
-      const q = window.tenseChoices(queue[index].q,mode);
+      const entry = queue[index];
+      const render = entry.q.prompt ? window.showExtraQuestion : showCore;
+      render(root,entry,index,total,session,onExit,attempt=>{
+        if (attempt.correct) score++;
+        record(attempt);
+        session?.advance(score);
+      },()=>index+1===total ? onFinish(score,total) : show(index+1));
+    }
+    show(session?.index ?? 0);
+  };
+
+  function showCore(root,{mode,q:original},index,total,session,onExit,record,nextQuestion) {
+      const q = window.tenseChoices(original,mode);
       root.replaceChildren();
       const panel = add(root, "section", "practice card");
       const bar = add(panel, "div", "practice-bar");
@@ -242,7 +236,6 @@
         const formOK = typed === q.form || (q.form && typed === q.form
           .replace(/\bpractising$/, "practicing").replace(/\bqueuing$/, "queueing"));
         const correct = choiceOK && formOK;
-        if (correct) score++;
         inputs.forEach((input, i) => {
           input.disabled = true;
           const state = input === field ? (formOK ? "is-right" : "is-wrong")
@@ -256,7 +249,7 @@
         window.addRuleReview(feedback, q);
         const last = index + 1 === total;
         const next = add(panel, "button", "primary", last ? "See results" : "Next question");
-        next.onclick = () => last ? onFinish(score, total) : show(index + 1);
+        next.onclick = nextQuestion;
         next.focus({ preventScroll: true });
         prompt.scrollIntoView({ block: "start" });
         const attempt = { modeId: mode.id, skill: q.skill, correct, at: Date.now(),
@@ -273,11 +266,8 @@
           attempt.chosen = tenses[selected];
         }
         record(attempt);
-        session?.advance(score);
       };
       session?.watch(form, hint, () => used);
       root.focus();
-    }
-    show(session?.index ?? 0);
-  };
+  }
 })();

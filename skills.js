@@ -79,29 +79,29 @@ window.extraModes = [];
     take(all.filter(q=>!time(q)&&missed.includes(q.skill)),2);
     take(all.filter(q=>!time(q)),10);
     take(all.sort((a,b)=>time(a)-time(b)),10);
-    return shuffle(out);
+    return shuffle(out).map(({mode,q})=>({
+      mode:{id:mode.id,title:"Smart Practice · "+mode.title,description:mode.description},q
+    }));
   }
 
   window.prepareSkills = () => {
     catalogue();
     extraModes.forEach(m=>m.questions.forEach((q,i)=>q.id=m.id+"-"+i));
     window.statsModes = [...modes,usage,...extraModes];
+    window.practiceModes = [...modes,...extraModes,{
+      id:"smart",title:"Smart Practice",description:"Review weak points based on mistakes, hints and past answers.",
+      entries:smart
+    }];
   };
   window.skillHome = root => {
-    root.querySelector(".hero").insertAdjacentHTML("afterend",`
-      <section class="skill-start card"><div><h2>Smart Practice</h2><p>10 questions based on mistakes, hints and review history.</p></div>
-      <a class="primary" href="#train/smart">Start →</a></section>
-      <div class="skill-nav"><a href="#train">Explore all uses →</a><a href="#formats">More exercises →</a></div>`);
-    const section = document.createElement("section");
-    section.className = "skill-menu";
-    section.innerHTML = '<h2 class="choose" id="formats">More exercises</h2><div class="card">'+extraModes.map(m=>`<a href="#train/${m.id}"><strong>${m.title}</strong><small>${m.description}</small></a>`).join("")+'</div>';
-    root.append(section);
+    root.querySelector("#mode-title").insertAdjacentHTML("afterend",
+      '<div class="skill-nav"><a href="#train">Explore all uses →</a></div>');
   };
   window.skillStats = (parent,rows) => {
     const section = document.createElement("section");
     section.className="card skill-summary";
     const groups=metrics(rows);
-    section.innerHTML=`<h2>By use</h2><p>Weakest first, based on the last 10 attempts per use. Hints and guesses reduce the practice score. Counts show all correct answers.</p>
+    section.innerHTML=`<h2>By use</h2><p>Weakest first, based on the last 10 attempts per use. Hints reduce the practice score. Counts show all correct answers.</p>
       <p>${rows.filter(a=>a.hints).length} with hints</p>`;
     for (const l of [...lessons].sort((a,b)=>groups.findIndex(g=>g.skill===a.name)-groups.findIndex(g=>g.skill===b.name))) {
       const list=groups.filter(g=>g.skill===l.name);
@@ -127,7 +127,7 @@ window.extraModes = [];
       const link=document.createElement("a");
       link.href="#train/retry/"+i;
       link.textContent="Try again →";
-      if (!["verbs","same"].includes(a.modeId)) card.append(link);
+      if (statsModes.some(mode=>mode.id===a.modeId)) card.append(link);
       mistakes.append(card);
     }
     if(location.hash==="#stats/grammar") parent.append(mistakes);

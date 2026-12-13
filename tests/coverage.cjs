@@ -69,7 +69,6 @@ console.log(complete + "/" + expected + " valid groups,", sentences.size, "disti
 const ids = new Map();
 const sources = {
   corrections: ["transform"],
-  stories: ["story", "dialogue"],
   speaking: ["situation", "qa"],
   "visual-drills": ["visual"]
 };
@@ -93,9 +92,8 @@ for (const mode of extraModes) {
     check(lesson && Number.isInteger(q.use) && lesson.uses[q.use], where, "invalid skill/use " + q.skill + "/" + q.use);
     if (q.accept !== undefined) check(Array.isArray(q.accept) && q.accept.every(filled), where, "invalid alternatives");
     if (id === "visual") check(q.timeline === q.skill && q.answer === q.skill, where, "timeline mismatch");
-    if (["story", "dialogue"].includes(id)) check(filled(q.group), where, "missing group");
     if (id !== "visual") check(filled(q.context), where, "missing context");
-    if (["story", "dialogue", "visual"].includes(id) || q.options !== undefined) {
+    if (id === "visual" || q.options !== undefined) {
       check(Array.isArray(q.options) && q.options.length >= 2 && q.options.every(filled) &&
         new Set(q.options).size === q.options.length && q.options.includes(q.answer), where, "invalid options");
     }
