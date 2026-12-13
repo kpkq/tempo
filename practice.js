@@ -12,11 +12,14 @@
             "have met": "“Have met” works for an experience when we leave out the finished past time."
           },
           note: ["Irregular verb","Meet → met → met","The past form and the past participle are the same.","I met Sam in May."] },
-        { sentence: "I ___ (know) Leo since 2018. We’re still friends.", options: battle, skill: "Present Perfect",
+        { sentence: "I ___ (know) Leo since 2018. We’re still friends.", skill: "Present Perfect",
+          options: battle, alternatives: {"Present Simple":"know", "Present Perfect Continuous":"have been knowing"},
           clue: "since 2018", forms: ["knew","have known"],
           why: "I first met Leo in 2018 and I still know him. The Present Perfect connects then and now.",
           errors: {
-            "knew": "“Knew” describes a past situation. Here the friendship continues today."
+            "knew": "“Knew” describes a past situation. Here the friendship continues today.",
+            "know": "I know Leo describes the current state but does not cover the period since 2018.",
+            "have been knowing": "Know describes a state here. Use have known for the length of the friendship."
           },
           note: ["Remember","Since or for?","“Since” gives the starting point. “For” tells us how long.","I’ve known Ana since June. I’ve known Ben for years."] }
       ]
@@ -24,7 +27,7 @@
     {
       id: "combine", title: "Choose & Build", description: "Choose a tense, then write the verb form.",
       questions: [
-        { sentence: "Look! The dog ___ (chase) its tail right now.", options: present,
+        { sentence: "Look! The dog ___ (chase) its tail right now.", options: present, topic:"animals",
           skill: "Present Continuous", form: "is chasing",
           clue: "right now", forms: ["chases","is chasing","has chased"],
           why: "“Look!” invites us to watch an action in progress. Use the Present Continuous.",
@@ -36,7 +39,7 @@
             "are chasing": "One dog takes “is”."
           },
           note: ["Spelling","Chase → chasing","Drop the silent e in chase before adding -ing.","The cat is chasing a leaf."] },
-        { sentence: "Yesterday, I ___ (buy) a new bike.", options: battle,
+        { sentence: "Yesterday, I ___ (buy) a new bike.", options: battle, topic:"shopping",
           skill: "Past Simple", form: "bought",
           clue: "Yesterday", forms: ["bought","have bought"],
           why: "Yesterday is over. Use the Past Simple for the purchase.",
@@ -200,7 +203,8 @@
         radio.required = true;
         radio.onchange = () => { selected = i; };
         inputs[i] = radio;
-        add(label, "span", "", option);
+        const caption = q.showForms && !q.form ? option + " — " + q.forms[i] : option;
+        add(label, "span", "", caption);
       });
       if (q.form) {
         const label = add(form, "label", "practice-field", "Verb form");
@@ -238,6 +242,9 @@
         const correct = choiceOK && formOK;
         inputs.forEach((input, i) => {
           input.disabled = true;
+          if (q.showForms && field && input !== field) {
+            input.parentElement.querySelector("span").textContent = q.options[i] + " — " + q.forms[i];
+          }
           const state = input === field ? (formOK ? "is-right" : "is-wrong")
             : i === target ? "is-right" : i === selected ? "is-wrong" : "is-muted";
           input.parentElement.classList.add(state);

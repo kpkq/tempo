@@ -26,7 +26,7 @@
     const [sentence, clue, form, rival, other, why, contrast] = data;
     const options = shuffle([skill, rival]);
     return {
-      sentence, clue, skill, why, use:caseUses[skill][cases[skill].indexOf(data)], note: note(lesson(skill)),
+      sentence, clue, skill, why, topic:data[11], use:caseUses[skill][cases[skill].indexOf(data)], note: note(lesson(skill)),
       options,
       form: mode === "combine" ? form : undefined,
       forms: options.map(name => name === skill ? form : other),
@@ -35,11 +35,33 @@
   }
 
   const bank = Object.entries(cases).flatMap(([skill, rows]) => rows.map(data => ({ skill, data })));
+  const bySentence = new Map(bank.map(({data}) => [data[0], data]));
+  function caseChoices(q, row) {
+    const [, , form, rival, other, , contrast, a, first, b, second] = row;
+    const options = [...q.options, a, b];
+    const forms = [...q.options.map(name => name === rival ? other : form), first, second];
+    const errors = { [other]: contrast };
+    const state = q.sentence.match(/___ \((know|own|belong|have|love)\)/)?.[1];
+    for (const [name, value] of [[a, first], [b, second]]) {
+      errors[value] = state && name.endsWith("Continuous")
+        ? "Here " + state + " describes a state. A continuous form would treat it as an activity."
+        : lesson(name).summary + " " + q.why;
+    }
+    return {...q, options, forms, errors, showForms:true};
+  }
   const expanded = new Set(["combine"]);
   // Keep the authored rival and fill the remaining slots from the same
   // time frames and aspects. Rank by the whole pair so either can be correct.
   window.tenseChoices = (q,mode) => {
     if (!q.options || q.options.length >= 4) return q;
+    if (q.alternatives && q.forms && !Array.isArray(q.alternatives)) {
+      return {...q, options:[...q.options, ...Object.keys(q.alternatives)],
+        forms:[...q.forms, ...Object.values(q.alternatives)], showForms:true};
+    }
+    const row = bySentence.get(q.sentence);
+    if (row && q.options.length === 2 && q.options.includes(q.skill) && q.options.includes(row[3])) {
+      return caseChoices(q, row);
+    }
     if (!q.options.includes(q.skill)) {
       // Older drafts and saved mistakes can contain a previous option set.
       const source = [...window.modes,...(window.extraModes || [])].find(m=>m.id===mode.id);
@@ -102,14 +124,21 @@
       const pool = [...mode.questions, ...bank.map(({ skill, data }) => question(skill, data, mode.id))];
       const questions = [];
       const skills = new Set();
+      const verbs = new Set();
+      const topics = new Set();
       const eligible = shuffle(filter(pool));
-      for (const preferNew of [true,false]) {
+      // Relax one constraint at a time for small filtered banks.
+      for (let pass = 0; pass < 4 && questions.length < rounds; pass++) {
         for (const q of eligible) {
           if (questions.length === rounds) break;
-          if (used.has(q.sentence) || (preferNew && skills.has(q.skill))) continue;
+          const verb = q.sentence.match(/___ \(([^)]+)\)/)?.[1];
+          if (used.has(q.sentence) || (pass < 3 && skills.has(q.skill))
+            || (pass < 2 && verbs.has(verb)) || (pass < 1 && topics.has(q.topic))) continue;
           questions.push(q);
           used.add(q.sentence);
           skills.add(q.skill);
+          verbs.add(verb);
+          topics.add(q.topic);
         }
       }
       return { ...mode, questions:questions.map(q=>window.tenseChoices(q,mode)) };
