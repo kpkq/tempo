@@ -28,6 +28,15 @@
 
   function clues(q, lesson) {
     const hints = q.hints?.slice(0, 4) || [];
+    if (lesson && window.transformBank[q.prompt]) {
+      const question = q.answer.endsWith("?");
+      return [
+        question ? "Move be or the first auxiliary before the subject. Otherwise, use do, does or did."
+          : "Put not after the first auxiliary. If there is none, use do, does or did before not.",
+        q.skill + " · " + (question ? lesson.question : lesson.negative),
+        "Start with “" + window.transformBank[q.prompt].parts[0] + "”."
+      ];
+    }
     const fallback = lesson ? [
       "Find the time reference. Is it in the past, present or future?",
       lesson.summary,
@@ -59,7 +68,9 @@
       add(bar, "p", "eyebrow", "Question " + (index + 1) + " of " + total);
       add(bar, "button", "practice-exit", "Exit").onclick = () => exit();
       add(panel, "h1", "", mode.title);
-      const instruction = mode.id === "build" ? "Build a sentence using the " + q.skill + " tense."
+      const tiles = mode.id === "transform" && window.transformBank[q.prompt];
+      const instruction = tiles ? "Tap or drag tiles in order. Tap again to remove. Keep the details in their original order. Some tiles are extra."
+        : mode.id === "build" ? "Build a sentence using the " + q.skill + " tense."
         : mode.description;
       add(panel, "p", "practice-hint", instruction);
       if (q.group) add(panel, "h2", "extra-group", q.group);
@@ -81,7 +92,7 @@
       const form = add(panel, "form");
       const choices = q.options?.length;
       const order = session?.order ?? window.optionOrder;
-      const inputs = (choices ? order(q.options) : ["Your answer"]).map(option => {
+      const inputs = tiles ? [] : (choices ? order(q.options) : ["Your answer"]).map(option => {
         const label = add(form, "label", choices ? "practice-choice" : "practice-field");
         if (!choices) label.append(option);
         const input = add(label, "input");
@@ -122,15 +133,17 @@
       const feedback = add(form, "div", "practice-feedback");
       feedback.setAttribute("role", "status");
       const check = add(form, "button", "primary", "Check answer");
+      const board = tiles && window.sentenceTiles(form,tools,check,tiles,order,q.answer.slice(-1));
       form.onsubmit = event => {
         event.preventDefault();
-        if (checked) return;
+        if (checked || check.disabled) return;
         checked = true;
         const data = new FormData(form);
         const value = data.get("answer").trim();
         const accepted = [q.answer, ...(q.accept || [])];
         const correct = choices ? accepted.includes(value) : accepted.some(answer => matches(value, answer));
         if (correct) score++;
+        if (board) board.finish(correct);
         inputs.forEach(input => {
           input.disabled = true;
           const right = choices ? accepted.includes(input.value) : correct;
@@ -157,7 +170,7 @@
         next.focus({ preventScroll: true });
         feedback.scrollIntoView({ block: "nearest" });
       };
-      session?.watch(form, hint, () => used);
+      session?.watch(form, hint, () => used, board || undefined);
       if (index) {
         panel.tabIndex = -1;
         panel.focus({ preventScroll: true });

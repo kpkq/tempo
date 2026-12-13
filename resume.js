@@ -55,10 +55,11 @@
       if (!previous || resume || state.index > 0) save();
       return state.order;
     }
-    function watch(form, hint, getUsed) {
+    function watch(form, hint, getUsed, board) {
       const inputs = [...form.querySelectorAll("input")];
       const draft = state.draft;
       if (draft) {
+        board?.restore(draft.tiles);
         inputs.forEach((input, i) => {
           const value = draft.values?.[i];
           if (input.type === "text" && typeof value === "string") input.value = value;
@@ -72,7 +73,7 @@
       function update() {
         state.draft = {
           values: inputs.map(input => input.type === "text" ? input.value : input.checked),
-          hints: getUsed()
+          hints: getUsed(), tiles: board?.selection()
         };
         save();
       }

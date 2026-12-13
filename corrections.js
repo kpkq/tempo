@@ -13,7 +13,7 @@
   window.extraModes.push({
     id: "transform",
     title: "Sentence Transformation",
-    description: "Rewrite each sentence as a yes/no question or a negative sentence. Keep the original subject, tense and details. Full forms and contractions are welcome.",
+    description: "Build a question or negative sentence from tiles. Watch out for extra words.",
     questions: [
       transform(question, "Present Simple", 0, "Eva drives to work on Mondays.",
         "Does Eva drive to work on Mondays?",
