@@ -3,14 +3,14 @@
   const note = item => ["Remember", item.name, item.tip, item.example];
   window.statsModes = window.modes;
   const cases = { ...window.presentCases, ...window.pastCases, ...window.futureCases };
-  // Indices into lesson.uses for the original six examples per tense.
+  // Indices into lesson.uses for the examples per tense.
   const caseUses = {
-    "Present Simple":[0,1,2,null,0,null], "Present Continuous":[0,1,2,null,0,1],
-    "Present Perfect":[3,5,2,1,0,1], "Present Perfect Continuous":[0,1,0,0,0,0],
-    "Past Simple":[0,2,0,1,0,0], "Past Continuous":[0,0,0,1,null,1],
-    "Past Perfect":[0,1,2,null,0,0], "Past Perfect Continuous":[0,1,0,0,0,0],
-    "Future Simple":[1,2,1,0,0,1], "Future Continuous":[0,0,0,0,0,0],
-    "Future Perfect":[0,1,2,0,1,0], "Future Perfect Continuous":[0,0,0,1,0,0]
+    "Present Simple":[0,1,2,null,0,null,0,1,2,0], "Present Continuous":[0,1,2,null,0,1,0,1,2,0],
+    "Present Perfect":[3,5,2,1,0,1,6,2,3,1], "Present Perfect Continuous":[0,1,0,0,0,0,1,0,0,1],
+    "Past Simple":[0,2,0,1,0,0,0,1,2,0], "Past Continuous":[0,0,0,1,null,1,2,0,1,2],
+    "Past Perfect":[0,1,2,null,0,0,1,2,0,0], "Past Perfect Continuous":[0,1,0,0,0,0,0,1,0,1],
+    "Future Simple":[1,2,1,0,0,1,0,1,2,1], "Future Continuous":[0,0,0,0,0,0,0,0,0,0],
+    "Future Perfect":[0,1,2,0,1,0,0,1,2,1], "Future Perfect Continuous":[0,0,0,1,0,0,0,0,1,0]
   };
 
   function shuffle(items) {

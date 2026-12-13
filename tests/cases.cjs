@@ -9,7 +9,17 @@ const names = lessons.map(l => l.name);
 assert.deepEqual(Object.keys(cases).sort(), names.slice().sort());
 const sentences = new Set(lessons.map(l => l.drill.sentence));
 for (const [skill, rows] of Object.entries(cases)) {
-  assert.ok(rows.length >= 6, skill);
+  assert.ok(rows.length >= 10, skill);
+  const lesson = lessons.find(l => l.name === skill);
+  window.renderPractice = (_, mode) => {
+    const own = mode.questions.filter(q => q.skill === skill);
+    assert.equal(own.length, rows.length, skill);
+    for (const q of own) {
+      // Some original examples cover uses outside the lesson.
+      assert.ok(q.use === null || (Number.isInteger(q.use) && lesson.uses[q.use]), q.sentence);
+    }
+  };
+  startDrill(null, "#drill/" + encodeURIComponent(skill) + "/combine");
   for (const row of rows) {
     const [sentence, clue, form, rival, other] = row;
     assert.equal(row.length, 7, sentence);

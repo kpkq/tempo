@@ -11,7 +11,15 @@ window.presentCases = {
     ["In this card game, each player ___ (draw) two cards at the start of every round.", "at the start of every round", "draws", "Present Continuous", "is drawing",
       "This rule applies each time a round begins. Each player takes a singular verb.", "Is drawing would put us in the middle of a particular round. The rule tells every player how many cards to take each time."],
     ["Call me as soon as your flight ___ (land) tomorrow.", "as soon as", "lands", "Future Simple", "will land",
-      "After as soon as, use the present simple for the future event that sets the time for the call.", "Will land would fit a prediction like 'Your flight will land at six.' After 'as soon as', the landing sets the time for the call."]
+      "After as soon as, use the present simple for the future event that sets the time for the call.", "Will land would fit a prediction like 'Your flight will land at six.' After 'as soon as', the landing sets the time for the call."],
+    ["My brother ___ (brush) his teeth twice a day, even on camping trips.", "twice a day", "brushes", "Present Continuous", "is brushing",
+      "This is his daily routine. With he, verbs ending in -sh take -es.", "Is brushing would describe what he is doing now or a temporary routine. He keeps this habit even when he travels."],
+    ["A triangle always ___ (have) three sides.", "always", "has", "Past Simple", "had",
+      "Three sides are part of the definition of a triangle. The singular subject takes has.", "Had would put the description in the past. The definition holds at any time."],
+    ["According to the year-round museum timetable, the last tour ___ (begin) at four every afternoon.", "year-round museum timetable", "begins", "Present Continuous", "is beginning",
+      "The museum follows a fixed daily schedule.", "Is beginning could announce a tour starting now. This notice gives the regular start time."],
+    ["How do you get to work? I usually ___ (ride) my bike unless it rains.", "usually", "ride", "Present Continuous", "am riding",
+      "The speaker describes a usual way of getting to work.", "Am riding could describe today's journey. The exception for rainy days explains a general habit."]
   ],
   "Present Continuous": [
     ["Look through the window! A fox ___ (dig) under the fence.", "Look through the window!", "is digging", "Present Simple", "digs",
@@ -25,7 +33,15 @@ window.presentCases = {
     ["Please keep your hands still. I ___ (measure) your finger for the ring.", "Please keep your hands still.", "am measuring", "Present Simple", "measure",
       "The request makes sense because the measurement is in progress.", "Measure would explain a usual step in fitting rings. The customer needs to keep still because the jeweller is taking this measurement now."],
     ["Our coach usually wears a black uniform, but today she ___ (wear) pink for charity.", "but today", "is wearing", "Present Simple", "wears",
-      "Today is an exception to the usual dress rule.", "Wears would describe the coach's regular choice. Pink is a one-day exception for the charity event."]
+      "Today is an exception to the usual dress rule.", "Wears would describe the coach's regular choice. Pink is a one-day exception for the charity event."],
+    ["Listen! Someone ___ (play) our song on the piano upstairs.", "Listen!", "is playing", "Present Simple", "plays",
+      "You can hear the performance as it happens. Someone takes is.", "Plays would suggest a regular performance. The invitation to listen points to music you can hear now."],
+    ["My flat is being painted, so I ___ (stay) with Jo until the paint dries.", "until the paint dries", "am staying", "Present Simple", "stay",
+      "The speaker has a temporary place to sleep during the work.", "Stay would fit a recurring arrangement, such as staying with Jo every summer."],
+    ["We ___ (meet) the architect at her office tomorrow at ten. She just confirmed the appointment.", "confirmed the appointment", "are meeting", "Present Perfect", "have met",
+      "Both sides have agreed on a time and place for a future meeting.", "Have met would mean the meeting already took place. Only the booking is complete."],
+    ["Hold the ladder steady! The children ___ (come) down one at a time right now.", "right now", "are coming", "Present Simple", "come",
+      "The children are on their way down as the speaker asks for help.", "Come would describe a routine or a rule for using the ladder. The request concerns a descent already in progress."]
   ],
   "Present Perfect": [
     ["What's the exact total? So far this season, our goalkeeper ___ (save) exactly seven penalties.", "So far this season", "has saved", "Present Perfect Continuous", "has been saving",
@@ -39,7 +55,15 @@ window.presentCases = {
     ["In all my life up to now, I ___ (ride) a camel only once.", "In all my life up to now", "have ridden", "Past Simple", "rode",
       "The speaker looks back over a lifetime and counts one experience.", "Rode would fit a story about a particular trip. 'In all my life up to now' asks for a total across a lifetime that is still continuing."],
     ["All twelve guests ___ (confirm) their places, so the guest list is complete now.", "the guest list is complete now", "have confirmed", "Present Continuous", "are confirming",
-      "Every reply is in, and we now have the final list.", "Are confirming would suggest some guests are still replying. The final list shows that every reply is already in."]
+      "Every reply is in, and we now have the final list.", "Are confirming would suggest some guests are still replying. The final list shows that every reply is already in."],
+    ["This is the first time I ___ (see) the northern lights in person.", "the first time", "have seen", "Past Perfect", "had seen",
+      "This is the first time introduces an experience up to now. The participle of see is seen.", "Had seen would fit a past viewpoint, as in 'That was the first time I had seen them.'"],
+    ["We ___ (know) each other since primary school and we still talk every day.", "since primary school", "have known", "Present Perfect Continuous", "have been knowing",
+      "The friendship began in childhood and continues today. Know describes a state.", "Have been knowing treats knowing someone as an ongoing activity. Use the simple perfect for this state."],
+    ["So far this month, our team ___ (win) all five matches. Two more are on the calendar.", "So far this month", "has won", "Present Continuous", "is winning",
+      "The count covers completed wins in a month that is still in progress.", "Is winning could describe the current score in a live match. All five results are already final."],
+    ["I can't open the front door. The key ___ (break) in the lock and half of it is still inside.", "half of it is still inside", "has broken", "Past Perfect", "had broken",
+      "The broken key explains why the door will not open now.", "Had broken would look back from another past event. The problem is happening now."]
   ],
   "Present Perfect Continuous": [
     ["I ___ (try) to open this jar for ten minutes already, and the lid still won't move.", "for ten minutes", "have been trying", "Present Continuous", "am trying",
@@ -53,6 +77,14 @@ window.presentCases = {
     ["The soup ___ (simmer) for two hours now, and small bubbles are still rising.", "for two hours now", "has been simmering", "Present Continuous", "is simmering",
       "The bubbles show the cooking is still in progress after two hours.", "Is simmering tells us what the bubbles mean now. 'For two hours now' also tells us how long the cooking has already lasted."],
     ["We ___ (search) for the missing kitten since dawn, and we still can't find it.", "since dawn", "have been searching", "Present Continuous", "are searching",
-      "The search began at dawn and continues without a result.", "Are searching would describe the hunt at this moment. 'Since dawn' connects the whole morning's effort to the search still going on now."]
+      "The search began at dawn and continues without a result.", "Are searching would describe the hunt at this moment. 'Since dawn' connects the whole morning's effort to the search still going on now."],
+    ["Your hands are purple! You ___ (pick) blackberries, haven't you?", "Your hands are purple", "have been picking", "Present Continuous", "are picking",
+      "The stains are visible evidence of recent work among the bushes.", "Are picking would place you among the bushes now and would need the tag 'aren't you?'"],
+    ["I'm only halfway through this scarf. I ___ (knit) it for three weeks now.", "for three weeks now", "have been knitting", "Present Continuous", "am knitting",
+      "The scarf is unfinished and the speaker measures the time spent making it so far.", "Am knitting describes the current project but cannot express the three weeks already spent on it here."],
+    ["The phone ___ (ring) for a full minute now and nobody is answering it.", "for a full minute now", "has been ringing", "Present Simple", "rings",
+      "The ringing began a minute ago and continues as we speak.", "Rings would describe the phone's usual behaviour. This is one ongoing call."],
+    ["Why is there flour in your hair? I ___ (make) pasta. I've just put the dough in the fridge.", "flour in your hair", "have been making", "Past Perfect Continuous", "had been making",
+      "The flour is a clue to the activity the speaker just stopped.", "Had been making would explain evidence seen at a past moment. The flour is visible now."]
   ]
 };

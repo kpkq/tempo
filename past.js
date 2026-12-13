@@ -17,7 +17,15 @@ window.pastCases = {
       "“Has belonged” would fit ownership continuing to today. Our family’s ownership ended in 2005."],
     ["How did the vase break? The cat ___ (knock) it off the shelf five minutes ago.", "five minutes ago", "knocked", "Present Perfect", "has knocked",
       "The broken vase is still here, but the speaker gives the exact time of the accident.",
-      "“Has knocked” could explain the mess without a past time. Five minutes ago places the event in the past."]
+      "“Has knocked” could explain the mess without a past time. Five minutes ago places the event in the past."],
+    ["The last passenger ___ (leave) the train at 9:15 yesterday morning.", "yesterday morning", "left", "Present Perfect", "has left",
+      "The departure happened at a specific time on a finished day.", "Has left could report a departure without a finished time. Yesterday morning places it firmly in the past."],
+    ["First I unlocked the shed, then I ___ (take) out the mower and cut the grass.", "then", "took", "Past Perfect", "had taken",
+      "Taking out the mower is the next step in a sequence. Take becomes took.", "Had taken would look back at an earlier step. Then moves the story forward."],
+    ["When we lived by the sea as children, we ___ (swim) before breakfast every summer morning.", "every summer morning", "swam", "Past Continuous", "were swimming",
+      "The swims were a childhood habit during a period that has ended.", "Were swimming would usually put us in the middle of a swim. The speaker sums up a childhood routine."],
+    ["In 2018, my aunt ___ (sell) her bakery and retired.", "In 2018", "sold", "Present Perfect", "has sold",
+      "The sale took place in a named past year. Sell becomes sold.", "Has sold can announce news, but the date here gives a finished past time."]
   ],
   "Past Continuous": [
     ["At the moment the lights went out, I ___ (cut) my own hair. Only one side was done.", "Only one side was done", "was cutting", "Past Perfect", "had cut",
@@ -37,7 +45,15 @@ window.pastCases = {
       "“Have been staying” connects the hotel stay to now. We moved out of the hotel last May."],
     ["Last night I heard a noise in the garden. Two foxes ___ (dig) under the fence when I shone my torch on them.", "when I shone my torch on them", "were digging", "Past Perfect", "had dug",
       "The noise came from an activity I caught in progress last night.",
-      "“Had dug” would put the digging before the torchlight. I caught them in the middle of making the noise."]
+      "“Had dug” would put the digging before the torchlight. I caught them in the middle of making the noise."],
+    ["While I was reading the map, Ben ___ (drive) and keeping an eye out for road signs.", "While I was reading", "was driving", "Past Simple", "drove",
+      "Reading and driving were happening together. Was also goes with keeping.", "Drove would leave keeping without the auxiliary it needs in this parallel description."],
+    ["At eight last night I was halfway through dinner. I ___ (eat) my main course at that very moment.", "at that very moment", "was eating", "Past Perfect", "had eaten",
+      "The speaker describes a meal in progress at eight.", "Had eaten would mean the main course was already finished by eight."],
+    ["The guests ___ (dance) when the lights suddenly went out halfway through the song.", "when the lights suddenly went out", "were dancing", "Past Perfect", "had danced",
+      "The blackout interrupted the dancing in the middle of a song.", "Had danced would place the dancing before the blackout without showing the interruption."],
+    ["At noon yesterday, while the adults were setting up the tents, the children ___ (gather) sticks nearby. Both jobs were still in progress.", "Both jobs were still in progress", "were gathering", "Past Perfect", "had gathered",
+      "The children and adults were working at the same time.", "Had gathered would present the collection as complete by noon."]
   ],
   "Past Perfect": [
     ["By the time the rescue team arrived, all six hikers ___ (reach) safety. Nobody was still on the mountain.", "By the time the rescue team arrived", "had reached", "Past Continuous", "were reaching",
@@ -57,7 +73,15 @@ window.pastCases = {
       "“Had been repairing” focuses on time spent working on the bikes. It leaves the number of finished repairs unclear."],
     ["The seats were empty when the singer came back on stage. The entire audience ___ (go) home ten minutes earlier.", "ten minutes earlier", "had gone", "Past Continuous", "was going",
       "The audience left before the singer returned. The empty seats were the result.",
-      "“Was going” would picture the audience on the way out. We need the completed departure that explains the empty seats."]
+      "“Was going” would picture the audience on the way out. We need the completed departure that explains the empty seats."],
+    ["I couldn't pay for lunch because I ___ (lose) my wallet on the way to the cafe.", "couldn't pay", "had lost", "Present Perfect", "have lost",
+      "The earlier loss explains the problem at lunchtime.", "Have lost connects the loss to now. The speaker is explaining a past difficulty."],
+    ["Until that trip in 2019, I ___ (see) snow only in photographs.", "Until that trip in 2019", "had seen", "Present Perfect", "have seen",
+      "The trip marks the end of the period covered by this account of earlier experience.", "Have seen would count experience up to today. The trip changed that experience in 2019."],
+    ["By the time the police arrived, the thief ___ (escape). The street was empty.", "By the time the police arrived", "had escaped", "Past Continuous", "was escaping",
+      "The escape was complete before the officers reached the street.", "Was escaping would put the thief in the middle of getting away as the police arrived."],
+    ["When I opened the parcel, I found that someone ___ (remove) the batteries before shipping it.", "before shipping it", "had removed", "Present Perfect", "has removed",
+      "The removal came before shipping and the later discovery.", "Has removed would report a present discovery. The story looks back from the moment the parcel was opened."]
   ],
   "Past Perfect Continuous": [
     ["When the lift finally opened, we ___ (wait) inside for forty minutes.", "for forty minutes", "had been waiting", "Past Continuous", "were waiting",
@@ -77,6 +101,14 @@ window.pastCases = {
       "“Has been waking” would describe a recent pattern continuing up to now. Here we look back from last winter."],
     ["The river was much higher when we returned in April. The snow ___ (melt) steadily since early March.", "since early March", "had been melting", "Past Continuous", "was melting",
       "Weeks of gradual melting explain the high water we saw in April.",
-      "“Was melting” describes the snow at a past moment. The sentence traces a change from early March up to our return."]
+      "“Was melting” describes the snow at a past moment. The sentence traces a change from early March up to our return."],
+    ["When the rescue boat appeared, we ___ (drift) for six hours and were still moving away from land.", "for six hours", "had been drifting", "Past Continuous", "were drifting",
+      "The six hours measure how long the drift had lasted by the time help appeared.", "Were drifting shows movement at that instant but misses the elapsed time leading up to it."],
+    ["Sam's eyes were red when he came downstairs. He ___ (rub) them, and his glasses were still in his hand.", "eyes were red", "had been rubbing", "Present Perfect Continuous", "has been rubbing",
+      "The red eyes were evidence of repeated rubbing just before Sam came down.", "Has been rubbing would explain what we can see now. The observation belongs to a past scene."],
+    ["By the time the whistle blew, the players ___ (run) laps for twenty minutes without a break.", "for twenty minutes without a break", "had been running", "Past Continuous", "were running",
+      "The whistle marks the point up to which we measure the continuous exercise.", "Were running tells us what was happening at the whistle but leaves out the build-up to that point."],
+    ["The floor was wet and there was a bucket by the door. Someone ___ (mop) the hall just before we arrived.", "The floor was wet", "had been mopping", "Present Continuous", "is mopping",
+      "The wet floor and bucket were traces of recent cleaning at the time of arrival.", "Is mopping describes cleaning in progress now. The clues were found in the past."]
   ]
 };

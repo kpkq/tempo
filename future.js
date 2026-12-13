@@ -11,7 +11,15 @@ window.futureCases = {
     ["Let's decide on a backup now. If the printer breaks again tomorrow, we ___ (use) the one upstairs.", "If the printer breaks again tomorrow", "will use", "Future Continuous", "will be using",
       "Using the other printer is the future result of a possible problem.", "'Will be using' pictures the backup printer in use. The speaker is announcing a decision about what to do if the printer fails."],
     ["Which soup would you like? Let me think... OK, I ___ (take) the tomato soup, please.", "Which soup would you like?", "will take", "Future Continuous", "will be taking",
-      "The customer makes a choice while ordering.", "'Will be taking' sounds like a report of what you expect to order. Here you make your choice directly to the waiter."]
+      "The customer makes a choice while ordering.", "'Will be taking' sounds like a report of what you expect to order. Here you make your choice directly to the waiter."],
+    ["I think the new bridge ___ (reduce) travel times once it opens next year.", "once it opens next year", "will reduce", "Present Perfect", "has reduced",
+      "The speaker predicts an effect of a bridge that has yet to open.", "Has reduced would claim the effect is already measurable. Traffic cannot use the bridge yet."],
+    ["Oh, the doorbell! Stay where you are. I ___ (get) it.", "Oh, the doorbell!", "will get", "Present Simple", "get",
+      "The speaker volunteers to answer the door on hearing the bell.", "I get it can mean 'I understand'. Here the speaker offers to act immediately."],
+    ["I promise I ___ (keep) your secret. You can trust me.", "I promise", "will keep", "Present Continuous", "am keeping",
+      "Will expresses a commitment about future behaviour.", "Am keeping describes current behaviour. The friend wants an assurance about the future."],
+    ["You've run out of chairs? In that case, I ___ (bring) two from next door.", "In that case", "will bring", "Past Simple", "brought",
+      "The speaker decides to help on hearing about the shortage.", "Brought would mean the chairs were delivered earlier. The speaker has just decided to fetch them."]
   ],
   "Future Continuous": [
     ["My flight is from two to six tomorrow. At four I ___ (fly) over the Alps, halfway across the mountain range.", "At four", "will be flying", "Future Perfect", "will have flown",
@@ -25,7 +33,15 @@ window.futureCases = {
     ["Picture the concert halfway through the second song. This time tomorrow, you ___ (sit) in the front row, singing along.", "This time tomorrow", "will be sitting", "Future Simple", "will sit",
       "Picture yourself in your seat during the concert tomorrow.", "'Will sit' can describe taking a seat or a seating arrangement. Here you are already in your seat as the music plays."],
     ["The bridge repairs start next Monday and end on Friday. On Wednesday morning the crew ___ (repair) the bridge, with two days of work left.", "two days of work left", "will be repairing", "Future Perfect", "will have repaired",
-      "Wednesday falls in the middle of the repair work.", "'Will have repaired' means the bridge is fixed by Wednesday. Two days of repairs still remain."]
+      "Wednesday falls in the middle of the repair work.", "'Will have repaired' means the bridge is fixed by Wednesday. Two days of repairs still remain."],
+    ["Don't phone at nine tomorrow. I ___ (teach) a class from half past eight until ten.", "at nine tomorrow", "will be teaching", "Future Perfect", "will have taught",
+      "Nine falls in the middle of the lesson.", "Will have taught would present the lesson as complete by nine. It ends an hour later."],
+    ["This time next Saturday, we ___ (sail) across the bay. We'll still be halfway to the island.", "This time next Saturday", "will be sailing", "Future Perfect", "will have sailed",
+      "The speaker imagines the crossing in progress at a particular future time.", "Will have sailed across the bay would place us on the other side. We will still be halfway there."],
+    ["At midnight tonight, the nurses ___ (work) the night shift. It starts at ten and ends at six.", "At midnight tonight", "will be working", "Past Continuous", "were working",
+      "Midnight falls inside the upcoming shift.", "Were working would describe a shift already in the past. Tonight's shift is still ahead."],
+    ["When you arrive tomorrow, look for me in the lobby. I ___ (wait) by the big clock.", "When you arrive tomorrow", "will be waiting", "Present Perfect", "have waited",
+      "The wait will be in progress when the visitor arrives.", "Have waited looks back from now. The speaker is describing where to find them tomorrow."]
   ],
   "Future Perfect": [
     ["The opening scene lasts two minutes and you are due ten minutes late. By the time you get to the cinema tomorrow, the film ___ (begin) and you will miss the opening scene.", "you will miss the opening scene", "will have begun", "Future Continuous", "will be beginning",
@@ -39,7 +55,15 @@ window.futureCases = {
     ["By my next birthday, I ___ (read) all twelve books in the series, including the last page of the final book.", "all twelve books", "will have read", "Future Perfect Continuous", "will have been reading",
       "The goal is to finish the entire series by my birthday.", "'Will have been reading' describes time spent on the series. It leaves open whether I finish the last page by my birthday."],
     ["The host gets the result an hour in advance. By the start of the award ceremony tomorrow, the judges ___ (choose) the winner.", "By the start of the award ceremony tomorrow", "will have chosen", "Future Continuous", "will be choosing",
-      "The decision will be complete before the announcement.", "'Will be choosing' puts the decision in progress as the ceremony starts. The host needs a name ready to announce by then."]
+      "The decision will be complete before the announcement.", "'Will be choosing' puts the decision in progress as the ceremony starts. The host needs a name ready to announce by then."],
+    ["By the time you wake up tomorrow, the bakery ___ (open) for the day. You'll be able to go straight in.", "By the time you wake up tomorrow", "will have opened", "Future Continuous", "will be opening",
+      "The opening will be complete by the time the listener wakes up.", "Will be opening would put the staff in the process of opening up. The shop will already be ready for customers."],
+    ["By the end of next week, we ___ (deliver) a total of 500 meals, including the 450 already delivered.", "a total of 500 meals", "will have delivered", "Future Continuous", "will be delivering",
+      "The total includes past deliveries and the ones due next week.", "Will be delivering describes work in progress. The figure counts meals already handed over by the deadline."],
+    ["On our next anniversary, we ___ (know) each other for exactly twenty years.", "On our next anniversary", "will have known", "Future Perfect Continuous", "will have been knowing",
+      "The anniversary measures the length of a state that began in the past.", "Know describes a relationship here, so it does not normally take a continuous form."],
+    ["One more chapter tomorrow and by bedtime I ___ (write) ten chapters in all.", "ten chapters in all", "will have written", "Future Continuous", "will be writing",
+      "The speaker counts finished chapters up to tomorrow's bedtime. The participle is written.", "Will be writing describes an activity at bedtime. Nine chapters are already done and only one remains."]
   ],
   "Future Perfect Continuous": [
     ["The hike starts at seven tomorrow. By ten, we ___ (climb) for three hours, with the summit still ahead.", "for three hours", "will have been climbing", "Future Continuous", "will be climbing",
@@ -53,6 +77,14 @@ window.futureCases = {
     ["By the time the doors open at six tonight, the fans ___ (queue) outside since noon.", "since noon", "will have been queuing", "Future Continuous", "will be queuing",
       "We count the whole wait from noon until the doors open.", "'Will be queuing' gives a picture of the line at six. With 'since noon' we need to connect that moment to the start of the wait."],
     ["My hands may still be blue at dinner tonight, even after I wash them. By then I ___ (dye) fabric all afternoon.", "By then", "will have been dyeing", "Future Continuous", "will be dyeing",
-      "An afternoon of working with colour explains the marks you may see tonight.", "'Will be dyeing' describes an afternoon plan. At dinner the dyeing is already over and the blue stains are the result."]
+      "An afternoon of working with colour explains the marks you may see tonight.", "'Will be dyeing' describes an afternoon plan. At dinner the dyeing is already over and the blue stains are the result."],
+    ["At noon tomorrow, we ___ (walk) for four hours straight, and we'll still have two hours to go.", "for four hours straight", "will have been walking", "Future Continuous", "will be walking",
+      "Noon marks four hours of a walk that will continue afterwards.", "Will be walking places us on the path at noon but does not measure the time already spent walking."],
+    ["By the next break, the pianist ___ (rehearse) the same passage for ninety minutes without stopping.", "for ninety minutes without stopping", "will have been rehearsing", "Present Perfect Continuous", "has been rehearsing",
+      "The duration is measured up to a break that is still ahead.", "Has been rehearsing would measure the practice up to now. The ninety minutes will be reached later."],
+    ["Expect my voice to sound tired after tomorrow's concert. By then I ___ (sing) almost nonstop for three hours.", "my voice to sound tired", "will have been singing", "Future Continuous", "will be singing",
+      "The accumulated effort of singing explains the tired voice after the show.", "Will be singing would put the performance in progress. The listener will hear the effect afterwards."],
+    ["By sunrise tomorrow, the crew ___ (pump) water out of the cellar for twelve hours, with no end in sight.", "By sunrise tomorrow", "will have been pumping", "Past Perfect Continuous", "had been pumping",
+      "The work will still be underway when the crew reaches the twelve-hour mark tomorrow.", "Had been pumping measures time up to a past event. Tomorrow's sunrise is still ahead."]
   ]
 };
