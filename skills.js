@@ -87,8 +87,10 @@ window.extraModes = [];
   window.prepareSkills = () => {
     catalogue();
     extraModes.forEach(m=>m.questions.forEach((q,i)=>q.id=m.id+"-"+i));
-    window.statsModes = [...modes,usage,...extraModes];
-    window.practiceModes = [...modes,...extraModes,{
+    const retired = new Set(["battle","transform","visual"]);
+    const active = [...modes,...extraModes].filter(mode => !retired.has(mode.id));
+    window.statsModes = [...active,usage];
+    window.practiceModes = [...active,{
       id:"smart",title:"Smart Practice",description:"Review weak points based on mistakes, hints and past answers.",
       entries:smart
     }];

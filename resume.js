@@ -5,6 +5,8 @@
     try {
       const state = JSON.parse(localStorage.getItem(key));
       if (!state || typeof state.hash !== "string" || !route.test(state.hash)) return;
+      if (state.hash.startsWith("#mode/") && window.practiceModes &&
+          state.hash.slice(6).split(",").some(id => !window.practiceModes.some(m => m.id === id))) return;
       const {queue, index, score, kind} = state;
       if ((state.filter || "mixed") !== (window.irregularMode?.() || "mixed")) return;
       if (queue?.some?.(item=>["build","verbs","same","choose","story","dialogue"].includes(item?.mode?.id))) return;

@@ -13,12 +13,12 @@ function load(mode) {
   return app;
 }
 const mixed=load(null),off=load("off"),only=load("only");
-test("all eight modes rotate in a single session for each verb filter",()=>{
+test("all five modes rotate in a single session for each verb filter",()=>{
   for (const app of [load("mixed"),load("only"),load("off")]) {
     app.tenseHistory=()=>[];
     app.prepareSkills();
     const modes=app.practiceModes;
-    assert.deepEqual(Array.from(modes,m=>m.id),["battle","combine","meaning","transform","situation","qa","visual","smart"]);
+    assert.deepEqual(Array.from(modes,m=>m.id),["combine","meaning","situation","qa","smart"]);
     app.runTenseQueue=(_,queue)=>{
       assert.equal(queue.length,app.roundCount(modes)*modes.length);
       queue.forEach(({mode,q},i)=>{
