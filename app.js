@@ -16,7 +16,7 @@
   };
 
   function trainConfusion(parts) {
-    const back = () => { location.hash = "stats"; };
+    const back = () => { location.hash = "stats/grammar"; };
     const [a, b] = parts.map(id => window.lessons.find(l => encodeURIComponent(l.name) === id)?.name);
     if (!a || !b || a === b) return back();
     const mode = window.makePairMode(a, b);
@@ -109,7 +109,6 @@
     { id: "patterns", label: "Verb Patterns" }
   ];
   const vocabulary = { id: "vocabulary", label: "Vocabulary" };
-  const grammar = { id: "grammar", label: "Grammar" };
   const overview = { id: "overview", label: "Overview" };
   const tabs = document.querySelectorAll(".main-nav a");
   const tabIcons = [
@@ -118,7 +117,6 @@
     "M5 20v-6m7 6V4m7 16V9"
   ];
   tabs.forEach((link, i) => link.insertAdjacentHTML("afterbegin", icon(tabIcons[i])));
-  let lastGrammar = topics[0];
 
   function topicPath(tab, item) {
     if (tab === "stats" && item === topics[0]) return "#stats/grammar";
@@ -129,7 +127,6 @@
     const area = tab === "stats" ? "stats" : topic === vocabulary ? "vocabulary" : "grammar";
     tabs.forEach(link => {
       const target = link.dataset.tab;
-      if (target === "stats") link.href = topicPath("stats", !topic || topic === topics[0] ? overview : topic);
       if (target === area) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
     });
@@ -142,7 +139,7 @@
       nav.setAttribute("aria-label", label);
       for (const item of items) {
         const link = document.createElement("a");
-        link.href = item.route || topicPath(tab, item === grammar ? lastGrammar : item);
+        link.href = item.route || topicPath(tab, item);
         link.textContent = item.label;
         if (item === current) link.setAttribute("aria-current", "page");
         nav.append(link);
@@ -150,18 +147,13 @@
       panel.append(nav);
     }
     if (tab === "stats") {
-      links("Progress", [overview, grammar, vocabulary], topic === vocabulary ? vocabulary :
-        location.hash === "#stats" ? overview : grammar);
+      links("Progress", location.hash === "#stats" ? [overview] : [overview, topic],
+        location.hash === "#stats" ? overview : topic);
       const backup=document.createElement("a");
       backup.href="#backup";
       backup.className="progress-transfer";
       backup.textContent="Export / Import";
       panel.append(backup);
-      if (topic !== vocabulary && location.hash !== "#stats") {
-        const label=document.createElement("strong");
-        label.textContent=topic.label;
-        panel.append(label);
-      }
     } else {
       const back=document.createElement("a");
       back.className="catalog-back";
@@ -214,7 +206,6 @@
     let topic = topics[0];
     if (page === "vocabulary" || (tab === "stats" && parts[0] === vocabulary.id)) topic = vocabulary;
     else if (page === tab) topic = topics.find(item => item.id === parts[0]) || topics[0];
-    if (topic !== vocabulary && (tab !== "stats" || parts[0])) lastGrammar = topic;
 
     const patternTopic=topic.id==="patterns" || Object.hasOwn(patternModules,topic.id);
     const suffix=patternTopic && parts[1]==="topic" && parts[2] ? "/topic/"+parts[2] : "";
@@ -237,12 +228,8 @@
     else if (patternTopic) window.renderPatterns(root,tab,parts[1],parts[2],topic.id);
     else if (topic !== topics[0]) window.renderGrammar(root, topic.id, tab, parts[1]);
     else if (tab === "stats") {
-      window.renderStats(root, window.statsModes, startMode);
-      if (parts[0] !== "grammar") {
-        root.querySelectorAll(".ts-list, .ts-note").forEach(node => node.remove());
-        root.querySelector("h1").textContent = "Tenses";
-        window.addOverview(root);
-      }
+      if (parts[0]) window.renderStats(root, window.statsModes, startMode);
+      else window.addOverview(root, topics.slice(0, -1), item => topicPath("stats", item));
     } else if (page === "confusion") trainConfusion(parts);
     else if (drill) window.startDrill(root, location.hash, record, finish, home);
     else if (modes.length) window.renderPractice(root, window.practiceSet(modes),

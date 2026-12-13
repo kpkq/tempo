@@ -199,7 +199,7 @@
         const feedback = el("div", "practice-feedback");
         feedback.setAttribute("role", "status");
         if (typed) form.append(entry);
-        else form.append(...choices);
+        else form.append(...(topic === "conditionals" ? window.optionOrder(choices) : choices));
         if (smart) {
           const help = button("Show hint", () => {
             hinted = true;
@@ -280,7 +280,7 @@
         }
         list.append(el("div", "gr-row", info, el("strong", "", total ? Math.round(rate * 100) + "%" : ""), link(s)));
       }
-      show(intro(name, history.length ? "Your lowest scores come first. Pick a lesson to practice again." :
+      show(intro(name, history.length ? history.filter(a => a.correct).length + " of " + history.length + " correct. Your lowest scores come first." :
         "Practice a lesson to see your progress here."), list);
     }
 

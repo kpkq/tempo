@@ -13,14 +13,18 @@ window.conditionals = [
         "options": [
           "added",
           "add",
-          "will add"
+          "will add",
+          "had added",
+          "would add"
         ],
         "answer": 1,
         "why": "This maths rule works every time.",
         "errors": [
           "The past form suggests a past or imagined case.",
           "",
-          "Use the present simple for the action in this rule."
+          "Use the present simple for the action in this rule.",
+          "The past perfect looks back at an earlier event. If + present simple, present simple.",
+          "This describes an imagined result. If + present simple, present simple."
         ]
       },
       {
@@ -28,14 +32,18 @@ window.conditionals = [
         "options": [
           "stopped",
           "stops",
-          "would stop"
+          "would stop",
+          "will stop",
+          "would have stopped"
         ],
         "answer": 1,
         "why": "Always points to a regular result, and printer is singular.",
         "errors": [
           "That describes a past habit. This printer still works this way.",
           "",
-          "Would suggests an imagined result or a past routine."
+          "Would suggests an imagined result or a past routine.",
+          "This predicts a real future event. If + present simple, present simple.",
+          "This describes an imagined past result. If + present simple, present simple."
         ]
       },
       {
@@ -43,14 +51,18 @@ window.conditionals = [
         "options": [
           "are",
           "will be",
-          "were"
+          "were",
+          "had been",
+          "would be"
         ],
         "answer": 0,
         "why": "Usually tells us what I do each time they go away.",
         "errors": [
           "",
           "This is a routine, so the condition takes the present simple.",
-          "Were would move the condition into the past or an imagined situation."
+          "Were would move the condition into the past or an imagined situation.",
+          "The past perfect looks back at an earlier event. If + present simple, present simple.",
+          "This describes an imagined result. If + present simple, present simple."
         ]
       },
       {
@@ -58,14 +70,18 @@ window.conditionals = [
         "options": [
           "loses",
           "lost",
-          "would have lost"
+          "would have lost",
+          "will lose",
+          "would lose"
         ],
         "answer": 0,
         "why": "The same rule applies to every missed turn.",
         "errors": [
           "",
           "Lost describes a result in the past.",
-          "That imagines a different result in a finished game."
+          "That imagines a different result in a finished game.",
+          "This predicts a real future event. If + present simple, present simple.",
+          "This describes an imagined result. If + present simple, present simple."
         ]
       },
       {
@@ -73,14 +89,18 @@ window.conditionals = [
         "options": [
           "detected",
           "had detected",
-          "detects"
+          "detects",
+          "will detect",
+          "would detect"
         ],
         "answer": 2,
         "why": "This describes how the sensor works each time.",
         "errors": [
           "Detected would fit a past event or an imagined condition.",
           "The past perfect looks back from a past moment. Here we explain a general function.",
-          ""
+          "",
+          "This predicts a real future event. If + present simple, present simple.",
+          "This describes an imagined result. If + present simple, present simple."
         ]
       }
     ]
@@ -99,14 +119,18 @@ window.conditionals = [
         "options": [
           "will arrive",
           "arrives",
-          "had arrived"
+          "had arrived",
+          "arrived",
+          "would arrive"
         ],
         "answer": 1,
         "why": "The delivery is still possible tomorrow.",
         "errors": [
           "Tomorrow already gives the future time. Use the present simple after if.",
           "",
-          "Had arrived looks back at a past possibility."
+          "Had arrived looks back at a past possibility.",
+          "The past simple can describe a past event or an imagined condition. If + present simple, will + base verb.",
+          "This describes an imagined result. If + present simple, will + base verb."
         ]
       },
       {
@@ -114,14 +138,18 @@ window.conditionals = [
         "options": [
           "will call",
           "called",
-          "would have called"
+          "would have called",
+          "would call",
+          "had called"
         ],
         "answer": 0,
         "why": "Will expresses a promise about what I will do tonight.",
         "errors": [
           "",
           "Called places the call before the promise.",
-          "That describes a missed chance to call in the past."
+          "That describes a missed chance to call in the past.",
+          "This describes an imagined result. If + present simple, will + base verb.",
+          "The past perfect looks back at an earlier event. If + present simple, will + base verb."
         ]
       },
       {
@@ -129,14 +157,18 @@ window.conditionals = [
         "options": [
           "missed",
           "will miss",
-          "miss"
+          "miss",
+          "had missed",
+          "would miss"
         ],
         "answer": 2,
         "why": "Taking a taxi is our real backup plan for tonight.",
         "errors": [
           "Missed would suggest a past event or a more distant possibility with would.",
           "Use the present simple for the possible event after if.",
-          ""
+          "",
+          "The past perfect looks back at an earlier event. If + present simple, will + base verb.",
+          "This describes an imagined result. If + present simple, will + base verb."
         ]
       },
       {
@@ -144,14 +176,18 @@ window.conditionals = [
         "options": [
           "saw",
           "would have seen",
-          "will see"
+          "will see",
+          "would see",
+          "had seen"
         ],
         "answer": 2,
         "why": "The sky may clear later, and this is the expected result.",
         "errors": [
           "Saw places the view in the past.",
           "This form describes a past opportunity that has already passed.",
-          ""
+          "",
+          "This describes an imagined result. If + present simple, will + base verb.",
+          "The past perfect looks back at an earlier event. If + present simple, will + base verb."
         ]
       },
       {
@@ -159,14 +195,18 @@ window.conditionals = [
         "options": [
           "is",
           "will be",
-          "had been"
+          "had been",
+          "were",
+          "would be"
         ],
         "answer": 0,
         "why": "Tomorrow tells us when the pitch needs to be dry.",
         "errors": [
           "",
           "The future result already has will. Use the present simple for this condition.",
-          "Had been looks back at a past state of the pitch."
+          "Had been looks back at a past state of the pitch.",
+          "The past simple can describe a past event or an imagined condition. If + present simple, will + base verb.",
+          "This describes an imagined result. If + present simple, will + base verb."
         ]
       }
     ]
@@ -185,14 +225,18 @@ window.conditionals = [
         "options": [
           "would have",
           "have",
-          "had"
+          "had",
+          "will have",
+          "would have had"
         ],
         "answer": 2,
         "why": "Had describes the garden I wish I had now.",
         "errors": [
           "Put would in the result. Use had for imaginary possession.",
           "Have presents the garden as a real possibility here. We know I have none.",
-          ""
+          "",
+          "This predicts a real future event. If + past simple, would + base verb.",
+          "This describes an imagined past result. If + past simple, would + base verb."
         ]
       },
       {
@@ -200,14 +244,18 @@ window.conditionals = [
         "options": [
           "played",
           "would play",
-          "will play"
+          "will play",
+          "would have played",
+          "had played"
         ],
         "answer": 1,
         "why": "I am imagining a future performance with a skill I lack now.",
         "errors": [
           "Played places the performance in the past.",
           "",
-          "Will sounds like a real plan, but I lack the skill."
+          "Will sounds like a real plan, but I lack the skill.",
+          "This describes an imagined past result. If + past simple, would + base verb.",
+          "The past perfect looks back at an earlier event. If + past simple, would + base verb."
         ]
       },
       {
@@ -215,14 +263,18 @@ window.conditionals = [
         "options": [
           "were",
           "am",
-          "will be"
+          "will be",
+          "would be",
+          "would have been"
         ],
         "answer": 0,
         "why": "If I were you is a common way to give friendly advice.",
         "errors": [
           "",
           "I cannot actually be you. This is imaginary advice.",
-          "Will be suggests a future change of identity."
+          "Will be suggests a future change of identity.",
+          "This describes an imagined result. If + past simple, would + base verb.",
+          "This describes an imagined past result. If + past simple, would + base verb."
         ]
       },
       {
@@ -230,14 +282,18 @@ window.conditionals = [
         "options": [
           "would invite",
           "will invite",
-          "invited"
+          "invited",
+          "would have invited",
+          "had invited"
         ],
         "answer": 0,
         "why": "We are imagining how our social life would change with more space.",
         "errors": [
           "",
           "Will suggests a real future plan, but the space is imaginary.",
-          "Invited describes past visits. The kitchen is a problem now."
+          "Invited describes past visits. The kitchen is a problem now.",
+          "This describes an imagined past result. If + past simple, would + base verb.",
+          "The past perfect looks back at an earlier event. If + past simple, would + base verb."
         ]
       },
       {
@@ -245,14 +301,18 @@ window.conditionals = [
         "options": [
           "spoke",
           "speak",
-          "would speak"
+          "would speak",
+          "will speak",
+          "would have spoken"
         ],
         "answer": 0,
         "why": "Spoke describes an ability I do not have today.",
         "errors": [
           "",
           "Speak treats the ability as an open question, but I know I lack it.",
-          "Use the past simple for the imagined ability after if."
+          "Use the past simple for the imagined ability after if.",
+          "This predicts a real future event. If + past simple, would + base verb.",
+          "This describes an imagined past result. If + past simple, would + base verb."
         ]
       }
     ]
@@ -271,14 +331,18 @@ window.conditionals = [
         "options": [
           "brought",
           "would have brought",
-          "had brought"
+          "had brought",
+          "bring",
+          "would bring"
         ],
         "answer": 2,
         "why": "Bringing the ticket was the missed opportunity yesterday.",
         "errors": [
           "Use the past perfect to imagine changing that finished event.",
           "Would have belongs in the result. The condition needs had.",
-          ""
+          "",
+          "The present simple describes a real situation. If + had + past participle, would have + past participle.",
+          "This describes an imagined result. If + had + past participle, would have + past participle."
         ]
       },
       {
@@ -286,14 +350,18 @@ window.conditionals = [
         "options": [
           "would win",
           "had won",
-          "would have won"
+          "would have won",
+          "will win",
+          "won"
         ],
         "answer": 2,
         "why": "We are imagining a different final score in a finished game.",
         "errors": [
           "Would win puts the result in the present or future. The game is over.",
           "Had won is a past perfect form. The imagined result needs would have.",
-          ""
+          "",
+          "This predicts a real future event. If + had + past participle, would have + past participle.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would have + past participle."
         ]
       },
       {
@@ -301,14 +369,18 @@ window.conditionals = [
         "options": [
           "knows",
           "had known",
-          "would have known"
+          "would have known",
+          "will know",
+          "would know"
         ],
         "answer": 1,
         "why": "The missing information mattered before the meeting took place.",
         "errors": [
           "Knows describes present knowledge. The meeting is over.",
           "",
-          "Use had known for the condition that made joining possible."
+          "Use had known for the condition that made joining possible.",
+          "This predicts a real future event. If + had + past participle, would have + past participle.",
+          "This describes an imagined result. If + had + past participle, would have + past participle."
         ]
       },
       {
@@ -316,14 +388,18 @@ window.conditionals = [
         "options": [
           "would answer",
           "had answered",
-          "would have answered"
+          "would have answered",
+          "will answer",
+          "answered"
         ],
         "answer": 2,
         "why": "The chance to answer that particular call has passed.",
         "errors": [
           "Would answer points to a call now or later.",
           "Had answered does not express the imagined result on its own.",
-          ""
+          "",
+          "This predicts a real future event. If + had + past participle, would have + past participle.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would have + past participle."
         ]
       },
       {
@@ -331,14 +407,18 @@ window.conditionals = [
         "options": [
           "had got",
           "would have got",
-          "get"
+          "get",
+          "got",
+          "would get"
         ],
         "answer": 0,
         "why": "We arrived too late and are imagining an earlier arrival.",
         "errors": [
           "",
           "Would have got expresses a result. Here arrival is the condition.",
-          "Get suggests a real possibility, but yesterday is over."
+          "Get suggests a real possibility, but yesterday is over.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would have + past participle.",
+          "This describes an imagined result. If + had + past participle, would have + past participle."
         ]
       }
     ]
@@ -357,14 +437,18 @@ window.conditionals = [
         "options": [
           "would not have felt",
           "would not feel",
-          "will not feel"
+          "will not feel",
+          "did not feel",
+          "had not felt"
         ],
         "answer": 1,
         "why": "The late night is over, but I feel tired as I speak.",
         "errors": [
           "That puts the tiredness in the past. Right now points to the present.",
           "",
-          "Will predicts a future feeling. I already feel tired."
+          "Will predicts a future feeling. I already feel tired.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
+          "The past perfect looks back at an earlier event. If + had + past participle, would + base verb."
         ]
       },
       {
@@ -372,14 +456,18 @@ window.conditionals = [
         "options": [
           "take",
           "had taken",
-          "would have taken"
+          "would have taken",
+          "took",
+          "would take"
         ],
         "answer": 1,
         "why": "Then points to last year’s decision. Now tells us where we imagine living.",
         "errors": [
           "Take suggests we can still make that choice.",
           "",
-          "The decision is the condition, so use the past perfect after if."
+          "The decision is the condition, so use the past perfect after if.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
+          "This describes an imagined result. If + had + past participle, would + base verb."
         ]
       },
       {
@@ -387,14 +475,18 @@ window.conditionals = [
         "options": [
           "would be",
           "will be",
-          "had been"
+          "had been",
+          "was",
+          "am"
         ],
         "answer": 0,
         "why": "Right now tells us where I imagine being at this moment.",
         "errors": [
           "",
           "Will be predicts a real arrival. The bus has already gone without me.",
-          "Had been looks back at a past state and does not express this imagined result."
+          "Had been looks back at a past state and does not express this imagined result.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
+          "The present simple describes a real situation. If + had + past participle, would + base verb."
         ]
       },
       {
@@ -402,14 +494,18 @@ window.conditionals = [
         "options": [
           "would not have lost",
           "do not lose",
-          "had not lost"
+          "had not lost",
+          "did not lose",
+          "would not lose"
         ],
         "answer": 2,
         "why": "Yesterday’s loss explains my difficulty reading now.",
         "errors": [
           "The loss is the past condition. Use had not after if.",
           "The present simple leaves the loss open, but it already happened.",
-          ""
+          "",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
+          "This describes an imagined result. If + had + past participle, would + base verb."
         ]
       },
       {
@@ -417,14 +513,18 @@ window.conditionals = [
         "options": [
           "would have",
           "will have",
-          "had had"
+          "had had",
+          "had",
+          "would have had"
         ],
         "answer": 0,
         "why": "Here have means possess. We imagine having money today.",
         "errors": [
           "",
           "Will have predicts a future balance. The money is already gone.",
-          "Had had describes earlier possession. The question is about today’s balance."
+          "Had had describes earlier possession. The question is about today’s balance.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
+          "This describes an imagined past result. If + had + past participle, would + base verb."
         ]
       }
     ]
@@ -443,14 +543,18 @@ window.conditionals = [
         "options": [
           "am not",
           "were not",
-          "will not be"
+          "will not be",
+          "would not be",
+          "would not have been"
         ],
         "answer": 1,
         "why": "My fear is still with me, and it affected yesterday’s decision.",
         "errors": [
           "The fear is real. Use an imaginary form to picture life without it.",
           "",
-          "A future change cannot affect yesterday’s visit."
+          "A future change cannot affect yesterday’s visit.",
+          "This describes an imagined result. If + past simple, would have + past participle.",
+          "This describes an imagined past result. If + past simple, would have + past participle."
         ]
       },
       {
@@ -458,14 +562,18 @@ window.conditionals = [
         "options": [
           "had ordered",
           "would order",
-          "would have ordered"
+          "would have ordered",
+          "will order",
+          "ordered"
         ],
         "answer": 2,
         "why": "My taste is still the same. The chance to order was last night.",
         "errors": [
           "Had ordered describes an earlier action. Use would have for an imagined result.",
           "Would order suggests a choice now or later. Dinner is over.",
-          ""
+          "",
+          "This predicts a real future event. If + past simple, would have + past participle.",
+          "The past simple can describe a past event or an imagined condition. If + past simple, would have + past participle."
         ]
       },
       {
@@ -473,14 +581,18 @@ window.conditionals = [
         "options": [
           "has",
           "had",
-          "would have"
+          "would have",
+          "will have",
+          "would have had"
         ],
         "answer": 1,
         "why": "Had means possessed here. The village still lacks a station.",
         "errors": [
           "Has leaves the question open. We know there is no station.",
           "",
-          "Use the past simple for the imaginary feature of the village."
+          "Use the past simple for the imaginary feature of the village.",
+          "This predicts a real future event. If + past simple, would have + past participle.",
+          "This describes an imagined past result. If + past simple, would have + past participle."
         ]
       },
       {
@@ -488,14 +600,18 @@ window.conditionals = [
         "options": [
           "would ask",
           "would have asked",
-          "will ask"
+          "will ask",
+          "asked",
+          "had asked"
         ],
         "answer": 1,
         "why": "My shyness is a lasting trait. The chance to speak ended yesterday.",
         "errors": [
           "Would ask points to a present or future opportunity.",
           "",
-          "Will ask predicts a future action at a talk that has already ended."
+          "Will ask predicts a future action at a talk that has already ended.",
+          "The past simple can describe a past event or an imagined condition. If + past simple, would have + past participle.",
+          "The past perfect looks back at an earlier event. If + past simple, would have + past participle."
         ]
       },
       {
@@ -503,14 +619,18 @@ window.conditionals = [
         "options": [
           "would know",
           "know",
-          "knew"
+          "knew",
+          "will know",
+          "would have known"
         ],
         "answer": 2,
         "why": "Knew imagines a skill I still lack. The race took place last weekend.",
         "errors": [
           "Use the past simple for an imagined ability in the if-clause.",
           "Know treats the skill as a real possibility, but I cannot swim.",
-          ""
+          "",
+          "This predicts a real future event. If + past simple, would have + past participle.",
+          "This describes an imagined past result. If + past simple, would have + past participle."
         ]
       }
     ]

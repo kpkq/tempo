@@ -9,7 +9,8 @@
 }
 
 .tense-stats :is(h1, h2, p) { margin: 0; }
-.tense-stats .ts-reset {
+.overview-links .ts-reset { grid-column: 1 / -1; }
+.ts-reset {
   order: 1;
   justify-self: center;
   width: auto;

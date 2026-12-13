@@ -130,12 +130,7 @@
   }
 
   window.tenseHistory = () => { read(); return attempts.map(identify); };
-  window.renderStats = (root, modes, startMode) => {
-    read();
-    root.replaceChildren();
-    const page = add(root, "section", "tense-stats");
-    add(page, "h1", "", "Your progress");
-    const tensesOnly = location.hash === "#stats/grammar";
+  window.addStatsReset = (page, tensesOnly) => {
     const label = tensesOnly ? "Clear tense statistics" : "Clear grammar statistics";
     const reset = add(page, "button", "secondary ts-reset", label);
     reset.type = "button";
@@ -151,6 +146,14 @@
         window.alert(e.message || "Could not clear statistics. Check browser storage.");
       }
     };
+  };
+
+  window.renderStats = (root, modes, startMode) => {
+    read();
+    root.replaceChildren();
+    const page = add(root, "section", "tense-stats");
+    add(page, "h1", "", "Tenses");
+    window.addStatsReset(page, true);
     if (temporary) add(page, "p", "ts-warning", "New answers will be lost when you reload this page.");
 
     function action(parent, mode, label, style, drill) {

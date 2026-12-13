@@ -29,20 +29,19 @@
   const due = rows => rows.filter(c => c.progress.due).length;
   const session = topic => "#vocabulary" + (topic ? "/session/" + encodeURIComponent(topic) : "");
 
-  window.addOverview = root => {
+  window.addOverview = (root, modules, path) => {
     const section = document.createElement("section");
     const rows = items();
     section.className = "lib overview-links";
     section.innerHTML = '<h1>Your progress</h1>' +
-      [["articles","Articles"],["conditionals","Conditionals"],...Object.entries(patternModules).map(([id,m])=>[id,m.label])].map(([key,title]) => {
-        const all = window.moduleHistory(key);
-        return `<a class="card" href="#stats/${key}"><strong>${title} →</strong>
+      modules.map(item => {
+        const all = window.moduleHistory(item.id);
+        return `<a class="card" href="${path(item)}"><strong>${item.label} →</strong>
           <span>${all.length ? all.filter(a => a.correct).length + " of " + all.length + " correct" : "No answers yet"}</span></a>`;
       }).join("") + `<a class="card" href="#stats/vocabulary"><strong>Chunks →</strong>
         <span>${count(rows,"known")} known · ${due(rows)} due</span></a>`;
-    root.prepend(section);
-    const heading = root.querySelector(".tense-stats h1");
-    heading.outerHTML = '<h2><a href="#stats/grammar">Tenses →</a></h2>';
+    root.replaceChildren(section);
+    window.addStatsReset(section, false);
   };
 
   function detail(c, stats) {
