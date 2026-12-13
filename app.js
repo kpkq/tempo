@@ -138,6 +138,11 @@
     if (tab === "stats") {
       links("Progress", [overview, grammar, vocabulary], topic === vocabulary ? vocabulary :
         location.hash === "#stats" ? overview : grammar);
+      const backup=document.createElement("a");
+      backup.href="#backup";
+      backup.className="progress-transfer";
+      backup.textContent="Export / Import";
+      panel.append(backup);
       if (topic !== vocabulary && location.hash !== "#stats") {
         const label=document.createElement("strong");
         label.textContent=topic.label;
@@ -160,6 +165,14 @@
 
   function render() {
     const [page, ...parts] = location.hash.slice(1).split("/");
+    if (page === "backup") {
+      navigation("stats",null,true);
+      document.title="Transfer progress · Tempo English";
+      root.replaceChildren();
+      root.focus({preventScroll:true});
+      window.scrollTo(0,0);
+      return window.renderBackup(root);
+    }
     if (!page || page==="grammar" || page==="mixed") {
       navigation("learn",null,true);
       document.title=(page==="mixed"?"Smart Practice":"Grammar")+" · Tempo English";
