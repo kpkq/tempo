@@ -1,7 +1,7 @@
 // Run with node tests/cases.cjs from the project root.
 const assert = require("node:assert/strict");
 global.window = global;
-for (const file of ["practice", "theory", "present", "past", "future", "integration"]) {
+for (const file of ["practice", "theory", "comparisons", "present", "past", "future", "integration"]) {
   require("../" + file + ".js");
 }
 const cases = { ...presentCases, ...pastCases, ...futureCases };
@@ -30,6 +30,10 @@ for (let mask = 1; mask < 2 ** modes.length; mask++) {
   const seen = new Set();
   for (const mode of set) {
     assert.equal(mode.questions.length, roundCount(selected));
+    if (mode.id === "battle") {
+      const pairs = new Set(mode.questions.map(q=>q.options.slice().sort().join("|")));
+      assert.equal(pairs.size,mode.questions.length/2);
+    }
     for (const q of mode.questions) {
       assert.ok(!seen.has(q.sentence), q.sentence);
       seen.add(q.sentence);

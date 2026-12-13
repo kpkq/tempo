@@ -24,7 +24,7 @@
       ]
     },
     {
-      id: "battle", title: "Tense Battle", description: "Pick Past Simple or Present Perfect.",
+      id: "battle", title: "Tense Battle", description: "Compare commonly confused pairs, two tenses at a time.",
       questions: [
         { sentence: "We ___ (meet) at a concert last Friday.", options: battle, skill: "Past Simple",
           clue: "last Friday", forms: ["met","have met"],
@@ -130,8 +130,11 @@
     const parts = q.sentence.split(/(___ \([^)]+\))/);
     parts.forEach((part, i) => {
       if (i === 1) {
-        if (!solution) add(prompt, "span", "gap", part);
-        else {
+        if (!solution) {
+          add(prompt, "span", "gap", "___");
+          prompt.append(" ");
+          add(prompt, "span", "verb-cue", part.slice(4));
+        } else {
           if (mistake) {
             add(prompt, "del", "", mistake);
             prompt.append(" ");
@@ -190,7 +193,11 @@
       add(bar, "p", "eyebrow", "Question " + (index + 1) + " of " + total);
       add(bar, "button", "practice-exit", "Exit").onclick = onExit;
       add(panel, "h1", "", mode.title);
-      add(panel, "p", "practice-hint", q.options ? mode.description : "Use the " + q.skill + " tense.");
+      const instruction = !q.options ? "Write the verb in brackets in the " + q.skill + " tense."
+        : q.answer !== undefined ? mode.description
+        : q.form ? "Choose the tense, then type the correct form of the verb in brackets."
+        : "Choose the tense for the verb in brackets. No typing needed.";
+      add(panel, "p", "practice-hint", instruction);
       const prompt = add(panel, "p", "practice-prompt");
       drawPrompt(prompt, q);
       const form = add(panel, "form");

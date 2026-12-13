@@ -12,6 +12,9 @@
   margin:clamp(18px,4vw,28px) 0;font-size:clamp(23px,4vw,32px);
   line-height:1.45;font-weight:600;letter-spacing:-.025em;
 }
+.practice-prompt .verb-cue {
+  color:#5245ba;font-size:.86em;font-weight:600;letter-spacing:normal;
+}
 .practice-prompt .gap {
   display:inline-block;vertical-align:baseline;width:3.3em;height:.84em;
   background:#eeedff;border-bottom:2px solid var(--accent);border-radius:6px 6px 2px 2px;

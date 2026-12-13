@@ -37,12 +37,25 @@
   const bank = Object.entries(cases).flatMap(([skill, rows]) => rows.map(data => ({ skill, data })));
   const expanded = new Set(["choose", "combine", "build"]);
   window.roundCount = modes => modes.length ? Math.min(...modes.map(mode =>
-    expanded.has(mode.id) ? 6 : mode.questions.length)) : 0;
+    expanded.has(mode.id) || mode.id === "battle" ? 6 : mode.questions.length)) : 0;
 
   window.practiceSet = modes => {
     const rounds = window.roundCount(modes);
     const used = new Set();
     return modes.map(mode => {
+      if (mode.id === "battle") {
+        const questions = [];
+        for (const pair of shuffle(window.comparisons).slice(0, rounds / 2)) {
+          const pool = [...battle(pair), ...mode.questions.filter(q =>
+            q.options.includes(pair.a) && q.options.includes(pair.b))];
+          for (const name of [pair.a, pair.b]) {
+            const q = shuffle(pool).find(item => item.skill === name && !used.has(item.sentence));
+            questions.push(q);
+            used.add(q.sentence);
+          }
+        }
+        return {...mode, questions: shuffle(questions)};
+      }
       if (!expanded.has(mode.id)) return mode;
       const pool = [...mode.questions, ...bank.map(({ skill, data }) => question(skill, data, mode.id))];
       const questions = [];
