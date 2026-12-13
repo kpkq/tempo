@@ -1,0 +1,17 @@
+﻿.skill-start,.skill-nav,.skill-summary a {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.skill-start,.skill-summary {margin:18px auto;padding:clamp(14px,3vw,24px)}
+.skill-start,.skill-nav {flex-wrap:wrap}
+.skill-start p,.skill-summary p,.skill-menu small {display:block;color:var(--muted);font-size:14px;margin:6px 0}
+.skill-start a,.skill-summary a,.skill-nav a,.skill-menu a {text-decoration:none;font-weight:600}
+.skill-summary a,.skill-nav a {color:var(--accent)}
+.skill-menu a {display:block;padding:16px 22px;color:var(--ink)}
+.skill-menu small {font-weight:400}
+.skill-menu a:hover {background:#eeedff;border-radius:14px}
+.skill-menu a+a,.skill-summary details {border-top:1px solid var(--line)}
+.skill-summary {width:100%;overflow-wrap:anywhere}
+.skill-summary summary {cursor:pointer;font-weight:600;padding:14px 0}
+.skill-summary a {padding:10px 0;font-size:14px}
+.skill-summary b {white-space:nowrap}
+.skill-tools {margin:14px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.skill-tools label {font-size:14px;cursor:pointer}
+.skill-tools p {width:100%;color:var(--muted)}

@@ -1,0 +1,167 @@
+﻿(() => {
+  function add(parent, tag, className = "", text = "") {
+    const node = document.createElement(tag);
+    node.className = className;
+    node.textContent = text;
+    parent.append(node);
+    return node;
+  }
+
+  // Keep ambiguous contractions local to one word so "is" never matches "has".
+  function words(value) {
+    return value.toLowerCase().replace(/[‘’ʼ]/g, "'")
+      .replace(/\bwon't\b/g, "will not").replace(/\bcan't\b|\bcannot\b/g, "can not")
+      .replace(/\bshan't\b/g, "shall not").replace(/n't\b/g, " not")
+      .replace(/'ll\b/g, " will").replace(/'ve\b/g, " have")
+      .replace(/'re\b/g, " are").replace(/'m\b/g, " am")
+      .replace(/'(s|d)\b/g, " '$1")
+      .match(/'[sd]\b|[\p{L}\p{N}]+/gu) || [];
+  }
+
+  function matches(input, expected) {
+    const a = words(input), b = words(expected);
+    const expands = (x, y) => x === "'s" && (y === "has" || y === "is")
+      || x === "'d" && (y === "had" || y === "would");
+    return a.length > 0 && a.length === b.length &&
+      a.every((x, i) => x === b[i] || expands(x, b[i]) || expands(b[i], x));
+  }
+
+  function clues(q, lesson) {
+    const hints = q.hints?.slice(0, 4) || [];
+    const fallback = lesson ? [
+      "Find the time reference. Is it in the past, present or future?",
+      lesson.summary,
+      q.options ? "Compare this example with the situation above. " + lesson.example
+        : /\?\s*$/.test(q.prompt) ? lesson.question : /\bnot\b|n[\x27\u2019]t\b/i.test(q.answer) ? lesson.negative : lesson.positive
+    ] : [
+      "Find the base verb and decide which form you need.",
+      "Check the spelling. The past form and the past participle can be different.",
+      "The answer starts with “" + q.answer[0] + "” and has " + q.answer.length + " characters."
+    ];
+    return hints.concat(fallback.slice(hints.length));
+  }
+
+  window.renderExtra = (root, entries, record, finish, exit) => {
+    const total = entries.length;
+    if (!total) return exit();
+    let score = 0;
+    function show(index) {
+      const { mode, q } = entries[index];
+      const lesson = window.lessons?.find(item => item.name === q.skill);
+      const hints = clues(q, lesson);
+      let used = 0, checked = false;
+      root.replaceChildren();
+      const panel = add(root, "section", "practice card extra-ui");
+      const bar = add(panel, "div", "practice-bar");
+      add(bar, "p", "eyebrow", "Question " + (index + 1) + " of " + total);
+      add(bar, "button", "practice-exit", "Exit").onclick = () => exit();
+      add(panel, "h1", "", mode.title);
+      const instruction = mode.id === "build" ? "Build a sentence using the " + q.skill + " tense."
+        : mode.description;
+      add(panel, "p", "practice-hint", instruction);
+      if (q.group) add(panel, "h2", "extra-group", q.group);
+      if (q.context) add(panel, "p", "extra-context", q.context);
+      if (q.timeline && window.timeline) {
+        const chart = window.timeline(q.timeline);
+        chart.querySelector("figcaption")?.remove();
+        const svg = chart.querySelector("svg");
+        if (svg) {
+          svg.setAttribute("aria-label", (svg.getAttribute("aria-label") || "").replace(q.timeline + ". ", ""));
+          panel.append(chart);
+        }
+      }
+      const prompt = add(panel, "p", "practice-prompt");
+      q.prompt.split("___").forEach((part, i) => {
+        if (i) add(prompt, "span", "gap", "___");
+        prompt.append(part);
+      });
+      const form = add(panel, "form");
+      const choices = q.options?.length;
+      const inputs = (choices ? q.options : ["Your answer"]).map(option => {
+        const label = add(form, "label", choices ? "practice-choice" : "practice-field");
+        if (!choices) label.append(option);
+        const input = add(label, "input");
+        input.required = true;
+        input.name = "answer";
+        if (choices) {
+          input.type = "radio";
+          input.value = option;
+          add(label, "span", "", option);
+        } else {
+          input.type = "text";
+          input.pattern = ".*\\S.*";
+          input.autocomplete = "off";
+          input.spellcheck = false;
+        }
+        return input;
+      });
+      const tools = add(form, "div", "extra-tools");
+      const hint = add(tools, "button", "secondary", "Hint 1 of " + hints.length);
+      hint.type = "button";
+      const confidence = add(tools, "fieldset");
+      add(confidence, "legend", "", "How sure are you? (optional)");
+      for (const value of ["Guessed", "Not sure", "Confident"]) {
+        const label = add(confidence, "label");
+        const radio = add(label, "input");
+        radio.type = "radio";
+        radio.name = "confidence";
+        radio.value = value;
+        label.append(value);
+      }
+      const list = add(form, "ol", "extra-hints");
+      list.setAttribute("aria-live", "polite");
+      hint.onclick = () => {
+        add(list, "li", "", hints[used++]);
+        hint.disabled = used === hints.length;
+        hint.textContent = hint.disabled ? "All hints shown" : "Hint " + (used + 1) + " of " + hints.length;
+      };
+      const feedback = add(form, "div", "practice-feedback");
+      feedback.setAttribute("role", "status");
+      const check = add(form, "button", "primary", "Check answer");
+      form.onsubmit = event => {
+        event.preventDefault();
+        if (checked) return;
+        checked = true;
+        const data = new FormData(form);
+        const value = data.get("answer").trim();
+        const accepted = [q.answer, ...(q.accept || [])];
+        const correct = choices ? accepted.includes(value) : accepted.some(answer => matches(value, answer));
+        if (correct) score++;
+        inputs.forEach(input => {
+          input.disabled = true;
+          const right = choices ? accepted.includes(input.value) : correct;
+          if (right || !choices || input.checked) input.parentElement.classList.add(right ? "is-right" : "is-wrong");
+        });
+        tools.remove();
+        check.remove();
+        feedback.classList.add(correct ? "right" : "wrong");
+        add(feedback, "h2", "", correct ? "Correct!" : "Not quite");
+        if (!correct) add(feedback, "p", "", "Your answer · " + value);
+        add(feedback, "p", "", "Answer · " + q.answer);
+        add(feedback, "p", "", q.why);
+        if (lesson) window.addRuleReview?.(feedback, q);
+        const attempt = {
+          modeId: mode.id, questionId: q.id, skill: q.skill, use: q.use ?? null,
+          response:value, correct, at: Date.now(), hints: used, confidence: data.get("confidence") || "",
+          extraRetry: correct ? undefined : q
+        };
+        if (choices && q.options.every(option => window.lessons?.some(item => item.name === option))) {
+          attempt.expected = q.answer;
+          attempt.chosen = value;
+        }
+        const last = index + 1 === total;
+        const next = add(panel, "button", "primary", last ? "See results" : "Next question");
+        next.onclick = () => last ? finish(score, total) : show(index + 1);
+        record(attempt);
+        next.focus({ preventScroll: true });
+        feedback.scrollIntoView({ block: "nearest" });
+      };
+      if (index) {
+        panel.tabIndex = -1;
+        panel.focus({ preventScroll: true });
+        panel.scrollIntoView({ block: "start" });
+      }
+    }
+    show(0);
+  };
+})();

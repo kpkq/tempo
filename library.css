@@ -1,0 +1,36 @@
+﻿.lib {max-width:760px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.lib a,.tense-stats h2 a {text-decoration:none;color:var(--accent)}
+.lib a.primary {color:white}
+.lib h1 {font-size:clamp(26px,4vw,36px);letter-spacing:-.04em}
+.lib-actions,.lib summary {display:flex;align-items:center;gap:10px;justify-content:space-between}
+.lib-actions {flex-wrap:wrap}
+.lib input,.lib select {min-width:0;max-width:100%;padding:11px;background:white;border:1px solid var(--line);border-radius:11px;flex:auto}
+.lib summary {cursor:pointer;padding:16px 18px}
+.lib summary::-webkit-details-marker {display:none}
+.lib summary:after {content:"+";font-size:20px;color:var(--accent)}
+.lib details[open] summary:after {content:"−"}
+.lib summary span {margin-right:auto;overflow-wrap:anywhere}
+.lib small,.lib>p,.overview-links span {color:var(--muted);display:block}
+.lib-list,.lib-body {display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.lib-body {padding:18px;border-top:1px solid var(--line)}
+.lib-note,.lib-tag {background:#f1f0ff;color:#4136bb;border-radius:10px;padding:12px}
+.lib-tag {font-size:12px;text-transform:capitalize;padding:4px 9px}
+.lib-tag.due {background:#fff0df;color:#92470c}
+.lib-counters {display:grid;grid-template-columns:repeat(4,1fr);padding:16px 4px;text-align:center;text-transform:capitalize;font-size:13px;color:var(--muted)}
+.lib-counters strong {display:block;font-size:23px;color:var(--ink)}
+.overview-links {grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));margin-bottom:24px}
+.overview-links h1 {grid-column:1/-1}
+.overview-links a {padding:18px}
+.overview-links span {font-size:14px}
+.ct .mode-row input {margin-left:auto}
+.ct .mode-row small {font-weight:400}
+.ct .ct-chip input[type=radio] {width:16px;margin:0;padding:0}
+.ct-pick {display:grid;grid-template-rows:1fr auto;gap:3px}
+.ct .ct-grid .ct-known,.lib-known {border:0;border-radius:9px;color:var(--accent);background:#f1f0ff;font-size:13px;font-weight:600;padding:9px}
+.lib-known {float:right;margin:14px}
+.lib-filter {border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px;min-width:0}
+.lib-filter legend {font-weight:600;margin-bottom:8px}
+.lib-filter label {display:flex;align-items:center;gap:7px;padding:8px 11px;background:white;border:1px solid var(--line);border-radius:20px;font-size:14px;cursor:pointer}
+.lib-filter input {width:16px;height:16px;padding:0;margin:0;accent-color:var(--accent)}
+.lib-filter label:has(:checked) {background:#eeedff;color:var(--accent)}
+@media(max-width:600px){.lib-known {float:none;margin:0 16px 12px}.lib-item {display:flex;flex-direction:column-reverse}}

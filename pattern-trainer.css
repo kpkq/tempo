@@ -1,0 +1,104 @@
+﻿.pt-session {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: 0 4px 16px #191a2c06;
+  overflow-wrap: anywhere;
+}
+.pt-session .pt-row, .pt-session .pt-words, .pt-session .pt-end {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.pt-session .pt-row {justify-content: space-between}
+.pt-session .pt-end {justify-content: flex-end; margin-top: 20px}
+.pt-session .pt-label {
+  color: var(--accent);
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.pt-session progress {
+  display: block;
+  width: 100%;
+  height: 7px;
+  border: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  appearance: none;
+  background: #eeedff;
+}
+.pt-session progress::-webkit-progress-bar {background: #eeedff}
+.pt-session progress::-webkit-progress-value {background: var(--accent)}
+.pt-session progress::-moz-progress-bar {background: var(--accent)}
+.pt-session h1 {
+  font-size: clamp(21px, 3.5vw, 30px);
+  line-height: 1.32;
+  letter-spacing: -.025em;
+  white-space: pre-line;
+  margin: 24px 0;
+  outline: none;
+}
+.pt-session button, .pt-session input {
+  min-height: 44px;
+  min-width: 0;
+  max-width: 100%;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 11px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.pt-session button:not(:disabled):hover {border-color: var(--accent)}
+.pt-session button:disabled {opacity: .45}
+.pt-session .pt-main {background: var(--accent); color: white; padding-inline: 24px}
+.pt-session .pt-main:hover {filter: brightness(.95)}
+.pt-session .pt-link {background: transparent; color: var(--accent); border: none; padding-inline: 0}
+.pt-session .pt-link:hover {text-decoration: underline}
+.pt-session .pt-actions {border-top: 1px solid var(--line); padding-top: 18px; margin-top: 18px}
+.pt-session .pt-task {display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; justify-items: start}
+.pt-session input, .pt-session .pt-choice {width: 100%; text-align: left; padding: 14px}
+.pt-session input {font-weight: 400}
+.pt-session [aria-pressed=true], .pt-session .pt-line button {
+  color: var(--accent);
+  background: #eeedff;
+  border-color: var(--accent);
+}
+.pt-session .pt-line {
+  color: var(--muted);
+  width: 100%;
+  padding: 12px;
+  min-height: 70px;
+  border: 1px dashed #bab7ee;
+  border-radius: 14px;
+  background: #fafaff;
+  margin-bottom: 6px;
+}
+.pt-session .pt-words button {padding: 8px 12px}
+.pt-session .pt-rule, .pt-session .pt-good, .pt-session .pt-fix {
+  padding: clamp(14px, 3vw, 22px);
+  border-radius: 14px;
+  background: #f2f1ff;
+  margin-top: 16px;
+  display: grid;
+  gap: 8px;
+  white-space: pre-line;
+}
+.pt-session .pt-good {background: #e6f8ef; color: #15583d}
+.pt-session .pt-fix {background: #fff3e4; color: #763e12}
+.pt-session .pt-example, .pt-session .pt-score {font-weight: 700; color: var(--accent)}
+.pt-session .pt-score {font-size: clamp(24px, 5vw, 38px)}
+.pt-session .pt-wrong {color: #983d46}
+.pt-session .pt-note {color: var(--muted); margin: 12px 0}
+@media (max-width: 440px) {
+  .pt-session .pt-actions .pt-main {width: 100%}
+  .pt-session .pt-actions {justify-content: center}
+  .pt-session .pt-label {flex: 1}
+  .pt-session .pt-words {gap: 6px}
+}

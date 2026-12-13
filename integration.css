@@ -1,0 +1,9 @@
+.review-rule {display:block;background:none;color:var(--accent);border:0;padding:10px 0;text-align:left;font-weight:600}
+.review-rule:hover {text-decoration:underline}
+.rule-dialog {width:min(94%,560px);max-height:85dvh;border:0;border-radius:20px;padding:20px;color:var(--ink);overscroll-behavior:contain}
+.rule-dialog::backdrop {background:#12133377;backdrop-filter:blur(4px)}
+.rule-dialog .secondary {position:sticky;top:0;display:block;margin-left:auto;background:white;z-index:1}
+.practice-feedback .rule-dialog h2 {font-size:24px;color:var(--ink);margin:14px 0}
+.rule-dialog h3 {font-size:16px;margin-top:18px}
+.practice-feedback .rule-dialog p {font-size:15px;margin:8px 0;color:var(--ink)}
+body:has(.rule-dialog[open]) {overflow:hidden}

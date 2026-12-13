@@ -1,0 +1,133 @@
+(() => {
+  const lesson = name => window.lessons.find(item => item.name === name);
+  const note = item => ["Remember", item.name, item.tip, item.example];
+  window.statsModes = window.modes;
+  const cases = { ...window.presentCases, ...window.pastCases, ...window.futureCases };
+  // Indices into lesson.uses for the original six examples per tense.
+  const caseUses = {
+    "Present Simple":[0,1,2,null,0,null], "Present Continuous":[0,1,2,null,0,1],
+    "Present Perfect":[3,5,2,1,0,1], "Present Perfect Continuous":[0,1,0,0,0,0],
+    "Past Simple":[0,2,0,1,0,0], "Past Continuous":[0,0,0,1,null,1],
+    "Past Perfect":[0,1,2,null,0,0], "Past Perfect Continuous":[0,1,0,0,0,0],
+    "Future Simple":[1,2,1,0,0,1], "Future Continuous":[0,0,0,0,0,0],
+    "Future Perfect":[0,1,2,0,1,0], "Future Perfect Continuous":[0,0,0,1,0,0]
+  };
+
+  function shuffle(items) {
+    const copy = items.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function question(skill, data, mode) {
+    const [sentence, clue, form, rival, other, why, contrast] = data;
+    const options = shuffle([skill, rival]);
+    return {
+      sentence, clue, skill, why, use:caseUses[skill][cases[skill].indexOf(data)], note: note(lesson(skill)),
+      options: mode === "build" ? undefined : options,
+      form: mode === "choose" ? undefined : form,
+      forms: options.map(name => name === skill ? form : other),
+      errors: { [other]: contrast }, review: [skill, rival]
+    };
+  }
+
+  const bank = Object.entries(cases).flatMap(([skill, rows]) => rows.map(data => ({ skill, data })));
+  const expanded = new Set(["choose", "combine", "build"]);
+  window.roundCount = modes => modes.length ? Math.min(...modes.map(mode =>
+    expanded.has(mode.id) ? 6 : mode.questions.length)) : 0;
+
+  window.practiceSet = modes => {
+    const rounds = window.roundCount(modes);
+    const used = new Set();
+    return modes.map(mode => {
+      if (!expanded.has(mode.id)) return mode;
+      const pool = [...mode.questions, ...bank.map(({ skill, data }) => question(skill, data, mode.id))];
+      const questions = [];
+      const skills = new Set();
+      for (const q of shuffle(pool)) {
+        if (used.has(q.sentence) || skills.has(q.skill)) continue;
+        questions.push(q);
+        used.add(q.sentence);
+        skills.add(q.skill);
+        if (questions.length === rounds) break;
+      }
+      return { ...mode, questions };
+    });
+  };
+
+  function build(item) {
+    const q = item.drill;
+    return { ...q, skill: item.name, forms: [], errors: {}, note: note(item) };
+  }
+
+  function battle(pair) {
+    const options = [pair.a, pair.b];
+    return pair.drills.map(q => ({
+      ...q, options, review: options,
+      errors: { [q.forms[1 - options.indexOf(q.skill)]]: q.contrast },
+      note: note(lesson(q.skill))
+    }));
+  }
+
+  window.startDrill = (root, hash, record, finish, home) => {
+    const pair = window.comparisons.find((_, i) => hash === "#pair/" + i);
+    const [, encoded, requested] = hash.split("/");
+    const item = window.lessons.find(l => encoded === encodeURIComponent(l.name));
+    if (!pair && !item) return home();
+    const title = pair ? pair.a + " vs " + pair.b : item.name;
+    const id = pair ? "battle" : expanded.has(requested) ? requested : "build";
+    const mode = { ...window.modes.find(m => m.id === id) };
+    if (pair) {
+      mode.title = title;
+      mode.description = "Choose the tense that fits the sentence.";
+      mode.questions = battle(pair);
+    } else {
+      const questions = cases[item.name].map(data => question(item.name, data, id));
+      if (id === "build") questions.push(build(item));
+      else {
+        const contrasts = bank.filter(({ data }) => data[3] === item.name);
+        for (const { skill, data } of shuffle(contrasts).slice(0, 3)) {
+          questions.push(question(skill, data, id));
+        }
+      }
+      mode.questions = shuffle(questions);
+    }
+    const back = () => {
+      location.hash = pair ? "learn/compare/" + window.comparisons.indexOf(pair)
+        : "learn/tense/" + encodeURIComponent(item.name);
+    };
+    window.renderPractice(root, mode, attempt => record({ ...attempt,
+      drill: pair || attempt.skill === item.name ? hash : undefined }),
+      (score, total) => finish(title, score, total), back);
+  };
+
+  window.addRuleReview = (feedback, q) => {
+    for (const name of q.review || q.skill.split(" vs ")) {
+      const item = lesson(name);
+      if (!item) continue;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "review-rule";
+      button.textContent = "Review rule · " + name;
+      feedback.append(button);
+      button.onclick = () => {
+        const dialog = document.createElement("dialog");
+        dialog.className = "rule-dialog";
+        dialog.setAttribute("aria-label", name);
+        dialog.innerHTML = `<button type="button" class="secondary">Resume practice</button>
+          <h2>${name}</h2><p>${item.summary}</p>
+          <p><strong>${item.positive}</strong></p>
+          ${item.uses.map(use => `<h3>${use.title}</h3><p><em>${use.example}</em> ${use.why}</p>`).join("")}
+          <p><strong>Remember</strong> · ${item.tip}</p>`;
+        dialog.querySelector("h2").nextElementSibling.after(window.timeline(name));
+        dialog.querySelector("button").onclick = () => dialog.close();
+        dialog.onclose = () => dialog.remove();
+        feedback.append(dialog);
+        dialog.showModal();
+      };
+    }
+  };
+})();
