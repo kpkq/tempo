@@ -3,6 +3,75 @@
   let attempts = [];
   let temporary = false;
 
+  // Match authored choices by value, independent of how the UI shuffled them.
+  // "Going to" and agreement mistakes have no distinct cell in the 12-tense map.
+  const normalize = s => s.toLowerCase().trim().replace(/’/g,"'").replace(/\s+/g," ");
+  // Only for curated alternatives, never guess from arbitrary user text.
+  function optionTense(form) {
+    if (/\bgoing to\b/.test(form)) return;
+    if (/^(shows|plays|arrives|start|do you hold|work|stay|don't tell|take|meet|am never)$/.test(form)) return "Present Simple";
+    if (/^(had|took|met|came|lost|did|did you do|left|wrote|swam)$/.test(form) || /^\w+ed$/.test(form)) return "Past Simple";
+    if (/^(am|is|are) .*ing$/.test(form)) return "Present Continuous";
+    if (/^(was|were) .*ing$/.test(form)) return "Past Continuous";
+    if (/^will (you )?be .*ing( up)?$/.test(form)) return "Future Continuous";
+    const continuous = /\bbeen .*ing( up)?$/.test(form);
+    if (/^will (you )?have /.test(form)) return continuous ? "Future Perfect Continuous" : "Future Perfect";
+    if (/^will( |$)/.test(form)) return "Future Simple";
+    if (/^had /.test(form)) return continuous ? "Past Perfect Continuous" : "Past Perfect";
+    if (/^(has |have |haven't$)/.test(form)) return continuous ? "Present Perfect Continuous" : "Present Perfect";
+  }
+
+  // Only infer a typed contrast from the same verb's known forms. Don't turn
+  // spelling errors or an arbitrary free-text answer into a tense choice.
+  const byVerb = new Map();
+  const verbOf = prompt => prompt?.match(/___\s*\((?:[^)]*\/\s*)?([a-z]+)\)/i)?.[1]?.toLowerCase();
+  function remember(verb, form, tense) {
+    if (!verb || !form) return;
+    if (!byVerb.has(verb)) byVerb.set(verb, new Map());
+    const table = byVerb.get(verb);
+    const key = normalize(form);
+    table.set(key, table.has(key) && table.get(key) !== tense ? null : tense);
+  }
+  function indexForms() {
+    for (const bank of [window.presentCases,window.pastCases,window.futureCases]) {
+      for (const [tense,rows] of Object.entries(bank || {})) {
+        for (const [sentence,,form,rival,other] of rows) {
+          const verb = verbOf(sentence);
+          remember(verb,form,tense);
+          remember(verb,other,rival);
+        }
+      }
+    }
+    for (const [tense,groups] of Object.entries(window.usageBank || {})) {
+      for (const row of groups.flat()) {
+        const [text,verb] = row.split("|");
+        remember(verb,text.match(/\[([^\]]+)\]/)?.[1],tense);
+      }
+    }
+  }
+
+  function identify(a) {
+    if (a.correct || a.chosen || typeof a.response !== "string") return a;
+    const q = a.extraRetry || a.retry;
+    if (!q || !window.lessons.some(l => l.name === a.skill)) return a;
+    const value = normalize(a.response);
+    let chosen;
+    if (Array.isArray(q.options)) {
+      const option = a.response.split(" · ")[0];
+      if (!q.options.includes(option)) return a;
+      chosen = window.lessons.find(l => l.name === option)?.name || optionTense(value);
+    } else if (a.modeId === "build" && Array.isArray(q.review) && q.review.length === 2 &&
+               Object.keys(q.errors || {}).some(form => normalize(form) === value)) {
+      chosen = q.review.find(name => name !== a.skill);
+    } else if (["build","use","qa","situation","same"].includes(a.modeId)) {
+      if (!byVerb.size) indexForms();
+      chosen = byVerb.get(verbOf(q.prompt || q.sentence))?.get(value);
+      if (!chosen && [...(Array.isArray(q.forms) ? q.forms : []), ...Object.keys(q.contrasts || {})]
+          .some(form => typeof form === "string" && normalize(form) === value)) chosen = optionTense(value);
+    }
+    return chosen !== a.skill && window.lessons.some(l => l.name === chosen) ? {...a, expected:a.skill, chosen} : a;
+  }
+
   function valid(a) {
     return a && typeof a.modeId === "string" && typeof a.skill === "string" &&
       typeof a.correct === "boolean" && Number.isFinite(a.at);
@@ -22,7 +91,7 @@
   window.recordAttempt = attempt => {
     if (!valid(attempt)) return false;
     read();
-    attempts.push({ ...attempt });
+    attempts.push(identify({ ...attempt }));
     if (temporary) return false;
     try {
       window.localStorage.setItem(key, JSON.stringify(attempts));
@@ -46,12 +115,28 @@
     return el;
   }
 
-  window.tenseHistory = () => { read(); return attempts.slice(); };
+  window.tenseHistory = () => { read(); return attempts.map(identify); };
   window.renderStats = (root, modes, startMode) => {
     read();
     root.replaceChildren();
     const page = add(root, "section", "tense-stats");
     add(page, "h1", "", "Your progress");
+    const tensesOnly = location.hash === "#stats/grammar";
+    const label = tensesOnly ? "Clear tense statistics" : "Clear grammar statistics";
+    const reset = add(page, "button", "secondary ts-reset", label);
+    reset.type = "button";
+    reset.onclick = () => {
+      const scope = tensesOnly ? "tense" : "grammar";
+      if (!window.confirm(label + "?\n\nThis permanently deletes " + scope +
+        " answers, review history and the unfinished tense session on this device. Vocabulary progress, known marks and settings stay saved.")) return;
+      try {
+        window.tempoBackup.clearGrammar(tensesOnly);
+        window.tenseResume?.clear();
+        location.reload();
+      } catch (e) {
+        window.alert(e.message || "Could not clear statistics. Check browser storage.");
+      }
+    };
     if (temporary) add(page, "p", "ts-warning", "New answers will be lost when you reload this page.");
 
     function action(parent, mode, label, style, drill) {
@@ -80,7 +165,7 @@
       add(cell, "span", "eyebrow", label);
       add(cell, "strong", "", value);
     }
-    window.renderHeatmap(page, attempts);
+    window.renderHeatmap(page, attempts.map(identify));
     if (location.hash === "#stats/grammar") window.skillStats(page, attempts);
     add(page, "p", "ts-note", "Lowest accuracy first. Results can change quickly after just a few answers.");
 

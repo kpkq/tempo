@@ -76,6 +76,7 @@
       function apply(mode) {
         try {
           api.apply(backup, mode);
+          if (mode === "replace") window.tenseResume.clear();
         } catch (e) {
           report(error, e.message || "Could not import this backup.", true);
           return;

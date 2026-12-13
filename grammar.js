@@ -235,14 +235,9 @@
           if (word !== "Ø") prompt.append(el("ins", "", word));
           else if (!before.trim()) prompt.replaceChildren(after.trimStart().replace(/^./, c => c.toUpperCase()));
           if (word !== "Ø" || before.trim()) prompt.append(after);
-          feedback.classList.add(correct ? "right" : "wrong");
-          feedback.append(title(correct ? "Correct!" : "Incorrect"));
-          if (!correct) {
-            feedback.append(el("p", "", el("strong", "", "Correct answer · "), answer === "Ø" ? "No article" : answer));
-            if (q.errors[picked]) feedback.append(p(q.errors[picked]));
-          }
-          feedback.append(el("p", "", el("strong", "", "Why · "), q.why),
-            el("aside", "practice-note", el("span", "note-tag", "Rule"), el("strong", "", section.title),
+          window.showAnswer(feedback,q,correct,typed ? field.value.trim() : q.options[picked],
+            answer === "Ø" ? "No article" : answer);
+          feedback.append(el("aside", "practice-note", el("span", "note-tag", "Rule"), el("strong", "", section.title),
               p(section.rule), el("em", "", section.example)));
           const last = index + 1 === queue.length;
           const next = button(last ? "See results" : "Next question", () => {

@@ -115,7 +115,21 @@
     // Never import a foreign in-progress session. Retain the local one on merge.
     const session=mode==="merge"?JSON.parse(previous.get(keys.chunks))?.session:null;
     const result={...data,chunks:{items:data.chunks.items,session:session??null}};
-    const changes=Object.entries(keys).map(([field,key])=>{
+    persist(previous,result);
+  }
+  function clearGrammar(tensesOnly=false) {
+    const result={tenses:[]};
+    if (!tensesOnly) {
+      const patterns=JSON.parse(localStorage.getItem(keys.patterns) || "null") ?? blank.patterns;
+      if (!list(patterns.marked,str)) throw Error("Could not read your known patterns.");
+      Object.assign(result,{articles:[],conditionals:[],patterns:{...patterns,history:[]}});
+    }
+    const previous=new Map(Object.keys(result).map(field=>[keys[field],localStorage.getItem(keys[field])]));
+    persist(previous,result,"Reset");
+  }
+  function persist(previous,result,action="Import") {
+    const changes=Object.keys(result).map(field=>{
+      const key=keys[field];
       const next=result[field]===null?null:JSON.stringify(result[field]);
       return {key,next,old:previous.get(key)};
     }).filter(c=>c.old!==c.next);
@@ -127,9 +141,9 @@
       for (const c of changes) {set(c.key,c.next);done.push(c);}
     } catch {
       try { for(const c of done.reverse()) set(c.key,c.old); }
-      catch { throw Error("Import interrupted. Check browser storage and restore your original backup."); }
-      throw Error("Import failed. Original progress restored. Check available browser storage.");
+      catch { throw Error(action+" interrupted. Check browser storage and restore your original backup."); }
+      throw Error(action+" failed. Original progress restored. Check available browser storage.");
     }
   }
-  window.tempoBackup={read,parse,summary,apply};
+  window.tempoBackup={read,parse,summary,apply,clearGrammar};
 })();

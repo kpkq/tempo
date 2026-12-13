@@ -42,9 +42,11 @@
   }
 
   window.renderExtra = (root, entries, record, finish, exit) => {
+    const session = window.tenseResume?.open("extra", entries);
+    if (session) entries = session.queue;
     const total = entries.length;
     if (!total) return exit();
-    let score = 0;
+    let score = session?.score ?? 0;
     function show(index) {
       const { mode, q } = entries[index];
       const lesson = window.lessons?.find(item => item.name === q.skill);
@@ -77,7 +79,8 @@
       });
       const form = add(panel, "form");
       const choices = q.options?.length;
-      const inputs = (choices ? q.options : ["Your answer"]).map(option => {
+      const order = session?.order ?? window.optionOrder;
+      const inputs = (choices ? order(q.options) : ["Your answer"]).map(option => {
         const label = add(form, "label", choices ? "practice-choice" : "practice-field");
         if (!choices) label.append(option);
         const input = add(label, "input");
@@ -134,11 +137,7 @@
         });
         tools.remove();
         check.remove();
-        feedback.classList.add(correct ? "right" : "wrong");
-        add(feedback, "h2", "", correct ? "Correct!" : "Not quite");
-        if (!correct) add(feedback, "p", "", "Your answer · " + value);
-        add(feedback, "p", "", "Answer · " + q.answer);
-        add(feedback, "p", "", q.why);
+        window.showAnswer(feedback,q,correct,value,q.answer,lesson?.name);
         if (lesson) window.addRuleReview?.(feedback, q);
         const attempt = {
           modeId: mode.id, questionId: q.id, skill: q.skill, use: q.use ?? null,
@@ -153,15 +152,17 @@
         const next = add(panel, "button", "primary", last ? "See results" : "Next question");
         next.onclick = () => last ? finish(score, total) : show(index + 1);
         record(attempt);
+        session?.advance(score);
         next.focus({ preventScroll: true });
         feedback.scrollIntoView({ block: "nearest" });
       };
+      session?.watch(form, hint, () => used);
       if (index) {
         panel.tabIndex = -1;
         panel.focus({ preventScroll: true });
         panel.scrollIntoView({ block: "start" });
       }
     }
-    show(0);
+    show(session?.index ?? 0);
   };
 })();

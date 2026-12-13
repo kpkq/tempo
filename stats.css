@@ -9,6 +9,13 @@
 }
 
 .tense-stats :is(h1, h2, p) { margin: 0; }
+.tense-stats .ts-reset {
+  order: 1;
+  justify-self: center;
+  width: auto;
+  color: #a82f44;
+  font-size: .875rem;
+}
 .tense-stats h2 { font-size: 1.15rem; letter-spacing: -.025em; }
 .tense-stats p, .ts-info span { color: var(--muted); line-height: 1.5; }
 .ts-note, .ts-warning, .ts-info span { font-size: .875rem; }

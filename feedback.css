@@ -1,0 +1,16 @@
+.practice-feedback {overflow-wrap:anywhere}
+.practice-feedback .fb-label {display:block;margin:16px 0 4px;font-size:12px;font-weight:650;letter-spacing:.065em;text-transform:uppercase;color:#50596c}
+.fb-answer {display:block;color:#076345;font-size:clamp(21px,4vw,27px);line-height:1.28;letter-spacing:-.025em;font-weight:720}
+.fb-miss {display:block;color:#a93247;margin-top:8px}
+.fb-tense {display:block;font-size:14px;color:#245445;margin-top:3px;font-weight:600}
+.practice-feedback .fb-why,.fb-rival p {color:#364154;line-height:1.6}
+.practice-feedback .fb-context,.fb-cues {font-size:14px;color:#50596c}
+.fb-cues {display:flex;gap:6px;flex-wrap:wrap;align-items:baseline;margin-top:8px}
+.fb-rival {background:#ffffffbd;padding:12px 15px;border-radius:12px;margin-top:12px;font-size:15px;color:#263052}
+.fb-rival summary {cursor:pointer;font-weight:600}
+.fb-form {display:block;margin-top:6px;color:#5446a5}
+.practice .practice-prompt mark,.ln-example mark,.rule-dialog em mark,.fb-cues mark,.ln-tags span,.mix-prompt mark {
+  color:#614407;background:#ffedb9;border-radius:4px;padding:0 .12em;text-decoration:underline;
+  text-decoration-color:#c2821a;text-underline-offset:.14em;text-decoration-thickness:1.5px
+}
+.ln-tags span {padding:5px 9px}

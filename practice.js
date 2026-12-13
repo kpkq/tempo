@@ -1,24 +1,24 @@
 (() => {
   const battle = ["Past Simple", "Present Perfect"];
-  const present = ["Present Simple", "Present Continuous", "Past Simple"];
+  const present = ["Present Simple", "Present Continuous", "Present Perfect"];
   window.modes = [
     {
       id: "choose", title: "Choose the Tense", description: "Pick the tense that fits the context.",
       questions: [
         { sentence: "Mia can’t come to the phone. She ___ (pack) her bag right now.", options: present, skill: "Present Continuous",
-          clue: "right now", forms: ["packs","is packing","packed"],
+          clue: "right now", forms: ["packs","is packing","has packed"],
           why: "Mia is busy at this moment, so we use the Present Continuous.",
           errors: {
             "packs": "“Packs” describes a habit. Here we can see what Mia is doing now.",
-            "packed": "“Packed” puts the action in the past. Mia is still busy."
+            "has packed": "“Has packed” suggests the bag is ready. Mia is still busy packing it."
           },
           note: ["Rule","Actions in progress","Use am, is or are with the -ing form.","I’m making lunch right now."] },
         { sentence: "My brother lives near a bus stop. He ___ (take) the bus every morning.", options: present, skill: "Present Simple",
-          clue: "every morning", forms: ["takes","is taking","took"],
+          clue: "every morning", forms: ["takes","is taking","has taken"],
           why: "The Present Simple describes his regular morning bus ride.",
           errors: {
             "is taking": "“Is taking” suggests a temporary change. The sentence describes his usual routine.",
-            "took": "“Took” suggests a past routine. We are talking about his life now."
+            "has taken": "“Has taken” would look back over a period up to now. We want his usual routine."
           },
           note: ["Remember","He, she and it","Add -s to most verbs in the Present Simple after he, she or it.","She walks to school every day."] }
       ]
@@ -72,11 +72,11 @@
       questions: [
         { sentence: "Look! The dog ___ (chase) its tail right now.", options: present,
           skill: "Present Continuous", form: "is chasing",
-          clue: "right now", forms: ["chases","is chasing","chased"],
+          clue: "right now", forms: ["chases","is chasing","has chased"],
           why: "“Look!” invites us to watch an action in progress. Use the Present Continuous.",
           errors: {
             "chases": "“Chases” describes what the dog usually does.",
-            "chased": "“Chased” puts the action in the past, but we can see it now.",
+            "has chased": "“Has chased” reports an event that has already happened. Look invites us to watch it in progress.",
             "is chaseing": "Drop the final e before adding -ing.",
             "chasing": "Add “is” before “chasing” for one dog.",
             "are chasing": "One dog takes “is”."
@@ -151,31 +151,14 @@
 
   function explain(feedback, q, selected, choiceOK, formOK, typed) {
     const correct = choiceOK && formOK;
-    feedback.className += correct ? " right" : " wrong";
-    add(feedback, "h2", "", correct ? "Correct!" : "Incorrect");
-    function line(title, text) {
-      const p = add(feedback, "p");
-      add(p, "strong", "", title);
-      p.append(" " + text);
-    }
-    if (q.answer !== undefined) {
-      const [past, contrast] = q.skill.split(" vs ");
-      line(contrast + ".", q.why);
-      const other = q.forms[1 - q.answer];
-      line(past + ".", q.errors[other]);
-    } else {
-      line(q.options && !choiceOK ? "Use " + q.skill + "." : q.skill + ".", q.why);
-      const chosen = q.forms[selected];
-      if (!choiceOK) line("Your choice.", q.errors[chosen]);
-      if (q.form) {
-        if (formOK && !choiceOK) line("Verb form.", "You wrote the right form, “" + q.form + "”.");
-        if (!formOK) {
-          const reason = Object.hasOwn(q.errors, typed) && (choiceOK || typed !== chosen)
-            ? q.errors[typed] : "Use “" + q.form + "” for this subject and tense.";
-          line(choiceOK && q.options ? "Right tense, wrong form." : "Verb form.", reason);
-        }
-      }
-    }
+    const target = q.answer ?? q.options?.indexOf(q.skill);
+    const tense = q.tenses?.[target] || q.skill;
+    const response = !choiceOK ? q.tenses?.[selected] || q.options?.[selected] : typed;
+    let detail;
+    if (!formOK && q.options) detail = choiceOK ? "You chose the right tense. Check the verb form." : "Check both the tense and the verb form.";
+    if (formOK && !choiceOK && q.form) detail = "Your verb form is correct. Check the tense name.";
+    if (!formOK && typed && Object.hasOwn(q.errors,typed) && !q.forms.includes(typed)) detail = q.errors[typed];
+    window.showAnswer(feedback,q,correct,response,q.form || q.forms[target],tense,detail);
     const [tag, title, rule, example] = q.note;
     const note = add(feedback, "aside", "practice-note");
     add(note, "span", "note-tag", tag);
@@ -186,7 +169,7 @@
 
   window.renderPractice = (root, modeOrArray, record, onFinish, onExit) => {
     const modes = Array.isArray(modeOrArray) ? modeOrArray : [modeOrArray];
-    const queue = [];
+    let queue = [];
     const rounds = Math.max(0, ...modes.map(mode => mode.questions.length));
     for (let round = 0; round < rounds; round++) {
       for (const mode of modes) {
@@ -194,9 +177,11 @@
         if (q) queue.push({ mode, q });
       }
     }
+    const session = window.tenseResume?.open("practice", queue);
+    if (session) queue = session.queue;
     const total = queue.length;
     if (!total) return onExit();
-    let score = 0;
+    let score = session?.score ?? 0;
     function show(index) {
       const { mode, q } = queue[index];
       root.replaceChildren();
@@ -212,14 +197,16 @@
       const inputs = [];
       let selected, field, checked = false;
       const target = q.answer ?? q.options?.indexOf(q.skill);
-      q.options?.forEach((option, i) => {
+      const order = session?.order ?? window.optionOrder;
+      order(Object.keys(q.options || {}).map(Number)).forEach(i => {
+        const option = q.options[i];
         const label = add(form, "label", "practice-choice");
         const radio = add(label, "input");
         radio.type = "radio";
         radio.name = "choice";
         radio.required = true;
         radio.onchange = () => { selected = i; };
-        inputs.push(radio);
+        inputs[i] = radio;
         add(label, "span", "", option);
       });
       if (q.form) {
@@ -295,9 +282,11 @@
           attempt.chosen = tenses[selected];
         }
         record(attempt);
+        session?.advance(score);
       };
+      session?.watch(form, hint, () => used);
       root.focus();
     }
-    show(0);
+    show(session?.index ?? 0);
   };
 })();

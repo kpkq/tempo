@@ -1,0 +1,63 @@
+const {test} = require("node:test");
+const assert = require("node:assert/strict");
+const vm = require("node:vm");
+const code = require("node:fs").readFileSync(require.resolve("../resume.js"), "utf8");
+
+function device() {
+  const values = new Map();
+  const localStorage = {
+    getItem: key => values.get(key) ?? null,
+    setItem: (key, value) => values.set(key, value),
+    removeItem: key => values.delete(key)
+  };
+  function load(hash) {
+    const window = {optionOrder: options => [...options].reverse()};
+    vm.runInNewContext(code, {window, localStorage, location: {hash}});
+    return window.tenseResume;
+  }
+  return {values, load};
+}
+
+const queue = ["one", "two", "three"].map(prompt => ({
+  mode: {id:"use", title:"In context", questions:["whole bank"]},
+  q: {skill:"Past Simple", prompt, answer:"walked"}
+}));
+
+test("reload keeps order, score and next unanswered question without copying mode banks", () => {
+  const {values, load} = device();
+  const reopen = () => load("#train/smart").open("extra", [...queue].reverse());
+  const first = load("#train/smart").open("extra", queue);
+  first.order(["one", "two"]);
+  assert.equal(reopen().order(["two", "one"])[0], "two");
+  first.advance(1);
+  const second = reopen();
+  assert.equal(second.index, 1);
+  assert.equal(second.score, 1);
+  assert.equal(second.queue[2].q.prompt, "three");
+  assert.equal(second.queue[0].mode.questions, undefined);
+  second.advance(1);
+  assert.equal(reopen().index, 2);
+  reopen().advance(2);
+  assert.equal(values.size, 0);
+});
+
+test("previewing a different mode preserves progress, clearing it removes the checkpoint", () => {
+  const {load} = device();
+  const api = load("#train/smart");
+  api.open("extra", queue).advance(1);
+  load("#train/situation").open("extra", queue);
+  assert.equal(api.open("extra", queue).index, 1);
+  api.clear();
+  assert.equal(api.open("extra", queue).index, 0);
+});
+
+test("malformed checkpoints and single mistake retries cannot replace a live practice session", () => {
+  const {load, values} = device();
+  const api = load("#mode/battle");
+  const pair = queue.map(({mode, q}) => ({mode, q: {...q, sentence:q.prompt, note:[], forms:[]}}));
+  api.open("practice", pair).advance(1);
+  assert.equal(load("#train/retry/1").open("extra", queue), undefined);
+  assert.equal(api.open("practice", pair).index, 1);
+  values.set([...values.keys()][0], "{");
+  assert.equal(api.open("practice", pair).index, 0);
+});

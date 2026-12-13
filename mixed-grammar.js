@@ -33,7 +33,7 @@
       const questionId = choose.id + "-" + q.sentence;
       add({
         module:"tenses", label:"Tenses", prompt:q.sentence, options:q.options, answer:q.skill, why:q.why,
-        solution:q.forms?.[q.options.indexOf(q.skill)],
+        skill:q.skill, forms:q.forms, errors:q.errors, solution:q.forms?.[q.options.indexOf(q.skill)],
         save(correct, chosen) {
           return window.recordAttempt({ modeId:choose.id, skill:q.skill, correct, at:Date.now(),
             expected:q.skill, chosen, questionId, use:q.use ?? null, hints:0,
@@ -49,7 +49,7 @@
         for (const q of section.questions) {
           add({
             module:topic, label:topic === "articles" ? "Articles" : "Conditionals",
-            prompt:q.sentence, options:q.options, answer:q.options[q.answer], why:q.why,
+            prompt:q.sentence, options:q.options, answer:q.options[q.answer], errors:q.errors, why:q.why,
             save:correct => window.recordGrammar(topic, section.id, correct, { question:q.sentence, mixed:true })
           }, attempts, a => a.question === q.sentence);
         }
@@ -178,10 +178,7 @@
             if (row.firstChild.value === q.answer) row.classList.add("is-right");
             else if (row === picked) row.classList.add("is-wrong");
           }
-          feedback.classList.add(correct ? "right" : "wrong");
-          feedback.append(el("h2", "", correct ? "Correct!" : "Incorrect"),
-            el("p", "", el("strong", "", format(q.answer) + (q.solution ? " · " + q.solution : ""))),
-            el("p", "", q.why));
+          window.showAnswer(feedback,q,correct,value,q.solution || format(q.answer),q.skill);
           if (q.save(correct, value) === false) feedback.append(el("p", "", "Your progress may be lost when you leave."));
           index++;
           const advance = button(index === round.length ? "See results" : "Next question", next);

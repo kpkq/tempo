@@ -1,0 +1,12 @@
+.tense-resume {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 18px 0;
+  padding: clamp(14px, 3vw, 24px);
+  overflow-wrap: anywhere;
+}
+.tense-resume p { margin: 5px 0 0; color: var(--muted); font-size: 14px; }
+.tense-resume a { text-decoration: none; }

@@ -1,35 +1,34 @@
 ﻿(() => {
   const charts = [
-    ["Present Simple", 0, "Which tense shows my Monday routine?",
+    ["Present Simple", 0, "I swim every Monday as part of my normal weekly routine. Which tense presents it as a steady habit?", ["Present Continuous", "Present Perfect Continuous"],
       "The dots on both sides of now show that I swim regularly."],
-    ["Past Simple", 0, "Which tense describes the single swim yesterday?",
+    ["Past Simple", 0, "Yesterday I went for one swim. Which tense reports the whole event at that finished past time?", ["Past Continuous", "Present Perfect"],
       "The dot marks one completed event at a specific time in the past."],
-    ["Future Simple", 0, "I think I'll swim tomorrow. Which tense expresses my prediction?",
+    ["Future Simple", 0, "I haven't arranged anything yet. Which tense gives a simple prediction about whether I'll swim tomorrow?", ["Present Continuous", "Future Continuous"],
       "The dot is after now. We can use will and the base verb to make a prediction."],
-    ["Present Continuous", 0, "Which tense shows that I am in the middle of a swim right now?",
+    ["Present Continuous", 0, "You're watching me live. Which tense gives a snapshot of my swim at this exact moment?", ["Present Simple", "Present Perfect Continuous"],
       "The bar crosses the line marked Now. The swim is still in progress."],
-    ["Past Continuous", 0, "Which tense shows what I was doing at 8 am yesterday?",
+    ["Past Continuous", 0, "Yesterday I started before eight and stopped after eight. Which tense shows the swim in progress at 8 am?", ["Past Simple", "Past Perfect Continuous"],
       "The swim began before 8 am and continued after it. The whole bar is in the past."],
-    ["Future Continuous", 0, "Which tense puts us in the middle of tomorrow's swim at 8 am?",
+    ["Future Continuous", 0, "Tomorrow I'll start before eight and stop after eight. Which tense shows the swim in progress at 8 am?", ["Present Continuous", "Future Simple"],
       "The bar crosses 8 am to the right of Now. The swim will be in progress then."],
-    ["Present Perfect", 1, "Which tense connects my completed swim to the fact that I can go home now?",
+    ["Present Perfect", 1, "My swim is over, so I can go home now. Which tense explicitly links finishing to this present result?", ["Past Simple", "Present Continuous"],
       "The dot shows a finished swim. The curve links it to a result in the present."],
-    ["Past Perfect", 0, "Which tense shows that my swim was already over when the pool closed?",
+    ["Past Perfect", 0, "The pool closed yesterday. Which tense makes it clear from the verb form alone that I finished my swim earlier?", ["Past Simple", "Past Continuous"],
       "Both events are in the past. The dot comes before closing time, so we use had finished for the earlier event."],
-    ["Future Perfect", 0, "Which tense shows that my swim will be over by noon tomorrow?",
+    ["Future Perfect", 0, "Imagine it's noon tomorrow and my swim is already over. Which tense looks back from noon at the completed swim?", ["Future Simple", "Future Continuous"],
       "The dot comes before a future deadline. Will have finished describes the result by noon."],
-    ["Present Perfect Continuous", 0, "I'm still swimming. Which tense highlights the hour of activity up to now?",
+    ["Present Perfect Continuous", 0, "I'm still swimming. Which tense stresses the time spent swimming from an hour ago right up to now?", ["Present Continuous", "Present Perfect"],
       "The hour of swimming reaches Now. Have been swimming focuses on the time spent on the activity."],
-    ["Past Perfect Continuous", 0, "Which tense focuses on the hour of swimming leading up to closing time yesterday?",
+    ["Past Perfect Continuous", 0, "When the pool closed yesterday, I was still swimming. Which tense stresses how long the activity had continued by then?", ["Past Continuous", "Past Perfect"],
       "The bar ends at a past event. Had been swimming tells us how long the activity lasted up to that point."],
-    ["Future Perfect Continuous", 0, "Which tense highlights the hour of swimming leading up to noon tomorrow?",
+    ["Future Perfect Continuous", 0, "At noon tomorrow I'll still be swimming. Which tense stresses the hour of activity leading up to that point?", ["Future Continuous", "Future Perfect"],
       "The bar covers the hour leading up to a future point. Will have been swimming highlights that duration."]
   ];
 
-  const visual = charts.map(([skill, use, prompt, why], index) => {
-    const time = skill.split(" ")[0];
-    const options = charts.map(([name]) => name).filter(name => name.startsWith(time));
-    options.unshift(...options.splice((index * 2 + 1) % options.length));
+  const visual = charts.map(([skill, use, prompt, alternatives, why], index) => {
+    const options = [...alternatives];
+    options.splice((index * 2 + 1) % 3, 0, skill);
     return { skill, use, prompt, why, timeline: skill, answer: skill, options };
   });
 

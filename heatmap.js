@@ -22,7 +22,8 @@
     const names = window.lessons.map(lesson => lesson.name);
     const counts = names.map(() => names.map(() => 0));
     let total = 0, max = 0, top;
-    for (const { expected, chosen } of attempts) {
+    for (const { expected, chosen, correct } of attempts) {
+      if (correct) continue;
       const row = names.indexOf(expected);
       const col = names.indexOf(chosen);
       if (row < 0 || col < 0 || row === col) continue;
@@ -36,7 +37,7 @@
 
     const card = add(parent, "section", "card tense-map");
     add(card, "h2", "", "Tenses you mix up");
-    add(card, "p", "", "Only answers with both the expected tense and your choice appear here. Older answers may be missing these details.");
+    add(card, "p", "", "The map counts tense choices and verb forms we can match to another tense. Spelling errors, agreement mistakes and unrecognised answers stay in your overall score.");
     if (!total) {
       add(card, "div", "hm-feature", "No tense mix-ups recorded yet. When you choose a different tense, the pair will appear here.");
     } else {

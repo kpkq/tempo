@@ -62,6 +62,7 @@
     });
     updateStart();
     window.skillHome(root);
+    window.tenseResume.offer(root);
   }
 
   function record(attempt) {
@@ -180,7 +181,8 @@
       root.focus({preventScroll:true});
       window.scrollTo(0,0);
       if(page==="mixed") return window.runMixedGrammar(root);
-      return window.renderCatalog(root,topics.slice(0,-1));
+      window.renderCatalog(root,topics.slice(0,-1));
+      return window.tenseResume.offer(root);
     }
     if ((page === "learn" || page === "practice") && parts[0] === "vocabulary") {
       const route = page === "learn" ? "/library" : parts[1] ? "/session/" + parts[1] : "";
@@ -230,7 +232,10 @@
     else if (drill) window.startDrill(root, location.hash, record, finish, home);
     else if (modes.length) window.renderPractice(root, window.practiceSet(modes),
       record, (score, total) => finish(title, score, total), home);
-    else if (topic[tab]) topic[tab](parts.join("/"));
+    else if (topic[tab]) {
+      topic[tab](parts.join("/"));
+      if (tab === "learn" && !parts.length) window.tenseResume.offer(root);
+    }
   }
 
   window.addEventListener("hashchange", render);

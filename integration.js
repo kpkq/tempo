@@ -60,7 +60,8 @@
 
   function build(item) {
     const q = item.drill;
-    return { ...q, skill: item.name, forms: [], errors: {}, note: note(item) };
+    const drillUse = item.name === "Present Perfect" ? 3 : item.name === "Past Continuous" ? 1 : 0;
+    return { ...q, drillUse, skill: item.name, forms: [], errors: {}, note: note(item) };
   }
 
   function battle(pair) {
@@ -122,6 +123,7 @@
           <p><strong>${item.positive}</strong></p>
           ${item.uses.map(use => `<h3>${use.title}</h3><p><em>${use.example}</em> ${use.why}</p>`).join("")}
           <p><strong>Remember</strong> · ${item.tip}</p>`;
+        dialog.querySelectorAll("em").forEach(window.markTime);
         dialog.querySelector("h2").nextElementSibling.after(window.timeline(name));
         dialog.querySelector("button").onclick = () => dialog.close();
         dialog.onclose = () => dialog.remove();

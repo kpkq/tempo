@@ -23,9 +23,9 @@ window.pastCases = {
     ["At the moment the lights went out, I ___ (cut) my own hair. Only one side was done.", "Only one side was done", "was cutting", "Past Perfect", "had cut",
       "The lights went out halfway through the haircut.",
       "“Had cut” would suggest the haircut was complete before the lights went out."],
-    ["What was happening on stage at eight last night? The dancers ___ (perform) the opening number.", "at eight last night", "were performing", "Present Continuous", "are performing",
+    ["What was happening on stage at eight last night? The dancers ___ (perform) the opening number.", "at eight last night", "were performing", "Past Simple", "performed",
       "The question asks for a picture of the show in progress at eight last night.",
-      "“Are performing” would describe a show happening now. The question takes us back to last night."],
+      "“Performed” reports the whole performance. The question asks what was in progress at eight."],
     ["I was holding the ladder while my uncle ___ (climb) it. He was still halfway up when it shook.", "still halfway up", "was climbing", "Past Perfect", "had climbed",
       "My uncle was on his way up as I held the ladder.",
       "“Had climbed” suggests he had reached the top. He was only halfway there."],
@@ -35,9 +35,9 @@ window.pastCases = {
     ["Back then, our flat was under repair, so we ___ (stay) in a hotel. We moved back home last May.", "Back then", "were staying", "Present Perfect Continuous", "have been staying",
       "The hotel was our temporary home during the repairs, which are now over.",
       "“Have been staying” connects the hotel stay to now. We moved out of the hotel last May."],
-    ["Last night I heard a noise in the garden. Two foxes ___ (dig) under the fence when I shone my torch on them.", "when I shone my torch on them", "were digging", "Present Continuous", "are digging",
+    ["Last night I heard a noise in the garden. Two foxes ___ (dig) under the fence when I shone my torch on them.", "when I shone my torch on them", "were digging", "Past Perfect", "had dug",
       "The noise came from an activity I caught in progress last night.",
-      "“Are digging” would report what the foxes are doing now. The torch revealed them last night."]
+      "“Had dug” would put the digging before the torchlight. I caught them in the middle of making the noise."]
   ],
   "Past Perfect": [
     ["By the time the rescue team arrived, all six hikers ___ (reach) safety. Nobody was still on the mountain.", "By the time the rescue team arrived", "had reached", "Past Continuous", "were reaching",
@@ -55,9 +55,9 @@ window.pastCases = {
     ["By noon yesterday, the mechanic ___ (repair) exactly seven bikes. All seven were ready for collection.", "All seven were ready for collection", "had repaired", "Past Perfect Continuous", "had been repairing",
       "The number tells us how many repairs were complete by noon.",
       "“Had been repairing” focuses on time spent working on the bikes. It leaves the number of finished repairs unclear."],
-    ["The seats were empty when the singer came back on stage. The entire audience ___ (go) home ten minutes earlier.", "ten minutes earlier", "had gone", "Present Perfect", "has gone",
+    ["The seats were empty when the singer came back on stage. The entire audience ___ (go) home ten minutes earlier.", "ten minutes earlier", "had gone", "Past Continuous", "was going",
       "The audience left before the singer returned. The empty seats were the result.",
-      "“Has gone” reports an empty hall now. Here we look back ten minutes from the singer’s return."]
+      "“Was going” would picture the audience on the way out. We need the completed departure that explains the empty seats."]
   ],
   "Past Perfect Continuous": [
     ["When the lift finally opened, we ___ (wait) inside for forty minutes.", "for forty minutes", "had been waiting", "Past Continuous", "were waiting",
@@ -66,9 +66,9 @@ window.pastCases = {
     ["When I saw Ella yesterday, her hands were covered in flour. She ___ (bake) all morning and had just stopped.", "had just stopped", "had been baking", "Past Continuous", "was baking",
       "The flour was a sign of an earlier activity that ended just before I saw Ella.",
       "“Was baking” would suggest she was still busy baking when I saw her."],
-    ["By the time the coach called a break yesterday, the team ___ (train) since sunrise.", "since sunrise", "had been training", "Present Perfect Continuous", "has been training",
+    ["By the time the coach called a break yesterday, the team ___ (train) since sunrise.", "since sunrise", "had been training", "Past Continuous", "was training",
       "Training began at sunrise and continued until the coach called a break yesterday.",
-      "“Has been training” measures time up to now. The break gives us an end point in the past."],
+      "“Was training” describes the activity at a past moment. Since sunrise measures how long it had continued before the break."],
     ["When the editor called last Friday, I ___ (translate) the same page for two hours and was still only halfway through.", "still only halfway through", "had been translating", "Past Perfect", "had translated",
       "Two hours of work had passed, but the page was still unfinished.",
       "“Had translated” would suggest the whole page was ready before the call."],

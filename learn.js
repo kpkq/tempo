@@ -26,7 +26,11 @@
   const note = text => el('p', 'ln-note', text);
   const panel = (...items) => el('section', 'card ln-panel', ...items);
   const row = (...items) => el('div', 'ln-row', ...items);
-  const example = text => el('p', 'ln-example', text);
+  const example = text => {
+    const p = el('p', 'ln-example', text);
+    window.markTime(p);
+    return p;
+  };
   const pairName = pair => pair.a + ' vs ' + pair.b;
   const pairLink = (pair, i) => link('#learn/compare/' + i, 'ln-pair', pairName(pair), el('span', '', '→'));
 
@@ -77,6 +81,7 @@
         el('div', 'ln-line', el('div', '', el('h3', '', use.title), example(use.example)),
           el('div','',note(use.why),link(window.usePath(data.name,i),'ln-link','Practice this use →')))),
         el('h3', '', 'Common time expressions'),
+        note('These are clues. The meaning of the whole sentence determines the tense.'),
         el('div', 'ln-tags', ...data.markers.map(marker => el('span', '', marker)))),
       el('div', 'ln-grid',
         panel(heading('Common mistake'), el('p', 'ln-wrong', 'Incorrect · ', data.wrong),
