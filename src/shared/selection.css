@@ -10,6 +10,8 @@
 .task-picker .tp-bar {display:flex;gap:2px;height:10px;border-radius:10px;overflow:hidden}
 .task-picker .tp-bar:empty {background:#f0f2f7}
 .task-picker .tp-key {display:flex;flex-wrap:wrap;gap:5px 16px;color:var(--muted);font-size:13px;margin-top:8px}
+.task-picker .tp-key span {white-space:nowrap;font-variant-numeric:tabular-nums}
+.task-picker .tp-key b {margin-left:5px;padding:1px 5px;background:#eef0f8;color:#384464;border-radius:5px;font-weight:600}
 .task-picker .tp-key span::before {content:"";display:inline-block;width:9px;height:9px;background:var(--dot);border-radius:50%;margin-right:6px}
 @media(max-width:520px) {
   .task-picker > [role=group] {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}

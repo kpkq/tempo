@@ -12,6 +12,53 @@ app.prepareSkills();
 const {pick, state, tenseRows} = app.taskPicker;
 const answer = (day, correct = true) => ({at: new Date(2026, 2, day, 12).getTime(), correct});
 
+test("Mistakes retains corrected items today and unresolved older errors only once",()=>{
+  const start = new Date().setHours(0,0,0,0);
+  const miss = {at:start,correct:false};
+  const fix = {at:start+1,correct:true};
+  const rows = [
+    {history:[miss,miss,fix]},
+    {history:[{...miss,at:start-1}]},
+    {history:[{...miss,at:start-2},{...fix,at:start-1}]},
+    {history:[fix]}
+  ];
+  assert.deepEqual([...pick(rows,"errors",10)],rows.slice(0,2));
+  const tomorrow = new Date(start);
+  tomorrow.setDate(tomorrow.getDate()+1);
+  assert.equal(app.taskPicker.status(state(rows[0].history),+tomorrow),"learning");
+  assert.equal(app.taskPicker.status(state(rows[1].history),+tomorrow),"mistakes");
+});
+
+test("picker badges show signed net changes for the selected bank and hide zeroes",()=>{
+  function node() {
+    return {children:[],style:{setProperty(){}},setAttribute(){},
+      append(n){this.children.push(n);},replaceChildren(){this.children=[];},
+      querySelectorAll(){return [node(),node()];},
+      querySelector(key){return this[key]??=node();}};
+  }
+  app.document={createElement:node};
+  try {
+    const root=node();
+    const picker=app.taskPicker.mount(root,{kind:"errors"});
+    const day = new Date();
+    const attempt=(offset,correct=true)=>({
+      at:new Date(day.getFullYear(),day.getMonth(),day.getDate()+offset).getTime(),correct
+    });
+    const rows=[
+      {history:[attempt(-2),attempt(-1),attempt(0)]},
+      {history:[attempt(0,false),attempt(0)]},
+      {history:[attempt(0)]},
+      {history:[]}
+    ];
+    const labels=()=>root.children[0][".tp-key"].children.map(n=>
+      n.textContent+(n.children[0]?.textContent||""));
+    assert.equal(picker.select(rows).length,1);
+    assert.deepEqual(labels(),["Learned 1+1","Learning 1","Mistakes 1+1","New 1−2"]);
+    assert.equal(picker.select(rows.slice(2)).length,0);
+    assert.deepEqual(labels(),["Learned 0","Learning 1+1","Mistakes 0","New 1−1"]);
+  } finally {delete app.document;}
+});
+
 test("difficult items clear only after three separate unassisted days since the last error", () => {
   const history = [answer(1,false), answer(2), answer(2), {...answer(3),hinted:true}, answer(4)];
   assert.equal(state(history).days,2);

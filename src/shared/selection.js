@@ -3,7 +3,7 @@
   const choices = {
     smart:["Smart", "Aim for 30% difficult items, 50% other review and 20% new. Available items fill any gaps."],
     new:["New", "Only items you haven’t tried."],
-    errors:["Mistakes", "Items you got wrong on your last attempt."],
+    errors:["Mistakes", "Items missed today, even if corrected, plus earlier mistakes still unanswered correctly."],
     review:["Review", "All items you’ve tried before, including mistakes."],
     difficult:["Difficult", "After a mistake, answer correctly without hints on three different days to clear it."],
     all:["All", "Choose from everything in your selection."]
@@ -11,34 +11,53 @@
 
   function state(history = []) {
     const days = new Set();
-    let missed = false;
+    let missed = false, lastErrorAt;
     for (const a of history) {
       if (!a.correct) {
         days.clear();
         missed = true;
+        lastErrorAt = a.at;
       } else if (!a.hinted && !a.hints) {
         days.add(new Date(a.at).toDateString());
       }
     }
     const last = history.at(-1);
     return {
-      seen: !!last, lastError: last?.correct === false, days: days.size,
+      seen: !!last, lastError: last?.correct === false, lastErrorAt, days: days.size,
       difficult: missed && days.size < 3, learned: days.size >= 3,
       recentErrors: history.slice(-5).filter(a => !a.correct).length
     };
   }
 
-  function groups(rows) {
+  function status(entry, start) {
+    if (!entry.seen) return "new";
+    if (entry.lastError || entry.lastErrorAt >= start) return "mistakes";
+    return entry.learned ? "learned" : "learning";
+  }
+
+  function groups(rows, start = new Date().setHours(0,0,0,0)) {
     const entries = rows.map(row => ({row, ...state(row.history)}));
     return {
       smart: entries,
       new: entries.filter(e => !e.seen),
-      errors: entries.filter(e => e.lastError),
+      errors: entries.filter(e => status(e,start)==="mistakes"),
       review: entries.filter(e => e.seen),
       difficult: entries.filter(e => e.difficult).sort((a,b) =>
         b.lastError - a.lastError || b.recentErrors - a.recentErrors || a.days - b.days),
       all: entries
     };
+  }
+
+  function progress(entries, start) {
+    const empty = () => ({learned:0, learning:0, mistakes:0, new:0});
+    const current = empty(), before = empty();
+    for (const entry of entries) {
+      const history = entry.row.history || [];
+      const prior = history.some(a=>a.at>=start) ? state(history.filter(a=>a.at<start)) : entry;
+      current[status(entry,start)]++;
+      before[status(prior,start)]++;
+    }
+    return {current, before};
   }
 
   function select(pool, kind, length) {
@@ -87,18 +106,19 @@
       kind: Object.hasOwn(choices, options.kind) ? options.kind : "smart",
       length: lengths.includes(options.length) ? options.length : 10,
       select(rows) {
-        const pool = groups(rows);
+        const start = new Date().setHours(0,0,0,0);
+        const pool = groups(rows,start);
         for (const [kind, button] of buttons) {
           button.textContent = choices[kind][0] + " " + pool[kind].length;
         }
-        const learned = pool.review.filter(e => e.learned).length;
-        const learning = pool.review.length - learned - pool.errors.length;
+        const {current,before} = progress(pool.all,start);
         bar.replaceChildren();
         key.replaceChildren();
-        for (const [label, count, color] of [
-          ["Learned", learned, "var(--accent)"], ["Learning", learning, "#b0a7ff"],
-          ["Mistakes", pool.errors.length, "#e07f27"], ["New", pool.new.length, "#dce1ed"]
+        for (const [id, label, color] of [
+          ["learned","Learned","var(--accent)"], ["learning","Learning","#b0a7ff"],
+          ["mistakes","Mistakes","#e07f27"], ["new","New","#dce1ed"]
         ]) {
+          const count = current[id];
           const segment = document.createElement("span");
           segment.style.flexGrow = count;
           segment.style.background = color;
@@ -106,6 +126,14 @@
           const legend = document.createElement("span");
           legend.style.setProperty("--dot", color);
           legend.textContent = label + " " + count;
+          const change = count - before[id];
+          if (change) {
+            const badge = document.createElement("b");
+            badge.title = "Change today";
+            badge.textContent = (change > 0 ? "+" : "−") + Math.abs(change);
+            badge.setAttribute("aria-label", "Change today " + badge.textContent);
+            legend.append(badge);
+          }
           key.append(legend);
         }
         const queue = select(pool, picker.kind, picker.length);
@@ -205,5 +233,6 @@
     return formats;
   }
 
-  window.taskPicker = {formatsFor, mount, state, tenseRows, pick:(rows,kind,length) => select(groups(rows),kind,length)};
+  window.taskPicker = {formatsFor, mount, state, status, tenseRows,
+    pick:(rows,kind,length) => select(groups(rows),kind,length)};
 })();

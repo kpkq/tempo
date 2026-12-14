@@ -45,6 +45,19 @@ test("30 local days include prior learning, repeated answers, hints and mistakes
   assert.equal(changed.weak[0].errors,1);
 });
 
+test("corrected mistakes expire overnight even without another attempt",()=>{
+  const {app,history,report}=setup();
+  const section=app.articles[0];
+  for (const correct of [false,false,true]) history.articles.push({
+    at:when(-1),correct,id:section.id,question:section.questions[0].sentence
+  });
+  const {days}=report();
+  assert.equal(days.at(-2).activity.mistakes,2);
+  assert.equal(days.at(-2).progress.mistakes,1);
+  assert.equal(days.at(-1).progress.mistakes,0);
+  assert.equal(days.at(-1).progress.learning,1);
+});
+
 test("difficult sets match the picker, while archived attempts still count for activity",()=>{
   const {app,history,marked,report} = setup();
   const mode = app.practiceModes[0];

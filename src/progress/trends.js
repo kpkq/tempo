@@ -74,7 +74,7 @@
           const previous = cursor;
           while (cursor < history.length && history[cursor].at < day.end) cursor++;
           if (cursor !== previous) state = window.taskPicker.state(history.slice(0,cursor));
-          if (state) day.progress[state.lastError ? "mistakes" : state.learned ? "learned" : "learning"]++;
+          if (state) day.progress[window.taskPicker.status(state,day.start)]++;
         }
         if (!item.available || !state.difficult) continue;
         const last = history.at(-1);
@@ -110,7 +110,7 @@
       add(card,"p","","Answers per day · " + week + " in the last 7 days");
     } else {
       const current = days.at(-1).progress, before = days.at(-8).progress;
-      add(card,"p","","Current exercises at the end of each day. Three correct days without hints count as learned.");
+      add(card,"p","","Each exercise counts once. Mistakes include items missed that day and earlier errors still unresolved. Three correct days without hints count as learned.");
       add(card,"strong","tr-week","7-day change · Started " + delta(sum(current)-sum(before)) +
         " · Learned " + delta(current.learned-before.learned));
     }
