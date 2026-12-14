@@ -25,7 +25,7 @@ test("smart progression, hints, mastery on separate days and regression", () => 
   const { boot, advance } = setup();
   const e = boot();
   const pick = () => e.queue(["adapt"], ["smart"], 1, "a")[0];
-  assert.equal(pick().intro, true);
+  assert.ok(pick().q && !pick().intro);
   for (const [stage, skill] of ["Recognition", "Recall", "Application", "Application"].entries()) {
     assert.equal(e.state("a").stage, stage);
     const { p, q } = pick();
@@ -140,7 +140,7 @@ test("question sets respect format filters, distinct histories and known marks",
   const select = () => e.select(patterns, ["writeForm"], picker);
   const first = select();
   assert.equal(first.length,5);
-  assert.ok(first.every(({q,intro})=>e.format(q)==="writeForm" && intro));
+  assert.ok(first.every(({q,intro})=>e.format(q)==="writeForm" && !intro));
   const {p,q}=first[0];
   e.record(p.id,q.kind,false,false,p.tasks.indexOf(q));
   picker.kind="errors";

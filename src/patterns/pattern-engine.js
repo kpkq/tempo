@@ -140,7 +140,7 @@
           const target = stages[Math.min(4, stage + used)];
           const { q } = (smart && eligible.find(t => skill(t.q.kind) === target && t.q.kind !== "sort")) ||
             (smart && eligible.find(t => skill(t.q.kind) === target)) || eligible[0];
-          result.push({ p, q, intro: smart && stage === 0 && used === 0, smart });
+          result.push({ p, q, smart });
           prompts.add(q.prompt);
           row.used++;
           break;
@@ -167,12 +167,7 @@
       const task = patterns.get(attempt.id)?.tasks[attempt.taskIndex];
       byPrompt.get(task?.prompt)?.history.push(attempt);
     }
-    const introduced = new Set();
-    return picker.select(rows).map(({p, q}) => {
-      const intro = adaptive && !state(p.id).stage && !introduced.has(p.id);
-      introduced.add(p.id);
-      return {p, q, intro, smart:adaptive};
-    });
+    return picker.select(rows).map(({p, q}) => ({p, q, smart:adaptive}));
   }
 
   restore();

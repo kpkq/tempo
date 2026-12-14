@@ -8,7 +8,7 @@ function setup(data=new Map()) {
     children:[], style:{},
     append(...items){this.children.push(...items)},
     replaceChildren(...items){this.children=items},
-    focus(){},
+    focus(){}, setAttribute(){},
     get text(){return this.children.map(item=>item.text ?? item).join(" ")}
   });
   const app={document:{createElement:element},chunks:[],scrollTo(){},
@@ -82,4 +82,21 @@ test("conditional results survive reload and appear in overview and lesson stats
   assert.match(root.text,/2 of 3 correct/);
   assert.match(root.text,/Zero Conditional 1 of 2 correct\s+50%/);
   assert.match(root.text,/First Conditional 1 of 1 correct\s+100%/);
+});
+
+test("Smart starts with a question for multiple lessons, without a rule screen",()=>{
+  const {app,root}=setup();
+  vm.runInNewContext(fs.readFileSync(require("./helpers/source.cjs")("selection"),"utf8"),app);
+  app.optionOrder=choices=>choices;
+  app.taskPicker.mount=(_,options)=>({...options,select:rows=>app.taskPicker.pick(rows,options.kind,options.length)});
+  for(const topic of ["conditionals","articles"]){
+    app.renderGrammar(root,topic,"practice");
+    const start=root.children[0].children.at(-1).children.at(-1);
+    assert.match(start.textContent,/Start practice/);
+    start.onclick();
+    assert.match(root.text,/Question 1 of 10/);
+    assert.match(root.text,/Show hint/);
+    assert.match(root.text,/Check answer/);
+    assert.doesNotMatch(root.text,/Learn the rule|Try it/);
+  }
 });

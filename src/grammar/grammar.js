@@ -147,7 +147,6 @@
     }
     function practice(queue, format, smart) {
       let index = 0;
-      const introduced = new Set();
       function retry(items) {
         const history = window.grammarHistory(topic);
         practice(items.map(([s,q]) => [s,q,history.findLast(a => Number.isInteger(a.level) && a.id === s.id && a.question === q.sentence)]), format, smart);
@@ -164,13 +163,6 @@
       }
       function question() {
         const [section, q, lastAttempt] = queue[index];
-        if (smart && !lastAttempt && !introduced.has(section)) {
-          introduced.add(section);
-          show(el("article", "card gr-lesson", label("Learn the rule"),
-            title(section.title), p(section.rule), el("div", "gr-rule", el("em", "", section.example), p(section.why)),
-            p(section.tip), el("div", "result-actions", button("Try it", question), button("Exit", exit, "secondary"))));
-          return;
-        }
         const level = lastAttempt?.level || 0;
         const typed = format === "type" || (format === "both" && level > 0);
         const answer = q.options[q.answer];

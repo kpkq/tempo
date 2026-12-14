@@ -61,7 +61,7 @@
     const panel = document.createElement("section");
     panel.className = "pt-session exercise-card";
     root.replaceChildren(panel);
-    const introduced = new Set(), known = new Set();
+    const known = new Set();
     let queue = entries.slice(), mistakes = [], done = 0, correct = 0, hints = 0;
 
     function frame(label, title, progress) {
@@ -106,19 +106,7 @@
 
     function next() {
       if (!queue.length) return finish();
-      const {p, q, intro} = queue[0];
-      if (intro && !introduced.has(p.id)) {
-        introduced.add(p.id);
-        frame("New pattern · " + window.patternTopics[p.topic], p.title, true);
-        add(panel, "p", "", p.rule);
-        const box = add(panel, "div", "pt-rule");
-        add(box, "p", "pt-example", "✓ " + p.example);
-        add(box, "p", "", p.guide);
-        add(panel, "p", "pt-note", p.tip);
-        actions(p, "Try it", next);
-        return;
-      }
-      introduced.add(p.id);
+      const {p, q} = queue[0];
       frame("Question " + (done + 1) + " of " + (done + queue.length) + " · " +
         engine.formats[engine.format(q)], q.prompt, true);
       if (q.kind === "sort") add(panel,"p","pt-note","Which verb form can follow this verb? Think about whether the meaning changes.");
