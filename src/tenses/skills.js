@@ -72,7 +72,7 @@
       const a=window.tenseHistory()[Number(name)];
       const mode=statsModes.find(m=>m.id===(a?.modeId==="build"?"combine":a?.modeId));
       if(!mode)return home();
-      const done=(s,t)=>finish(mode.title,s,t);
+      const done=(...result) => finish(mode.title, ...result);
       const back=()=>{location.hash="stats/grammar";};
       if(a.modeId==="build") return window.startDrill(root,"#drill/"+encodeURIComponent(a.skill)+"/combine",record,finish,back);
       if (a.extraRetry && mode.id==="combine") {
@@ -111,6 +111,6 @@
     }
     entries=window.irregularFilter(entries);
     if (!entries.length) return window.noVerbMatches(root);
-    window.renderExtra(root,entries,record,(score,total)=>finish(title,score,total),home);
+    window.renderExtra(root,entries,record,(...result) => finish(title, ...result),home);
   };
 })();

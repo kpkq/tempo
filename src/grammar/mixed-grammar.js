@@ -121,7 +121,7 @@
       const mistakes = [];
       function finish() {
         const actions = el("div", "result-actions");
-        if (mistakes.length) actions.append(button("Review mistakes (" + mistakes.length + ")", () => run(shuffle(mistakes))));
+        if (mistakes.length) actions.append(button("Retry mistakes (" + mistakes.length + ")", () => run(mistakes)));
         actions.append(button("New round", setup, mistakes.length ? "secondary" : "primary"));
         show(el("section", "card result mix", el("p", "eyebrow", "Mixed grammar"),
           el("h1", "", (round.length - mistakes.length) + " out of " + round.length + " correct"),

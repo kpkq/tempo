@@ -158,10 +158,12 @@
     }
     function summary() {
       const retry = s.results.filter(r => !r.correct || r.hinted);
+      const mistakes = retry.filter(r => !r.correct).length;
       const helped = s.results.filter(r => r.correct && r.hinted).length;
       return `<div class="eyebrow">Session complete</div><h1>${s.results.length-retry.length} of ${s.results.length} correct without help</h1>
         <p>${helped} correct with hints · ${retry.length-helped} mistakes</p>
-        <div class="ct-row">${retry.length ? button("retry", "Retry mistakes and hints",true) : ""}
+        <div class="ct-row">${mistakes ? button("retry", "Retry mistakes (" + mistakes + ")",true) : ""}
+        ${helped ? button("hints", "Retry hinted answers (" + helped + ")") : ""}
         ${recallTasks().length ? button("recall","Recall from definitions",true) : ""}${button("setup","New session")}</div>
         ${retry.map(review).join("")}`;
     }
@@ -262,7 +264,8 @@
           s.hint = 0;
           s.draft = "";
           break;
-        case "retry": begin(s.results.filter(r => !r.correct || r.hinted).map(r => r.task)); break;
+        case "hints": begin(s.results.filter(r => r.correct && r.hinted).map(r => r.task)); break;
+        case "retry": begin(s.results.filter(r => !r.correct).map(r => r.task)); break;
         default: return;
       }
       draw();

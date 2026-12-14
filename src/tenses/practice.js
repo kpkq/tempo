@@ -71,14 +71,23 @@
     const total = queue.length;
     if (!total) return onExit();
     let score = session?.score ?? 0;
+    const missed = session?.missed || [];
+    function results() {
+      const mistakes = missed.map(i => queue[i]);
+      onFinish(score, total, mistakes.length ? {
+        count: mistakes.length,
+        run: () => window.runTenseQueue(root, mistakes, record, onFinish, onExit, kind)
+      } : null);
+    }
     function show(index) {
       const entry = queue[index];
       const render = entry.q.prompt ? window.showExtraQuestion : showCore;
       render(root,entry,index,total,session,onExit,attempt=>{
         if (attempt.correct) score++;
+        else if (!session) missed.push(index);
         record(attempt);
         session?.advance(score);
-      },()=>index+1===total ? onFinish(score,total) : show(index+1));
+      },()=>index+1===total ? results() : show(index+1));
     }
     show(session?.index ?? 0);
   };

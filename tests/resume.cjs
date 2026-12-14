@@ -88,3 +88,43 @@ test("a filtered session resumes its saved queue even when no new candidates mat
   location.hash = "#mode/use/review/10";
   assert.equal(window.tenseResume.open("practice",[]),undefined);
 });
+
+test("retry uses only missed entries, including those before reload, until none remain", () => {
+  const {load} = device();
+  const questions = Array.from({length:7}, (_,i)=>({
+    mode:{id:i%2?"qa":"situation",title:"Test"},
+    q:{skill:"Past Simple",prompt:String(i),answer:"went"}
+  }));
+  let current, result;
+  const seen=[];
+  const attempts=[];
+  function start(entries) {
+    const window={tenseResume:load("#mode/qa,situation/smart/10"),
+      showExtraQuestion(root,entry,index,total,session,exit,record,next){
+        seen.push(entry.q.prompt);
+        current=correct=>{record({correct});next()};
+      }};
+    vm.runInNewContext(require("node:fs").readFileSync(require.resolve("../src/tenses/practice.js"),"utf8"),{window});
+    window.runTenseQueue({},entries,a=>attempts.push(a), (score,total,retry)=>{
+      result={score,total,retry};
+    },()=>assert.fail("unexpected exit"),"practice");
+  }
+  start(questions);
+  current(false);
+  current(true);
+  start([...questions].reverse());
+  for(const correct of [false,false,true,false,false]) current(correct);
+  assert.equal(result.retry.count,5);
+  seen.length=0;
+  result.retry.run();
+  for(const correct of [true,false,true,false,true]) current(correct);
+  assert.deepEqual(seen,["0","2","3","5","6"]);
+  assert.equal(result.retry.count,2);
+  seen.length=0;
+  result.retry.run();
+  current(true);
+  current(true);
+  assert.deepEqual(seen,["2","5"]);
+  assert.deepEqual(result,{score:2,total:2,retry:null});
+  assert.equal(attempts.length,14);
+});

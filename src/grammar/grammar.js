@@ -149,12 +149,12 @@
       let index = 0;
       function retry(items) {
         const history = window.grammarHistory(topic);
-        practice(items.map(([s,q]) => [s,q,history.findLast(a => Number.isInteger(a.level) && a.id === s.id && a.question === q.sentence)]), format, smart);
+        practice(items.map(([s,q,last,typed]) => [s,q,history.findLast(a => Number.isInteger(a.level) && a.id === s.id && a.question === q.sentence),typed]), format, smart);
       }
       const mistakes = [];
       function finish() {
         const actions = el("div", "result-actions");
-        if (mistakes.length) actions.append(button("Review mistakes (" + mistakes.length + ")", () => retry(mistakes)));
+        if (mistakes.length) actions.append(button("Retry mistakes (" + mistakes.length + ")", () => retry(mistakes)));
         actions.append(button("Try again", () => retry(queue), mistakes.length ? "secondary" : "primary"),
           button("Choose lessons", exit, "secondary"));
         show(el("div", "card result", label(name),
@@ -164,7 +164,7 @@
       function question() {
         const [section, q, lastAttempt] = queue[index];
         const level = lastAttempt?.level || 0;
-        const typed = format === "type" || (format === "both" && level > 0);
+        const typed = queue[index][3] ?? (format === "type" || (format === "both" && level > 0));
         const answer = q.options[q.answer];
         const instruction = !typed ? hint : topic === "articles" ?
           "Type the missing article. Type 0 for no article." : "Use the correct form of “" + q.verb + "”.";
@@ -218,7 +218,7 @@
           const correct = picked === q.answer;
           field.disabled = true;
           entry.classList.add(correct ? "is-right" : "is-wrong");
-          if (!correct) mistakes.push(queue[index]);
+          if (!correct) mistakes.push([section,q,lastAttempt,typed]);
           choices.forEach((row, i) => {
             row.firstChild.disabled = true;
             if (i === q.answer) row.classList.add("is-right");

@@ -16,8 +16,8 @@
     mode.questions = window.irregularFilter(mode.questions);
     if (!mode.questions.length) return window.noVerbMatches(root);
     const drill = location.hash;
-    window.renderPractice(root, mode, attempt => record({ ...attempt, drill }), (score, total) => {
-      finish(mode.title, score, total);
+    window.renderPractice(root, mode, attempt => record({ ...attempt, drill }), (score, total, retry) => {
+      finish(mode.title, score, total, retry);
       const button = root.querySelector(".secondary");
       button.textContent = "Back to stats";
       button.onclick = back;
@@ -135,7 +135,7 @@
     }
   }
 
-  function finish(title, score, total) {
+  function finish(title, score, total, retry) {
     root.innerHTML = `<section class="card result">
       <p class="eyebrow"></p>
       <h1>${score} out of ${total} correct</h1>
@@ -148,6 +148,13 @@
     root.querySelector(".eyebrow").textContent = title;
     root.querySelector(".primary").onclick = render;
     root.querySelector(".secondary").onclick = home;
+    if (retry) {
+      const button = document.createElement("button");
+      button.className = "primary";
+      button.textContent = "Retry mistakes (" + retry.count + ")";
+      button.onclick = retry.run;
+      root.querySelector(".result-actions").prepend(button);
+    }
     root.focus();
   }
 
@@ -304,7 +311,7 @@
       const [ , kind = "smart", count = "10", lesson, use] = parts;
       const rows = window.taskPicker.tenseRows({modes, lesson, use});
       const queue = window.taskPicker.pick(rows, kind, Number(count));
-      window.runTenseQueue(root, queue, record, (score, total) => finish(title, score, total), home, "practice");
+      window.runTenseQueue(root, queue, record, (...result) => finish(title, ...result), home, "practice");
     }
     else if (topic[tab]) {
       topic[tab](parts.join("/"));

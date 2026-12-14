@@ -100,7 +100,10 @@
       form.addEventListener("input", update);
       hint.addEventListener("click", update);
     }
+    const missed = Array.isArray(state.missed) ? state.missed : [];
+    state.missed = [...new Set(missed.filter(i => Number.isInteger(i) && i >= 0 && i < state.index))];
     function advance(score) {
+      if (score === state.score) state.missed.push(state.index);
       // Checkpoint on grading so leaving on feedback never replays an attempt.
       delete state.draft;
       delete state.order;
@@ -109,7 +112,7 @@
       if (state.index === state.queue.length) clear();
       else save();
     }
-    return {queue: state.queue, index: state.index, score: state.score, order, watch, advance};
+    return {queue: state.queue, missed: state.missed, index: state.index, score: state.score, order, watch, advance};
   }
   function offer(root) {
     const state = read();

@@ -176,7 +176,7 @@
     if (!mode.questions.length) return window.noVerbMatches(root);
     window.renderPractice(root, mode, attempt => record({ ...attempt,
       drill: pair || attempt.skill === item.name ? hash : undefined }),
-      (score, total) => finish(title, score, total), back);
+      (...result) => finish(title, ...result), back);
   };
 
   window.addRuleReview = (feedback, q) => {
