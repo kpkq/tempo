@@ -31,6 +31,38 @@
     window.irregularSettings(parent,render);
   };
 
+  function tenseSelector(update) {
+    const names = window.lessons.map(l => l.name);
+    const selection = window.taskPicker.formatsFor("tense-targets", names);
+    const section = document.createElement("section");
+    section.className = "tense-targets";
+    section.innerHTML = '<div class="vp-heading"><h2 id="tense-title">Tenses to practise</h2><button class="vp-toggle"></button></div>' +
+      '<div class="card tense-grid" role="group" aria-labelledby="tense-title"></div>';
+    const toggle = section.querySelector("button");
+    const grid = section.querySelector(".tense-grid");
+    const boxes = names.map(name => {
+      const row = document.createElement("label");
+      row.className = "mode-row";
+      const box = document.createElement("input");
+      selection.bind(box, name, refresh);
+      row.append(name, box);
+      grid.append(row);
+      return box;
+    });
+    function refresh() {
+      toggle.textContent = names.every(selection.has) ? "Clear all" : "Select all";
+      update();
+    }
+    toggle.onclick = () => {
+      selection.replace(names.every(selection.has) ? [] : names);
+      for (const box of boxes) box.checked = selection.has(box.value);
+      refresh();
+    };
+    root.querySelector("#mode-title").before(section);
+    toggle.textContent = names.every(selection.has) ? "Clear all" : "Select all";
+    return () => names.every(selection.has) ? undefined : names.filter(selection.has).map(encodeURIComponent).join(",");
+  }
+
   function showHome(route = "") {
     const [scope, encoded, use] = route.split("/");
     const lesson = scope === "tense" && window.lessons.find(l => encodeURIComponent(l.name) === encoded);
@@ -64,14 +96,16 @@
         updateStart();
       }
     });
+    const targets = lesson ? () => encoded : tenseSelector(updateStart);
     function updateStart() {
-      const count = picker.select(window.taskPicker.tenseRows({modes:chosenModes(), ...filter})).length;
+      const count = picker.select(window.taskPicker.tenseRows({modes:chosenModes(), lesson:targets(), use})).length;
       start.disabled = count === 0;
-      start.textContent = !chosenModes().length ? "Choose a format" : `Start practice · ${count} question${count === 1 ? "" : "s"}`;
+      start.textContent = targets() === "" ? "Choose a tense" : !chosenModes().length ? "Choose a format" : `Start practice · ${count} question${count === 1 ? "" : "s"}`;
     }
     start.onclick = () => {
       const ids = chosenModes().map(mode => encodeURIComponent(mode.id)).join(",");
-      location.hash = "mode/" + ids + "/" + picker.kind + "/" + picker.length + (lesson ? "/" + encoded + (use === undefined ? "" : "/" + use) : "");
+      const scope = targets();
+      location.hash = "mode/" + ids + "/" + picker.kind + "/" + picker.length + (scope ? "/" + scope + (use === undefined ? "" : "/" + use) : "");
     };
     formats.forEach((mode) => {
       const row = document.createElement("label");

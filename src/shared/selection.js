@@ -148,10 +148,11 @@
       if (!history.has(attempt.questionId)) history.set(attempt.questionId, []);
       history.get(attempt.questionId).push(attempt);
     }
+    const targets = lesson === undefined ? null : new Set(lesson.split(","));
     const banks = modes.map(mode => {
       const questions = mode.id === "combine" ? [...mode.questions, ...window.combineBank()] : mode.questions;
-      const scoped = lesson ? questions.filter(q =>
-        encodeURIComponent(q.tenses?.[q.answer] || q.skill) === lesson &&
+      const scoped = targets ? questions.filter(q =>
+        targets.has(encodeURIComponent(q.tenses?.[q.answer] || q.skill)) &&
         (use === undefined || (mode.id === "combine" && String(q.use) === use))) : questions;
       return shuffle((all ? scoped : window.irregularFilter(scoped)).map(q => {
         const id = q.id || mode.id + "-" + q.sentence;
@@ -167,17 +168,26 @@
   }
 
   const formatsByTopic = new Map();
-  function formatsFor(topic) {
+  function formatsFor(topic, defaults = []) {
     if (formatsByTopic.has(topic)) return formatsByTopic.get(topic);
     const key = "tempo.practice.formats.v1." + topic;
-    const selected = new Set();
+    const selected = new Set(defaults);
     try {
       const saved = JSON.parse(localStorage.getItem(key));
-      if (Array.isArray(saved)) for (const id of saved) {
-        if (typeof id === "string") selected.add(id);
+      if (Array.isArray(saved) && saved.every(id => typeof id === "string")) {
+        selected.clear();
+        for (const id of saved) selected.add(id);
       }
     } catch { /* Storage may be unavailable. Keep choices in memory. */ }
+    function save() {
+      try { localStorage.setItem(key, JSON.stringify([...selected])); } catch {}
+    }
     const formats = {
+      replace(ids) {
+        selected.clear();
+        for (const id of ids) selected.add(id);
+        save();
+      },
       has: id => selected.has(id),
       bind(box, id, update) {
         box.type = "checkbox";
@@ -186,7 +196,7 @@
         box.onchange = () => {
           if (box.checked) selected.add(id);
           else selected.delete(id);
-          try { localStorage.setItem(key, JSON.stringify([...selected])); } catch {}
+          save();
           update();
         };
       }

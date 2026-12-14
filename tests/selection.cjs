@@ -135,3 +135,16 @@ test("practice formats start empty and remember selections and clearing per topi
   box.onchange();
   assert.equal(reload()("tenses").has("combine"),false);
 });
+
+test("multiple tense targets filter every format before picking a session",()=>{
+  app.tenseHistory=()=>[];
+  const names=["Present Perfect","Past Simple"];
+  const lesson=names.map(encodeURIComponent).join(",");
+  const rows=tenseRows({lesson});
+  assert.equal(new Set(rows.map(r=>r.mode.id)).size,4);
+  assert.equal(rows.length,names.reduce((sum,name)=>sum+tenseRows({lesson:encodeURIComponent(name)}).length,0));
+  assert.ok(rows.every(({q})=>names.includes(q.tenses?.[q.answer]||q.skill)));
+  assert.equal(pick(rows,"smart",20).length,20);
+  assert.equal(tenseRows({lesson:""}).length,0);
+  assert.equal(tenseRows({lesson:app.lessons.map(l=>encodeURIComponent(l.name)).join(",")}).length,852);
+});
