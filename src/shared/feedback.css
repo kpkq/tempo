@@ -8,6 +8,8 @@
 .fb-cues {display:flex;gap:6px;flex-wrap:wrap;align-items:baseline;margin-top:8px}
 .fb-rival {background:#ffffffbd;padding:12px 15px;border-radius:12px;margin-top:12px;font-size:15px;color:#263052}
 .fb-rival summary {cursor:pointer;font-weight:600}
+.fb-kind {display:block;margin-top:8px;font-size:14px;font-weight:650;color:#38548b}
+.fb-invalid {color:#a93247}
 .fb-form {display:block;margin-top:6px;color:#5446a5}
 .practice .practice-prompt mark,.ln-example mark,.rule-dialog em mark,.fb-cues mark,.ln-tags span,.mix-prompt mark {
   color:#614407;background:#ffedb9;border-radius:4px;padding:0 .12em;text-decoration:underline;

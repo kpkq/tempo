@@ -20,7 +20,7 @@
       options,
       form: mode === "combine" ? form : undefined,
       forms: options.map(name => name === skill ? form : other),
-      errors: { [other]: contrast }, review: [skill, rival]
+      errors: { [other]: contrast }, incorrect:data[13].incorrect, review: [skill, rival]
     };
   }
 
@@ -32,17 +32,11 @@
   window.combineBank = () => [...byRule, ...bank.map(({skill,data}) => question(skill,data,"combine"))];
   const bySentence = new Map(bank.map(({data}) => [data[0], data]));
   function caseChoices(q, row) {
-    const [, , form, rival, other, , contrast, a, first, b, second] = row;
+    const [, , form, rival, other, , contrast, a, first, b, second,,,feedback] = row;
     const options = [...q.options, a, b];
     const forms = [...q.options.map(name => name === rival ? other : form), first, second];
-    const errors = { [other]: contrast };
-    const state = q.sentence.match(/___ \((know|own|belong|have|love)\)/)?.[1];
-    for (const [name, value] of [[a, first], [b, second]]) {
-      errors[value] = state && name.endsWith("Continuous")
-        ? "Here " + state + " describes a state. A continuous form would treat it as an activity."
-        : lesson(name).summary + " " + q.why;
-    }
-    return {...q, options, forms, errors, showForms:true};
+    const errors = { [other]: contrast, ...feedback.errors };
+    return {...q, options, forms, errors, incorrect:feedback.incorrect, showForms:true};
   }
   const expanded = new Set(["combine"]);
   // Keep the authored rival and fill the remaining slots from the same
@@ -77,7 +71,7 @@
       .sort((a,b)=>score(b.name)-score(a.name));
     for (const other of candidates.slice(0,4-options.length)) {
       options.push(other.name);
-      extraChoices[other.name] = other.summary + " Here the focus is different. " + lesson(q.skill).summary;
+      extraChoices[other.name] = other.summary + " " + q.why;
     }
     return {...q,options,extraChoices};
   };

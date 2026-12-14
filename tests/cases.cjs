@@ -39,7 +39,9 @@ for (const [skill, rows] of Object.entries(cases)) {
   const topics = new Set();
   for (const row of rows) {
     const [sentence, clue, form, rival, other] = row;
-    assert.equal(row.length, 13, sentence);
+    assert.equal(row.length, 14, sentence);
+    assert.deepEqual(Object.keys(row[13].errors).sort(),[row[8],row[10]].sort());
+    assert.ok(row[13].incorrect.every(f=>[row[4],row[8],row[10]].includes(f)));
     assert.ok(lesson.rules[row[12]], sentence);
     const verb = sentence.match(/___ \(([a-z]+)\)/)[1];
     const topic = row[11];

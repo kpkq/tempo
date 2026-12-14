@@ -7,13 +7,22 @@
       "Present Perfect",
       "has built",
       "The year tells us exactly when the village completed the bridge.",
-      "“Has built” could announce a new bridge today. It does not go with a finished year like 1924.",
+      "The present perfect cannot date this event to a finished period such as “in 1924”. The year tells us exactly when the village completed the bridge.",
       "Past Continuous",
       "was building",
       "Past Perfect",
       "had built",
       "construction",
-      0
+      0,
+      {
+        "errors": {
+          "was building": "This would show the action partway through and leave its outcome open. The year tells us exactly when the village completed the bridge.",
+          "had built": "This would take the story back a step. What later past event would we be looking back from? The year tells us exactly when the village completed the bridge."
+        },
+        "incorrect": [
+          "has built"
+        ]
+      }
     ],
     [
       "When I was a child, my grandfather ___ (tell) me a story every Sunday. He died many years ago.",
@@ -28,7 +37,16 @@
       "Past Perfect",
       "had told",
       "family",
-      2
+      2,
+      {
+        "errors": {
+          "has told": "The present perfect cannot date this event to a finished period such as “When I was a child”. The stories were a regular part of a childhood that is over.",
+          "had told": "This would place the habit before a later point in the story. The stories were a regular part of a childhood that is over."
+        },
+        "incorrect": [
+          "has told"
+        ]
+      }
     ],
     [
       "The players were warming up when the referee suddenly ___ (blow) the whistle once.",
@@ -43,7 +61,14 @@
       "Present Perfect",
       "has blown",
       "sport",
-      0
+      0,
+      {
+        "errors": {
+          "had blown": "This would take the story back a step. What later past event would we be looking back from? One quick sound interrupted the longer warm-up.",
+          "has blown": "A present result could be reported this way if we left out the finished past time. One quick sound interrupted the longer warm-up."
+        },
+        "incorrect": []
+      }
     ],
     [
       "First I mixed the flour and sugar. Then I ___ (add) two eggs and stirred everything together.",
@@ -58,7 +83,14 @@
       "Present Perfect",
       "have added",
       "cooking",
-      1
+      1,
+      {
+        "errors": {
+          "was adding": "This would show the action partway through and leave its outcome open. Adding the eggs was the next step after mixing the dry ingredients.",
+          "have added": "This takes stock of the result or experience as of today. Adding the eggs was the next step after mixing the dry ingredients."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The little bookshop ___ (belong) to our family from 1980 to 2005.",
@@ -67,13 +99,23 @@
       "Present Perfect",
       "has belonged",
       "Ownership was a state that lasted for a finished period.",
-      "“Has belonged” would fit ownership continuing to today. Our family’s ownership ended in 2005.",
+      "The present perfect cannot date this event to a finished period such as “from 1980 to 2005”. Ownership was a state that lasted for a finished period.",
       "Past Continuous",
       "was belonging",
       "Past Perfect",
       "had belonged",
       "business",
-      0
+      0,
+      {
+        "errors": {
+          "was belonging": "This describes a state. A continuous form would treat it as an activity. Ownership was a state that lasted for a finished period.",
+          "had belonged": "This would take the story back a step. What later past event would we be looking back from? Ownership was a state that lasted for a finished period."
+        },
+        "incorrect": [
+          "has belonged",
+          "was belonging"
+        ]
+      }
     ],
     [
       "How did the vase break? The cat ___ (knock) it off the shelf five minutes ago.",
@@ -82,13 +124,22 @@
       "Present Perfect",
       "has knocked",
       "The broken vase is still here, but the speaker gives the exact time of the accident.",
-      "“Has knocked” could explain the mess without a past time. Five minutes ago places the event in the past.",
+      "The present perfect cannot date this event to a finished period such as “five minutes ago”. The broken vase is still here, but the speaker gives the exact time of the accident.",
       "Past Continuous",
       "was knocking",
       "Past Perfect",
       "had knocked",
       "home",
-      0
+      0,
+      {
+        "errors": {
+          "was knocking": "This would show the action partway through and leave its outcome open. The broken vase is still here, but the speaker gives the exact time of the accident.",
+          "had knocked": "This would take the story back a step. What later past event would we be looking back from? The broken vase is still here, but the speaker gives the exact time of the accident."
+        },
+        "incorrect": [
+          "has knocked"
+        ]
+      }
     ],
     [
       "The last passenger ___ (leave) the train at 9:15 yesterday morning.",
@@ -97,13 +148,22 @@
       "Present Perfect",
       "has left",
       "The departure happened at a specific time on a finished day.",
-      "Has left could report a departure without a finished time. Yesterday morning places it firmly in the past.",
+      "The present perfect cannot date this event to a finished period such as “yesterday morning”. The departure happened at a specific time on a finished day.",
       "Past Continuous",
       "was leaving",
       "Past Perfect",
       "had left",
       "transport",
-      0
+      0,
+      {
+        "errors": {
+          "was leaving": "This would show the action partway through and leave its outcome open. The departure happened at a specific time on a finished day.",
+          "had left": "This would take the story back a step. What later past event would we be looking back from? The departure happened at a specific time on a finished day."
+        },
+        "incorrect": [
+          "has left"
+        ]
+      }
     ],
     [
       "First I unlocked the shed, then I ___ (take) out the mower and cut the grass.",
@@ -118,7 +178,14 @@
       "Present Perfect",
       "have taken",
       "gardening",
-      1
+      1,
+      {
+        "errors": {
+          "was taking": "This would show the action partway through and leave its outcome open. Taking out the mower is the next step in a sequence. Take becomes took.",
+          "have taken": "This takes stock of the result or experience as of today. Taking out the mower is the next step in a sequence. Take becomes took."
+        },
+        "incorrect": []
+      }
     ],
     [
       "When we lived by the sea as children, we ___ (swim) before breakfast every summer morning.",
@@ -133,7 +200,14 @@
       "Past Perfect",
       "had swum",
       "swimming",
-      2
+      2,
+      {
+        "errors": {
+          "have swum": "This takes stock of the result or experience as of today. The swims were a childhood habit during a period that has ended.",
+          "had swum": "This would place the habit before a later point in the story. The swims were a childhood habit during a period that has ended."
+        },
+        "incorrect": []
+      }
     ],
     [
       "In 2018, my aunt ___ (sell) her bakery and retired.",
@@ -142,13 +216,22 @@
       "Present Perfect",
       "has sold",
       "The sale took place in a named past year. Sell becomes sold.",
-      "Has sold can announce news, but the date here gives a finished past time.",
+      "The present perfect cannot date this event to a finished period such as “In 2018”. The sale took place in a named past year. Sell becomes sold.",
       "Past Continuous",
       "was selling",
       "Past Perfect",
       "had sold",
       "business",
-      0
+      0,
+      {
+        "errors": {
+          "was selling": "This would show the action partway through and leave its outcome open. The sale took place in a named past year. Sell becomes sold.",
+          "had sold": "This would take the story back a step. What later past event would we be looking back from? The sale took place in a named past year. Sell becomes sold."
+        },
+        "incorrect": [
+          "has sold"
+        ]
+      }
     ]
   ],
   "Past Continuous": [
@@ -165,7 +248,14 @@
       "Present Perfect Continuous",
       "have been cutting",
       "personal-care",
-      0
+      0,
+      {
+        "errors": {
+          "cut": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The lights went out halfway through the haircut.",
+          "have been cutting": "This follows the activity up to now and can explain evidence we see today. The lights went out halfway through the haircut."
+        },
+        "incorrect": []
+      }
     ],
     [
       "What was happening on stage at eight last night? The dancers ___ (perform) the opening number.",
@@ -180,7 +270,14 @@
       "Present Continuous",
       "are performing",
       "theatre",
-      0
+      0,
+      {
+        "errors": {
+          "had performed": "This suggests the action was already over when we look back at the scene. The question asks for a picture of the show in progress at eight last night.",
+          "are performing": "This invites us to picture the activity under way now or as a current arrangement. The question asks for a picture of the show in progress at eight last night."
+        },
+        "incorrect": []
+      }
     ],
     [
       "I was holding the ladder while my uncle ___ (climb) it. He was still halfway up when it shook.",
@@ -195,7 +292,14 @@
       "Present Perfect Continuous",
       "has been climbing",
       "safety",
-      0
+      0,
+      {
+        "errors": {
+          "climbed": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. My uncle was on his way up as I held the ladder.",
+          "has been climbing": "This follows the activity up to now and can explain evidence we see today. My uncle was on his way up as I held the ladder."
+        },
+        "incorrect": []
+      }
     ],
     [
       "When the storm hit, I ___ (cross) the lake in a small boat. I was still far from the other side.",
@@ -210,7 +314,14 @@
       "Present Continuous",
       "am crossing",
       "water",
-      1
+      1,
+      {
+        "errors": {
+          "had crossed": "This suggests the action was already over when we look back at the scene. The storm caught me in the middle of my trip across the lake.",
+          "am crossing": "This invites us to picture the activity under way now or as a current arrangement. The storm caught me in the middle of my trip across the lake."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Back then, our flat was under repair, so we ___ (stay) in a hotel. We moved back home last May.",
@@ -225,7 +336,14 @@
       "Present Continuous",
       "are staying",
       "housing",
-      3
+      3,
+      {
+        "errors": {
+          "stay": "This presents the action as a regular pattern or a general fact. The hotel was our temporary home during the repairs, which are now over.",
+          "are staying": "This invites us to picture the activity under way now or as a current arrangement. The hotel was our temporary home during the repairs, which are now over."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Last night I heard a noise in the garden. Two foxes ___ (dig) under the fence when I shone my torch on them.",
@@ -240,7 +358,14 @@
       "Present Perfect Continuous",
       "have been digging",
       "animals",
-      1
+      1,
+      {
+        "errors": {
+          "dug": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The noise came from an activity I caught in progress last night.",
+          "have been digging": "This follows the activity up to now and can explain evidence we see today. The noise came from an activity I caught in progress last night."
+        },
+        "incorrect": []
+      }
     ],
     [
       "While I was reading the map, Ben ___ (drive) and keeping an eye out for road signs.",
@@ -255,7 +380,14 @@
       "Present Perfect Continuous",
       "has been driving",
       "travel",
-      2
+      2,
+      {
+        "errors": {
+          "had driven": "This suggests the action was already over when we look back at the scene. Reading and driving were happening together. Was also goes with keeping.",
+          "has been driving": "This follows the activity up to now and can explain evidence we see today. Reading and driving were happening together. Was also goes with keeping."
+        },
+        "incorrect": []
+      }
     ],
     [
       "At eight last night I was halfway through dinner. I ___ (eat) my main course at that very moment.",
@@ -270,7 +402,14 @@
       "Present Perfect",
       "have eaten",
       "dining",
-      0
+      0,
+      {
+        "errors": {
+          "had eaten": "This suggests the action was already over when we look back at the scene. The speaker describes a meal in progress at eight.",
+          "have eaten": "This takes stock of the result or experience as of today. The speaker describes a meal in progress at eight."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The guests ___ (dance) when the lights suddenly went out halfway through the song.",
@@ -285,7 +424,14 @@
       "Present Continuous",
       "are dancing",
       "party",
-      1
+      1,
+      {
+        "errors": {
+          "had danced": "This suggests the action was already over when we look back at the scene. The blackout interrupted the dancing in the middle of a song.",
+          "are dancing": "This invites us to picture the activity under way now or as a current arrangement. The blackout interrupted the dancing in the middle of a song."
+        },
+        "incorrect": []
+      }
     ],
     [
       "At noon yesterday, while the adults were setting up the tents, the children ___ (gather) sticks nearby. Both jobs were still in progress.",
@@ -300,7 +446,14 @@
       "Present Continuous",
       "are gathering",
       "camping",
-      2
+      2,
+      {
+        "errors": {
+          "had gathered": "This suggests the action was already over when we look back at the scene. The children and adults were working at the same time.",
+          "are gathering": "This invites us to picture the activity under way now or as a current arrangement. The children and adults were working at the same time."
+        },
+        "incorrect": []
+      }
     ]
   ],
   "Past Perfect": [
@@ -317,7 +470,14 @@
       "Present Perfect",
       "have reached",
       "rescue",
-      0
+      0,
+      {
+        "errors": {
+          "reached": "This can work when the order is clear from context. The verb itself leaves the earlier timing implicit. All six hikers were already safe before the team arrived.",
+          "have reached": "This looks back from today and could include events after the point in the story. All six hikers were already safe before the team arrived."
+        },
+        "incorrect": []
+      }
     ],
     [
       "I couldn’t get into my account yesterday because I ___ (forget) my password the week before.",
@@ -332,7 +492,14 @@
       "Past Perfect Continuous",
       "had been forgetting",
       "technology",
-      1
+      1,
+      {
+        "errors": {
+          "was forgetting": "This puts us in the middle of the action at a past moment. Forgetting the password happened before yesterday’s login problem.",
+          "had been forgetting": "This traces the activity leading up to a past moment. Forgetting the password happened before yesterday’s login problem."
+        },
+        "incorrect": []
+      }
     ],
     [
       "It was the first time Maya ___ (ride) a horse. She had never even sat on one before.",
@@ -347,7 +514,14 @@
       "Past Continuous",
       "was riding",
       "sport",
-      2
+      2,
+      {
+        "errors": {
+          "rode": "This can work when the order is clear from context. The verb itself leaves the earlier timing implicit. We count Maya’s experience up to her first ride in the past.",
+          "was riding": "This puts us in the middle of the action at a past moment. We count Maya’s experience up to her first ride in the past."
+        },
+        "incorrect": []
+      }
     ],
     [
       "When the museum closed for good in 2019, it ___ (own) the painting for nearly a century.",
@@ -362,7 +536,16 @@
       "Past Simple",
       "owned",
       "culture",
-      3
+      3,
+      {
+        "errors": {
+          "had been owning": "This describes a state. A continuous form would treat it as an activity. The museum’s ownership lasted up to its closure in 2019. Own describes a state.",
+          "owned": "This can work when the order is clear from context. The verb itself leaves the earlier timing implicit. The museum’s ownership lasted up to its closure in 2019. Own describes a state."
+        },
+        "incorrect": [
+          "had been owning"
+        ]
+      }
     ],
     [
       "By noon yesterday, the mechanic ___ (repair) exactly seven bikes. All seven were ready for collection.",
@@ -377,7 +560,14 @@
       "Present Perfect",
       "has repaired",
       "repairs",
-      0
+      0,
+      {
+        "errors": {
+          "was repairing": "This puts us in the middle of the action at a past moment. The number tells us how many repairs were complete by noon.",
+          "has repaired": "This looks back from today and could include events after the point in the story. The number tells us how many repairs were complete by noon."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The seats were empty when the singer came back on stage. The entire audience ___ (go) home ten minutes earlier.",
@@ -392,7 +582,14 @@
       "Past Perfect Continuous",
       "had been going",
       "theatre",
-      0
+      0,
+      {
+        "errors": {
+          "has gone": "This looks back from today and could include events after the point in the story. The audience left before the singer returned. The empty seats were the result.",
+          "had been going": "This traces the activity leading up to a past moment. The audience left before the singer returned. The empty seats were the result."
+        },
+        "incorrect": []
+      }
     ],
     [
       "I couldn't pay for lunch because I ___ (lose) my wallet on the way to the cafe.",
@@ -407,7 +604,14 @@
       "Past Perfect Continuous",
       "had been losing",
       "dining",
-      1
+      1,
+      {
+        "errors": {
+          "was losing": "This puts us in the middle of the action at a past moment. The earlier loss explains the problem at lunchtime.",
+          "had been losing": "This traces the activity leading up to a past moment. The earlier loss explains the problem at lunchtime."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Until that trip in 2019, I ___ (see) snow only in photographs.",
@@ -422,7 +626,14 @@
       "Past Continuous",
       "was seeing",
       "weather",
-      2
+      2,
+      {
+        "errors": {
+          "saw": "This can work when the order is clear from context. The verb itself leaves the earlier timing implicit. The trip marks the end of the period covered by this account of earlier experience.",
+          "was seeing": "This puts us in the middle of the action at a past moment. The trip marks the end of the period covered by this account of earlier experience."
+        },
+        "incorrect": []
+      }
     ],
     [
       "By the time the police arrived, the thief ___ (escape). The street was empty.",
@@ -437,7 +648,14 @@
       "Past Perfect Continuous",
       "had been escaping",
       "crime",
-      0
+      0,
+      {
+        "errors": {
+          "has escaped": "This looks back from today and could include events after the point in the story. The escape was complete before the officers reached the street.",
+          "had been escaping": "This traces the activity leading up to a past moment. The escape was complete before the officers reached the street."
+        },
+        "incorrect": []
+      }
     ],
     [
       "When I opened the parcel, I found that someone ___ (remove) the batteries before shipping it.",
@@ -452,7 +670,14 @@
       "Past Perfect Continuous",
       "had been removing",
       "shopping",
-      0
+      0,
+      {
+        "errors": {
+          "was removing": "This puts us in the middle of the action at a past moment. The removal came before shipping and the later discovery.",
+          "had been removing": "This traces the activity leading up to a past moment. The removal came before shipping and the later discovery."
+        },
+        "incorrect": []
+      }
     ]
   ],
   "Past Perfect Continuous": [
@@ -469,7 +694,14 @@
       "Present Continuous",
       "are waiting",
       "housing",
-      0
+      0,
+      {
+        "errors": {
+          "have been waiting": "This follows the activity up to now and can explain evidence we see today. The forty minutes measure our wait up to the moment the doors opened.",
+          "are waiting": "This invites us to picture the activity under way now or as a current arrangement. The forty minutes measure our wait up to the moment the doors opened."
+        },
+        "incorrect": []
+      }
     ],
     [
       "When I saw Ella yesterday, her hands were covered in flour. She ___ (bake) all morning and had just stopped.",
@@ -484,7 +716,14 @@
       "Present Simple",
       "bakes",
       "cooking",
-      1
+      1,
+      {
+        "errors": {
+          "has been baking": "This follows the activity up to now and can explain evidence we see today. The flour was a sign of an earlier activity that ended just before I saw Ella.",
+          "bakes": "This presents the action as a regular pattern or a general fact. The flour was a sign of an earlier activity that ended just before I saw Ella."
+        },
+        "incorrect": []
+      }
     ],
     [
       "By the time the coach called a break yesterday, the team ___ (train) since sunrise.",
@@ -493,13 +732,23 @@
       "Past Continuous",
       "was training",
       "Training began at sunrise and continued until the coach called a break yesterday.",
-      "“Was training” describes the activity at a past moment. Since sunrise measures how long it had continued before the break.",
+      "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. Training began at sunrise and continued until the coach called a break yesterday.",
       "Present Perfect Continuous",
       "has been training",
       "Present Continuous",
       "is training",
       "sport",
-      0
+      0,
+      {
+        "errors": {
+          "has been training": "This follows the activity up to now and can explain evidence we see today. Training began at sunrise and continued until the coach called a break yesterday.",
+          "is training": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. Training began at sunrise and continued until the coach called a break yesterday."
+        },
+        "incorrect": [
+          "was training",
+          "is training"
+        ]
+      }
     ],
     [
       "When the editor called last Friday, I ___ (translate) the same page for two hours and was still only halfway through.",
@@ -514,7 +763,14 @@
       "Present Perfect Continuous",
       "have been translating",
       "work",
-      0
+      0,
+      {
+        "errors": {
+          "was translating": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Two hours of work had passed, but the page was still unfinished.",
+          "have been translating": "This follows the activity up to now and can explain evidence we see today. Two hours of work had passed, but the page was still unfinished."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Before the doctors found the cause last winter, Leo ___ (wake) up with a headache every morning for weeks.",
@@ -529,7 +785,14 @@
       "Present Continuous",
       "is waking",
       "health",
-      0
+      0,
+      {
+        "errors": {
+          "was waking": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. The headaches happened repeatedly over the weeks leading up to a past discovery.",
+          "is waking": "This invites us to picture the activity under way now or as a current arrangement. The headaches happened repeatedly over the weeks leading up to a past discovery."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The river was much higher when we returned in April. The snow ___ (melt) steadily since early March.",
@@ -538,13 +801,23 @@
       "Past Continuous",
       "was melting",
       "Weeks of gradual melting explain the high water we saw in April.",
-      "“Was melting” describes the snow at a past moment. The sentence traces a change from early March up to our return.",
+      "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. Weeks of gradual melting explain the high water we saw in April.",
       "Present Perfect Continuous",
       "has been melting",
       "Present Continuous",
       "is melting",
       "weather",
-      0
+      0,
+      {
+        "errors": {
+          "has been melting": "This follows the activity up to now and can explain evidence we see today. Weeks of gradual melting explain the high water we saw in April.",
+          "is melting": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. Weeks of gradual melting explain the high water we saw in April."
+        },
+        "incorrect": [
+          "was melting",
+          "is melting"
+        ]
+      }
     ],
     [
       "When the rescue boat appeared, we ___ (drift) for six hours and were still moving away from land.",
@@ -559,7 +832,14 @@
       "Present Continuous",
       "are drifting",
       "rescue",
-      0
+      0,
+      {
+        "errors": {
+          "have been drifting": "This follows the activity up to now and can explain evidence we see today. The six hours measure how long the drift had lasted by the time help appeared.",
+          "are drifting": "This invites us to picture the activity under way now or as a current arrangement. The six hours measure how long the drift had lasted by the time help appeared."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Sam's eyes were red when he came downstairs. He ___ (rub) them for several minutes before he put his glasses back on.",
@@ -574,7 +854,14 @@
       "Present Continuous",
       "is rubbing",
       "health",
-      1
+      1,
+      {
+        "errors": {
+          "has been rubbing": "This follows the activity up to now and can explain evidence we see today. The repeated rubbing explains the redness Sam had when he came downstairs.",
+          "is rubbing": "This invites us to picture the activity under way now or as a current arrangement. The repeated rubbing explains the redness Sam had when he came downstairs."
+        },
+        "incorrect": []
+      }
     ],
     [
       "By the time the whistle blew, the players ___ (run) laps for twenty minutes without a break.",
@@ -589,7 +876,14 @@
       "Present Simple",
       "run",
       "sport",
-      0
+      0,
+      {
+        "errors": {
+          "have been running": "This follows the activity up to now and can explain evidence we see today. The whistle marks the point up to which we measure the continuous exercise.",
+          "run": "This presents the action as a regular pattern or a general fact. The whistle marks the point up to which we measure the continuous exercise."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The hall was empty when we arrived. Someone ___ (mop) it. Half the floor was wet and the rest was still dusty.",
@@ -604,7 +898,14 @@
       "Present Perfect Continuous",
       "has been mopping",
       "home",
-      1
+      1,
+      {
+        "errors": {
+          "had mopped": "This gives the earlier event as a whole and puts less emphasis on the activity leading up to that point. The half-cleaned floor shows that someone had stopped partway through the job before we arrived.",
+          "has been mopping": "This follows the activity up to now and can explain evidence we see today. The half-cleaned floor shows that someone had stopped partway through the job before we arrived."
+        },
+        "incorrect": []
+      }
     ]
   ]
 }

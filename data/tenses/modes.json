@@ -26,7 +26,10 @@
           "The past form and the past participle are the same.",
           "I met Sam in May."
         ],
-        "rule": 0
+        "rule": 0,
+        "incorrect": [
+          "have met"
+        ]
       },
       {
         "sentence": "I ___ (know) Leo since 2018. We’re still friends.",
@@ -56,7 +59,12 @@
           "“Since” gives the starting point. “For” tells us how long.",
           "I’ve known Ana since June. I’ve known Ben for years."
         ],
-        "rule": 2
+        "rule": 2,
+        "incorrect": [
+          "knew",
+          "know",
+          "have been knowing"
+        ]
       }
     ]
   },
@@ -95,7 +103,12 @@
           "Drop the silent e in chase before adding -ing.",
           "The cat is chasing a leaf."
         ],
-        "rule": 0
+        "rule": 0,
+        "incorrect": [
+          "is chaseing",
+          "chasing",
+          "are chasing"
+        ]
       },
       {
         "sentence": "Yesterday, I ___ (buy) a new bike.",
@@ -123,7 +136,11 @@
           "Use bought for both the past form and the past participle.",
           "We bought tickets last night."
         ],
-        "rule": 0
+        "rule": 0,
+        "incorrect": [
+          "have bought",
+          "buyed"
+        ]
       }
     ]
   },
@@ -307,11 +324,11 @@
           "Future Simple",
           "Present Simple"
         ],
-        "why": "“Maya inspects the ropes” describes a routine, a fact or a regular schedule. Compare “is inspecting”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "Inspecting the ropes is part of Maya’s regular safety duties.",
         "errors": {
-          "is inspecting": "“is inspecting” puts us in the middle of an activity now or describes a current arrangement.",
-          "inspected": "“inspected” reports an event in a finished past period.",
-          "will inspect": "“will inspect” makes a prediction, offer or decision about the future."
+          "is inspecting": "This could describe a temporary change to the usual pattern. Inspecting the ropes is part of Maya’s regular safety duties.",
+          "inspected": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Inspecting the ropes is part of Maya’s regular safety duties.",
+          "will inspect": "This could announce what to expect on a future occasion. Inspecting the ropes is part of Maya’s regular safety duties."
         },
         "note": [
           "Meaning",
@@ -345,11 +362,11 @@
           "Past Simple",
           "Future Simple"
         ],
-        "why": "“I cycle to campus” describes a routine, a fact or a regular schedule. Compare “am cycling”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "Cycling is my usual way of getting to campus.",
         "errors": {
-          "am cycling": "“am cycling” puts us in the middle of an activity now or describes a current arrangement.",
-          "cycled": "“cycled” reports an event in a finished past period.",
-          "will cycle": "“will cycle” makes a prediction, offer or decision about the future."
+          "am cycling": "This could describe a temporary change to the usual pattern. Cycling is my usual way of getting to campus.",
+          "cycled": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Cycling is my usual way of getting to campus.",
+          "will cycle": "This could announce what to expect on a future occasion. Cycling is my usual way of getting to campus."
         },
         "note": [
           "Meaning",
@@ -383,11 +400,11 @@
           "Past Simple",
           "Future Simple"
         ],
-        "why": "“The café serves breakfast” describes a routine, a fact or a regular schedule. Compare “is serving”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "Customers can expect breakfast as a regular café service.",
         "errors": {
-          "is serving": "“is serving” puts us in the middle of an activity now or describes a current arrangement.",
-          "served": "“served” reports an event in a finished past period.",
-          "will serve": "“will serve” makes a prediction, offer or decision about the future."
+          "is serving": "This could describe a temporary change to the usual pattern. Customers can expect breakfast as a regular café service.",
+          "served": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Customers can expect breakfast as a regular café service.",
+          "will serve": "This could announce what to expect on a future occasion. Customers can expect breakfast as a regular café service."
         },
         "note": [
           "Meaning",
@@ -421,11 +438,11 @@
           "Present Continuous",
           "Past Simple"
         ],
-        "why": "“We sort the recycling” describes a routine, a fact or a regular schedule. Compare “will sort”, which makes a prediction, offer or decision about the future.",
+        "why": "Sorting the recycling is one of our household routines.",
         "errors": {
-          "will sort": "“will sort” makes a prediction, offer or decision about the future.",
-          "are sorting": "“are sorting” puts us in the middle of an activity now or describes a current arrangement.",
-          "sorted": "“sorted” reports an event in a finished past period."
+          "will sort": "This could announce what to expect on a future occasion. Sorting the recycling is one of our household routines.",
+          "are sorting": "This could describe a temporary change to the usual pattern. Sorting the recycling is one of our household routines.",
+          "sorted": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Sorting the recycling is one of our household routines."
         },
         "note": [
           "Meaning",
@@ -459,11 +476,11 @@
           "Present Simple",
           "Present Continuous"
         ],
-        "why": "“Eli coaches the juniors” describes a routine, a fact or a regular schedule. Compare “coached”, which reports an event in a finished past period.",
+        "why": "Coaching the juniors is Eli’s standing role at the club.",
         "errors": {
-          "coached": "“coached” reports an event in a finished past period.",
-          "will coach": "“will coach” makes a prediction, offer or decision about the future.",
-          "is coaching": "“is coaching” puts us in the middle of an activity now or describes a current arrangement."
+          "coached": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Coaching the juniors is Eli’s standing role at the club.",
+          "will coach": "This could announce what to expect on a future occasion. Coaching the juniors is Eli’s standing role at the club.",
+          "is coaching": "This could describe a temporary change to the usual pattern. Coaching the juniors is Eli’s standing role at the club."
         },
         "note": [
           "Meaning",
@@ -497,11 +514,11 @@
           "Present Simple",
           "Present Continuous"
         ],
-        "why": "“The ferry carries bicycles” describes a routine, a fact or a regular schedule. Compare “carried”, which reports an event in a finished past period.",
+        "why": "Passengers can take bikes on this ferry as a matter of course.",
         "errors": {
-          "carried": "“carried” reports an event in a finished past period.",
-          "will carry": "“will carry” makes a prediction, offer or decision about the future.",
-          "is carrying": "“is carrying” puts us in the middle of an activity now or describes a current arrangement."
+          "carried": "This leaves open whether the fact still holds today. Passengers can take bikes on this ferry as a matter of course.",
+          "will carry": "This could announce what to expect on a future occasion. Passengers can take bikes on this ferry as a matter of course.",
+          "is carrying": "This could describe a temporary change to the usual pattern. Passengers can take bikes on this ferry as a matter of course."
         },
         "note": [
           "Meaning",
@@ -535,11 +552,11 @@
           "Future Simple",
           "Present Simple"
         ],
-        "why": "“Nora collects old postcards” describes a routine, a fact or a regular schedule. Compare “is collecting”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "Collecting postcards is Nora’s hobby.",
         "errors": {
-          "is collecting": "“is collecting” puts us in the middle of an activity now or describes a current arrangement.",
-          "collected": "“collected” reports an event in a finished past period.",
-          "will collect": "“will collect” makes a prediction, offer or decision about the future."
+          "is collecting": "This could describe a temporary change to the usual pattern. Collecting postcards is Nora’s hobby.",
+          "collected": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Collecting postcards is Nora’s hobby.",
+          "will collect": "This could announce what to expect on a future occasion. Collecting postcards is Nora’s hobby."
         },
         "note": [
           "Meaning",
@@ -573,11 +590,11 @@
           "Past Simple",
           "Future Simple"
         ],
-        "why": "“They deliver fresh bread” describes a routine, a fact or a regular schedule. Compare “are delivering”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "Customers receive fresh bread on a regular basis.",
         "errors": {
-          "are delivering": "“are delivering” puts us in the middle of an activity now or describes a current arrangement.",
-          "delivered": "“delivered” reports an event in a finished past period.",
-          "will deliver": "“will deliver” makes a prediction, offer or decision about the future."
+          "are delivering": "This could describe a temporary change to the usual pattern. Customers receive fresh bread on a regular basis.",
+          "delivered": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Customers receive fresh bread on a regular basis.",
+          "will deliver": "This could announce what to expect on a future occasion. Customers receive fresh bread on a regular basis."
         },
         "note": [
           "Meaning",
@@ -611,11 +628,11 @@
           "Past Simple",
           "Future Simple"
         ],
-        "why": "“The bus stops outside the library” describes a routine, a fact or a regular schedule. Compare “is stopping”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "The library is a scheduled stop on the route.",
         "errors": {
-          "is stopping": "“is stopping” puts us in the middle of an activity now or describes a current arrangement.",
-          "stopped": "“stopped” reports an event in a finished past period.",
-          "will stop": "“will stop” makes a prediction, offer or decision about the future."
+          "is stopping": "This could describe a temporary change to the usual pattern. The library is a scheduled stop on the route.",
+          "stopped": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. The library is a scheduled stop on the route.",
+          "will stop": "This could announce what to expect on a future occasion. The library is a scheduled stop on the route."
         },
         "note": [
           "Meaning",
@@ -649,11 +666,11 @@
           "Present Continuous",
           "Past Simple"
         ],
-        "why": "“I teach piano” describes a routine, a fact or a regular schedule. Compare “will teach”, which makes a prediction, offer or decision about the future.",
+        "why": "Teaching piano is how I earn my living.",
         "errors": {
-          "will teach": "“will teach” makes a prediction, offer or decision about the future.",
-          "am teaching": "“am teaching” puts us in the middle of an activity now or describes a current arrangement.",
-          "taught": "“taught” reports an event in a finished past period."
+          "will teach": "This could announce what to expect on a future occasion. Teaching piano is how I earn my living.",
+          "am teaching": "This could describe a temporary change to the usual pattern. Teaching piano is how I earn my living.",
+          "taught": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Teaching piano is how I earn my living."
         },
         "note": [
           "Meaning",
@@ -687,11 +704,11 @@
           "Present Continuous",
           "Present Simple"
         ],
-        "why": "“Eva is filming the parade” puts us in the middle of an activity now or describes a current arrangement. Compare “was filming”, which shows what was in progress at a past moment.",
+        "why": "Picture Eva behind the camera as the parade goes by right now.",
         "errors": {
-          "was filming": "“was filming” shows what was in progress at a past moment.",
-          "will be filming": "“will be filming” shows an activity in progress at a particular future time.",
-          "films": "“films” describes a routine, a fact or a regular schedule."
+          "was filming": "This puts us in the middle of the action at a past moment. Picture Eva behind the camera as the parade goes by right now.",
+          "will be filming": "This puts us in the middle of the activity at a future moment. Picture Eva behind the camera as the parade goes by right now.",
+          "films": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. Picture Eva behind the camera as the parade goes by right now."
         },
         "note": [
           "Meaning",
@@ -725,11 +742,11 @@
           "Present Continuous",
           "Present Simple"
         ],
-        "why": "“They are repairing the lift” puts us in the middle of an activity now or describes a current arrangement. Compare “were repairing”, which shows what was in progress at a past moment.",
+        "why": "The repair crew is still working on the lift as we speak.",
         "errors": {
-          "were repairing": "“were repairing” shows what was in progress at a past moment.",
-          "will be repairing": "“will be repairing” shows an activity in progress at a particular future time.",
-          "repair": "“repair” describes a routine, a fact or a regular schedule."
+          "were repairing": "This puts us in the middle of the action at a past moment. The repair crew is still working on the lift as we speak.",
+          "will be repairing": "This puts us in the middle of the activity at a future moment. The repair crew is still working on the lift as we speak.",
+          "repair": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. The repair crew is still working on the lift as we speak."
         },
         "note": [
           "Meaning",
@@ -763,11 +780,11 @@
           "Future Continuous",
           "Present Continuous"
         ],
-        "why": "“I am staying with my cousin” puts us in the middle of an activity now or describes a current arrangement. Compare “stay”, which describes a routine, a fact or a regular schedule.",
+        "why": "My cousin’s home is my temporary address.",
         "errors": {
-          "stay": "“stay” describes a routine, a fact or a regular schedule.",
-          "was staying": "“was staying” shows what was in progress at a past moment.",
-          "will be staying": "“will be staying” shows an activity in progress at a particular future time."
+          "stay": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. My cousin’s home is my temporary address.",
+          "was staying": "This puts us in the middle of the action at a past moment. My cousin’s home is my temporary address.",
+          "will be staying": "This puts us in the middle of the activity at a future moment. My cousin’s home is my temporary address."
         },
         "note": [
           "Meaning",
@@ -801,11 +818,11 @@
           "Past Continuous",
           "Future Continuous"
         ],
-        "why": "“Ben is painting the ceiling” puts us in the middle of an activity now or describes a current arrangement. Compare “paints”, which describes a routine, a fact or a regular schedule.",
+        "why": "Picture Ben with the paint roller in his hand right now.",
         "errors": {
-          "paints": "“paints” describes a routine, a fact or a regular schedule.",
-          "was painting": "“was painting” shows what was in progress at a past moment.",
-          "will be painting": "“will be painting” shows an activity in progress at a particular future time."
+          "paints": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. Picture Ben with the paint roller in his hand right now.",
+          "was painting": "This puts us in the middle of the action at a past moment. Picture Ben with the paint roller in his hand right now.",
+          "will be painting": "This puts us in the middle of the activity at a future moment. Picture Ben with the paint roller in his hand right now."
         },
         "note": [
           "Meaning",
@@ -839,11 +856,11 @@
           "Past Continuous",
           "Future Continuous"
         ],
-        "why": "“We are crossing the border” puts us in the middle of an activity now or describes a current arrangement. Compare “cross”, which describes a routine, a fact or a regular schedule.",
+        "why": "This is a live update from the border crossing.",
         "errors": {
-          "cross": "“cross” describes a routine, a fact or a regular schedule.",
-          "were crossing": "“were crossing” shows what was in progress at a past moment.",
-          "will be crossing": "“will be crossing” shows an activity in progress at a particular future time."
+          "cross": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. This is a live update from the border crossing.",
+          "were crossing": "This puts us in the middle of the action at a past moment. This is a live update from the border crossing.",
+          "will be crossing": "This puts us in the middle of the activity at a future moment. This is a live update from the border crossing."
         },
         "note": [
           "Meaning",
@@ -877,11 +894,11 @@
           "Present Simple",
           "Past Continuous"
         ],
-        "why": "“A fox is digging under the fence” puts us in the middle of an activity now or describes a current arrangement. Compare “will be digging”, which shows an activity in progress at a particular future time.",
+        "why": "You can picture the fox digging as you watch.",
         "errors": {
-          "will be digging": "“will be digging” shows an activity in progress at a particular future time.",
-          "digs": "“digs” describes a routine, a fact or a regular schedule.",
-          "was digging": "“was digging” shows what was in progress at a past moment."
+          "will be digging": "This puts us in the middle of the activity at a future moment. You can picture the fox digging as you watch.",
+          "digs": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. You can picture the fox digging as you watch.",
+          "was digging": "This puts us in the middle of the action at a past moment. You can picture the fox digging as you watch."
         },
         "note": [
           "Meaning",
@@ -915,11 +932,11 @@
           "Present Continuous",
           "Present Simple"
         ],
-        "why": "“The chef is tasting the broth” puts us in the middle of an activity now or describes a current arrangement. Compare “was tasting”, which shows what was in progress at a past moment.",
+        "why": "We catch the chef in the act of sampling the broth.",
         "errors": {
-          "was tasting": "“was tasting” shows what was in progress at a past moment.",
-          "will be tasting": "“will be tasting” shows an activity in progress at a particular future time.",
-          "tastes": "“tastes” describes a routine, a fact or a regular schedule."
+          "was tasting": "This puts us in the middle of the action at a past moment. We catch the chef in the act of sampling the broth.",
+          "will be tasting": "This puts us in the middle of the activity at a future moment. We catch the chef in the act of sampling the broth.",
+          "tastes": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. We catch the chef in the act of sampling the broth."
         },
         "note": [
           "Meaning",
@@ -953,11 +970,11 @@
           "Present Continuous",
           "Present Simple"
         ],
-        "why": "“I am learning sign language” puts us in the middle of an activity now or describes a current arrangement. Compare “was learning”, which shows what was in progress at a past moment.",
+        "why": "My sign language studies are currently under way.",
         "errors": {
-          "was learning": "“was learning” shows what was in progress at a past moment.",
-          "will be learning": "“will be learning” shows an activity in progress at a particular future time.",
-          "learn": "“learn” describes a routine, a fact or a regular schedule."
+          "was learning": "This puts us in the middle of the action at a past moment. My sign language studies are currently under way.",
+          "will be learning": "This puts us in the middle of the activity at a future moment. My sign language studies are currently under way.",
+          "learn": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. My sign language studies are currently under way."
         },
         "note": [
           "Meaning",
@@ -991,11 +1008,11 @@
           "Future Continuous",
           "Present Continuous"
         ],
-        "why": "“They are unloading the van” puts us in the middle of an activity now or describes a current arrangement. Compare “unload”, which describes a routine, a fact or a regular schedule.",
+        "why": "There are still things to take out of the van as we speak.",
         "errors": {
-          "unload": "“unload” describes a routine, a fact or a regular schedule.",
-          "were unloading": "“were unloading” shows what was in progress at a past moment.",
-          "will be unloading": "“will be unloading” shows an activity in progress at a particular future time."
+          "unload": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. There are still things to take out of the van as we speak.",
+          "were unloading": "This puts us in the middle of the action at a past moment. There are still things to take out of the van as we speak.",
+          "will be unloading": "This puts us in the middle of the activity at a future moment. There are still things to take out of the van as we speak."
         },
         "note": [
           "Meaning",
@@ -1029,11 +1046,11 @@
           "Past Continuous",
           "Future Continuous"
         ],
-        "why": "“Rita is testing the microphone” puts us in the middle of an activity now or describes a current arrangement. Compare “tests”, which describes a routine, a fact or a regular schedule.",
+        "why": "The microphone test is happening as we listen.",
         "errors": {
-          "tests": "“tests” describes a routine, a fact or a regular schedule.",
-          "was testing": "“was testing” shows what was in progress at a past moment.",
-          "will be testing": "“will be testing” shows an activity in progress at a particular future time."
+          "tests": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. The microphone test is happening as we listen.",
+          "was testing": "This puts us in the middle of the action at a past moment. The microphone test is happening as we listen.",
+          "will be testing": "This puts us in the middle of the activity at a future moment. The microphone test is happening as we listen."
         },
         "note": [
           "Meaning",
@@ -1067,11 +1084,11 @@
           "Past Perfect",
           "Future Perfect"
         ],
-        "why": "“Sam has broken his glasses” connects a result or experience to the present. Compare “breaks”, which describes a routine, a fact or a regular schedule.",
+        "why": "The damage to Sam’s glasses still matters now.",
         "errors": {
-          "breaks": "“breaks” describes a routine, a fact or a regular schedule.",
-          "had broken": "“had broken” looks back at a completed event from a later past point.",
-          "will have broken": "“will have broken” looks forward to a result already achieved by a future point."
+          "breaks": "This presents the action as a regular pattern or a general fact. The damage to Sam’s glasses still matters now.",
+          "had broken": "This would count only what had happened by an earlier point in time. The damage to Sam’s glasses still matters now.",
+          "will have broken": "This looks ahead to a deadline and treats the result as already achieved by then. The damage to Sam’s glasses still matters now."
         },
         "note": [
           "Meaning",
@@ -1105,11 +1122,11 @@
           "Present Simple",
           "Past Perfect"
         ],
-        "why": "“We have finished the survey” connects a result or experience to the present. Compare “will have finished”, which looks forward to a result already achieved by a future point.",
+        "why": "The survey is complete and the results are now available.",
         "errors": {
-          "will have finished": "“will have finished” looks forward to a result already achieved by a future point.",
-          "finish": "“finish” describes a routine, a fact or a regular schedule.",
-          "had finished": "“had finished” looks back at a completed event from a later past point."
+          "will have finished": "This looks ahead to a deadline and treats the result as already achieved by then. The survey is complete and the results are now available.",
+          "finish": "This presents the action as a regular pattern or a general fact. The survey is complete and the results are now available.",
+          "had finished": "This would count only what had happened by an earlier point in time. The survey is complete and the results are now available."
         },
         "note": [
           "Meaning",
@@ -1143,11 +1160,11 @@
           "Present Perfect",
           "Present Simple"
         ],
-        "why": "“Ella has visited Iceland” connects a result or experience to the present. Compare “had visited”, which looks back at a completed event from a later past point.",
+        "why": "Iceland is on the list of places Ella has visited in her life so far.",
         "errors": {
-          "had visited": "“had visited” looks back at a completed event from a later past point.",
-          "will have visited": "“will have visited” looks forward to a result already achieved by a future point.",
-          "visits": "“visits” describes a routine, a fact or a regular schedule."
+          "had visited": "This would count only what had happened by an earlier point in time. Iceland is on the list of places Ella has visited in her life so far.",
+          "will have visited": "This looks ahead to a deadline and treats the result as already achieved by then. Iceland is on the list of places Ella has visited in her life so far.",
+          "visits": "This presents the action as a regular pattern or a general fact. Iceland is on the list of places Ella has visited in her life so far."
         },
         "note": [
           "Meaning",
@@ -1181,11 +1198,11 @@
           "Present Perfect",
           "Present Simple"
         ],
-        "why": "“I have lost my ticket” connects a result or experience to the present. Compare “had lost”, which looks back at a completed event from a later past point.",
+        "why": "I need the ticket now and I cannot find it.",
         "errors": {
-          "had lost": "“had lost” looks back at a completed event from a later past point.",
-          "will have lost": "“will have lost” looks forward to a result already achieved by a future point.",
-          "lose": "“lose” describes a routine, a fact or a regular schedule."
+          "had lost": "This would count only what had happened by an earlier point in time. I need the ticket now and I cannot find it.",
+          "will have lost": "This looks ahead to a deadline and treats the result as already achieved by then. I need the ticket now and I cannot find it.",
+          "lose": "This presents the action as a regular pattern or a general fact. I need the ticket now and I cannot find it."
         },
         "note": [
           "Meaning",
@@ -1219,11 +1236,11 @@
           "Future Perfect",
           "Present Perfect"
         ],
-        "why": "“They have approved the budget” connects a result or experience to the present. Compare “approve”, which describes a routine, a fact or a regular schedule.",
+        "why": "Approval is in place, so the budget can now be used.",
         "errors": {
-          "approve": "“approve” describes a routine, a fact or a regular schedule.",
-          "had approved": "“had approved” looks back at a completed event from a later past point.",
-          "will have approved": "“will have approved” looks forward to a result already achieved by a future point."
+          "approve": "This presents the action as a regular pattern or a general fact. Approval is in place, so the budget can now be used.",
+          "had approved": "This would count only what had happened by an earlier point in time. Approval is in place, so the budget can now be used.",
+          "will have approved": "This looks ahead to a deadline and treats the result as already achieved by then. Approval is in place, so the budget can now be used."
         },
         "note": [
           "Meaning",
@@ -1257,11 +1274,11 @@
           "Past Perfect",
           "Future Perfect"
         ],
-        "why": "“Our team has won three medals” connects a result or experience to the present. Compare “wins”, which describes a routine, a fact or a regular schedule.",
+        "why": "Three is the team’s medal total so far.",
         "errors": {
-          "wins": "“wins” describes a routine, a fact or a regular schedule.",
-          "had won": "“had won” looks back at a completed event from a later past point.",
-          "will have won": "“will have won” looks forward to a result already achieved by a future point."
+          "wins": "This presents the action as a regular pattern or a general fact. Three is the team’s medal total so far.",
+          "had won": "This would count only what had happened by an earlier point in time. Three is the team’s medal total so far.",
+          "will have won": "This looks ahead to a deadline and treats the result as already achieved by then. Three is the team’s medal total so far."
         },
         "note": [
           "Meaning",
@@ -1295,11 +1312,11 @@
           "Past Perfect",
           "Future Perfect"
         ],
-        "why": "“I have tried scuba diving” connects a result or experience to the present. Compare “try”, which describes a routine, a fact or a regular schedule.",
+        "why": "Scuba diving is part of my experience to date.",
         "errors": {
-          "try": "“try” describes a routine, a fact or a regular schedule.",
-          "had tried": "“had tried” looks back at a completed event from a later past point.",
-          "will have tried": "“will have tried” looks forward to a result already achieved by a future point."
+          "try": "This presents the action as a regular pattern or a general fact. Scuba diving is part of my experience to date.",
+          "had tried": "This would count only what had happened by an earlier point in time. Scuba diving is part of my experience to date.",
+          "will have tried": "This looks ahead to a deadline and treats the result as already achieved by then. Scuba diving is part of my experience to date."
         },
         "note": [
           "Meaning",
@@ -1333,11 +1350,11 @@
           "Present Simple",
           "Past Perfect"
         ],
-        "why": "“The price has fallen again” connects a result or experience to the present. Compare “will have fallen”, which looks forward to a result already achieved by a future point.",
+        "why": "Buyers now face a lower price after the latest drop.",
         "errors": {
-          "will have fallen": "“will have fallen” looks forward to a result already achieved by a future point.",
-          "falls": "“falls” describes a routine, a fact or a regular schedule.",
-          "had fallen": "“had fallen” looks back at a completed event from a later past point."
+          "will have fallen": "This looks ahead to a deadline and treats the result as already achieved by then. Buyers now face a lower price after the latest drop.",
+          "falls": "This presents the action as a regular pattern or a general fact. Buyers now face a lower price after the latest drop.",
+          "had fallen": "This would count only what had happened by an earlier point in time. Buyers now face a lower price after the latest drop."
         },
         "note": [
           "Meaning",
@@ -1371,11 +1388,11 @@
           "Present Perfect",
           "Present Simple"
         ],
-        "why": "“You have left your bag here” connects a result or experience to the present. Compare “had left”, which looks back at a completed event from a later past point.",
+        "why": "The bag is still here and its owner needs it back.",
         "errors": {
-          "had left": "“had left” looks back at a completed event from a later past point.",
-          "will have left": "“will have left” looks forward to a result already achieved by a future point.",
-          "leave": "“leave” describes a routine, a fact or a regular schedule."
+          "had left": "This would count only what had happened by an earlier point in time. The bag is still here and its owner needs it back.",
+          "will have left": "This looks ahead to a deadline and treats the result as already achieved by then. The bag is still here and its owner needs it back.",
+          "leave": "This presents the action as a regular pattern or a general fact. The bag is still here and its owner needs it back."
         },
         "note": [
           "Meaning",
@@ -1409,11 +1426,11 @@
           "Present Perfect Continuous",
           "Present Continuous"
         ],
-        "why": "“The dog has been barking for hours” looks back from now at the time spent on an activity. Compare “had been barking”, which looks back from a past moment at the duration of an activity.",
+        "why": "The hours of barking lead right up to the moment we hear the dog.",
         "errors": {
-          "had been barking": "“had been barking” looks back from a past moment at the duration of an activity.",
-          "will have been barking": "“will have been barking” measures how long an activity will have been going on by a future point.",
-          "is barking": "“is barking” puts us in the middle of an activity now or describes a current arrangement."
+          "had been barking": "This traces the activity leading up to a past moment. The hours of barking lead right up to the moment we hear the dog.",
+          "will have been barking": "This measures the activity up to a point still in the future. The hours of barking lead right up to the moment we hear the dog.",
+          "is barking": "This shows the activity around now but leaves out the time leading up to now. The hours of barking lead right up to the moment we hear the dog."
         },
         "note": [
           "Meaning",
@@ -1447,11 +1464,11 @@
           "Future Perfect Continuous",
           "Present Perfect Continuous"
         ],
-        "why": "“I have been working on the mural since March” looks back from now at the time spent on an activity. Compare “am working”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "March marks the start of the work that continues on the mural today.",
         "errors": {
-          "am working": "“am working” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been working": "“had been working” looks back from a past moment at the duration of an activity.",
-          "will have been working": "“will have been working” measures how long an activity will have been going on by a future point."
+          "am working": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. March marks the start of the work that continues on the mural today.",
+          "had been working": "This traces the activity leading up to a past moment. March marks the start of the work that continues on the mural today.",
+          "will have been working": "This measures the activity up to a point still in the future. March marks the start of the work that continues on the mural today."
         },
         "note": [
           "Meaning",
@@ -1460,7 +1477,10 @@
           "I have been working on the mural since March."
         ],
         "rule": 0,
-        "clue": "from March up to the present"
+        "clue": "from March up to the present",
+        "incorrect": [
+          "am working"
+        ]
       },
       {
         "verb": "look",
@@ -1485,11 +1505,11 @@
           "Past Perfect Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“We have been looking for the keys all morning” looks back from now at the time spent on an activity. Compare “are looking”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "The search for the keys has taken up the morning so far.",
         "errors": {
-          "are looking": "“are looking” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been looking": "“had been looking” looks back from a past moment at the duration of an activity.",
-          "will have been looking": "“will have been looking” measures how long an activity will have been going on by a future point."
+          "are looking": "This shows the activity around now but leaves out the time leading up to now. The search for the keys has taken up the morning so far.",
+          "had been looking": "This traces the activity leading up to a past moment. The search for the keys has taken up the morning so far.",
+          "will have been looking": "This measures the activity up to a point still in the future. The search for the keys has taken up the morning so far."
         },
         "note": [
           "Meaning",
@@ -1523,11 +1543,11 @@
           "Past Perfect Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“Leo has been practising the violin for weeks” looks back from now at the time spent on an activity. Compare “is practising”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "The weeks of practice show how long Leo has kept at the violin.",
         "errors": {
-          "is practising": "“is practising” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been practising": "“had been practising” looks back from a past moment at the duration of an activity.",
-          "will have been practising": "“will have been practising” measures how long an activity will have been going on by a future point."
+          "is practising": "This shows the activity around now but leaves out the time leading up to now. The weeks of practice show how long Leo has kept at the violin.",
+          "had been practising": "This traces the activity leading up to a past moment. The weeks of practice show how long Leo has kept at the violin.",
+          "will have been practising": "This measures the activity up to a point still in the future. The weeks of practice show how long Leo has kept at the violin."
         },
         "note": [
           "Meaning",
@@ -1561,11 +1581,11 @@
           "Present Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“They have been arguing about the bill for ages” looks back from now at the time spent on an activity. Compare “will have been arguing”, which measures how long an activity will have been going on by a future point.",
+        "why": "We are measuring the time spent arguing over this bill up to now.",
         "errors": {
-          "will have been arguing": "“will have been arguing” measures how long an activity will have been going on by a future point.",
-          "are arguing": "“are arguing” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been arguing": "“had been arguing” looks back from a past moment at the duration of an activity."
+          "will have been arguing": "This measures the activity up to a point still in the future. We are measuring the time spent arguing over this bill up to now.",
+          "are arguing": "This shows the activity around now but leaves out the time leading up to now. We are measuring the time spent arguing over this bill up to now.",
+          "had been arguing": "This traces the activity leading up to a past moment. We are measuring the time spent arguing over this bill up to now."
         },
         "note": [
           "Meaning",
@@ -1599,11 +1619,11 @@
           "Present Perfect Continuous",
           "Present Continuous"
         ],
-        "why": "“It has been raining since dawn” looks back from now at the time spent on an activity. Compare “had been raining”, which looks back from a past moment at the duration of an activity.",
+        "why": "Dawn is when this spell of rain began and we follow it up to now.",
         "errors": {
-          "had been raining": "“had been raining” looks back from a past moment at the duration of an activity.",
-          "will have been raining": "“will have been raining” measures how long an activity will have been going on by a future point.",
-          "is raining": "“is raining” puts us in the middle of an activity now or describes a current arrangement."
+          "had been raining": "This traces the activity leading up to a past moment. Dawn is when this spell of rain began and we follow it up to now.",
+          "will have been raining": "This measures the activity up to a point still in the future. Dawn is when this spell of rain began and we follow it up to now.",
+          "is raining": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. Dawn is when this spell of rain began and we follow it up to now."
         },
         "note": [
           "Meaning",
@@ -1612,7 +1632,10 @@
           "It has been raining since dawn."
         ],
         "rule": 1,
-        "clue": "today’s puddles"
+        "clue": "today’s puddles",
+        "incorrect": [
+          "is raining"
+        ]
       },
       {
         "verb": "run",
@@ -1637,11 +1660,11 @@
           "Present Perfect Continuous",
           "Present Continuous"
         ],
-        "why": "“You have been running uphill” looks back from now at the time spent on an activity. Compare “had been running”, which looks back from a past moment at the duration of an activity.",
+        "why": "Running uphill explains why you are still out of breath.",
         "errors": {
-          "had been running": "“had been running” looks back from a past moment at the duration of an activity.",
-          "will have been running": "“will have been running” measures how long an activity will have been going on by a future point.",
-          "are running": "“are running” puts us in the middle of an activity now or describes a current arrangement."
+          "had been running": "This traces the activity leading up to a past moment. Running uphill explains why you are still out of breath.",
+          "will have been running": "This measures the activity up to a point still in the future. Running uphill explains why you are still out of breath.",
+          "are running": "This shows the activity around now but leaves out the time leading up to now. Running uphill explains why you are still out of breath."
         },
         "note": [
           "Meaning",
@@ -1675,11 +1698,11 @@
           "Future Perfect Continuous",
           "Present Perfect Continuous"
         ],
-        "why": "“I have been baking bread” looks back from now at the time spent on an activity. Compare “am baking”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "Recent baking explains why the kitchen smells of bread now.",
         "errors": {
-          "am baking": "“am baking” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been baking": "“had been baking” looks back from a past moment at the duration of an activity.",
-          "will have been baking": "“will have been baking” measures how long an activity will have been going on by a future point."
+          "am baking": "This shows the activity around now but leaves out the time leading up to now. Recent baking explains why the kitchen smells of bread now.",
+          "had been baking": "This traces the activity leading up to a past moment. Recent baking explains why the kitchen smells of bread now.",
+          "will have been baking": "This measures the activity up to a point still in the future. Recent baking explains why the kitchen smells of bread now."
         },
         "note": [
           "Meaning",
@@ -1713,11 +1736,11 @@
           "Past Perfect Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“Jo has been swimming in the sea” looks back from now at the time spent on an activity. Compare “is swimming”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "Jo’s swim explains why her hair is still wet.",
         "errors": {
-          "is swimming": "“is swimming” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been swimming": "“had been swimming” looks back from a past moment at the duration of an activity.",
-          "will have been swimming": "“will have been swimming” measures how long an activity will have been going on by a future point."
+          "is swimming": "This shows the activity around now but leaves out the time leading up to now. Jo’s swim explains why her hair is still wet.",
+          "had been swimming": "This traces the activity leading up to a past moment. Jo’s swim explains why her hair is still wet.",
+          "will have been swimming": "This measures the activity up to a point still in the future. Jo’s swim explains why her hair is still wet."
         },
         "note": [
           "Meaning",
@@ -1751,11 +1774,11 @@
           "Past Perfect Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“We have been waiting for an answer for months” looks back from now at the time spent on an activity. Compare “are waiting”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "The months measure how long we have waited for an answer up to today.",
         "errors": {
-          "are waiting": "“are waiting” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been waiting": "“had been waiting” looks back from a past moment at the duration of an activity.",
-          "will have been waiting": "“will have been waiting” measures how long an activity will have been going on by a future point."
+          "are waiting": "This shows the activity around now but leaves out the time leading up to now. The months measure how long we have waited for an answer up to today.",
+          "had been waiting": "This traces the activity leading up to a past moment. The months measure how long we have waited for an answer up to today.",
+          "will have been waiting": "This measures the activity up to a point still in the future. The months measure how long we have waited for an answer up to today."
         },
         "note": [
           "Meaning",
@@ -1789,11 +1812,11 @@
           "Present Perfect",
           "Past Continuous"
         ],
-        "why": "“I sent the invoice” reports an event in a finished past period. Compare “had sent”, which looks back at a completed event from a later past point.",
+        "why": "Sending the invoice belongs to a period that is over.",
         "errors": {
-          "had sent": "“had sent” looks back at a completed event from a later past point.",
-          "have sent": "“have sent” connects a result or experience to the present.",
-          "was sending": "“was sending” shows what was in progress at a past moment."
+          "had sent": "This would take the story back a step. What later past event would we be looking back from? Sending the invoice belongs to a period that is over.",
+          "have sent": "A present result could be reported this way if we left out the finished past time. Sending the invoice belongs to a period that is over.",
+          "was sending": "This would show the action partway through and leave its outcome open. Sending the invoice belongs to a period that is over."
         },
         "note": [
           "Meaning",
@@ -1827,11 +1850,11 @@
           "Past Simple",
           "Present Perfect"
         ],
-        "why": "“We boarded the train” reports an event in a finished past period. Compare “were boarding”, which shows what was in progress at a past moment.",
+        "why": "Boarding the train moves the story forward by one step.",
         "errors": {
-          "were boarding": "“were boarding” shows what was in progress at a past moment.",
-          "had boarded": "“had boarded” looks back at a completed event from a later past point.",
-          "have boarded": "“have boarded” connects a result or experience to the present."
+          "were boarding": "This would show the action partway through and leave its outcome open. Boarding the train moves the story forward by one step.",
+          "had boarded": "This would take the story back a step. What later past event would we be looking back from? Boarding the train moves the story forward by one step.",
+          "have boarded": "This takes stock of the result or experience as of today. Boarding the train moves the story forward by one step."
         },
         "note": [
           "Meaning",
@@ -1865,11 +1888,11 @@
           "Past Simple",
           "Present Perfect"
         ],
-        "why": "“Nina sold her car” reports an event in a finished past period. Compare “was selling”, which shows what was in progress at a past moment.",
+        "why": "Nina’s sale is presented as a completed transaction in the past.",
         "errors": {
-          "was selling": "“was selling” shows what was in progress at a past moment.",
-          "had sold": "“had sold” looks back at a completed event from a later past point.",
-          "has sold": "“has sold” connects a result or experience to the present."
+          "was selling": "This would show the action partway through and leave its outcome open. Nina’s sale is presented as a completed transaction in the past.",
+          "had sold": "This would take the story back a step. What later past event would we be looking back from? Nina’s sale is presented as a completed transaction in the past.",
+          "has sold": "A present result could be reported this way if we left out the finished past time. Nina’s sale is presented as a completed transaction in the past."
         },
         "note": [
           "Meaning",
@@ -1903,11 +1926,11 @@
           "Past Perfect",
           "Past Simple"
         ],
-        "why": "“The goalkeeper caught the ball” reports an event in a finished past period. Compare “has caught”, which connects a result or experience to the present.",
+        "why": "The catch is one complete play in the match.",
         "errors": {
-          "has caught": "“has caught” connects a result or experience to the present.",
-          "was catching": "“was catching” shows what was in progress at a past moment.",
-          "had caught": "“had caught” looks back at a completed event from a later past point."
+          "has caught": "This takes stock of the result or experience as of today. The catch is one complete play in the match.",
+          "was catching": "This would show the action partway through and leave its outcome open. The catch is one complete play in the match.",
+          "had caught": "This would take the story back a step. What later past event would we be looking back from? The catch is one complete play in the match."
         },
         "note": [
           "Meaning",
@@ -1941,11 +1964,11 @@
           "Past Continuous",
           "Past Perfect"
         ],
-        "why": "“They opened the exhibition” reports an event in a finished past period. Compare “have opened”, which connects a result or experience to the present.",
+        "why": "The opening belongs on last year’s calendar.",
         "errors": {
-          "have opened": "“have opened” connects a result or experience to the present.",
-          "were opening": "“were opening” shows what was in progress at a past moment.",
-          "had opened": "“had opened” looks back at a completed event from a later past point."
+          "have opened": "A present result could be reported this way if we left out the finished past time. The opening belongs on last year’s calendar.",
+          "were opening": "This would show the action partway through and leave its outcome open. The opening belongs on last year’s calendar.",
+          "had opened": "This would take the story back a step. What later past event would we be looking back from? The opening belongs on last year’s calendar."
         },
         "note": [
           "Meaning",
@@ -1979,11 +2002,11 @@
           "Past Continuous",
           "Past Perfect"
         ],
-        "why": "“I met the director” reports an event in a finished past period. Compare “have met”, which connects a result or experience to the present.",
+        "why": "Last Friday fixes the meeting with the director in a finished week.",
         "errors": {
-          "have met": "“have met” connects a result or experience to the present.",
-          "was meeting": "“was meeting” shows what was in progress at a past moment.",
-          "had met": "“had met” looks back at a completed event from a later past point."
+          "have met": "A present result could be reported this way if we left out the finished past time. Last Friday fixes the meeting with the director in a finished week.",
+          "was meeting": "This would show the action partway through and leave its outcome open. Last Friday fixes the meeting with the director in a finished week.",
+          "had met": "This would take the story back a step. What later past event would we be looking back from? Last Friday fixes the meeting with the director in a finished week."
         },
         "note": [
           "Meaning",
@@ -2017,11 +2040,11 @@
           "Present Perfect",
           "Past Continuous"
         ],
-        "why": "“He dropped his wallet” reports an event in a finished past period. Compare “had dropped”, which looks back at a completed event from a later past point.",
+        "why": "Dropping the wallet was a single incident in the story.",
         "errors": {
-          "had dropped": "“had dropped” looks back at a completed event from a later past point.",
-          "has dropped": "“has dropped” connects a result or experience to the present.",
-          "was dropping": "“was dropping” shows what was in progress at a past moment."
+          "had dropped": "This would take the story back a step. What later past event would we be looking back from? Dropping the wallet was a single incident in the story.",
+          "has dropped": "A present result could be reported this way if we left out the finished past time. Dropping the wallet was a single incident in the story.",
+          "was dropping": "This would show the action partway through and leave its outcome open. Dropping the wallet was a single incident in the story."
         },
         "note": [
           "Meaning",
@@ -2055,11 +2078,11 @@
           "Past Simple",
           "Present Perfect"
         ],
-        "why": "“The band played an encore” reports an event in a finished past period. Compare “was playing”, which shows what was in progress at a past moment.",
+        "why": "The encore is the next event in the account of the concert.",
         "errors": {
-          "was playing": "“was playing” shows what was in progress at a past moment.",
-          "had played": "“had played” looks back at a completed event from a later past point.",
-          "has played": "“has played” connects a result or experience to the present."
+          "was playing": "This would show the action partway through and leave its outcome open. The encore is the next event in the account of the concert.",
+          "had played": "This would take the story back a step. What later past event would we be looking back from? The encore is the next event in the account of the concert.",
+          "has played": "This takes stock of the result or experience as of today. The encore is the next event in the account of the concert."
         },
         "note": [
           "Meaning",
@@ -2093,11 +2116,11 @@
           "Past Simple",
           "Present Perfect"
         ],
-        "why": "“We chose the blue design” reports an event in a finished past period. Compare “were choosing”, which shows what was in progress at a past moment.",
+        "why": "The decision about the design was made yesterday.",
         "errors": {
-          "were choosing": "“were choosing” shows what was in progress at a past moment.",
-          "had chosen": "“had chosen” looks back at a completed event from a later past point.",
-          "have chosen": "“have chosen” connects a result or experience to the present."
+          "were choosing": "This would show the action partway through and leave its outcome open. The decision about the design was made yesterday.",
+          "had chosen": "This would take the story back a step. What later past event would we be looking back from? The decision about the design was made yesterday.",
+          "have chosen": "A present result could be reported this way if we left out the finished past time. The decision about the design was made yesterday."
         },
         "note": [
           "Meaning",
@@ -2131,11 +2154,11 @@
           "Past Perfect",
           "Past Simple"
         ],
-        "why": "“Amir locked the gate” reports an event in a finished past period. Compare “has locked”, which connects a result or experience to the present.",
+        "why": "Locking the gate moves the story on to its next step.",
         "errors": {
-          "has locked": "“has locked” connects a result or experience to the present.",
-          "was locking": "“was locking” shows what was in progress at a past moment.",
-          "had locked": "“had locked” looks back at a completed event from a later past point."
+          "has locked": "This takes stock of the result or experience as of today. Locking the gate moves the story on to its next step.",
+          "was locking": "This would show the action partway through and leave its outcome open. Locking the gate moves the story on to its next step.",
+          "had locked": "This would take the story back a step. What later past event would we be looking back from? Locking the gate moves the story on to its next step."
         },
         "note": [
           "Meaning",
@@ -2169,11 +2192,11 @@
           "Present Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“I was washing the dishes” shows what was in progress at a past moment. Compare “washed”, which reports an event in a finished past period.",
+        "why": "We catch the washing-up halfway through.",
         "errors": {
-          "washed": "“washed” reports an event in a finished past period.",
-          "am washing": "“am washing” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been washing": "“had been washing” looks back from a past moment at the duration of an activity."
+          "washed": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. We catch the washing-up halfway through.",
+          "am washing": "This invites us to picture the activity under way now or as a current arrangement. We catch the washing-up halfway through.",
+          "had been washing": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. We catch the washing-up halfway through."
         },
         "note": [
           "Meaning",
@@ -2207,11 +2230,11 @@
           "Present Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“They were dancing outside” shows what was in progress at a past moment. Compare “danced”, which reports an event in a finished past period.",
+        "why": "The dancers were already outside and dancing at the moment in question.",
         "errors": {
-          "danced": "“danced” reports an event in a finished past period.",
-          "are dancing": "“are dancing” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been dancing": "“had been dancing” looks back from a past moment at the duration of an activity."
+          "danced": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The dancers were already outside and dancing at the moment in question.",
+          "are dancing": "This invites us to picture the activity under way now or as a current arrangement. The dancers were already outside and dancing at the moment in question.",
+          "had been dancing": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The dancers were already outside and dancing at the moment in question."
         },
         "note": [
           "Meaning",
@@ -2245,11 +2268,11 @@
           "Past Simple",
           "Present Continuous"
         ],
-        "why": "“The crowd was cheering for the runners” shows what was in progress at a past moment. Compare “had been cheering”, which looks back from a past moment at the duration of an activity.",
+        "why": "The cheering was the background to the runners’ progress.",
         "errors": {
-          "had been cheering": "“had been cheering” looks back from a past moment at the duration of an activity.",
-          "cheered": "“cheered” reports an event in a finished past period.",
-          "is cheering": "“is cheering” puts us in the middle of an activity now or describes a current arrangement."
+          "had been cheering": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The cheering was the background to the runners’ progress.",
+          "cheered": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The cheering was the background to the runners’ progress.",
+          "is cheering": "This invites us to picture the activity under way now or as a current arrangement. The cheering was the background to the runners’ progress."
         },
         "note": [
           "Meaning",
@@ -2283,11 +2306,11 @@
           "Past Continuous",
           "Past Simple"
         ],
-        "why": "“We were eating lunch” shows what was in progress at a past moment. Compare “are eating”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "Lunch was already under way at that moment.",
         "errors": {
-          "are eating": "“are eating” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been eating": "“had been eating” looks back from a past moment at the duration of an activity.",
-          "ate": "“ate” reports an event in a finished past period."
+          "are eating": "This invites us to picture the activity under way now or as a current arrangement. Lunch was already under way at that moment.",
+          "had been eating": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Lunch was already under way at that moment.",
+          "ate": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. Lunch was already under way at that moment."
         },
         "note": [
           "Meaning",
@@ -2321,11 +2344,11 @@
           "Past Continuous",
           "Past Simple"
         ],
-        "why": "“Liam was driving home” shows what was in progress at a past moment. Compare “is driving”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "The call came during Liam’s drive home.",
         "errors": {
-          "is driving": "“is driving” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been driving": "“had been driving” looks back from a past moment at the duration of an activity.",
-          "drove": "“drove” reports an event in a finished past period."
+          "is driving": "This invites us to picture the activity under way now or as a current arrangement. The call came during Liam’s drive home.",
+          "had been driving": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The call came during Liam’s drive home.",
+          "drove": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The call came during Liam’s drive home."
         },
         "note": [
           "Meaning",
@@ -2359,11 +2382,11 @@
           "Past Perfect Continuous",
           "Past Continuous"
         ],
-        "why": "“She was writing a letter” shows what was in progress at a past moment. Compare “wrote”, which reports an event in a finished past period.",
+        "why": "We see the letter while she was still writing it.",
         "errors": {
-          "wrote": "“wrote” reports an event in a finished past period.",
-          "is writing": "“is writing” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been writing": "“had been writing” looks back from a past moment at the duration of an activity."
+          "wrote": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. We see the letter while she was still writing it.",
+          "is writing": "This invites us to picture the activity under way now or as a current arrangement. We see the letter while she was still writing it.",
+          "had been writing": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. We see the letter while she was still writing it."
         },
         "note": [
           "Meaning",
@@ -2397,11 +2420,11 @@
           "Present Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“A child was drawing on the wall” shows what was in progress at a past moment. Compare “drew”, which reports an event in a finished past period.",
+        "why": "The drawing was under way when the teacher walked in.",
         "errors": {
-          "drew": "“drew” reports an event in a finished past period.",
-          "is drawing": "“is drawing” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been drawing": "“had been drawing” looks back from a past moment at the duration of an activity."
+          "drew": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The drawing was under way when the teacher walked in.",
+          "is drawing": "This invites us to picture the activity under way now or as a current arrangement. The drawing was under way when the teacher walked in.",
+          "had been drawing": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The drawing was under way when the teacher walked in."
         },
         "note": [
           "Meaning",
@@ -2435,11 +2458,11 @@
           "Present Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“I was carrying a tray” shows what was in progress at a past moment. Compare “carried”, which reports an event in a finished past period.",
+        "why": "Carrying a tray sets the scene for what happened next.",
         "errors": {
-          "carried": "“carried” reports an event in a finished past period.",
-          "am carrying": "“am carrying” puts us in the middle of an activity now or describes a current arrangement.",
-          "had been carrying": "“had been carrying” looks back from a past moment at the duration of an activity."
+          "carried": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. Carrying a tray sets the scene for what happened next.",
+          "am carrying": "This invites us to picture the activity under way now or as a current arrangement. Carrying a tray sets the scene for what happened next.",
+          "had been carrying": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Carrying a tray sets the scene for what happened next."
         },
         "note": [
           "Meaning",
@@ -2473,11 +2496,11 @@
           "Past Simple",
           "Present Continuous"
         ],
-        "why": "“The crew was loading the ship” shows what was in progress at a past moment. Compare “had been loading”, which looks back from a past moment at the duration of an activity.",
+        "why": "The storm hit during the loading of the ship.",
         "errors": {
-          "had been loading": "“had been loading” looks back from a past moment at the duration of an activity.",
-          "loaded": "“loaded” reports an event in a finished past period.",
-          "is loading": "“is loading” puts us in the middle of an activity now or describes a current arrangement."
+          "had been loading": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The storm hit during the loading of the ship.",
+          "loaded": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The storm hit during the loading of the ship.",
+          "is loading": "This invites us to picture the activity under way now or as a current arrangement. The storm hit during the loading of the ship."
         },
         "note": [
           "Meaning",
@@ -2511,11 +2534,11 @@
           "Past Perfect",
           "Past Simple"
         ],
-        "why": "“The plane had landed safely” looks back at a completed event from a later past point. Compare “has landed”, which connects a result or experience to the present.",
+        "why": "The plane was safely on the ground before the second event.",
         "errors": {
-          "has landed": "“has landed” connects a result or experience to the present.",
-          "will have landed": "“will have landed” looks forward to a result already achieved by a future point.",
-          "landed": "“landed” reports an event in a finished past period."
+          "has landed": "This would give an update on the landing as of now. The point we are looking back from is the second event. The plane was safely on the ground before the second event.",
+          "will have landed": "This would fit a forecast about the landing with a deadline still ahead. Our reference point is the second event, which is already in the past.",
+          "landed": "The plane landed safely tells the next part of a story. Had landed takes us back from a later event to find the plane already on the ground."
         },
         "note": [
           "Meaning",
@@ -2549,11 +2572,11 @@
           "Past Perfect",
           "Past Simple"
         ],
-        "why": "“Mia had booked a room” looks back at a completed event from a later past point. Compare “has booked”, which connects a result or experience to the present.",
+        "why": "Mia made the reservation earlier, so the room was already booked at that point.",
         "errors": {
-          "has booked": "“has booked” connects a result or experience to the present.",
-          "will have booked": "“will have booked” looks forward to a result already achieved by a future point.",
-          "booked": "“booked” reports an event in a finished past period."
+          "has booked": "This would give an update on Mia’s reservation as of now. The point we are looking back from is our arrival. Mia made the reservation earlier, so the room was already booked at that point.",
+          "will have booked": "This would fit a forecast about Mia’s reservation with a deadline still ahead. Our reference point is our arrival, which is already in the past.",
+          "booked": "Mia booked a room could be the next thing she did on arrival. With had booked we know a room was waiting for her."
         },
         "note": [
           "Meaning",
@@ -2587,11 +2610,11 @@
           "Future Perfect",
           "Past Perfect"
         ],
-        "why": "“We had missed the last bus” looks back at a completed event from a later past point. Compare “missed”, which reports an event in a finished past period.",
+        "why": "Missing the last bus explains the situation we faced later.",
         "errors": {
-          "missed": "“missed” reports an event in a finished past period.",
-          "have missed": "“have missed” connects a result or experience to the present.",
-          "will have missed": "“will have missed” looks forward to a result already achieved by a future point."
+          "missed": "We missed the last bus, so we took a taxi works in chronological order. Starting with the taxi ride, had missed takes us back to its cause.",
+          "have missed": "This would give an update on the missed bus as of now. The point we are looking back from is the taxi ride. Missing the last bus explains the situation we faced later.",
+          "will have missed": "This would fit a forecast about the missed bus with a deadline still ahead. Our reference point is the taxi ride, which is already in the past."
         },
         "note": [
           "Meaning",
@@ -2625,11 +2648,11 @@
           "Present Perfect",
           "Future Perfect"
         ],
-        "why": "“He had read the report” looks back at a completed event from a later past point. Compare “read”, which reports an event in a finished past period.",
+        "why": "He already knew the report’s contents at the later past moment.",
         "errors": {
-          "read": "“read” reports an event in a finished past period.",
-          "has read": "“has read” connects a result or experience to the present.",
-          "will have read": "“will have read” looks forward to a result already achieved by a future point."
+          "read": "He read the report could describe something he did during the meeting. Had read tells us he came to it already familiar with the report.",
+          "has read": "This would give an update on the report as of now. The point we are looking back from is yesterday’s meeting. He already knew the report’s contents at the later past moment.",
+          "will have read": "This would fit a forecast about the report with a deadline still ahead. Our reference point is yesterday’s meeting, which is already in the past."
         },
         "note": [
           "Meaning",
@@ -2663,11 +2686,11 @@
           "Present Perfect",
           "Future Perfect"
         ],
-        "why": "“They had closed the account” looks back at a completed event from a later past point. Compare “closed”, which reports an event in a finished past period.",
+        "why": "The account was already closed when it mattered later.",
         "errors": {
-          "closed": "“closed” reports an event in a finished past period.",
-          "have closed": "“have closed” connects a result or experience to the present.",
-          "will have closed": "“will have closed” looks forward to a result already achieved by a future point."
+          "closed": "They closed the account could be what happened after the payment failed. Had closed makes the closure the earlier cause.",
+          "have closed": "This would give an update on the closure as of now. The point we are looking back from is the failed payment. The account was already closed when it mattered later.",
+          "will have closed": "This would fit a forecast about the closure with a deadline still ahead. Our reference point is the failed payment, which is already in the past."
         },
         "note": [
           "Meaning",
@@ -2701,11 +2724,11 @@
           "Past Simple",
           "Present Perfect"
         ],
-        "why": "“The snow had melted completely” looks back at a completed event from a later past point. Compare “will have melted”, which looks forward to a result already achieved by a future point.",
+        "why": "By that past moment there was no snow left to melt.",
         "errors": {
-          "will have melted": "“will have melted” looks forward to a result already achieved by a future point.",
-          "melted": "“melted” reports an event in a finished past period.",
-          "has melted": "“has melted” connects a result or experience to the present."
+          "will have melted": "This would fit a forecast about the thaw with a deadline still ahead. Our reference point is the children waking up, which is already in the past.",
+          "melted": "The snow melted could describe what the children watched after waking. Had melted puts the whole thaw before they opened their eyes.",
+          "has melted": "This would give an update on the thaw as of now. The point we are looking back from is the children waking up. By that past moment there was no snow left to melt."
         },
         "note": [
           "Meaning",
@@ -2739,11 +2762,11 @@
           "Past Perfect",
           "Past Simple"
         ],
-        "why": "“I had seen the play twice” looks back at a completed event from a later past point. Compare “have seen”, which connects a result or experience to the present.",
+        "why": "Two counts the performances I had seen by that earlier point.",
         "errors": {
-          "have seen": "“have seen” connects a result or experience to the present.",
-          "will have seen": "“will have seen” looks forward to a result already achieved by a future point.",
-          "saw": "“saw” reports an event in a finished past period."
+          "have seen": "This would give an update on my visits to the theatre as of now. The point we are looking back from is that earlier point in my life. Two counts the performances I had seen by that earlier point.",
+          "will have seen": "This would fit a forecast about my visits to the theatre with a deadline still ahead. Our reference point is that earlier point in my life, which is already in the past.",
+          "saw": "I saw the play twice gives a past count. Had seen tells us where to stop counting, even if I went again later."
         },
         "note": [
           "Meaning",
@@ -2777,11 +2800,11 @@
           "Past Perfect",
           "Past Simple"
         ],
-        "why": "“Ava had changed the password” looks back at a completed event from a later past point. Compare “has changed”, which connects a result or experience to the present.",
+        "why": "Ava changed the password first, which explains why the old one failed.",
         "errors": {
-          "has changed": "“has changed” connects a result or experience to the present.",
-          "will have changed": "“will have changed” looks forward to a result already achieved by a future point.",
-          "changed": "“changed” reports an event in a finished past period."
+          "has changed": "This would give an update on the password change as of now. The point we are looking back from is yesterday’s login attempt. Ava changed the password first, which explains why the old one failed.",
+          "will have changed": "This would fit a forecast about the password change with a deadline still ahead. Our reference point is yesterday’s login attempt, which is already in the past.",
+          "changed": "Ava changed the password could be a response to my failed login. Had changed tells us why the old password failed in the first place."
         },
         "note": [
           "Meaning",
@@ -2815,11 +2838,11 @@
           "Future Perfect",
           "Past Perfect"
         ],
-        "why": "“We had packed our bags” looks back at a completed event from a later past point. Compare “packed”, which reports an event in a finished past period.",
+        "why": "Our bags were ready before the knock came.",
         "errors": {
-          "packed": "“packed” reports an event in a finished past period.",
-          "have packed": "“have packed” connects a result or experience to the present.",
-          "will have packed": "“will have packed” looks forward to a result already achieved by a future point."
+          "packed": "We packed our bags could describe our response to the knock. Had packed means we were ready to leave when we heard it.",
+          "have packed": "This would give an update on the packing as of now. The point we are looking back from is the knock at the door. Our bags were ready before the knock came.",
+          "will have packed": "This would fit a forecast about the packing with a deadline still ahead. Our reference point is the knock at the door, which is already in the past."
         },
         "note": [
           "Meaning",
@@ -2853,11 +2876,11 @@
           "Present Perfect Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“I had been studying for three hours” looks back from a past moment at the duration of an activity. Compare “was studying”, which shows what was in progress at a past moment.",
+        "why": "Three hours measures the study time leading up to the break.",
         "errors": {
-          "was studying": "“was studying” shows what was in progress at a past moment.",
-          "have been studying": "“have been studying” looks back from now at the time spent on an activity.",
-          "will have been studying": "“will have been studying” measures how long an activity will have been going on by a future point."
+          "was studying": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Three hours measures the study time leading up to the break.",
+          "have been studying": "This follows the activity up to now and can explain evidence we see today. Three hours measures the study time leading up to the break.",
+          "will have been studying": "This measures the activity up to a point still in the future. Three hours measures the study time leading up to the break."
         },
         "note": [
           "Meaning",
@@ -2891,11 +2914,11 @@
           "Present Perfect Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“They had been travelling all night” looks back from a past moment at the duration of an activity. Compare “were travelling”, which shows what was in progress at a past moment.",
+        "why": "A whole night of travelling explains yesterday’s exhaustion.",
         "errors": {
-          "were travelling": "“were travelling” shows what was in progress at a past moment.",
-          "have been travelling": "“have been travelling” looks back from now at the time spent on an activity.",
-          "will have been travelling": "“will have been travelling” measures how long an activity will have been going on by a future point."
+          "were travelling": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. A whole night of travelling explains yesterday’s exhaustion.",
+          "have been travelling": "This follows the activity up to now and can explain evidence we see today. A whole night of travelling explains yesterday’s exhaustion.",
+          "will have been travelling": "This measures the activity up to a point still in the future. A whole night of travelling explains yesterday’s exhaustion."
         },
         "note": [
           "Meaning",
@@ -2929,11 +2952,11 @@
           "Past Continuous",
           "Present Perfect Continuous"
         ],
-        "why": "“Max had been training for months” looks back from a past moment at the duration of an activity. Compare “will have been training”, which measures how long an activity will have been going on by a future point.",
+        "why": "Months of training led up to that moment in Max’s past.",
         "errors": {
-          "will have been training": "“will have been training” measures how long an activity will have been going on by a future point.",
-          "was training": "“was training” shows what was in progress at a past moment.",
-          "has been training": "“has been training” looks back from now at the time spent on an activity."
+          "will have been training": "This measures the activity up to a point still in the future. Months of training led up to that moment in Max’s past.",
+          "was training": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Months of training led up to that moment in Max’s past.",
+          "has been training": "This follows the activity up to now and can explain evidence we see today. Months of training led up to that moment in Max’s past."
         },
         "note": [
           "Meaning",
@@ -2967,11 +2990,11 @@
           "Past Perfect Continuous",
           "Past Continuous"
         ],
-        "why": "“We had been climbing for two hours” looks back from a past moment at the duration of an activity. Compare “have been climbing”, which looks back from now at the time spent on an activity.",
+        "why": "We measure the two hours of climbing up to a point on the climb.",
         "errors": {
-          "have been climbing": "“have been climbing” looks back from now at the time spent on an activity.",
-          "will have been climbing": "“will have been climbing” measures how long an activity will have been going on by a future point.",
-          "were climbing": "“were climbing” shows what was in progress at a past moment."
+          "have been climbing": "This follows the activity up to now and can explain evidence we see today. We measure the two hours of climbing up to a point on the climb.",
+          "will have been climbing": "This measures the activity up to a point still in the future. We measure the two hours of climbing up to a point on the climb.",
+          "were climbing": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. We measure the two hours of climbing up to a point on the climb."
         },
         "note": [
           "Meaning",
@@ -3005,11 +3028,11 @@
           "Past Perfect Continuous",
           "Past Continuous"
         ],
-        "why": "“The engine had been running for a week” looks back from a past moment at the duration of an activity. Compare “has been running”, which looks back from now at the time spent on an activity.",
+        "why": "A week measures the engine’s running time up to that past moment.",
         "errors": {
-          "has been running": "“has been running” looks back from now at the time spent on an activity.",
-          "will have been running": "“will have been running” measures how long an activity will have been going on by a future point.",
-          "was running": "“was running” shows what was in progress at a past moment."
+          "has been running": "This follows the activity up to now and can explain evidence we see today. A week measures the engine’s running time up to that past moment.",
+          "will have been running": "This measures the activity up to a point still in the future. A week measures the engine’s running time up to that past moment.",
+          "was running": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. A week measures the engine’s running time up to that past moment."
         },
         "note": [
           "Meaning",
@@ -3043,11 +3066,11 @@
           "Future Perfect Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“Sara had been crying in the car” looks back from a past moment at the duration of an activity. Compare “was crying”, which shows what was in progress at a past moment.",
+        "why": "Crying earlier in the car explains Sara’s red eyes then.",
         "errors": {
-          "was crying": "“was crying” shows what was in progress at a past moment.",
-          "has been crying": "“has been crying” looks back from now at the time spent on an activity.",
-          "will have been crying": "“will have been crying” measures how long an activity will have been going on by a future point."
+          "was crying": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Crying earlier in the car explains Sara’s red eyes then.",
+          "has been crying": "This follows the activity up to now and can explain evidence we see today. Crying earlier in the car explains Sara’s red eyes then.",
+          "will have been crying": "This measures the activity up to a point still in the future. Crying earlier in the car explains Sara’s red eyes then."
         },
         "note": [
           "Meaning",
@@ -3081,11 +3104,11 @@
           "Present Perfect Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“The builders had been working since sunrise” looks back from a past moment at the duration of an activity. Compare “were working”, which shows what was in progress at a past moment.",
+        "why": "The builders started at sunrise and we follow their work up to noon yesterday.",
         "errors": {
-          "were working": "“were working” shows what was in progress at a past moment.",
-          "have been working": "“have been working” looks back from now at the time spent on an activity.",
-          "will have been working": "“will have been working” measures how long an activity will have been going on by a future point."
+          "were working": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. The builders started at sunrise and we follow their work up to noon yesterday.",
+          "have been working": "This follows the activity up to now and can explain evidence we see today. The builders started at sunrise and we follow their work up to noon yesterday.",
+          "will have been working": "This measures the activity up to a point still in the future. The builders started at sunrise and we follow their work up to noon yesterday."
         },
         "note": [
           "Meaning",
@@ -3094,7 +3117,10 @@
           "The builders had been working since sunrise."
         ],
         "rule": 0,
-        "clue": "noon yesterday"
+        "clue": "noon yesterday",
+        "incorrect": [
+          "were working"
+        ]
       },
       {
         "verb": "wait",
@@ -3119,11 +3145,11 @@
           "Present Perfect Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“I had been waiting for a taxi for an hour” looks back from a past moment at the duration of an activity. Compare “was waiting”, which shows what was in progress at a past moment.",
+        "why": "The hour measures the wait leading up to the next event.",
         "errors": {
-          "was waiting": "“was waiting” shows what was in progress at a past moment.",
-          "have been waiting": "“have been waiting” looks back from now at the time spent on an activity.",
-          "will have been waiting": "“will have been waiting” measures how long an activity will have been going on by a future point."
+          "was waiting": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. The hour measures the wait leading up to the next event.",
+          "have been waiting": "This follows the activity up to now and can explain evidence we see today. The hour measures the wait leading up to the next event.",
+          "will have been waiting": "This measures the activity up to a point still in the future. The hour measures the wait leading up to the next event."
         },
         "note": [
           "Meaning",
@@ -3157,11 +3183,11 @@
           "Past Continuous",
           "Present Perfect Continuous"
         ],
-        "why": "“Tom had been cooking all afternoon” looks back from a past moment at the duration of an activity. Compare “will have been cooking”, which measures how long an activity will have been going on by a future point.",
+        "why": "An afternoon in the kitchen explains why Tom was tired by dinner.",
         "errors": {
-          "will have been cooking": "“will have been cooking” measures how long an activity will have been going on by a future point.",
-          "was cooking": "“was cooking” shows what was in progress at a past moment.",
-          "has been cooking": "“has been cooking” looks back from now at the time spent on an activity."
+          "will have been cooking": "This measures the activity up to a point still in the future. An afternoon in the kitchen explains why Tom was tired by dinner.",
+          "was cooking": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. An afternoon in the kitchen explains why Tom was tired by dinner.",
+          "has been cooking": "This follows the activity up to now and can explain evidence we see today. An afternoon in the kitchen explains why Tom was tired by dinner."
         },
         "note": [
           "Meaning",
@@ -3195,11 +3221,11 @@
           "Past Perfect Continuous",
           "Past Continuous"
         ],
-        "why": "“They had been searching for survivors for days” looks back from a past moment at the duration of an activity. Compare “have been searching”, which looks back from now at the time spent on an activity.",
+        "why": "The search stretched over the days leading up to last week’s rescue.",
         "errors": {
-          "have been searching": "“have been searching” looks back from now at the time spent on an activity.",
-          "will have been searching": "“will have been searching” measures how long an activity will have been going on by a future point.",
-          "were searching": "“were searching” shows what was in progress at a past moment."
+          "have been searching": "This follows the activity up to now and can explain evidence we see today. The search stretched over the days leading up to last week’s rescue.",
+          "will have been searching": "This measures the activity up to a point still in the future. The search stretched over the days leading up to last week’s rescue.",
+          "were searching": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. The search stretched over the days leading up to last week’s rescue."
         },
         "note": [
           "Meaning",
@@ -3233,11 +3259,11 @@
           "Future Simple",
           "Past Simple"
         ],
-        "why": "“I will help with the boxes” makes a prediction, offer or decision about the future. Compare “help”, which describes a routine, a fact or a regular schedule.",
+        "why": "Saying this is how I offer to carry the boxes.",
         "errors": {
-          "help": "“help” describes a routine, a fact or a regular schedule.",
-          "will have helped": "“will have helped” looks forward to a result already achieved by a future point.",
-          "helped": "“helped” reports an event in a finished past period."
+          "help": "This presents the action as a regular pattern or a general fact. Saying this is how I offer to carry the boxes.",
+          "will have helped": "This suggests a future checkpoint at which we can look back on a completed result. Saying this is how I offer to carry the boxes.",
+          "helped": "This reports what happened in the past as a fact in its own right. Saying this is how I offer to carry the boxes."
         },
         "note": [
           "Meaning",
@@ -3271,11 +3297,11 @@
           "Future Perfect",
           "Future Simple"
         ],
-        "why": "“We will call a taxi” makes a prediction, offer or decision about the future. Compare “called”, which reports an event in a finished past period.",
+        "why": "Calling a taxi is the solution we have just decided on.",
         "errors": {
-          "called": "“called” reports an event in a finished past period.",
-          "call": "“call” describes a routine, a fact or a regular schedule.",
-          "will have called": "“will have called” looks forward to a result already achieved by a future point."
+          "called": "This reports what happened in the past as a fact in its own right. Calling a taxi is the solution we have just decided on.",
+          "call": "This presents the action as a regular pattern or a general fact. Calling a taxi is the solution we have just decided on.",
+          "will have called": "This suggests a future checkpoint at which we can look back on a completed result. Calling a taxi is the solution we have just decided on."
         },
         "note": [
           "Meaning",
@@ -3309,11 +3335,11 @@
           "Present Simple",
           "Future Perfect"
         ],
-        "why": "“The team will reach the final” makes a prediction, offer or decision about the future. Compare “reached”, which reports an event in a finished past period.",
+        "why": "Reaching the final is my prediction for the team.",
         "errors": {
-          "reached": "“reached” reports an event in a finished past period.",
-          "reaches": "“reaches” describes a routine, a fact or a regular schedule.",
-          "will have reached": "“will have reached” looks forward to a result already achieved by a future point."
+          "reached": "This reports what happened in the past as a fact in its own right. Reaching the final is my prediction for the team.",
+          "reaches": "This presents the action as a regular pattern or a general fact. Reaching the final is my prediction for the team.",
+          "will have reached": "This suggests a future checkpoint at which we can look back on a completed result. Reaching the final is my prediction for the team."
         },
         "note": [
           "Meaning",
@@ -3347,11 +3373,11 @@
           "Present Simple",
           "Future Perfect"
         ],
-        "why": "“I will pay for lunch” makes a prediction, offer or decision about the future. Compare “paid”, which reports an event in a finished past period.",
+        "why": "I volunteer to pay as we discuss the bill.",
         "errors": {
-          "paid": "“paid” reports an event in a finished past period.",
-          "pay": "“pay” describes a routine, a fact or a regular schedule.",
-          "will have paid": "“will have paid” looks forward to a result already achieved by a future point."
+          "paid": "This reports what happened in the past as a fact in its own right. I volunteer to pay as we discuss the bill.",
+          "pay": "This presents the action as a regular pattern or a general fact. I volunteer to pay as we discuss the bill.",
+          "will have paid": "This suggests a future checkpoint at which we can look back on a completed result. I volunteer to pay as we discuss the bill."
         },
         "note": [
           "Meaning",
@@ -3385,11 +3411,11 @@
           "Past Simple",
           "Present Simple"
         ],
-        "why": "“It will snow in the hills” makes a prediction, offer or decision about the future. Compare “will have snowed”, which looks forward to a result already achieved by a future point.",
+        "why": "Snow in the hills is tomorrow’s forecast.",
         "errors": {
-          "will have snowed": "“will have snowed” looks forward to a result already achieved by a future point.",
-          "snowed": "“snowed” reports an event in a finished past period.",
-          "snows": "“snows” describes a routine, a fact or a regular schedule."
+          "will have snowed": "This suggests a future checkpoint at which we can look back on a completed result. Snow in the hills is tomorrow’s forecast.",
+          "snowed": "This reports what happened in the past as a fact in its own right. Snow in the hills is tomorrow’s forecast.",
+          "snows": "This presents the action as a regular pattern or a general fact. Snow in the hills is tomorrow’s forecast."
         },
         "note": [
           "Meaning",
@@ -3423,11 +3449,11 @@
           "Future Simple",
           "Past Simple"
         ],
-        "why": "“She will win the election” makes a prediction, offer or decision about the future. Compare “wins”, which describes a routine, a fact or a regular schedule.",
+        "why": "I am predicting an election victory without setting a deadline.",
         "errors": {
-          "wins": "“wins” describes a routine, a fact or a regular schedule.",
-          "will have won": "“will have won” looks forward to a result already achieved by a future point.",
-          "won": "“won” reports an event in a finished past period."
+          "wins": "This presents the action as a regular pattern or a general fact. I am predicting an election victory without setting a deadline.",
+          "will have won": "This suggests a future checkpoint at which we can look back on a completed result. I am predicting an election victory without setting a deadline.",
+          "won": "This reports what happened in the past as a fact in its own right. I am predicting an election victory without setting a deadline."
         },
         "note": [
           "Meaning",
@@ -3461,11 +3487,11 @@
           "Future Simple",
           "Past Simple"
         ],
-        "why": "“I will keep your secret” makes a prediction, offer or decision about the future. Compare “keep”, which describes a routine, a fact or a regular schedule.",
+        "why": "By saying this I promise to keep your secret.",
         "errors": {
-          "keep": "“keep” describes a routine, a fact or a regular schedule.",
-          "will have kept": "“will have kept” looks forward to a result already achieved by a future point.",
-          "kept": "“kept” reports an event in a finished past period."
+          "keep": "This presents the action as a regular pattern or a general fact. By saying this I promise to keep your secret.",
+          "will have kept": "This suggests a future checkpoint at which we can look back on a completed result. By saying this I promise to keep your secret.",
+          "kept": "This reports what happened in the past as a fact in its own right. By saying this I promise to keep your secret."
         },
         "note": [
           "Meaning",
@@ -3499,11 +3525,11 @@
           "Future Perfect",
           "Future Simple"
         ],
-        "why": "“They will like the surprise” makes a prediction, offer or decision about the future. Compare “liked”, which reports an event in a finished past period.",
+        "why": "I am predicting their reaction when they see the surprise.",
         "errors": {
-          "liked": "“liked” reports an event in a finished past period.",
-          "like": "“like” describes a routine, a fact or a regular schedule.",
-          "will have liked": "“will have liked” looks forward to a result already achieved by a future point."
+          "liked": "This reports what happened in the past as a fact in its own right. I am predicting their reaction when they see the surprise.",
+          "like": "This presents the action as a regular pattern or a general fact. I am predicting their reaction when they see the surprise.",
+          "will have liked": "This suggests a future checkpoint at which we can look back on a completed result. I am predicting their reaction when they see the surprise."
         },
         "note": [
           "Meaning",
@@ -3537,11 +3563,11 @@
           "Present Simple",
           "Future Perfect"
         ],
-        "why": "“I will answer the door” makes a prediction, offer or decision about the future. Compare “answered”, which reports an event in a finished past period.",
+        "why": "The doorbell prompts me to volunteer on the spot.",
         "errors": {
-          "answered": "“answered” reports an event in a finished past period.",
-          "answer": "“answer” describes a routine, a fact or a regular schedule.",
-          "will have answered": "“will have answered” looks forward to a result already achieved by a future point."
+          "answered": "This reports what happened in the past as a fact in its own right. The doorbell prompts me to volunteer on the spot.",
+          "answer": "This presents the action as a regular pattern or a general fact. The doorbell prompts me to volunteer on the spot.",
+          "will have answered": "This suggests a future checkpoint at which we can look back on a completed result. The doorbell prompts me to volunteer on the spot."
         },
         "note": [
           "Meaning",
@@ -3575,11 +3601,11 @@
           "Present Simple",
           "Future Perfect"
         ],
-        "why": "“Sales will rise again” makes a prediction, offer or decision about the future. Compare “rose”, which reports an event in a finished past period.",
+        "why": "A further rise in sales is what I expect.",
         "errors": {
-          "rose": "“rose” reports an event in a finished past period.",
-          "rise": "“rise” describes a routine, a fact or a regular schedule.",
-          "will have risen": "“will have risen” looks forward to a result already achieved by a future point."
+          "rose": "This reports what happened in the past as a fact in its own right. A further rise in sales is what I expect.",
+          "rise": "This presents the action as a regular pattern or a general fact. A further rise in sales is what I expect.",
+          "will have risen": "This suggests a future checkpoint at which we can look back on a completed result. A further rise in sales is what I expect."
         },
         "note": [
           "Meaning",
@@ -3613,11 +3639,11 @@
           "Past Continuous",
           "Present Continuous"
         ],
-        "why": "“We will be flying over Spain” shows an activity in progress at a particular future time. Compare “will have been flying”, which measures how long an activity will have been going on by a future point.",
+        "why": "Picture the plane in mid-flight over Spain at that future moment.",
         "errors": {
-          "will have been flying": "“will have been flying” measures how long an activity will have been going on by a future point.",
-          "were flying": "“were flying” shows what was in progress at a past moment.",
-          "are flying": "“are flying” puts us in the middle of an activity now or describes a current arrangement."
+          "will have been flying": "This measures the activity up to a point still in the future. Picture the plane in mid-flight over Spain at that future moment.",
+          "were flying": "This puts us in the middle of the action at a past moment. Picture the plane in mid-flight over Spain at that future moment.",
+          "are flying": "This presents an arrangement and leaves its stage at that future moment implicit. Picture the plane in mid-flight over Spain at that future moment."
         },
         "note": [
           "Meaning",
@@ -3651,11 +3677,11 @@
           "Future Continuous",
           "Past Continuous"
         ],
-        "why": "“I will be sleeping in the tent” shows an activity in progress at a particular future time. Compare “am sleeping”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "Midnight tonight falls in the middle of my sleep in the tent.",
         "errors": {
-          "am sleeping": "“am sleeping” puts us in the middle of an activity now or describes a current arrangement.",
-          "will have been sleeping": "“will have been sleeping” measures how long an activity will have been going on by a future point.",
-          "was sleeping": "“was sleeping” shows what was in progress at a past moment."
+          "am sleeping": "This presents an arrangement and leaves its stage at that future moment implicit. Midnight tonight falls in the middle of my sleep in the tent.",
+          "will have been sleeping": "This measures the activity up to a point still in the future. Midnight tonight falls in the middle of my sleep in the tent.",
+          "was sleeping": "This puts us in the middle of the action at a past moment. Midnight tonight falls in the middle of my sleep in the tent."
         },
         "note": [
           "Meaning",
@@ -3689,11 +3715,11 @@
           "Future Continuous",
           "Past Continuous"
         ],
-        "why": "“The orchestra will be rehearsing on stage” shows an activity in progress at a particular future time. Compare “is rehearsing”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "At six tomorrow the musicians will be partway through rehearsal.",
         "errors": {
-          "is rehearsing": "“is rehearsing” puts us in the middle of an activity now or describes a current arrangement.",
-          "will have been rehearsing": "“will have been rehearsing” measures how long an activity will have been going on by a future point.",
-          "was rehearsing": "“was rehearsing” shows what was in progress at a past moment."
+          "is rehearsing": "This presents an arrangement and leaves its stage at that future moment implicit. At six tomorrow the musicians will be partway through rehearsal.",
+          "will have been rehearsing": "This measures the activity up to a point still in the future. At six tomorrow the musicians will be partway through rehearsal.",
+          "was rehearsing": "This puts us in the middle of the action at a past moment. At six tomorrow the musicians will be partway through rehearsal."
         },
         "note": [
           "Meaning",
@@ -3727,11 +3753,11 @@
           "Future Perfect Continuous",
           "Future Continuous"
         ],
-        "why": "“She will be interviewing a candidate” shows an activity in progress at a particular future time. Compare “was interviewing”, which shows what was in progress at a past moment.",
+        "why": "Your call tomorrow will come during her interview.",
         "errors": {
-          "was interviewing": "“was interviewing” shows what was in progress at a past moment.",
-          "is interviewing": "“is interviewing” puts us in the middle of an activity now or describes a current arrangement.",
-          "will have been interviewing": "“will have been interviewing” measures how long an activity will have been going on by a future point."
+          "was interviewing": "This puts us in the middle of the action at a past moment. Your call tomorrow will come during her interview.",
+          "is interviewing": "This presents an arrangement and leaves its stage at that future moment implicit. Your call tomorrow will come during her interview.",
+          "will have been interviewing": "This measures the activity up to a point still in the future. Your call tomorrow will come during her interview."
         },
         "note": [
           "Meaning",
@@ -3765,11 +3791,11 @@
           "Present Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“They will be sailing across the bay” shows an activity in progress at a particular future time. Compare “were sailing”, which shows what was in progress at a past moment.",
+        "why": "We picture them halfway across the bay.",
         "errors": {
-          "were sailing": "“were sailing” shows what was in progress at a past moment.",
-          "are sailing": "“are sailing” puts us in the middle of an activity now or describes a current arrangement.",
-          "will have been sailing": "“will have been sailing” measures how long an activity will have been going on by a future point."
+          "were sailing": "This puts us in the middle of the action at a past moment. We picture them halfway across the bay.",
+          "are sailing": "This presents an arrangement and leaves its stage at that future moment implicit. We picture them halfway across the bay.",
+          "will have been sailing": "This measures the activity up to a point still in the future. We picture them halfway across the bay."
         },
         "note": [
           "Meaning",
@@ -3803,11 +3829,11 @@
           "Present Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“Noah will be working at the front desk” shows an activity in progress at a particular future time. Compare “was working”, which shows what was in progress at a past moment.",
+        "why": "Our arrival tomorrow falls during Noah’s shift at the desk.",
         "errors": {
-          "was working": "“was working” shows what was in progress at a past moment.",
-          "is working": "“is working” puts us in the middle of an activity now or describes a current arrangement.",
-          "will have been working": "“will have been working” measures how long an activity will have been going on by a future point."
+          "was working": "This puts us in the middle of the action at a past moment. Our arrival tomorrow falls during Noah’s shift at the desk.",
+          "is working": "This presents an arrangement and leaves its stage at that future moment implicit. Our arrival tomorrow falls during Noah’s shift at the desk.",
+          "will have been working": "This measures the activity up to a point still in the future. Our arrival tomorrow falls during Noah’s shift at the desk."
         },
         "note": [
           "Meaning",
@@ -3841,11 +3867,11 @@
           "Past Continuous",
           "Present Continuous"
         ],
-        "why": "“I will be giving a lecture” shows an activity in progress at a particular future time. Compare “will have been giving”, which measures how long an activity will have been going on by a future point.",
+        "why": "The time in question falls in the middle of my lecture.",
         "errors": {
-          "will have been giving": "“will have been giving” measures how long an activity will have been going on by a future point.",
-          "was giving": "“was giving” shows what was in progress at a past moment.",
-          "am giving": "“am giving” puts us in the middle of an activity now or describes a current arrangement."
+          "will have been giving": "This measures the activity up to a point still in the future. The time in question falls in the middle of my lecture.",
+          "was giving": "This puts us in the middle of the action at a past moment. The time in question falls in the middle of my lecture.",
+          "am giving": "This presents an arrangement and leaves its stage at that future moment implicit. The time in question falls in the middle of my lecture."
         },
         "note": [
           "Meaning",
@@ -3879,11 +3905,11 @@
           "Future Continuous",
           "Past Continuous"
         ],
-        "why": "“We will be driving through the Alps” shows an activity in progress at a particular future time. Compare “are driving”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "At this time tomorrow our drive through the Alps will be under way.",
         "errors": {
-          "are driving": "“are driving” puts us in the middle of an activity now or describes a current arrangement.",
-          "will have been driving": "“will have been driving” measures how long an activity will have been going on by a future point.",
-          "were driving": "“were driving” shows what was in progress at a past moment."
+          "are driving": "This presents an arrangement and leaves its stage at that future moment implicit. At this time tomorrow our drive through the Alps will be under way.",
+          "will have been driving": "This measures the activity up to a point still in the future. At this time tomorrow our drive through the Alps will be under way.",
+          "were driving": "This puts us in the middle of the action at a past moment. At this time tomorrow our drive through the Alps will be under way."
         },
         "note": [
           "Meaning",
@@ -3917,11 +3943,11 @@
           "Future Continuous",
           "Past Continuous"
         ],
-        "why": "“The class will be watching a documentary” shows an activity in progress at a particular future time. Compare “is watching”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "why": "We picture the class partway through the documentary.",
         "errors": {
-          "is watching": "“is watching” puts us in the middle of an activity now or describes a current arrangement.",
-          "will have been watching": "“will have been watching” measures how long an activity will have been going on by a future point.",
-          "was watching": "“was watching” shows what was in progress at a past moment."
+          "is watching": "This presents an arrangement and leaves its stage at that future moment implicit. We picture the class partway through the documentary.",
+          "will have been watching": "This measures the activity up to a point still in the future. We picture the class partway through the documentary.",
+          "was watching": "This puts us in the middle of the action at a past moment. We picture the class partway through the documentary."
         },
         "note": [
           "Meaning",
@@ -3955,11 +3981,11 @@
           "Future Continuous",
           "Future Perfect"
         ],
-        "why": "“The printer will have finished the run” looks forward to a result already achieved by a future point. Compare “had finished”, which looks back at a completed event from a later past point.",
+        "why": "At tomorrow’s deadline the whole print run will be ready.",
         "errors": {
-          "had finished": "“had finished” looks back at a completed event from a later past point.",
-          "has finished": "“has finished” connects a result or experience to the present.",
-          "will be finishing": "“will be finishing” shows an activity in progress at a particular future time."
+          "had finished": "This places the event before a second point in the past. We would need a reason to look back from that point. At tomorrow’s deadline the whole print run will be ready.",
+          "has finished": "This takes stock of the result or experience as of today. At tomorrow’s deadline the whole print run will be ready.",
+          "will be finishing": "This puts us in the middle of the action and leaves open whether the target will be reached in time. At tomorrow’s deadline the whole print run will be ready."
         },
         "note": [
           "Meaning",
@@ -3993,11 +4019,11 @@
           "Present Perfect",
           "Future Continuous"
         ],
-        "why": "“We will have saved enough money” looks forward to a result already achieved by a future point. Compare “had saved”, which looks back at a completed event from a later past point.",
+        "why": "June is the point at which our savings will already cover the cost.",
         "errors": {
-          "had saved": "“had saved” looks back at a completed event from a later past point.",
-          "have saved": "“have saved” connects a result or experience to the present.",
-          "will be saving": "“will be saving” shows an activity in progress at a particular future time."
+          "had saved": "This places the event before a second point in the past. We would need a reason to look back from that point. June is the point at which our savings will already cover the cost.",
+          "have saved": "This takes stock of the result or experience as of today. June is the point at which our savings will already cover the cost.",
+          "will be saving": "This puts us in the middle of the action and leaves open whether the target will be reached in time. June is the point at which our savings will already cover the cost."
         },
         "note": [
           "Meaning",
@@ -4031,11 +4057,11 @@
           "Present Perfect",
           "Future Continuous"
         ],
-        "why": "“I will have written ten chapters” looks forward to a result already achieved by a future point. Compare “had written”, which looks back at a completed event from a later past point.",
+        "why": "Ten counts the chapters that will be complete by then.",
         "errors": {
-          "had written": "“had written” looks back at a completed event from a later past point.",
-          "have written": "“have written” connects a result or experience to the present.",
-          "will be writing": "“will be writing” shows an activity in progress at a particular future time."
+          "had written": "This places the event before a second point in the past. We would need a reason to look back from that point. Ten counts the chapters that will be complete by then.",
+          "have written": "This takes stock of the result or experience as of today. Ten counts the chapters that will be complete by then.",
+          "will be writing": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Ten counts the chapters that will be complete by then."
         },
         "note": [
           "Meaning",
@@ -4069,11 +4095,11 @@
           "Past Perfect",
           "Present Perfect"
         ],
-        "why": "“They will have built the bridge” looks forward to a result already achieved by a future point. Compare “will be building”, which shows an activity in progress at a particular future time.",
+        "why": "Next summer we expect to see a finished bridge.",
         "errors": {
-          "will be building": "“will be building” shows an activity in progress at a particular future time.",
-          "had built": "“had built” looks back at a completed event from a later past point.",
-          "have built": "“have built” connects a result or experience to the present."
+          "will be building": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Next summer we expect to see a finished bridge.",
+          "had built": "This places the event before a second point in the past. We would need a reason to look back from that point. Next summer we expect to see a finished bridge.",
+          "have built": "This takes stock of the result or experience as of today. Next summer we expect to see a finished bridge."
         },
         "note": [
           "Meaning",
@@ -4107,11 +4133,11 @@
           "Future Perfect",
           "Past Perfect"
         ],
-        "why": "“Mila will have submitted her application” looks forward to a result already achieved by a future point. Compare “has submitted”, which connects a result or experience to the present.",
+        "why": "Mila’s application will already be in by that future point.",
         "errors": {
-          "has submitted": "“has submitted” connects a result or experience to the present.",
-          "will be submitting": "“will be submitting” shows an activity in progress at a particular future time.",
-          "had submitted": "“had submitted” looks back at a completed event from a later past point."
+          "has submitted": "This takes stock of the result or experience as of today. Mila’s application will already be in by that future point.",
+          "will be submitting": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Mila’s application will already be in by that future point.",
+          "had submitted": "This places the event before a second point in the past. We would need a reason to look back from that point. Mila’s application will already be in by that future point."
         },
         "note": [
           "Meaning",
@@ -4145,11 +4171,11 @@
           "Future Perfect",
           "Past Perfect"
         ],
-        "why": "“The guests will have left the hotel” looks forward to a result already achieved by a future point. Compare “have left”, which connects a result or experience to the present.",
+        "why": "By that future moment the guests will be gone.",
         "errors": {
-          "have left": "“have left” connects a result or experience to the present.",
-          "will be leaving": "“will be leaving” shows an activity in progress at a particular future time.",
-          "had left": "“had left” looks back at a completed event from a later past point."
+          "have left": "This takes stock of the result or experience as of today. By that future moment the guests will be gone.",
+          "will be leaving": "This puts us in the middle of the action and leaves open whether the target will be reached in time. By that future moment the guests will be gone.",
+          "had left": "This places the event before a second point in the past. We would need a reason to look back from that point. By that future moment the guests will be gone."
         },
         "note": [
           "Meaning",
@@ -4183,11 +4209,11 @@
           "Future Continuous",
           "Future Perfect"
         ],
-        "why": "“He will have paid the final instalment” looks forward to a result already achieved by a future point. Compare “had paid”, which looks back at a completed event from a later past point.",
+        "why": "The last payment will be complete before the appointment.",
         "errors": {
-          "had paid": "“had paid” looks back at a completed event from a later past point.",
-          "has paid": "“has paid” connects a result or experience to the present.",
-          "will be paying": "“will be paying” shows an activity in progress at a particular future time."
+          "had paid": "This places the event before a second point in the past. We would need a reason to look back from that point. The last payment will be complete before the appointment.",
+          "has paid": "This takes stock of the result or experience as of today. The last payment will be complete before the appointment.",
+          "will be paying": "This puts us in the middle of the action and leaves open whether the target will be reached in time. The last payment will be complete before the appointment."
         },
         "note": [
           "Meaning",
@@ -4221,11 +4247,11 @@
           "Present Perfect",
           "Future Continuous"
         ],
-        "why": "“We will have planted a hundred trees” looks forward to a result already achieved by a future point. Compare “had planted”, which looks back at a completed event from a later past point.",
+        "why": "A hundred trees is the total we expect to have in the ground by next winter.",
         "errors": {
-          "had planted": "“had planted” looks back at a completed event from a later past point.",
-          "have planted": "“have planted” connects a result or experience to the present.",
-          "will be planting": "“will be planting” shows an activity in progress at a particular future time."
+          "had planted": "This places the event before a second point in the past. We would need a reason to look back from that point. A hundred trees is the total we expect to have in the ground by next winter.",
+          "have planted": "This takes stock of the result or experience as of today. A hundred trees is the total we expect to have in the ground by next winter.",
+          "will be planting": "This puts us in the middle of the action and leaves open whether the target will be reached in time. A hundred trees is the total we expect to have in the ground by next winter."
         },
         "note": [
           "Meaning",
@@ -4259,11 +4285,11 @@
           "Present Perfect",
           "Future Continuous"
         ],
-        "why": "“I will have completed the course” looks forward to a result already achieved by a future point. Compare “had completed”, which looks back at a completed event from a later past point.",
+        "why": "By then the entire course will be behind me.",
         "errors": {
-          "had completed": "“had completed” looks back at a completed event from a later past point.",
-          "have completed": "“have completed” connects a result or experience to the present.",
-          "will be completing": "“will be completing” shows an activity in progress at a particular future time."
+          "had completed": "This places the event before a second point in the past. We would need a reason to look back from that point. By then the entire course will be behind me.",
+          "have completed": "This takes stock of the result or experience as of today. By then the entire course will be behind me.",
+          "will be completing": "This puts us in the middle of the action and leaves open whether the target will be reached in time. By then the entire course will be behind me."
         },
         "note": [
           "Meaning",
@@ -4297,11 +4323,11 @@
           "Past Perfect",
           "Present Perfect"
         ],
-        "why": "“The tide will have covered the path” looks forward to a result already achieved by a future point. Compare “will be covering”, which shows an activity in progress at a particular future time.",
+        "why": "When we return the path will already be under water.",
         "errors": {
-          "will be covering": "“will be covering” shows an activity in progress at a particular future time.",
-          "had covered": "“had covered” looks back at a completed event from a later past point.",
-          "has covered": "“has covered” connects a result or experience to the present."
+          "will be covering": "This puts us in the middle of the action and leaves open whether the target will be reached in time. When we return the path will already be under water.",
+          "had covered": "This places the event before a second point in the past. We would need a reason to look back from that point. When we return the path will already be under water.",
+          "has covered": "This takes stock of the result or experience as of today. When we return the path will already be under water."
         },
         "note": [
           "Meaning",
@@ -4335,11 +4361,11 @@
           "Future Perfect Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“We will have been walking for six hours” measures how long an activity will have been going on by a future point. Compare “have been walking”, which looks back from now at the time spent on an activity.",
+        "why": "Six hours measures the walking time accumulated by the rest stop.",
         "errors": {
-          "have been walking": "“have been walking” looks back from now at the time spent on an activity.",
-          "will be walking": "“will be walking” shows an activity in progress at a particular future time.",
-          "had been walking": "“had been walking” looks back from a past moment at the duration of an activity."
+          "have been walking": "This follows the activity up to now and can explain evidence we see today. Six hours measures the walking time accumulated by the rest stop.",
+          "will be walking": "This pictures the activity at that moment without measuring the time leading up to it. Six hours measures the walking time accumulated by the rest stop.",
+          "had been walking": "This traces the activity leading up to a past moment. Six hours measures the walking time accumulated by the rest stop."
         },
         "note": [
           "Meaning",
@@ -4373,11 +4399,11 @@
           "Future Perfect Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“I will have been teaching here for a decade” measures how long an activity will have been going on by a future point. Compare “have been teaching”, which looks back from now at the time spent on an activity.",
+        "why": "Next September marks ten years of teaching here.",
         "errors": {
-          "have been teaching": "“have been teaching” looks back from now at the time spent on an activity.",
-          "will be teaching": "“will be teaching” shows an activity in progress at a particular future time.",
-          "had been teaching": "“had been teaching” looks back from a past moment at the duration of an activity."
+          "have been teaching": "This follows the activity up to now and can explain evidence we see today. Next September marks ten years of teaching here.",
+          "will be teaching": "This pictures the activity at that moment without measuring the time leading up to it. Next September marks ten years of teaching here.",
+          "had been teaching": "This traces the activity leading up to a past moment. Next September marks ten years of teaching here."
         },
         "note": [
           "Meaning",
@@ -4411,11 +4437,11 @@
           "Future Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“The baby will have been sleeping for two hours” measures how long an activity will have been going on by a future point. Compare “had been sleeping”, which looks back from a past moment at the duration of an activity.",
+        "why": "We measure the baby’s sleep from the start of the nap up to then.",
         "errors": {
-          "had been sleeping": "“had been sleeping” looks back from a past moment at the duration of an activity.",
-          "has been sleeping": "“has been sleeping” looks back from now at the time spent on an activity.",
-          "will be sleeping": "“will be sleeping” shows an activity in progress at a particular future time."
+          "had been sleeping": "This traces the activity leading up to a past moment. We measure the baby’s sleep from the start of the nap up to then.",
+          "has been sleeping": "This follows the activity up to now and can explain evidence we see today. We measure the baby’s sleep from the start of the nap up to then.",
+          "will be sleeping": "This pictures the activity at that moment without measuring the time leading up to it. We measure the baby’s sleep from the start of the nap up to then."
         },
         "note": [
           "Meaning",
@@ -4449,11 +4475,11 @@
           "Present Perfect Continuous",
           "Future Continuous"
         ],
-        "why": "“They will have been digging for a month” measures how long an activity will have been going on by a future point. Compare “had been digging”, which looks back from a past moment at the duration of an activity.",
+        "why": "A month measures the time spent digging by that future date.",
         "errors": {
-          "had been digging": "“had been digging” looks back from a past moment at the duration of an activity.",
-          "have been digging": "“have been digging” looks back from now at the time spent on an activity.",
-          "will be digging": "“will be digging” shows an activity in progress at a particular future time."
+          "had been digging": "This traces the activity leading up to a past moment. A month measures the time spent digging by that future date.",
+          "have been digging": "This follows the activity up to now and can explain evidence we see today. A month measures the time spent digging by that future date.",
+          "will be digging": "This pictures the activity at that moment without measuring the time leading up to it. A month measures the time spent digging by that future date."
         },
         "note": [
           "Meaning",
@@ -4487,11 +4513,11 @@
           "Present Perfect Continuous",
           "Future Continuous"
         ],
-        "why": "“Anna will have been training for a year” measures how long an activity will have been going on by a future point. Compare “had been training”, which looks back from a past moment at the duration of an activity.",
+        "why": "The year of training leads up to Anna’s first race.",
         "errors": {
-          "had been training": "“had been training” looks back from a past moment at the duration of an activity.",
-          "has been training": "“has been training” looks back from now at the time spent on an activity.",
-          "will be training": "“will be training” shows an activity in progress at a particular future time."
+          "had been training": "This traces the activity leading up to a past moment. The year of training leads up to Anna’s first race.",
+          "has been training": "This follows the activity up to now and can explain evidence we see today. The year of training leads up to Anna’s first race.",
+          "will be training": "This pictures the activity at that moment without measuring the time leading up to it. The year of training leads up to Anna’s first race."
         },
         "note": [
           "Meaning",
@@ -4525,11 +4551,11 @@
           "Past Perfect Continuous",
           "Present Perfect Continuous"
         ],
-        "why": "“The machine will have been running for 48 hours” measures how long an activity will have been going on by a future point. Compare “will be running”, which shows an activity in progress at a particular future time.",
+        "why": "The machine’s running time will add up to 48 hours by then.",
         "errors": {
-          "will be running": "“will be running” shows an activity in progress at a particular future time.",
-          "had been running": "“had been running” looks back from a past moment at the duration of an activity.",
-          "has been running": "“has been running” looks back from now at the time spent on an activity."
+          "will be running": "This pictures the activity at that moment without measuring the time leading up to it. The machine’s running time will add up to 48 hours by then.",
+          "had been running": "This traces the activity leading up to a past moment. The machine’s running time will add up to 48 hours by then.",
+          "has been running": "This follows the activity up to now and can explain evidence we see today. The machine’s running time will add up to 48 hours by then."
         },
         "note": [
           "Meaning",
@@ -4563,11 +4589,11 @@
           "Future Perfect Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“We will have been driving since dawn” measures how long an activity will have been going on by a future point. Compare “have been driving”, which looks back from now at the time spent on an activity.",
+        "why": "Driving since dawn explains why we will be tired on arrival tonight.",
         "errors": {
-          "have been driving": "“have been driving” looks back from now at the time spent on an activity.",
-          "will be driving": "“will be driving” shows an activity in progress at a particular future time.",
-          "had been driving": "“had been driving” looks back from a past moment at the duration of an activity."
+          "have been driving": "This follows the activity up to now and can explain evidence we see today. Driving since dawn explains why we will be tired on arrival tonight.",
+          "will be driving": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. Driving since dawn explains why we will be tired on arrival tonight.",
+          "had been driving": "This traces the activity leading up to a past moment. Driving since dawn explains why we will be tired on arrival tonight."
         },
         "note": [
           "Meaning",
@@ -4576,7 +4602,10 @@
           "We will have been driving since dawn."
         ],
         "rule": 1,
-        "clue": "tired when we arrive tonight"
+        "clue": "tired when we arrive tonight",
+        "incorrect": [
+          "will be driving"
+        ]
       },
       {
         "verb": "practise",
@@ -4601,11 +4630,11 @@
           "Future Perfect Continuous",
           "Past Perfect Continuous"
         ],
-        "why": "“The musicians will have been practising for weeks” measures how long an activity will have been going on by a future point. Compare “have been practising”, which looks back from now at the time spent on an activity.",
+        "why": "Weeks of practice lead up to next month’s show.",
         "errors": {
-          "have been practising": "“have been practising” looks back from now at the time spent on an activity.",
-          "will be practising": "“will be practising” shows an activity in progress at a particular future time.",
-          "had been practising": "“had been practising” looks back from a past moment at the duration of an activity."
+          "have been practising": "This follows the activity up to now and can explain evidence we see today. Weeks of practice lead up to next month’s show.",
+          "will be practising": "This pictures the activity at that moment without measuring the time leading up to it. Weeks of practice lead up to next month’s show.",
+          "had been practising": "This traces the activity leading up to a past moment. Weeks of practice lead up to next month’s show."
         },
         "note": [
           "Meaning",
@@ -4639,11 +4668,11 @@
           "Future Continuous",
           "Future Perfect Continuous"
         ],
-        "why": "“I will have been standing for four hours” measures how long an activity will have been going on by a future point. Compare “had been standing”, which looks back from a past moment at the duration of an activity.",
+        "why": "Four hours measures how long I will have been on my feet by then.",
         "errors": {
-          "had been standing": "“had been standing” looks back from a past moment at the duration of an activity.",
-          "have been standing": "“have been standing” looks back from now at the time spent on an activity.",
-          "will be standing": "“will be standing” shows an activity in progress at a particular future time."
+          "had been standing": "This traces the activity leading up to a past moment. Four hours measures how long I will have been on my feet by then.",
+          "have been standing": "This follows the activity up to now and can explain evidence we see today. Four hours measures how long I will have been on my feet by then.",
+          "will be standing": "This pictures the activity at that moment without measuring the time leading up to it. Four hours measures how long I will have been on my feet by then."
         },
         "note": [
           "Meaning",
@@ -4677,11 +4706,11 @@
           "Present Perfect Continuous",
           "Future Continuous"
         ],
-        "why": "“The research team will have been collecting samples for a year” measures how long an activity will have been going on by a future point. Compare “had been collecting”, which looks back from a past moment at the duration of an activity.",
+        "why": "The review marks a full year of collecting samples for the team.",
         "errors": {
-          "had been collecting": "“had been collecting” looks back from a past moment at the duration of an activity.",
-          "has been collecting": "“has been collecting” looks back from now at the time spent on an activity.",
-          "will be collecting": "“will be collecting” shows an activity in progress at a particular future time."
+          "had been collecting": "This traces the activity leading up to a past moment. The review marks a full year of collecting samples for the team.",
+          "has been collecting": "This follows the activity up to now and can explain evidence we see today. The review marks a full year of collecting samples for the team.",
+          "will be collecting": "This pictures the activity at that moment without measuring the time leading up to it. The review marks a full year of collecting samples for the team."
         },
         "note": [
           "Meaning",

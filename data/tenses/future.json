@@ -13,7 +13,14 @@
       "Present Simple",
       "carry",
       "help",
-      1
+      1,
+      {
+        "errors": {
+          "am carrying": "This sounds as though plans are already in place. You see a problem and offer help on the spot.",
+          "carry": "This presents the action as a regular pattern or a general fact. You see a problem and offer help on the spot."
+        },
+        "incorrect": []
+      }
     ],
     [
       "You want my word? I promise I ___ (return) your jacket tomorrow morning.",
@@ -28,7 +35,14 @@
       "Present Simple",
       "return",
       "clothing",
-      2
+      2,
+      {
+        "errors": {
+          "am returning": "This sounds as though plans are already in place. You give your word about a future action.",
+          "return": "This presents the action as a regular pattern or a general fact. You give your word about a future action."
+        },
+        "incorrect": []
+      }
     ],
     [
       "No milk left? I had no idea. OK, I ___ (buy) some on my way home.",
@@ -43,7 +57,14 @@
       "Future Continuous",
       "will be buying",
       "shopping",
-      1
+      1,
+      {
+        "errors": {
+          "buy": "This presents the action as a regular pattern or a general fact. The speaker decides what to do on hearing the news.",
+          "will be buying": "This pictures an expected course of events already under way at a future time. The speaker decides what to do on hearing the news."
+        },
+        "incorrect": []
+      }
     ],
     [
       "I bet the twins ___ (love) their surprise the moment they open it tomorrow.",
@@ -58,7 +79,16 @@
       "Present Simple",
       "love",
       "family",
-      0
+      0,
+      {
+        "errors": {
+          "will be loving": "This describes a state. A continuous form would treat it as an activity. You are predicting the twins' reaction to a gift they have yet to see.",
+          "love": "This presents the action as a regular pattern or a general fact. You are predicting the twins' reaction to a gift they have yet to see."
+        },
+        "incorrect": [
+          "will be loving"
+        ]
+      }
     ],
     [
       "Let's decide on a backup now. If the printer breaks again tomorrow, we ___ (use) the one upstairs.",
@@ -73,7 +103,14 @@
       "Present Continuous",
       "are using",
       "office",
-      0
+      0,
+      {
+        "errors": {
+          "use": "This presents the action as a regular pattern or a general fact. Using the other printer is the future result of a possible problem.",
+          "are using": "This sounds as though plans are already in place. Using the other printer is the future result of a possible problem."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Which soup would you like? Let me think... OK, I ___ (take) the tomato soup, please.",
@@ -88,7 +125,14 @@
       "Present Simple",
       "take",
       "dining",
-      1
+      1,
+      {
+        "errors": {
+          "am taking": "This sounds as though plans are already in place. The customer makes a choice while ordering.",
+          "take": "This presents the action as a regular pattern or a general fact. The customer makes a choice while ordering."
+        },
+        "incorrect": []
+      }
     ],
     [
       "I think the new bridge ___ (reduce) travel times once it opens next year.",
@@ -103,7 +147,14 @@
       "Present Continuous",
       "is reducing",
       "transport",
-      0
+      0,
+      {
+        "errors": {
+          "has reduced": "This takes stock of the result or experience as of today. The speaker predicts an effect of a bridge that has yet to open.",
+          "is reducing": "This sounds as though plans are already in place. The speaker predicts an effect of a bridge that has yet to open."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Oh, the doorbell! Stay where you are. I ___ (get) it.",
@@ -118,7 +169,14 @@
       "Future Continuous",
       "will be getting",
       "home",
-      1
+      1,
+      {
+        "errors": {
+          "am getting": "This sounds as though plans are already in place. The speaker volunteers to answer the door on hearing the bell.",
+          "will be getting": "This pictures an expected course of events already under way at a future time. The speaker volunteers to answer the door on hearing the bell."
+        },
+        "incorrect": []
+      }
     ],
     [
       "I promise I ___ (keep) your secret. You can trust me.",
@@ -133,7 +191,14 @@
       "Future Perfect",
       "will have kept",
       "friendship",
-      2
+      2,
+      {
+        "errors": {
+          "keep": "This presents the action as a regular pattern or a general fact. Will expresses a commitment about future behaviour.",
+          "will have kept": "This suggests a future checkpoint at which we can look back on a completed result. Will expresses a commitment about future behaviour."
+        },
+        "incorrect": []
+      }
     ],
     [
       "You've run out of chairs? In that case, I ___ (bring) two from next door.",
@@ -148,7 +213,14 @@
       "Future Continuous",
       "will be bringing",
       "party",
-      1
+      1,
+      {
+        "errors": {
+          "brought": "This reports what happened in the past as a fact in its own right. The speaker decides to help on hearing about the shortage.",
+          "will be bringing": "This pictures an expected course of events already under way at a future time. The speaker decides to help on hearing about the shortage."
+        },
+        "incorrect": []
+      }
     ]
   ],
   "Future Continuous": [
@@ -165,7 +237,14 @@
       "Future Perfect Continuous",
       "will have been flying",
       "travel",
-      0
+      0,
+      {
+        "errors": {
+          "fly": "This presents the action as a regular pattern or a general fact. Four is in the middle of tomorrow's flight.",
+          "will have been flying": "This measures the activity up to a point still in the future. Four is in the middle of tomorrow's flight."
+        },
+        "incorrect": []
+      }
     ],
     [
       "At this time next week, we ___ (explore) the old town, halfway through our walking tour of its streets.",
@@ -180,7 +259,14 @@
       "Future Perfect Continuous",
       "will have been exploring",
       "tourism",
-      0
+      0,
+      {
+        "errors": {
+          "explore": "This presents the action as a regular pattern or a general fact. Imagine the walk in progress next week.",
+          "will have been exploring": "This measures the activity up to a point still in the future. Imagine the walk in progress next week."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Look for me in the crowd at the gate tomorrow. I ___ (wear) a bright orange hat when you arrive, so you can spot me straight away.",
@@ -195,7 +281,14 @@
       "Future Perfect",
       "will have worn",
       "clothing",
-      0
+      0,
+      {
+        "errors": {
+          "wear": "This presents the action as a regular pattern or a general fact. The hat will be on my head at the moment you see me.",
+          "will have worn": "This suggests the activity will already be over at the time in question. The hat will be on my head at the moment you see me."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Please avoid the studio at three tomorrow. We ___ (record) the show then, with another hour to go.",
@@ -210,7 +303,14 @@
       "Future Perfect Continuous",
       "will have been recording",
       "media",
-      0
+      0,
+      {
+        "errors": {
+          "record": "This presents the action as a regular pattern or a general fact. The microphones will still be on at three.",
+          "will have been recording": "This measures the activity up to a point still in the future. The microphones will still be on at three."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Picture the concert halfway through the second song. This time tomorrow, you ___ (sit) in the front row, singing along.",
@@ -225,7 +325,14 @@
       "Future Perfect",
       "will have sat",
       "music",
-      0
+      0,
+      {
+        "errors": {
+          "sit": "This presents the action as a regular pattern or a general fact. Picture yourself in your seat during the concert tomorrow.",
+          "will have sat": "This suggests the activity will already be over at the time in question. Picture yourself in your seat during the concert tomorrow."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The bridge repairs start next Monday and end on Friday. On Wednesday morning the crew ___ (repair) the bridge, with two days of work left.",
@@ -240,7 +347,14 @@
       "Future Perfect Continuous",
       "will have been repairing",
       "construction",
-      0
+      0,
+      {
+        "errors": {
+          "repairs": "This presents the action as a regular pattern or a general fact. Wednesday falls in the middle of the repair work.",
+          "will have been repairing": "This measures the activity up to a point still in the future. Wednesday falls in the middle of the repair work."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Don't phone at nine tomorrow. I ___ (teach) a class from half past eight until ten.",
@@ -255,7 +369,14 @@
       "Future Perfect Continuous",
       "will have been teaching",
       "education",
-      0
+      0,
+      {
+        "errors": {
+          "teach": "This presents the action as a regular pattern or a general fact. Nine falls in the middle of the lesson.",
+          "will have been teaching": "This measures the activity up to a point still in the future. Nine falls in the middle of the lesson."
+        },
+        "incorrect": []
+      }
     ],
     [
       "This time next Saturday, we ___ (sail) across the bay. We'll still be halfway to the island.",
@@ -270,7 +391,14 @@
       "Future Perfect Continuous",
       "will have been sailing",
       "water",
-      0
+      0,
+      {
+        "errors": {
+          "sail": "This presents the action as a regular pattern or a general fact. The speaker imagines the crossing in progress at a particular future time.",
+          "will have been sailing": "This measures the activity up to a point still in the future. The speaker imagines the crossing in progress at a particular future time."
+        },
+        "incorrect": []
+      }
     ],
     [
       "At midnight tonight, the nurses ___ (work) the night shift. It starts at ten and ends at six.",
@@ -285,7 +413,14 @@
       "Present Simple",
       "work",
       "health",
-      0
+      0,
+      {
+        "errors": {
+          "were working": "This puts us in the middle of the action at a past moment. Midnight falls inside the upcoming shift.",
+          "work": "This presents the action as a regular pattern or a general fact. Midnight falls inside the upcoming shift."
+        },
+        "incorrect": []
+      }
     ],
     [
       "When you arrive tomorrow, look for me in the lobby. I ___ (wait) by the big clock.",
@@ -300,7 +435,14 @@
       "Present Simple",
       "wait",
       "meetings",
-      0
+      0,
+      {
+        "errors": {
+          "have waited": "This takes stock of the result or experience as of today. The wait will be in progress when the visitor arrives.",
+          "wait": "This presents the action as a regular pattern or a general fact. The wait will be in progress when the visitor arrives."
+        },
+        "incorrect": []
+      }
     ]
   ],
   "Future Perfect": [
@@ -317,7 +459,14 @@
       "Present Perfect",
       "has begun",
       "cinema",
-      0
+      0,
+      {
+        "errors": {
+          "will begin": "This predicts what will happen. The perfect form makes it explicit that we are looking back at a result from a future point. The film starts before you arrive, so you miss the first scene.",
+          "has begun": "This takes stock of the result or experience as of today. The film starts before you arrive, so you miss the first scene."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Our club already has 480 trees in the ground and only 20 left to plant. By the end of next month, our club ___ (plant) a total of 500 trees.",
@@ -332,7 +481,14 @@
       "Present Perfect",
       "have planted",
       "gardening",
-      1
+      1,
+      {
+        "errors": {
+          "will be planting": "This puts us in the middle of the action and leaves open whether the target will be reached in time. We count all the trees in the ground by a future date.",
+          "have planted": "This takes stock of the result or experience as of today. We count all the trees in the ground by a future date."
+        },
+        "incorrect": []
+      }
     ],
     [
       "We bought this house nearly twenty years ago. Next April, we ___ (own) it for exactly twenty years.",
@@ -347,7 +503,16 @@
       "Present Perfect",
       "have owned",
       "housing",
-      2
+      2,
+      {
+        "errors": {
+          "will have been owning": "This describes a state. A continuous form would treat it as an activity. April is the future point when our time as owners reaches twenty years.",
+          "have owned": "This takes stock of the result or experience as of today. April is the future point when our time as owners reaches twenty years."
+        },
+        "incorrect": [
+          "will have been owning"
+        ]
+      }
     ],
     [
       "The last bus leaves at nine tonight. By the time our meeting ends at ten, it ___ (leave) the station.",
@@ -362,7 +527,14 @@
       "Present Perfect",
       "has left",
       "transport",
-      0
+      0,
+      {
+        "errors": {
+          "will leave": "This predicts what will happen. The perfect form makes it explicit that we are looking back at a result from a future point. The bus leaves an hour before the meeting ends.",
+          "has left": "This takes stock of the result or experience as of today. The bus leaves an hour before the meeting ends."
+        },
+        "incorrect": []
+      }
     ],
     [
       "By my next birthday, I ___ (read) all twelve books in the series, including the last page of the final book.",
@@ -377,7 +549,14 @@
       "Present Perfect",
       "have read",
       "reading",
-      1
+      1,
+      {
+        "errors": {
+          "will be reading": "This puts us in the middle of the action and leaves open whether the target will be reached in time. The goal is to finish the entire series by my birthday.",
+          "have read": "This takes stock of the result or experience as of today. The goal is to finish the entire series by my birthday."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The host gets the result an hour in advance. By the start of the award ceremony tomorrow, the judges ___ (choose) the winner.",
@@ -392,7 +571,14 @@
       "Present Perfect",
       "have chosen",
       "competition",
-      0
+      0,
+      {
+        "errors": {
+          "will choose": "This predicts what will happen. The perfect form makes it explicit that we are looking back at a result from a future point. The decision will be complete before the announcement.",
+          "have chosen": "This takes stock of the result or experience as of today. The decision will be complete before the announcement."
+        },
+        "incorrect": []
+      }
     ],
     [
       "By the time you wake up tomorrow, the bakery ___ (open) for the day. You'll be able to go straight in.",
@@ -407,7 +593,14 @@
       "Present Perfect",
       "has opened",
       "business",
-      0
+      0,
+      {
+        "errors": {
+          "will open": "This predicts what will happen. The perfect form makes it explicit that we are looking back at a result from a future point. The opening will be complete by the time the listener wakes up.",
+          "has opened": "This takes stock of the result or experience as of today. The opening will be complete by the time the listener wakes up."
+        },
+        "incorrect": []
+      }
     ],
     [
       "By the end of next week, we ___ (deliver) a total of 500 meals, including the 450 already delivered.",
@@ -422,7 +615,14 @@
       "Present Perfect",
       "have delivered",
       "charity",
-      1
+      1,
+      {
+        "errors": {
+          "will have been delivering": "This measures the activity up to a point still in the future. The total includes past deliveries and the ones due next week.",
+          "have delivered": "This takes stock of the result or experience as of today. The total includes past deliveries and the ones due next week."
+        },
+        "incorrect": []
+      }
     ],
     [
       "On our next anniversary, we ___ (know) each other for exactly twenty years.",
@@ -431,13 +631,22 @@
       "Future Perfect Continuous",
       "will have been knowing",
       "The anniversary measures the length of a state that began in the past.",
-      "Know describes a relationship here, so it does not normally take a continuous form.",
+      "This describes a state. A continuous form would treat it as an activity. The anniversary measures the length of a state that began in the past.",
       "Future Simple",
       "will know",
       "Present Perfect",
       "have known",
       "relationships",
-      2
+      2,
+      {
+        "errors": {
+          "will know": "This predicts what will happen. The perfect form makes it explicit that we are looking back at a result from a future point. The anniversary measures the length of a state that began in the past.",
+          "have known": "This takes stock of the result or experience as of today. The anniversary measures the length of a state that began in the past."
+        },
+        "incorrect": [
+          "will have been knowing"
+        ]
+      }
     ],
     [
       "One more chapter tomorrow and by bedtime I ___ (write) ten chapters in all.",
@@ -452,7 +661,14 @@
       "Present Perfect",
       "have written",
       "writing",
-      1
+      1,
+      {
+        "errors": {
+          "will have been writing": "This measures the activity up to a point still in the future. The speaker counts finished chapters up to tomorrow's bedtime. The participle is written.",
+          "have written": "This takes stock of the result or experience as of today. The speaker counts finished chapters up to tomorrow's bedtime. The participle is written."
+        },
+        "incorrect": []
+      }
     ]
   ],
   "Future Perfect Continuous": [
@@ -469,7 +685,14 @@
       "Present Continuous",
       "are climbing",
       "outdoors",
-      0
+      0,
+      {
+        "errors": {
+          "have been climbing": "This follows the activity up to now and can explain evidence we see today. We measure the climb from seven up to ten while it is still in progress.",
+          "are climbing": "This invites us to picture the activity under way now or as a current arrangement. We measure the climb from seven up to ten while it is still in progress."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Give Mia some water after tomorrow's speech. By then she ___ (speak) for ninety minutes without a break.",
@@ -484,7 +707,14 @@
       "Present Continuous",
       "is speaking",
       "speech",
-      0
+      0,
+      {
+        "errors": {
+          "has been speaking": "This follows the activity up to now and can explain evidence we see today. The long stretch of talking explains why Mia will need water.",
+          "is speaking": "This invites us to picture the activity under way now or as a current arrangement. The long stretch of talking explains why Mia will need water."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Ben starts a seven-month marathon programme on 1 March. By next September, Ben ___ (train) for six months, and he will still have a month to go.",
@@ -499,7 +729,14 @@
       "Present Continuous",
       "is training",
       "sport",
-      0
+      0,
+      {
+        "errors": {
+          "has been training": "This follows the activity up to now and can explain evidence we see today. September marks six months of training in a longer programme.",
+          "is training": "This invites us to picture the activity under way now or as a current arrangement. September marks six months of training in a longer programme."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The rain starts at midnight tonight and continues until noon. By breakfast at eight tomorrow, it ___ (rain) for eight hours straight.",
@@ -514,7 +751,14 @@
       "Present Continuous",
       "is raining",
       "weather",
-      1
+      1,
+      {
+        "errors": {
+          "has been raining": "This follows the activity up to now and can explain evidence we see today. At breakfast we look back over eight hours of steady rain.",
+          "is raining": "This invites us to picture the activity under way now or as a current arrangement. At breakfast we look back over eight hours of steady rain."
+        },
+        "incorrect": []
+      }
     ],
     [
       "By the time the doors open at six tonight, the fans ___ (queue) outside since noon.",
@@ -523,13 +767,23 @@
       "Future Continuous",
       "will be queuing",
       "We count the whole wait from noon until the doors open.",
-      "'Will be queuing' gives a picture of the line at six. With 'since noon' we need to connect that moment to the start of the wait.",
+      "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. We count the whole wait from noon until the doors open.",
       "Present Perfect Continuous",
       "have been queuing",
       "Present Continuous",
       "are queuing",
       "events",
-      0
+      0,
+      {
+        "errors": {
+          "have been queuing": "This follows the activity up to now and can explain evidence we see today. We count the whole wait from noon until the doors open.",
+          "are queuing": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. We count the whole wait from noon until the doors open."
+        },
+        "incorrect": [
+          "will be queuing",
+          "are queuing"
+        ]
+      }
     ],
     [
       "My hands may still be blue at dinner tonight, even after I wash them. By then I ___ (dye) fabric all afternoon.",
@@ -544,7 +798,14 @@
       "Present Continuous",
       "am dyeing",
       "crafts",
-      0
+      0,
+      {
+        "errors": {
+          "have been dyeing": "This follows the activity up to now and can explain evidence we see today. An afternoon of working with colour explains the marks you may see tonight.",
+          "am dyeing": "This invites us to picture the activity under way now or as a current arrangement. An afternoon of working with colour explains the marks you may see tonight."
+        },
+        "incorrect": []
+      }
     ],
     [
       "At noon tomorrow, we ___ (walk) for four hours straight, and we'll still have two hours to go.",
@@ -559,7 +820,14 @@
       "Present Continuous",
       "are walking",
       "outdoors",
-      0
+      0,
+      {
+        "errors": {
+          "have been walking": "This follows the activity up to now and can explain evidence we see today. Noon marks four hours of a walk that will continue afterwards.",
+          "are walking": "This invites us to picture the activity under way now or as a current arrangement. Noon marks four hours of a walk that will continue afterwards."
+        },
+        "incorrect": []
+      }
     ],
     [
       "By the next break, the pianist ___ (rehearse) the same passage for ninety minutes without stopping.",
@@ -574,7 +842,14 @@
       "Present Continuous",
       "is rehearsing",
       "music",
-      0
+      0,
+      {
+        "errors": {
+          "has been rehearsing": "This follows the activity up to now and can explain evidence we see today. The duration is measured up to a break that is still ahead.",
+          "is rehearsing": "This invites us to picture the activity under way now or as a current arrangement. The duration is measured up to a break that is still ahead."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Expect my voice to sound tired after tomorrow's concert. By then I ___ (sing) almost nonstop for three hours.",
@@ -589,7 +864,14 @@
       "Present Continuous",
       "am singing",
       "music",
-      1
+      1,
+      {
+        "errors": {
+          "have been singing": "This follows the activity up to now and can explain evidence we see today. The accumulated effort of singing explains the tired voice after the show.",
+          "am singing": "This invites us to picture the activity under way now or as a current arrangement. The accumulated effort of singing explains the tired voice after the show."
+        },
+        "incorrect": []
+      }
     ],
     [
       "By sunrise tomorrow, the crew ___ (pump) water out of the cellar for twelve hours, with no end in sight.",
@@ -604,7 +886,14 @@
       "Present Perfect Continuous",
       "has been pumping",
       "rescue",
-      0
+      0,
+      {
+        "errors": {
+          "had been pumping": "This traces the activity leading up to a past moment. The work will still be underway when the crew reaches the twelve-hour mark tomorrow.",
+          "has been pumping": "This follows the activity up to now and can explain evidence we see today. The work will still be underway when the crew reaches the twelve-hour mark tomorrow."
+        },
+        "incorrect": []
+      }
     ]
   ]
 }

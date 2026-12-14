@@ -30,6 +30,7 @@
         clue:q.clue, ruleText:window.lessons.find(l=>l.name===(meaning?q.tenses[q.answer]:q.skill))?.rules[q.rule]?.title,
         module:"tenses", label:"Tenses", id, history, prompt:q.sentence || q.prompt,
         context:q.context, options:q.options, answer, why:q.why, contrasts:q.contrasts,
+        forms:q.forms, tenses:q.tenses, errors:q.errors, incorrect:q.incorrect, optionTenses:q.optionTenses,
         skill:meaning ? q.tenses[q.answer] : q.skill,
         save(correct, response) {
           const attempt = {modeId:mode.id, questionId:id, skill:q.skill, rule:q.rule ?? q.use ?? null,
@@ -51,7 +52,7 @@
         for (const q of section.questions) {
           add({
             clue:q.clue, ruleText:section.rules[q.rule], module:topic, label:topic === "articles" ? "Articles" : "Conditionals",
-            prompt:q.sentence, options:q.options, answer:q.options[q.answer], errors:q.errors, why:q.why,
+            prompt:q.sentence, options:q.options, answer:q.options[q.answer], errors:q.errors, why:q.why, incorrect:q.incorrect,
             save:correct => window.recordGrammar(topic, section.id, correct, { rule:q.rule, question:q.sentence, mixed:true })
           }, attempts, a => a.question === q.sentence);
         }

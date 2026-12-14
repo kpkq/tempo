@@ -30,15 +30,21 @@
         "answer": 1,
         "why": "This maths rule works every time.",
         "errors": [
-          "The past form suggests a past or imagined case.",
+          "The past form suggests a past or imagined case. This maths rule works every time.",
           "",
-          "Use the present simple for the action in this rule.",
-          "The past perfect looks back at an earlier event. If + present simple, present simple.",
-          "This describes an imagined result. If + present simple, present simple."
+          "Use the present simple for the action in this rule. This maths rule works every time.",
+          "The past perfect looks back at an earlier event. If + present simple, present simple. This maths rule works every time.",
+          "This describes an imagined result. If + present simple, present simple. This maths rule works every time."
         ],
         "verb": "add",
         "rule": 0,
-        "clue": "the number stays the same"
+        "clue": "the number stays the same",
+        "incorrect": [
+          "added",
+          "will add",
+          "had added",
+          "would add"
+        ]
       },
       {
         "sentence": "Our printer always ___ if it runs out of paper.",
@@ -52,15 +58,18 @@
         "answer": 1,
         "why": "Always points to a regular result, and printer is singular.",
         "errors": [
-          "That describes a past habit. This printer still works this way.",
+          "That describes a past habit. This printer still works this way. Always points to a regular result, and printer is singular.",
           "",
-          "Would suggests an imagined result or a past routine.",
-          "This predicts a real future event. If + present simple, present simple.",
-          "This describes an imagined past result. If + present simple, present simple."
+          "Would suggests an imagined result or a past routine. Always points to a regular result, and printer is singular.",
+          "This predicts a real future event. If + present simple, present simple. Always points to a regular result, and printer is singular.",
+          "This describes an imagined past result. If + present simple, present simple. Always points to a regular result, and printer is singular."
         ],
         "verb": "stop",
         "rule": 1,
-        "clue": "always"
+        "clue": "always",
+        "incorrect": [
+          "would have stopped"
+        ]
       },
       {
         "sentence": "If my neighbours ___ away, I usually water their plants.",
@@ -75,14 +84,19 @@
         "why": "Usually tells us what I do each time they go away.",
         "errors": [
           "",
-          "This is a routine, so the condition takes the present simple.",
-          "Were would move the condition into the past or an imagined situation.",
-          "The past perfect looks back at an earlier event. If + present simple, present simple.",
-          "This describes an imagined result. If + present simple, present simple."
+          "This is a routine, so the condition takes the present simple. Usually tells us what I do each time they go away.",
+          "Were would move the condition into the past or an imagined situation. Usually tells us what I do each time they go away.",
+          "The past perfect looks back at an earlier event. If + present simple, present simple. Usually tells us what I do each time they go away.",
+          "This describes an imagined result. If + present simple, present simple. Usually tells us what I do each time they go away."
         ],
         "verb": "be",
         "rule": 0,
-        "clue": "I usually water their plants"
+        "clue": "I usually water their plants",
+        "incorrect": [
+          "will be",
+          "had been",
+          "would be"
+        ]
       },
       {
         "sentence": "Under our current rules, if a player misses a turn, she ___ a point.",
@@ -97,14 +111,17 @@
         "why": "The same rule applies to every missed turn.",
         "errors": [
           "",
-          "Lost describes a result in the past.",
-          "That imagines a different result in a finished game.",
-          "This predicts a real future event. If + present simple, present simple.",
-          "This describes an imagined result. If + present simple, present simple."
+          "Lost describes a result in the past. The same rule applies to every missed turn.",
+          "That imagines a different result in a finished game. The same rule applies to every missed turn.",
+          "This predicts a real future event. If + present simple, present simple. The same rule applies to every missed turn.",
+          "This describes an imagined result. If + present simple, present simple. The same rule applies to every missed turn."
         ],
         "verb": "lose",
         "rule": 1,
-        "clue": "Under our current rules"
+        "clue": "Under our current rules",
+        "incorrect": [
+          "would have lost"
+        ]
       },
       {
         "sentence": "If the sensor ___ movement, the light comes on automatically.",
@@ -118,15 +135,21 @@
         "answer": 2,
         "why": "This describes how the sensor works each time.",
         "errors": [
-          "Detected would fit a past event or an imagined condition.",
-          "The past perfect looks back from a past moment. Here we explain a general function.",
+          "Detected would fit a past event or an imagined condition. This describes how the sensor works each time.",
+          "The past perfect looks back from a past moment. Here we explain a general function. This describes how the sensor works each time.",
           "",
-          "This predicts a real future event. If + present simple, present simple.",
-          "This describes an imagined result. If + present simple, present simple."
+          "This predicts a real future event. If + present simple, present simple. This describes how the sensor works each time.",
+          "This describes an imagined result. If + present simple, present simple. This describes how the sensor works each time."
         ],
         "verb": "detect",
         "rule": 0,
-        "clue": "the light comes on automatically"
+        "clue": "the light comes on automatically",
+        "incorrect": [
+          "detected",
+          "had detected",
+          "will detect",
+          "would detect"
+        ]
       }
     ]
   },
@@ -161,15 +184,21 @@
         "answer": 1,
         "why": "The delivery is still possible tomorrow.",
         "errors": [
-          "Tomorrow already gives the future time. Use the present simple after if.",
+          "Tomorrow already gives the future time. Use the present simple after if. The delivery is still possible tomorrow.",
           "",
-          "Had arrived looks back at a past possibility.",
-          "The past simple can describe a past event or an imagined condition. If + present simple, will + base verb.",
-          "This describes an imagined result. If + present simple, will + base verb."
+          "Had arrived looks back at a past possibility. The delivery is still possible tomorrow.",
+          "The past simple can describe a past event or an imagined condition. If + present simple, will + base verb. The delivery is still possible tomorrow.",
+          "This describes an imagined result. If + present simple, will + base verb. The delivery is still possible tomorrow."
         ],
         "verb": "arrive",
         "rule": 0,
-        "clue": "I will bring it to your office"
+        "clue": "I will bring it to your office",
+        "incorrect": [
+          "will arrive",
+          "had arrived",
+          "arrived",
+          "would arrive"
+        ]
       },
       {
         "sentence": "I promise I ___ you tonight if I hear any news.",
@@ -184,14 +213,19 @@
         "why": "Will expresses a promise about what I will do tonight.",
         "errors": [
           "",
-          "Called places the call before the promise.",
-          "That describes a missed chance to call in the past.",
-          "This describes an imagined result. If + present simple, will + base verb.",
-          "The past perfect looks back at an earlier event. If + present simple, will + base verb."
+          "Called places the call before the promise. Will expresses a promise about what I will do tonight.",
+          "That describes a missed chance to call in the past. Will expresses a promise about what I will do tonight.",
+          "This describes an imagined result. If + present simple, will + base verb. Will expresses a promise about what I will do tonight.",
+          "The past perfect looks back at an earlier event. If + present simple, will + base verb. Will expresses a promise about what I will do tonight."
         ],
         "verb": "call",
         "rule": 1,
-        "clue": "I promise"
+        "clue": "I promise",
+        "incorrect": [
+          "called",
+          "would have called",
+          "had called"
+        ]
       },
       {
         "sentence": "If we ___ the last train tonight, we will take a taxi home.",
@@ -205,15 +239,21 @@
         "answer": 2,
         "why": "Taking a taxi is our real backup plan for tonight.",
         "errors": [
-          "Missed would suggest a past event or a more distant possibility with would.",
-          "Use the present simple for the possible event after if.",
+          "Missed would suggest a past event or a more distant possibility with would. Taking a taxi is our real backup plan for tonight.",
+          "Use the present simple for the possible event after if. Taking a taxi is our real backup plan for tonight.",
           "",
-          "The past perfect looks back at an earlier event. If + present simple, will + base verb.",
-          "This describes an imagined result. If + present simple, will + base verb."
+          "The past perfect looks back at an earlier event. If + present simple, will + base verb. Taking a taxi is our real backup plan for tonight.",
+          "This describes an imagined result. If + present simple, will + base verb. Taking a taxi is our real backup plan for tonight."
         ],
         "verb": "miss",
         "rule": 0,
-        "clue": "we will take a taxi home"
+        "clue": "we will take a taxi home",
+        "incorrect": [
+          "missed",
+          "will miss",
+          "had missed",
+          "would miss"
+        ]
       },
       {
         "sentence": "If the sky clears this evening, we ___ the stars from here.",
@@ -227,15 +267,20 @@
         "answer": 2,
         "why": "The sky may clear later, and this is the expected result.",
         "errors": [
-          "Saw places the view in the past.",
-          "This form describes a past opportunity that has already passed.",
+          "Saw places the view in the past. The sky may clear later, and this is the expected result.",
+          "This form describes a past opportunity that has already passed. The sky may clear later, and this is the expected result.",
           "",
-          "This describes an imagined result. If + present simple, will + base verb.",
-          "The past perfect looks back at an earlier event. If + present simple, will + base verb."
+          "This describes an imagined result. If + present simple, will + base verb. The sky may clear later, and this is the expected result.",
+          "The past perfect looks back at an earlier event. If + present simple, will + base verb. The sky may clear later, and this is the expected result."
         ],
         "verb": "see",
         "rule": 1,
-        "clue": "If the sky clears this evening"
+        "clue": "If the sky clears this evening",
+        "incorrect": [
+          "saw",
+          "would have seen",
+          "had seen"
+        ]
       },
       {
         "sentence": "The match will start at noon tomorrow if the pitch ___ dry enough.",
@@ -250,14 +295,20 @@
         "why": "Tomorrow tells us when the pitch needs to be dry.",
         "errors": [
           "",
-          "The future result already has will. Use the present simple for this condition.",
-          "Had been looks back at a past state of the pitch.",
-          "The past simple can describe a past event or an imagined condition. If + present simple, will + base verb.",
-          "This describes an imagined result. If + present simple, will + base verb."
+          "The future result already has will. Use the present simple for this condition. Tomorrow tells us when the pitch needs to be dry.",
+          "Had been looks back at a past state of the pitch. Tomorrow tells us when the pitch needs to be dry.",
+          "The past simple can describe a past event or an imagined condition. If + present simple, will + base verb. Tomorrow tells us when the pitch needs to be dry.",
+          "This describes an imagined result. If + present simple, will + base verb. Tomorrow tells us when the pitch needs to be dry."
         ],
         "verb": "be",
         "rule": 0,
-        "clue": "will start at noon tomorrow"
+        "clue": "will start at noon tomorrow",
+        "incorrect": [
+          "will be",
+          "had been",
+          "were",
+          "would be"
+        ]
       }
     ]
   },
@@ -293,15 +344,21 @@
         "answer": 2,
         "why": "Had describes the garden I wish I had now.",
         "errors": [
-          "Put would in the result. Use had for imaginary possession.",
-          "Have presents the garden as a real possibility here. We know I have none.",
+          "Put would in the result. Use had for imaginary possession. Had describes the garden I wish I had now.",
+          "Have presents the garden as a real possibility here. We know I have none. Had describes the garden I wish I had now.",
           "",
-          "This predicts a real future event. If + past simple, would + base verb.",
-          "This describes an imagined past result. If + past simple, would + base verb."
+          "This predicts a real future event. If + past simple, would + base verb. Had describes the garden I wish I had now.",
+          "This describes an imagined past result. If + past simple, would + base verb. Had describes the garden I wish I had now."
         ],
         "verb": "have",
         "rule": 0,
-        "clue": "My flat has no garden"
+        "clue": "My flat has no garden",
+        "incorrect": [
+          "would have",
+          "have",
+          "will have",
+          "would have had"
+        ]
       },
       {
         "sentence": "I cannot play the piano. If I could, I ___ in our school concert next week.",
@@ -315,15 +372,20 @@
         "answer": 1,
         "why": "I am imagining a future performance with a skill I lack now.",
         "errors": [
-          "Played places the performance in the past.",
+          "Played places the performance in the past. I am imagining a future performance with a skill I lack now.",
           "",
-          "Will sounds like a real plan, but I lack the skill.",
-          "This describes an imagined past result. If + past simple, would + base verb.",
-          "The past perfect looks back at an earlier event. If + past simple, would + base verb."
+          "Will sounds like a real plan, but I lack the skill. I am imagining a future performance with a skill I lack now.",
+          "This describes an imagined past result. If + past simple, would + base verb. I am imagining a future performance with a skill I lack now.",
+          "The past perfect looks back at an earlier event. If + past simple, would + base verb. I am imagining a future performance with a skill I lack now."
         ],
         "verb": "play",
         "rule": 1,
-        "clue": "If I could"
+        "clue": "If I could",
+        "incorrect": [
+          "played",
+          "will play",
+          "had played"
+        ]
       },
       {
         "sentence": "If I ___ you, I would ask for a second opinion.",
@@ -338,14 +400,20 @@
         "why": "If I were you is a common way to give friendly advice.",
         "errors": [
           "",
-          "I cannot actually be you. This is imaginary advice.",
-          "Will be suggests a future change of identity.",
-          "This describes an imagined result. If + past simple, would + base verb.",
-          "This describes an imagined past result. If + past simple, would + base verb."
+          "I cannot actually be you. This is imaginary advice. If I were you is a common way to give friendly advice.",
+          "Will be suggests a future change of identity. If I were you is a common way to give friendly advice.",
+          "This describes an imagined result. If + past simple, would + base verb. If I were you is a common way to give friendly advice.",
+          "This describes an imagined past result. If + past simple, would + base verb. If I were you is a common way to give friendly advice."
         ],
         "verb": "be",
         "rule": 2,
-        "clue": "I would ask for a second opinion"
+        "clue": "I would ask for a second opinion",
+        "incorrect": [
+          "am",
+          "will be",
+          "would be",
+          "would have been"
+        ]
       },
       {
         "sentence": "Our kitchen is tiny. We ___ friends over more often if we had space for a big table.",
@@ -360,14 +428,19 @@
         "why": "We are imagining how our social life would change with more space.",
         "errors": [
           "",
-          "Will suggests a real future plan, but the space is imaginary.",
-          "Invited describes past visits. The kitchen is a problem now.",
-          "This describes an imagined past result. If + past simple, would + base verb.",
-          "The past perfect looks back at an earlier event. If + past simple, would + base verb."
+          "Will suggests a real future plan, but the space is imaginary. We are imagining how our social life would change with more space.",
+          "Invited describes past visits. The kitchen is a problem now. We are imagining how our social life would change with more space.",
+          "This describes an imagined past result. If + past simple, would + base verb. We are imagining how our social life would change with more space.",
+          "The past perfect looks back at an earlier event. If + past simple, would + base verb. We are imagining how our social life would change with more space."
         ],
         "verb": "invite",
         "rule": 1,
-        "clue": "if we had space for a big table"
+        "clue": "if we had space for a big table",
+        "incorrect": [
+          "will invite",
+          "invited",
+          "had invited"
+        ]
       },
       {
         "sentence": "I only speak English. If I ___ Italian too, I would chat with my neighbours in their language.",
@@ -382,14 +455,20 @@
         "why": "Spoke describes an ability I do not have today.",
         "errors": [
           "",
-          "Speak treats the ability as an open question, but I know I lack it.",
-          "Use the past simple for the imagined ability after if.",
-          "This predicts a real future event. If + past simple, would + base verb.",
-          "This describes an imagined past result. If + past simple, would + base verb."
+          "Speak treats the ability as an open question, but I know I lack it. Spoke describes an ability I do not have today.",
+          "Use the past simple for the imagined ability after if. Spoke describes an ability I do not have today.",
+          "This predicts a real future event. If + past simple, would + base verb. Spoke describes an ability I do not have today.",
+          "This describes an imagined past result. If + past simple, would + base verb. Spoke describes an ability I do not have today."
         ],
         "verb": "speak",
         "rule": 0,
-        "clue": "I only speak English"
+        "clue": "I only speak English",
+        "incorrect": [
+          "speak",
+          "would speak",
+          "will speak",
+          "would have spoken"
+        ]
       }
     ]
   },
@@ -424,15 +503,21 @@
         "answer": 2,
         "why": "Bringing the ticket was the missed opportunity yesterday.",
         "errors": [
-          "Use the past perfect to imagine changing that finished event.",
-          "Would have belongs in the result. The condition needs had.",
+          "Use the past perfect to imagine changing that finished event. Bringing the ticket was the missed opportunity yesterday.",
+          "Would have belongs in the result. The condition needs had. Bringing the ticket was the missed opportunity yesterday.",
           "",
-          "The present simple describes a real situation. If + had + past participle, would have + past participle.",
-          "This describes an imagined result. If + had + past participle, would have + past participle."
+          "The present simple describes a real situation. If + had + past participle, would have + past participle. Bringing the ticket was the missed opportunity yesterday.",
+          "This describes an imagined result. If + had + past participle, would have + past participle. Bringing the ticket was the missed opportunity yesterday."
         ],
         "verb": "bring",
         "rule": 0,
-        "clue": "I forgot my ticket yesterday"
+        "clue": "I forgot my ticket yesterday",
+        "incorrect": [
+          "brought",
+          "would have brought",
+          "bring",
+          "would bring"
+        ]
       },
       {
         "sentence": "We lost by one point. If I had scored twice more, we ___ the game.",
@@ -446,15 +531,20 @@
         "answer": 2,
         "why": "We are imagining a different final score in a finished game.",
         "errors": [
-          "Would win puts the result in the present or future. The game is over.",
-          "Had won is a past perfect form. The imagined result needs would have.",
+          "Would win puts the result in the present or future. The game is over. We are imagining a different final score in a finished game.",
+          "Had won is a past perfect form. The imagined result needs would have. We are imagining a different final score in a finished game.",
           "",
-          "This predicts a real future event. If + had + past participle, would have + past participle.",
-          "The past simple can describe a past event or an imagined condition. If + had + past participle, would have + past participle."
+          "This predicts a real future event. If + had + past participle, would have + past participle. We are imagining a different final score in a finished game.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would have + past participle. We are imagining a different final score in a finished game."
         ],
         "verb": "win",
         "rule": 1,
-        "clue": "If I had scored twice more"
+        "clue": "If I had scored twice more",
+        "incorrect": [
+          "had won",
+          "will win",
+          "won"
+        ]
       },
       {
         "sentence": "She missed the meeting because nobody told her. She would have joined us if she ___ about it.",
@@ -468,15 +558,21 @@
         "answer": 1,
         "why": "The missing information mattered before the meeting took place.",
         "errors": [
-          "Knows describes present knowledge. The meeting is over.",
+          "Knows describes present knowledge. The meeting is over. The missing information mattered before the meeting took place.",
           "",
-          "Use had known for the condition that made joining possible.",
-          "This predicts a real future event. If + had + past participle, would have + past participle.",
-          "This describes an imagined result. If + had + past participle, would have + past participle."
+          "Use had known for the condition that made joining possible. The missing information mattered before the meeting took place.",
+          "This predicts a real future event. If + had + past participle, would have + past participle. The missing information mattered before the meeting took place.",
+          "This describes an imagined result. If + had + past participle, would have + past participle. The missing information mattered before the meeting took place."
         ],
         "verb": "know",
         "rule": 0,
-        "clue": "She would have joined us"
+        "clue": "She would have joined us",
+        "incorrect": [
+          "knows",
+          "would have known",
+          "will know",
+          "would know"
+        ]
       },
       {
         "sentence": "I left my phone at home, so I missed your call. If I had taken it, I ___ your call.",
@@ -490,15 +586,20 @@
         "answer": 2,
         "why": "The chance to answer that particular call has passed.",
         "errors": [
-          "Would answer points to a call now or later.",
-          "Had answered does not express the imagined result on its own.",
+          "Would answer points to a call now or later. The chance to answer that particular call has passed.",
+          "Had answered does not express the imagined result on its own. The chance to answer that particular call has passed.",
           "",
-          "This predicts a real future event. If + had + past participle, would have + past participle.",
-          "The past simple can describe a past event or an imagined condition. If + had + past participle, would have + past participle."
+          "This predicts a real future event. If + had + past participle, would have + past participle. The chance to answer that particular call has passed.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would have + past participle. The chance to answer that particular call has passed."
         ],
         "verb": "answer",
         "rule": 1,
-        "clue": "If I had taken it"
+        "clue": "If I had taken it",
+        "incorrect": [
+          "had answered",
+          "will answer",
+          "answered"
+        ]
       },
       {
         "sentence": "The shop closed at six yesterday. If we ___ there before six, we would have bought the cake.",
@@ -513,14 +614,19 @@
         "why": "We arrived too late and are imagining an earlier arrival.",
         "errors": [
           "",
-          "Would have got expresses a result. Here arrival is the condition.",
-          "Get suggests a real possibility, but yesterday is over.",
-          "The past simple can describe a past event or an imagined condition. If + had + past participle, would have + past participle.",
-          "This describes an imagined result. If + had + past participle, would have + past participle."
+          "Would have got expresses a result. Here arrival is the condition. We arrived too late and are imagining an earlier arrival.",
+          "Get suggests a real possibility, but yesterday is over. We arrived too late and are imagining an earlier arrival.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would have + past participle. We arrived too late and are imagining an earlier arrival.",
+          "This describes an imagined result. If + had + past participle, would have + past participle. We arrived too late and are imagining an earlier arrival."
         ],
         "verb": "get",
         "rule": 0,
-        "clue": "we would have bought the cake"
+        "clue": "we would have bought the cake",
+        "incorrect": [
+          "would have got",
+          "get",
+          "would get"
+        ]
       }
     ]
   },
@@ -555,15 +661,20 @@
         "answer": 1,
         "why": "The late night is over, but I feel tired as I speak.",
         "errors": [
-          "That puts the tiredness in the past. Right now points to the present.",
+          "That puts the tiredness in the past. Right now points to the present. The late night is over, but I feel tired as I speak.",
           "",
-          "Will predicts a future feeling. I already feel tired.",
-          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
-          "The past perfect looks back at an earlier event. If + had + past participle, would + base verb."
+          "Will predicts a future feeling. I already feel tired. The late night is over, but I feel tired as I speak.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb. The late night is over, but I feel tired as I speak.",
+          "The past perfect looks back at an earlier event. If + had + past participle, would + base verb. The late night is over, but I feel tired as I speak."
         ],
         "verb": "not feel",
         "rule": 1,
-        "clue": "so tired right now"
+        "clue": "so tired right now",
+        "incorrect": [
+          "will not feel",
+          "did not feel",
+          "had not felt"
+        ]
       },
       {
         "sentence": "We turned down the flat last year. We would live near the park now if we ___ it then.",
@@ -577,15 +688,20 @@
         "answer": 1,
         "why": "Then points to last year’s decision. Now tells us where we imagine living.",
         "errors": [
-          "Take suggests we can still make that choice.",
+          "Take suggests we can still make that choice. Then points to last year’s decision. Now tells us where we imagine living.",
           "",
-          "The decision is the condition, so use the past perfect after if.",
-          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
-          "This describes an imagined result. If + had + past participle, would + base verb."
+          "The decision is the condition, so use the past perfect after if. Then points to last year’s decision. Now tells us where we imagine living.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb. Then points to last year’s decision. Now tells us where we imagine living.",
+          "This describes an imagined result. If + had + past participle, would + base verb. Then points to last year’s decision. Now tells us where we imagine living."
         ],
         "verb": "take",
         "rule": 0,
-        "clue": "would live near the park now"
+        "clue": "would live near the park now",
+        "incorrect": [
+          "take",
+          "would have taken",
+          "would take"
+        ]
       },
       {
         "sentence": "I missed the only bus this morning. If I had caught it, I ___ at work right now.",
@@ -600,14 +716,20 @@
         "why": "Right now tells us where I imagine being at this moment.",
         "errors": [
           "",
-          "Will be predicts a real arrival. The bus has already gone without me.",
-          "Had been looks back at a past state and does not express this imagined result.",
-          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
-          "The present simple describes a real situation. If + had + past participle, would + base verb."
+          "Will be predicts a real arrival. The bus has already gone without me. Right now tells us where I imagine being at this moment.",
+          "Had been looks back at a past state and does not express this imagined result. Right now tells us where I imagine being at this moment.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb. Right now tells us where I imagine being at this moment.",
+          "The present simple describes a real situation. If + had + past participle, would + base verb. Right now tells us where I imagine being at this moment."
         ],
         "verb": "be",
         "rule": 1,
-        "clue": "at work right now"
+        "clue": "at work right now",
+        "incorrect": [
+          "will be",
+          "had been",
+          "was",
+          "am"
+        ]
       },
       {
         "sentence": "I lost my glasses yesterday. If I ___ them, I would be able to read this menu now.",
@@ -621,15 +743,20 @@
         "answer": 2,
         "why": "Yesterday’s loss explains my difficulty reading now.",
         "errors": [
-          "The loss is the past condition. Use had not after if.",
-          "The present simple leaves the loss open, but it already happened.",
+          "The loss is the past condition. Use had not after if. Yesterday’s loss explains my difficulty reading now.",
+          "The present simple leaves the loss open, but it already happened. Yesterday’s loss explains my difficulty reading now.",
           "",
-          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
-          "This describes an imagined result. If + had + past participle, would + base verb."
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb. Yesterday’s loss explains my difficulty reading now.",
+          "This describes an imagined result. If + had + past participle, would + base verb. Yesterday’s loss explains my difficulty reading now."
         ],
         "verb": "not lose",
         "rule": 0,
-        "clue": "I would be able to read this menu now"
+        "clue": "I would be able to read this menu now",
+        "incorrect": [
+          "would not have lost",
+          "do not lose",
+          "would not lose"
+        ]
       },
       {
         "sentence": "We spent all our savings last summer. If we had saved some money, we ___ enough for a deposit right now.",
@@ -644,14 +771,19 @@
         "why": "Here have means possess. We imagine having money today.",
         "errors": [
           "",
-          "Will have predicts a future balance. The money is already gone.",
-          "Had had describes earlier possession. The question is about today’s balance.",
-          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb.",
-          "This describes an imagined past result. If + had + past participle, would + base verb."
+          "Will have predicts a future balance. The money is already gone. Here have means possess. We imagine having money today.",
+          "Had had describes earlier possession. The question is about today’s balance. Here have means possess. We imagine having money today.",
+          "The past simple can describe a past event or an imagined condition. If + had + past participle, would + base verb. Here have means possess. We imagine having money today.",
+          "This describes an imagined past result. If + had + past participle, would + base verb. Here have means possess. We imagine having money today."
         ],
         "verb": "have",
         "rule": 1,
-        "clue": "enough for a deposit right now"
+        "clue": "enough for a deposit right now",
+        "incorrect": [
+          "will have",
+          "had had",
+          "had"
+        ]
       }
     ]
   },
@@ -686,15 +818,21 @@
         "answer": 1,
         "why": "My fear is still with me, and it affected yesterday’s decision.",
         "errors": [
-          "The fear is real. Use an imaginary form to picture life without it.",
+          "The fear is real. Use an imaginary form to picture life without it. My fear is still with me, and it affected yesterday’s decision.",
           "",
-          "A future change cannot affect yesterday’s visit.",
-          "This describes an imagined result. If + past simple, would have + past participle.",
-          "This describes an imagined past result. If + past simple, would have + past participle."
+          "A future change cannot affect yesterday’s visit. My fear is still with me, and it affected yesterday’s decision.",
+          "This describes an imagined result. If + past simple, would have + past participle. My fear is still with me, and it affected yesterday’s decision.",
+          "This describes an imagined past result. If + past simple, would have + past participle. My fear is still with me, and it affected yesterday’s decision."
         ],
         "verb": "not be",
         "rule": 0,
-        "clue": "I am afraid of heights"
+        "clue": "I am afraid of heights",
+        "incorrect": [
+          "am not",
+          "will not be",
+          "would not be",
+          "would not have been"
+        ]
       },
       {
         "sentence": "I have never liked coffee. If I liked it, I ___ an espresso after dinner last night.",
@@ -708,15 +846,20 @@
         "answer": 2,
         "why": "My taste is still the same. The chance to order was last night.",
         "errors": [
-          "Had ordered describes an earlier action. Use would have for an imagined result.",
-          "Would order suggests a choice now or later. Dinner is over.",
+          "Had ordered describes an earlier action. Use would have for an imagined result. My taste is still the same. The chance to order was last night.",
+          "Would order suggests a choice now or later. Dinner is over. My taste is still the same. The chance to order was last night.",
           "",
-          "This predicts a real future event. If + past simple, would have + past participle.",
-          "The past simple can describe a past event or an imagined condition. If + past simple, would have + past participle."
+          "This predicts a real future event. If + past simple, would have + past participle. My taste is still the same. The chance to order was last night.",
+          "The past simple can describe a past event or an imagined condition. If + past simple, would have + past participle. My taste is still the same. The chance to order was last night."
         ],
         "verb": "order",
         "rule": 1,
-        "clue": "after dinner last night"
+        "clue": "after dinner last night",
+        "incorrect": [
+          "had ordered",
+          "will order",
+          "ordered"
+        ]
       },
       {
         "sentence": "Our village has no station. If it ___ one, we would have travelled home by train last Sunday.",
@@ -730,15 +873,21 @@
         "answer": 1,
         "why": "Had means possessed here. The village still lacks a station.",
         "errors": [
-          "Has leaves the question open. We know there is no station.",
+          "Has leaves the question open. We know there is no station. Had means possessed here. The village still lacks a station.",
           "",
-          "Use the past simple for the imaginary feature of the village.",
-          "This predicts a real future event. If + past simple, would have + past participle.",
-          "This describes an imagined past result. If + past simple, would have + past participle."
+          "Use the past simple for the imaginary feature of the village. Had means possessed here. The village still lacks a station.",
+          "This predicts a real future event. If + past simple, would have + past participle. Had means possessed here. The village still lacks a station.",
+          "This describes an imagined past result. If + past simple, would have + past participle. Had means possessed here. The village still lacks a station."
         ],
         "verb": "have",
         "rule": 0,
-        "clue": "Our village has no station"
+        "clue": "Our village has no station",
+        "incorrect": [
+          "has",
+          "would have",
+          "will have",
+          "would have had"
+        ]
       },
       {
         "sentence": "I am very shy. If I were more confident, I ___ a question at yesterday’s talk.",
@@ -752,15 +901,20 @@
         "answer": 1,
         "why": "My shyness is a lasting trait. The chance to speak ended yesterday.",
         "errors": [
-          "Would ask points to a present or future opportunity.",
+          "Would ask points to a present or future opportunity. My shyness is a lasting trait. The chance to speak ended yesterday.",
           "",
-          "Will ask predicts a future action at a talk that has already ended.",
-          "The past simple can describe a past event or an imagined condition. If + past simple, would have + past participle.",
-          "The past perfect looks back at an earlier event. If + past simple, would have + past participle."
+          "Will ask predicts a future action at a talk that has already ended. My shyness is a lasting trait. The chance to speak ended yesterday.",
+          "The past simple can describe a past event or an imagined condition. If + past simple, would have + past participle. My shyness is a lasting trait. The chance to speak ended yesterday.",
+          "The past perfect looks back at an earlier event. If + past simple, would have + past participle. My shyness is a lasting trait. The chance to speak ended yesterday."
         ],
         "verb": "ask",
         "rule": 1,
-        "clue": "at yesterday’s talk"
+        "clue": "at yesterday’s talk",
+        "incorrect": [
+          "will ask",
+          "asked",
+          "had asked"
+        ]
       },
       {
         "sentence": "I cannot swim. I would have entered last weekend’s swimming race if I ___ how to swim.",
@@ -774,15 +928,21 @@
         "answer": 2,
         "why": "Knew imagines a skill I still lack. The race took place last weekend.",
         "errors": [
-          "Use the past simple for an imagined ability in the if-clause.",
-          "Know treats the skill as a real possibility, but I cannot swim.",
+          "Use the past simple for an imagined ability in the if-clause. Knew imagines a skill I still lack. The race took place last weekend.",
+          "Know treats the skill as a real possibility, but I cannot swim. Knew imagines a skill I still lack. The race took place last weekend.",
           "",
-          "This predicts a real future event. If + past simple, would have + past participle.",
-          "This describes an imagined past result. If + past simple, would have + past participle."
+          "This predicts a real future event. If + past simple, would have + past participle. Knew imagines a skill I still lack. The race took place last weekend.",
+          "This describes an imagined past result. If + past simple, would have + past participle. Knew imagines a skill I still lack. The race took place last weekend."
         ],
         "verb": "know",
         "rule": 0,
-        "clue": "I cannot swim"
+        "clue": "I cannot swim",
+        "incorrect": [
+          "would know",
+          "know",
+          "will know",
+          "would have known"
+        ]
       }
     ]
   }

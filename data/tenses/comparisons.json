@@ -19,7 +19,10 @@
         "clue": "last Saturday",
         "why": "The meeting happened on a specific day that is over.",
         "contrast": "We do not use the Present Perfect with a finished time like last Saturday.",
-        "rule": 0
+        "rule": 0,
+        "incorrect": [
+          "have met"
+        ]
       },
       {
         "sentence": "I ___ (know) Sara since 2018, and we are still close friends.",
@@ -31,7 +34,10 @@
         "clue": "since 2018",
         "why": "Our friendship started in 2018 and continues today.",
         "contrast": "Knew would put the relationship in a finished period.",
-        "rule": 2
+        "rule": 2,
+        "incorrect": [
+          "knew"
+        ]
       }
     ]
   },
@@ -175,7 +181,10 @@
         "clue": "since 2010",
         "why": "We look back from our meeting in 2020 at the ten years before it.",
         "contrast": "Did not see would fit a closed period like 2010 to 2020. Since links the start to our past meeting.",
-        "rule": 3
+        "rule": 3,
+        "incorrect": [
+          "did not see"
+        ]
       }
     ]
   },
@@ -211,7 +220,10 @@
         "clue": "closed yesterday",
         "why": "All the bikes were gone before closing time yesterday.",
         "contrast": "Have sold would count sales up to now. Our end point is yesterday.",
-        "rule": 0
+        "rule": 0,
+        "incorrect": [
+          "have sold"
+        ]
       }
     ]
   },

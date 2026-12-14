@@ -43,7 +43,6 @@
     let detail;
     if (!formOK && q.options) detail = choiceOK ? "You chose the right tense. Check the verb form." : "Check both the tense and the verb form.";
     if (formOK && !choiceOK && q.form) detail = "Your verb form is correct. Check the tense name.";
-    if (!formOK && typed && Object.hasOwn(q.errors,typed) && !q.forms.includes(typed)) detail = q.errors[typed];
     window.showAnswer(feedback,q,correct,response,q.form || q.forms[target],tense,detail);
     const entry = window.lessons.find(l => l.name === tense)?.rules[q.rule ?? q.use];
     const [tag, title, rule, example] = entry ? ["Rule",entry.title,entry.why,entry.example] : q.note;

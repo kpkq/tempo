@@ -62,8 +62,11 @@
 ["We ___ (know) each other since primary school and we still talk every day.",
  "since primary school", "have known", "Present Perfect Continuous", "have been knowing",
  "The friendship began in childhood and continues today. Know describes a state.",
- "Have been knowing treats knowing someone as an ongoing activity. Use the simple perfect for this state.",
- "Present Simple", "know", "Past Simple", "knew", "friendship", 2]
+ "Know describes a relationship here. Use have known for the time we have been friends.",
+ "Present Simple", "know", "Past Simple", "knew", "friendship", 2,
+ {"errors":{"know":"I know describes the relationship today. Since primary school also tells us how far back it goes.",
+            "knew":"Knew would fit a finished school friendship. We still talk every day."},
+  "incorrect":["have been knowing","know","knew"]}]
 ```
 
 | Индекс | Значение |
@@ -76,15 +79,16 @@
 | 7, 8 и 9, 10 | Ещё две пары «время и форма» |
 | 11 | Тема ситуации |
 | 12 | Индекс правила из `lesson.rules`, начиная с нуля |
+| 13 | Объект с `errors` для форм 8 и 10 и массивом `incorrect` для всех трёх конкурентов |
 
-Укажи индекс в конце каждой строки. В старых строках встречается `null`, когда в теории отсутствует нужный пункт.
+В `incorrect` используй ключи разбора. Для `errors` это форма глагола, для `contrasts` это точный вариант ответа. У сравнения с полем `contrast` используй неверную форму из `forms`. См. [критерии пометок](AUTHORING.md). Например, *We worked in two countries* грамматически допустимо. Объясни, что *had worked* явно ограничивает подсчёт опыта переездом в Испанию в 2018 году. Правило Past Perfect в уроке остаётся общим.
 
 ## Проверка четырёх вариантов
 
 - Подставь каждую форму целиком. Сохрани подлежащее, согласование и значение глагола. Проверь вспомогательные глаголы, причастия и написание -ing. Все четыре времени и формы должны различаться.
 - Для дополнительных вариантов попробуй изменить только один признак — момент отсчёта, завершённость или длительность. Если два ответа одинаково естественны, уточни контекст или замени один вариант. Например, длительность с live сама по себе допускает и have lived, и have been living.
-- Для состояния включи парную форму Continuous. В значении знакомства подходит have known, а have been knowing служит ловушкой. Аналогично проверь own, belong и have в значении обладания. Сначала определи смысл глагола. В выражении is having lunch форма Continuous естественна. При добавлении нового значения обнови проверку состояния в `src/tenses/integration.js` и тест.
-- В режиме выбора формы видны сразу. При самостоятельном вводе они раскрываются после проверки. Основная ошибка получает авторский разбор, две другие — пояснение из теории и контекста.
+- Для состояния включи парную форму Continuous. В значении знакомства подходит have known, а have been knowing служит ловушкой. Аналогично проверь own, belong и have в значении обладания. В выражении is having lunch форма Continuous естественна.
+- Для всех трёх форм напиши разборы в самой строке банка. Каждая вкладка Why not? раскрывается отдельно.
 
 ## Перед коммитом
 

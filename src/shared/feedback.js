@@ -84,22 +84,30 @@
         const error = q.errors[f];
         if (!error || f===q.form || !Object.hasOwn(q.errors,f)) return;
         const name = q.tenses?.[i] || q.options?.[i] || q.review?.[1];
-        rivals.push([name || f,error,f]);
+        rivals.push([name || f,error,f,q.tenses && q.options[i]]);
       });
       rivals.push(...Object.entries(q.extraChoices || {}));
+      if (!correct && response && !q.forms.includes(response) && Object.hasOwn(q.errors,response)) {
+        rivals.push([response,q.errors[response]]);
+      }
     } else if (q.errors && q.options) {
-      q.options.forEach((o,i)=>{ if (q.errors[i] && i!==q.answer) rivals.push([o,q.errors[i]]); });
+      q.options.forEach((o,i)=>{ if (q.errors[i] && i!==q.answer && o!==q.answer) rivals.push([o,q.errors[i]]); });
     }
     if (!rivals.length && tense) {
       const pair = window.useContrast?.[tense]?.[q.rule ?? q.use ?? q.drillUse];
       if (pair) rivals.push(pair);
     }
-    const match = ([label,,form])=>!!response && (response===label || response===form);
+    const match = ([label,,form,sentence])=>!!response && [label,form,sentence].includes(response);
     rivals.sort((a,b)=>Number(match(b))-Number(match(a)));
-    rivals.forEach(([label,reason,form],i)=>{
-      const row = add(i?"details":"div","fb-rival","");
-      add(i?"summary":"strong","","Why not “"+label+"”?",row);
-      if (form && form!==label) add("b","fb-form",form,row);
+    rivals.forEach(([label,reason,form,sentence])=>{
+      const row = add("details","fb-rival","");
+      const title = q.optionTenses?.[label] || label;
+      add("summary","","Why not " + (title==="Ø" ? "no article" : "“"+title+"”") + "?",row);
+      const example = sentence || form || (title!==label && label);
+      if (example && example!==title) add("b","fb-form",example,row);
+      const invalid = q.incorrect?.includes(form || label);
+      add("span","fb-kind"+(invalid?" fb-invalid":""),invalid
+        ? "Grammatically incorrect here" : "Different meaning or emphasis",row);
       add("p","",reason,row);
     });
   };

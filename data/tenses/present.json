@@ -13,7 +13,14 @@
       "Present Perfect",
       "have volunteered",
       "animals",
-      0
+      0,
+      {
+        "errors": {
+          "volunteered": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. The cousins help at the shelter as a regular habit.",
+          "have volunteered": "This takes stock of the result or experience as of today. The cousins help at the shelter as a regular habit."
+        },
+        "incorrect": []
+      }
     ],
     [
       "At normal air pressure, pure water ___ (freeze) at zero degrees Celsius.",
@@ -28,7 +35,14 @@
       "Present Perfect",
       "has frozen",
       "science",
-      1
+      1,
+      {
+        "errors": {
+          "froze": "This leaves open whether the fact still holds today. This is a scientific fact about water under these conditions.",
+          "has frozen": "This takes stock of the result or experience as of today. This is a scientific fact about water under these conditions."
+        },
+        "incorrect": []
+      }
     ],
     [
       "According to the regular timetable, the ferry ___ (sail) at noon every Friday, all year round.",
@@ -43,7 +57,14 @@
       "Present Perfect",
       "has sailed",
       "transport",
-      2
+      2,
+      {
+        "errors": {
+          "sailed": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. The timetable gives a regular departure time that still applies.",
+          "has sailed": "This takes stock of the result or experience as of today. The timetable gives a regular departure time that still applies."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Who owns this blue scarf? It ___ (belong) to my grandmother. Please give it back to her.",
@@ -58,7 +79,16 @@
       "Present Perfect",
       "has belonged",
       "clothing",
-      3
+      3,
+      {
+        "errors": {
+          "is belonging": "This describes a state. A continuous form would treat it as an activity. Belong describes who owns the scarf now.",
+          "has belonged": "This takes stock of the result or experience as of today. Belong describes who owns the scarf now."
+        },
+        "incorrect": [
+          "is belonging"
+        ]
+      }
     ],
     [
       "In this card game, each player ___ (draw) two cards at the start of every round.",
@@ -73,7 +103,14 @@
       "Present Perfect",
       "has drawn",
       "games",
-      0
+      0,
+      {
+        "errors": {
+          "drew": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. This rule applies each time a round begins. Each player takes a singular verb.",
+          "has drawn": "This takes stock of the result or experience as of today. This rule applies each time a round begins. Each player takes a singular verb."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Call me as soon as your flight ___ (land) tomorrow.",
@@ -88,7 +125,14 @@
       "Future Continuous",
       "will be landing",
       "travel",
-      4
+      4,
+      {
+        "errors": {
+          "is landing": "This could describe a temporary change to the usual pattern. After as soon as, use the present simple for the future event that sets the time for the call.",
+          "will be landing": "In a future time clause, the main clause carries the prediction. Use a present form after the time conjunction. After as soon as, use the present simple for the future event that sets the time for the call."
+        },
+        "incorrect": []
+      }
     ],
     [
       "My brother ___ (brush) his teeth twice a day, even on camping trips.",
@@ -103,7 +147,14 @@
       "Present Perfect",
       "has brushed",
       "health",
-      0
+      0,
+      {
+        "errors": {
+          "brushed": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. This is his daily routine. With he, verbs ending in -sh take -es.",
+          "has brushed": "This takes stock of the result or experience as of today. This is his daily routine. With he, verbs ending in -sh take -es."
+        },
+        "incorrect": []
+      }
     ],
     [
       "A triangle always ___ (have) three sides.",
@@ -112,13 +163,22 @@
       "Present Continuous",
       "is having",
       "Three sides are part of the definition of a triangle. The singular subject takes has.",
-      "Having can describe an activity such as eating lunch. Here the sides are a fixed feature of every triangle.",
+      "This describes a state. A continuous form would treat it as an activity. Three sides are part of the definition of a triangle. The singular subject takes has.",
       "Past Simple",
       "had",
       "Present Perfect",
       "has had",
       "maths",
-      1
+      1,
+      {
+        "errors": {
+          "had": "This leaves open whether the fact still holds today. Three sides are part of the definition of a triangle. The singular subject takes has.",
+          "has had": "This takes stock of the result or experience as of today. Three sides are part of the definition of a triangle. The singular subject takes has."
+        },
+        "incorrect": [
+          "is having"
+        ]
+      }
     ],
     [
       "According to the year-round museum timetable, the last tour ___ (begin) at four every afternoon.",
@@ -133,7 +193,14 @@
       "Present Perfect",
       "has begun",
       "culture",
-      2
+      2,
+      {
+        "errors": {
+          "began": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. The museum follows a fixed daily schedule.",
+          "has begun": "This takes stock of the result or experience as of today. The museum follows a fixed daily schedule."
+        },
+        "incorrect": []
+      }
     ],
     [
       "How do you get to work? I usually ___ (ride) my bike unless it rains.",
@@ -148,7 +215,14 @@
       "Present Perfect",
       "have ridden",
       "commuting",
-      0
+      0,
+      {
+        "errors": {
+          "rode": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. The speaker describes a usual way of getting to work.",
+          "have ridden": "This takes stock of the result or experience as of today. The speaker describes a usual way of getting to work."
+        },
+        "incorrect": []
+      }
     ]
   ],
   "Present Continuous": [
@@ -165,7 +239,14 @@
       "Past Simple",
       "dug",
       "animals",
-      0
+      0,
+      {
+        "errors": {
+          "has dug": "This takes stock of the result or experience as of today. You can watch the fox doing this now. Double the final g before adding -ing.",
+          "dug": "This reports what happened in the past as a fact in its own right. You can watch the fox doing this now. Double the final g before adding -ing."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Our kitchen is closed for repairs, so we ___ (cook) in the garden just for this week.",
@@ -180,7 +261,14 @@
       "Past Simple",
       "cooked",
       "cooking",
-      1
+      1,
+      {
+        "errors": {
+          "have cooked": "This takes stock of the result or experience as of today. Cooking outside is a temporary change while the kitchen is closed.",
+          "cooked": "This reports what happened in the past as a fact in its own right. Cooking outside is a temporary change while the kitchen is closed."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Here's my plan for tomorrow evening. The tickets are booked. I ___ (fly) to Lisbon with my sister.",
@@ -195,7 +283,14 @@
       "Future Continuous",
       "will be flying",
       "travel",
-      2
+      2,
+      {
+        "errors": {
+          "fly": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. The booking shows that this future trip is already arranged.",
+          "will be flying": "This puts us in the middle of the activity at a future moment. The booking shows that this future trip is already arranged."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The river ___ (rise) higher by the minute. We need to move the boats now.",
@@ -210,7 +305,14 @@
       "Past Simple",
       "rose",
       "weather",
-      3
+      3,
+      {
+        "errors": {
+          "has risen": "This takes stock of the result or experience as of today. The water level is changing as we speak.",
+          "rose": "This reports what happened in the past as a fact in its own right. The water level is changing as we speak."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Please keep your hands still. I ___ (measure) your finger for the ring.",
@@ -225,7 +327,14 @@
       "Past Simple",
       "measured",
       "shopping",
-      0
+      0,
+      {
+        "errors": {
+          "have measured": "This takes stock of the result or experience as of today. The request makes sense because the measurement is in progress.",
+          "measured": "This reports what happened in the past as a fact in its own right. The request makes sense because the measurement is in progress."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Our coach usually wears a black uniform, but today she ___ (wear) pink for charity.",
@@ -240,7 +349,14 @@
       "Past Simple",
       "wore",
       "sport",
-      1
+      1,
+      {
+        "errors": {
+          "has worn": "This takes stock of the result or experience as of today. Today is an exception to the usual dress rule.",
+          "wore": "This reports what happened in the past as a fact in its own right. Today is an exception to the usual dress rule."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Listen! Someone ___ (play) our song on the piano upstairs.",
@@ -255,7 +371,14 @@
       "Past Simple",
       "played",
       "music",
-      0
+      0,
+      {
+        "errors": {
+          "has played": "This takes stock of the result or experience as of today. You can hear the performance as it happens. Someone takes is.",
+          "played": "This reports what happened in the past as a fact in its own right. You can hear the performance as it happens. Someone takes is."
+        },
+        "incorrect": []
+      }
     ],
     [
       "My flat is being painted, so I ___ (stay) with Jo until the paint dries.",
@@ -270,7 +393,14 @@
       "Past Simple",
       "stayed",
       "housing",
-      1
+      1,
+      {
+        "errors": {
+          "have stayed": "This takes stock of the result or experience as of today. The speaker has a temporary place to sleep during the work.",
+          "stayed": "This reports what happened in the past as a fact in its own right. The speaker has a temporary place to sleep during the work."
+        },
+        "incorrect": []
+      }
     ],
     [
       "We ___ (meet) the architect at her office tomorrow at ten. She just confirmed the appointment.",
@@ -285,7 +415,14 @@
       "Present Perfect",
       "have met",
       "work",
-      2
+      2,
+      {
+        "errors": {
+          "meet": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. Both sides have agreed on a time and place for a future meeting.",
+          "have met": "This takes stock of the result or experience as of today. Both sides have agreed on a time and place for a future meeting."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Hold the ladder steady! The children ___ (come) down one at a time right now.",
@@ -300,7 +437,14 @@
       "Past Simple",
       "came",
       "safety",
-      0
+      0,
+      {
+        "errors": {
+          "have come": "This takes stock of the result or experience as of today. The children are on their way down as the speaker asks for help.",
+          "came": "This reports what happened in the past as a fact in its own right. The children are on their way down as the speaker asks for help."
+        },
+        "incorrect": []
+      }
     ]
   ],
   "Present Perfect": [
@@ -317,7 +461,14 @@
       "Present Simple",
       "saves",
       "sport",
-      3
+      3,
+      {
+        "errors": {
+          "saved": "This treats the event as a past fact. The listener has to infer how it matters now. Seven is the total number of successful saves up to now.",
+          "saves": "This presents the action as a regular pattern or a general fact. Seven is the total number of successful saves up to now."
+        },
+        "incorrect": []
+      }
     ],
     [
       "This is the third time I ___ (forget) my password this week.",
@@ -332,7 +483,14 @@
       "Present Continuous",
       "am forgetting",
       "technology",
-      5
+      5,
+      {
+        "errors": {
+          "forget": "This presents the action as a regular pattern or a general fact. The speaker counts three occasions up to the present moment.",
+          "am forgetting": "This invites us to picture the activity under way now or as a current arrangement. The speaker counts three occasions up to the present moment."
+        },
+        "incorrect": []
+      }
     ],
     [
       "We ___ (own) this little bakery since 2016, and it is still ours.",
@@ -341,13 +499,24 @@
       "Past Simple",
       "owned",
       "Ownership began in 2016 and continues today.",
-      "Owned would place the bakery in our past. 'Since 2016' gives the start of a period of ownership that is still open.",
+      "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. Ownership began in 2016 and continues today.",
       "Present Perfect Continuous",
       "have been owning",
       "Present Simple",
       "own",
       "business",
-      2
+      2,
+      {
+        "errors": {
+          "have been owning": "This describes a state. A continuous form would treat it as an activity. Ownership began in 2016 and continues today.",
+          "own": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. Ownership began in 2016 and continues today."
+        },
+        "incorrect": [
+          "owned",
+          "have been owning",
+          "own"
+        ]
+      }
     ],
     [
       "The printer ___ (run) out of ink. The display says 'Empty' and we need a new cartridge now.",
@@ -362,7 +531,14 @@
       "Past Perfect",
       "had run",
       "office",
-      1
+      1,
+      {
+        "errors": {
+          "runs": "This presents the action as a regular pattern or a general fact. The cartridge is empty now, so we need to replace it.",
+          "had run": "This would count only what had happened by an earlier point in time. The cartridge is empty now, so we need to replace it."
+        },
+        "incorrect": []
+      }
     ],
     [
       "In all my life up to now, I ___ (ride) a camel only once.",
@@ -377,7 +553,14 @@
       "Past Perfect",
       "had ridden",
       "travel",
-      0
+      0,
+      {
+        "errors": {
+          "ride": "This presents the action as a regular pattern or a general fact. The speaker looks back over a lifetime and counts one experience.",
+          "had ridden": "This would count only what had happened by an earlier point in time. The speaker looks back over a lifetime and counts one experience."
+        },
+        "incorrect": []
+      }
     ],
     [
       "All twelve guests ___ (confirm) their places, so the guest list is complete now.",
@@ -392,7 +575,14 @@
       "Past Perfect",
       "had confirmed",
       "events",
-      1
+      1,
+      {
+        "errors": {
+          "confirm": "This presents the action as a regular pattern or a general fact. Every reply is in, and we now have the final list.",
+          "had confirmed": "This would count only what had happened by an earlier point in time. Every reply is in, and we now have the final list."
+        },
+        "incorrect": []
+      }
     ],
     [
       "This is the first time I ___ (see) the northern lights in person.",
@@ -407,7 +597,14 @@
       "Present Simple",
       "see",
       "nature",
-      6
+      6,
+      {
+        "errors": {
+          "had seen": "This would count only what had happened by an earlier point in time. This is the first time introduces an experience up to now. The participle of see is seen.",
+          "see": "This presents the action as a regular pattern or a general fact. This is the first time introduces an experience up to now. The participle of see is seen."
+        },
+        "incorrect": []
+      }
     ],
     [
       "We ___ (know) each other since primary school and we still talk every day.",
@@ -416,13 +613,24 @@
       "Present Perfect Continuous",
       "have been knowing",
       "The friendship began in childhood and continues today. Know describes a state.",
-      "Have been knowing treats knowing someone as an ongoing activity. Use the simple perfect for this state.",
+      "This describes a state. A continuous form would treat it as an activity. The friendship began in childhood and continues today. Know describes a state.",
       "Present Simple",
       "know",
       "Past Simple",
       "knew",
       "friendship",
-      2
+      2,
+      {
+        "errors": {
+          "know": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. The friendship began in childhood and continues today. Know describes a state.",
+          "knew": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. The friendship began in childhood and continues today. Know describes a state."
+        },
+        "incorrect": [
+          "have been knowing",
+          "know",
+          "knew"
+        ]
+      }
     ],
     [
       "So far this month, our team ___ (win) all five matches. Two more are on the calendar.",
@@ -437,7 +645,14 @@
       "Present Continuous",
       "is winning",
       "sport",
-      3
+      3,
+      {
+        "errors": {
+          "wins": "This presents the action as a regular pattern or a general fact. The count covers completed wins in a month that is still in progress.",
+          "is winning": "This invites us to picture the activity under way now or as a current arrangement. The count covers completed wins in a month that is still in progress."
+        },
+        "incorrect": []
+      }
     ],
     [
       "I can't open the front door. The key ___ (break) in the lock and half of it is still inside.",
@@ -452,7 +667,14 @@
       "Present Continuous",
       "is breaking",
       "home",
-      1
+      1,
+      {
+        "errors": {
+          "breaks": "This presents the action as a regular pattern or a general fact. The broken key explains why the door will not open now.",
+          "is breaking": "This invites us to picture the activity under way now or as a current arrangement. The broken key explains why the door will not open now."
+        },
+        "incorrect": []
+      }
     ]
   ],
   "Present Perfect Continuous": [
@@ -469,7 +691,14 @@
       "Past Perfect Continuous",
       "had been trying",
       "kitchen",
-      0
+      0,
+      {
+        "errors": {
+          "was trying": "This puts us in the middle of the action at a past moment. The attempts started ten minutes ago and continue now.",
+          "had been trying": "This traces the activity leading up to a past moment. The attempts started ten minutes ago and continue now."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Your eyes are red and your cheeks are wet, though the tears have stopped. You ___ (cry).",
@@ -484,7 +713,14 @@
       "Past Perfect Continuous",
       "had been crying",
       "emotions",
-      1
+      1,
+      {
+        "errors": {
+          "cry": "This presents the action as a regular pattern or a general fact. The wet cheeks show that the crying has just stopped.",
+          "had been crying": "This traces the activity leading up to a past moment. The wet cheeks show that the crying has just stopped."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Since the new bridge opened, more and more people ___ (cycle) into town each week.",
@@ -493,13 +729,24 @@
       "Present Continuous",
       "are cycling",
       "The change began when the bridge opened and is still developing.",
-      "Are cycling could describe this week's trend. 'Since the new bridge opened' traces the increase from that day right up to now.",
+      "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. The change began when the bridge opened and is still developing.",
       "Present Simple",
       "cycle",
       "Past Continuous",
       "were cycling",
       "commuting",
-      0
+      0,
+      {
+        "errors": {
+          "cycle": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. The change began when the bridge opened and is still developing.",
+          "were cycling": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. The change began when the bridge opened and is still developing."
+        },
+        "incorrect": [
+          "are cycling",
+          "cycle",
+          "were cycling"
+        ]
+      }
     ],
     [
       "For the past three weeks, Maya ___ (practise) the same piano piece every evening. She still needs more time.",
@@ -514,7 +761,14 @@
       "Past Continuous",
       "was practising",
       "music",
-      0
+      0,
+      {
+        "errors": {
+          "practises": "This presents the action as a regular pattern or a general fact. Maya keeps repeating the activity over a period that reaches today.",
+          "was practising": "This puts us in the middle of the action at a past moment. Maya keeps repeating the activity over a period that reaches today."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The soup ___ (simmer) for two hours now, and small bubbles are still rising.",
@@ -529,7 +783,14 @@
       "Past Continuous",
       "was simmering",
       "cooking",
-      0
+      0,
+      {
+        "errors": {
+          "simmers": "This presents the action as a regular pattern or a general fact. The bubbles show the cooking is still in progress after two hours.",
+          "was simmering": "This puts us in the middle of the action at a past moment. The bubbles show the cooking is still in progress after two hours."
+        },
+        "incorrect": []
+      }
     ],
     [
       "We ___ (search) for the missing kitten since dawn, and we still can't find it.",
@@ -538,13 +799,24 @@
       "Present Continuous",
       "are searching",
       "The search began at dawn and continues without a result.",
-      "Are searching would describe the hunt at this moment. 'Since dawn' connects the whole morning's effort to the search still going on now.",
+      "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. The search began at dawn and continues without a result.",
       "Present Simple",
       "search",
       "Past Continuous",
       "were searching",
       "animals",
-      0
+      0,
+      {
+        "errors": {
+          "search": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. The search began at dawn and continues without a result.",
+          "were searching": "“Since” gives the starting point. Use a perfect form to connect that start to the point we are measuring from. The search began at dawn and continues without a result."
+        },
+        "incorrect": [
+          "are searching",
+          "search",
+          "were searching"
+        ]
+      }
     ],
     [
       "Your hands are purple! You ___ (pick) blackberries, haven't you?",
@@ -559,7 +831,14 @@
       "Past Perfect Continuous",
       "had been picking",
       "gardening",
-      1
+      1,
+      {
+        "errors": {
+          "pick": "This presents the action as a regular pattern or a general fact. The stains are visible evidence of recent work among the bushes.",
+          "had been picking": "This traces the activity leading up to a past moment. The stains are visible evidence of recent work among the bushes."
+        },
+        "incorrect": []
+      }
     ],
     [
       "I'm only halfway through this scarf. I ___ (knit) it for three weeks now.",
@@ -574,7 +853,14 @@
       "Past Perfect Continuous",
       "had been knitting",
       "crafts",
-      0
+      0,
+      {
+        "errors": {
+          "knit": "This presents the action as a regular pattern or a general fact. The scarf is unfinished and the speaker measures the time spent making it so far.",
+          "had been knitting": "This traces the activity leading up to a past moment. The scarf is unfinished and the speaker measures the time spent making it so far."
+        },
+        "incorrect": []
+      }
     ],
     [
       "The phone ___ (ring) for a full minute now and nobody is answering it.",
@@ -589,7 +875,14 @@
       "Past Continuous",
       "was ringing",
       "phone",
-      0
+      0,
+      {
+        "errors": {
+          "rings": "This presents the action as a regular pattern or a general fact. The ringing began a minute ago and continues as we speak.",
+          "was ringing": "This puts us in the middle of the action at a past moment. The ringing began a minute ago and continues as we speak."
+        },
+        "incorrect": []
+      }
     ],
     [
       "Why is there flour in your hair? I ___ (make) pasta. I've just put the dough in the fridge.",
@@ -604,7 +897,14 @@
       "Present Simple",
       "make",
       "cooking",
-      1
+      1,
+      {
+        "errors": {
+          "am making": "This shows the activity around now but leaves out the time leading up to now. The flour is a clue to the activity the speaker just stopped.",
+          "make": "This presents the action as a regular pattern or a general fact. The flour is a clue to the activity the speaker just stopped."
+        },
+        "incorrect": []
+      }
     ]
   ]
 }
