@@ -1,12 +1,5 @@
 ﻿(() => {
   const root = document.getElementById("app");
-  const paths = [
-    "M3 12h18m-5-5 5 5-5 5M7 8v8",
-    "M3 4h6v6H3zM3 14h6v6H3zM13 7h8m-8 10h8",
-    "M4 20l5-1L21 7l-4-4L5 15zM14 6l4 4",
-    "M4 7h16l-4-4m4 14H4l4 4",
-    "M12 2l2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7z"
-  ];
   const icon = d => `<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
   window.prepareSkills();
   const startMode = id => { location.hash = (window.practiceModes.some(m=>m.id===id) ? "mode/" : "train/") + encodeURIComponent(id); };
@@ -82,11 +75,10 @@
       const ids = chosenModes().map(mode => encodeURIComponent(mode.id)).join(",");
       location.hash = "mode/" + ids + "/" + picker.kind + "/" + picker.length + (lesson ? "/" + encoded + (use === undefined ? "" : "/" + use) : "");
     };
-    formats.forEach((mode, i) => {
+    formats.forEach((mode) => {
       const row = document.createElement("label");
       row.className = "mode-row";
-      row.innerHTML = icon(paths[i % paths.length]) +
-        '<span><strong></strong><small></small></span><input type="checkbox">';
+      row.innerHTML = '<span><strong></strong><small></small></span><input type="checkbox">';
       row.querySelector("strong").textContent = mode.title;
       row.querySelector("small").textContent = mode.description;
       const box = row.querySelector("input");
@@ -103,7 +95,7 @@
       root.querySelector(".tense-resume")?.remove();
       window.tenseResume.offer(root);
     });
-    root.querySelector("#mode-title").before(settings);
+    controls.before(settings);
     updateStart();
     window.skillHome(root);
     window.tenseResume.offer(root);
@@ -197,7 +189,7 @@
       const name=document.createElement("strong");
       name.textContent=topic.label;
       panel.append(back,name);
-      const actions = ["learn","practice"].map(id=>({
+      const actions = ["practice","learn"].map(id=>({
         id, label:id === "learn" ? "Learn" : "Practice", route:topicPath(id,topic)+suffix
       }));
       links("Study mode", actions, actions.find(item=>item.id===tab));
@@ -221,8 +213,12 @@
       window.scrollTo(0,0);
       return window.renderBackup(root);
     }
-    if (!page || page==="grammar" || page==="mixed") {
-      navigation("learn",null,true);
+    if (!page) {
+      history.replaceState(null,"",window.defaultPractice(topics));
+      return render();
+    }
+    if (page==="grammar" || page==="mixed") {
+      navigation("practice",null,true);
       document.title=(page==="mixed"?"Mixed grammar":"Grammar")+" · Tempo English";
       root.replaceChildren();
       root.focus({preventScroll:true});

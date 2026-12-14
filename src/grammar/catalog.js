@@ -15,6 +15,8 @@
   let recent;
   try { recent=JSON.parse(localStorage.getItem(lastKey)); } catch {}
   if (recent?.id === "modals") recent.id = "constructions";
+  const practicePath = id => id === "tenses" ? "#practice" : "#practice/"+id;
+  window.defaultPractice = topics => practicePath(topics.find(t=>t.id===recent?.id)?.id || "tenses");
   window.rememberTopic=(id,href)=>{
     recent={id,href};
     try { localStorage.setItem(lastKey,JSON.stringify(recent)); } catch {}
@@ -55,7 +57,7 @@
       const link=document.createElement("a");
       link.className="gc-resume card";
       link.href=recent.href;
-      link.innerHTML='<span>Continue learning</span><strong></strong><b>→</b>';
+      link.innerHTML='<span>Continue</span><strong></strong><b>→</b>';
       link.querySelector("strong").textContent=last.label+" · "+(recent.href.startsWith("#learn")?"Learn":"Practice");
       main.append(link);
     }
@@ -65,7 +67,7 @@
     main.append(grid);
     for(const t of topics){
       const {path,label,description,rate,n}=details(t.id);
-      const href=t.id==="tenses"?"#learn":"#learn/"+t.id;
+      const href=practicePath(t.id);
       grid.insertAdjacentHTML("beforeend",`<a class="card gc-topic" href="${href}">
         <div><svg aria-hidden="true" viewBox="0 0 24 24"><path d="${path}"/></svg><span>${label}</span><b>↗</b></div>
         <h3>${t.label}</h3><p>${description}</p>

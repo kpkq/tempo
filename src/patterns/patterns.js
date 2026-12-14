@@ -111,8 +111,9 @@
     get("h1").textContent=focus?.title || label;
     get(".eyebrow").textContent="Grammar · Practice";
     if(focus)nav(get(".vp-links"),base,"All lessons");
-    const browse=nav(get(".vp-links"),"#learn/"+moduleId,"Browse rules");
+    const learnLink=document.querySelector('#topics a[href^="#learn/"]');
     const start=get(".start-practice");
+    if(!focus)get(".vp-links").remove();
     if(!focus)groupPicker(get(".vp-groups"),groups,selection.selected,update);
     const modeBoxes = modes.map(k=>{
       const label=text("label",get(".vp-modes .mode-list"),"","mode-row");
@@ -143,7 +144,7 @@
     let entries;
     function update(){
       const chosen=groups.filter(g=>selection.selected.has(g.key));
-      browse.href="#learn/"+moduleId+(chosen.length?"/topic/"+chosen.map(g=>g.key).join(","):"");
+      if(learnLink) learnLink.href="#learn/"+moduleId+"/topic/"+(chosen.length?chosen.map(g=>g.key).join(","):"all");
       const pool=focus?items:chosen.flatMap(g=>g.items);
       const available=pool.filter(p=>!engine.state(p.id).marked);
       const compatible=new Set(available.flatMap(p=>p.tasks.map(engine.format)));

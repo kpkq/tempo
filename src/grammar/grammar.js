@@ -96,14 +96,15 @@
       const {selected} = pref;
       const list = el("div", "card mode-list");
       const chosen = () => sections.filter(s => selected.has(s.id));
-      const formats = el("fieldset", "gr-formats", el("legend", "", "Answer format"));
+      const options = el("div", "mode-list card");
+      const formats = el("fieldset", "gr-formats", el("legend", "", "Question formats"), options);
       for (const [value,name] of [["both","Choices, then typing"],["choose","Choose an answer"],["type","Type an answer"]]) {
         const input = el("input", "");
         input.type = "radio";
         input.name = "format";
         input.checked = value === pref.format;
         input.onchange = () => { pref.format = value; };
-        formats.append(el("label", "", input, name));
+        options.append(el("label", "mode-row", el("strong", "", name), input));
       }
       const controls = el("div", "");
       const selection = window.taskPicker.mount(controls, {length:pref.length, kind:pref.kind, onChange:update});

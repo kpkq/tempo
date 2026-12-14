@@ -186,7 +186,7 @@
         el("p","","Choose answers across grammar topics. Your results count towards each topic."));
       let round;
       const picker = window.taskPicker.mount(panel, {onChange:update});
-      const start = button("", () => run(round));
+      const start = button("", () => run(round), "primary start-practice");
       function update() {
         round = picker.select(rows);
         start.disabled = !round.length;

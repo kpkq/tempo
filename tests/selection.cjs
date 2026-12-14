@@ -90,3 +90,25 @@ test("the four live formats have full coverage and migrated answers keep their o
     }
   }
 });
+
+test("Grammar opens practice by default even after visiting a lesson", () => {
+  const links = [];
+  const node = () => ({
+    append(){},
+    insertAdjacentHTML(_, html) {
+      if (html.includes("gc-topic")) links.push(html.match(/href="([^"]+)"/)[1]);
+    }
+  });
+  const ctx = {patterns:[], document:{createElement:node}, localStorage:{getItem:()=>null,setItem(){}},
+    tenseHistory:()=>[], grammarHistory:()=>[], patternEngine:{history:()=>[]}};
+  ctx.window = ctx;
+  vm.runInNewContext(fs.readFileSync(require("./helpers/source.cjs")("catalog"), "utf8"), ctx);
+  const topics = ["tenses","articles","conditionals","gerunds","constructions"].map(id=>({id,label:id}));
+  assert.equal(ctx.defaultPractice(topics), "#practice");
+  ctx.renderCatalog(node(), topics);
+  assert.deepEqual(links, ["#practice","#practice/articles","#practice/conditionals","#practice/gerunds","#practice/constructions"]);
+  ctx.rememberTopic("articles", "#learn/articles");
+  assert.equal(ctx.defaultPractice(topics), "#practice/articles");
+  ctx.rememberTopic("obsolete", "#learn/obsolete");
+  assert.equal(ctx.defaultPractice(topics), "#practice");
+});
