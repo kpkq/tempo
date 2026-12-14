@@ -64,7 +64,7 @@
     const start = root.querySelector(".start-practice");
     const controls = document.createElement("div");
     controls.className = "tense-controls";
-    root.querySelector(".hero").after(controls);
+    start.before(controls);
     const picker = window.taskPicker.mount(controls, {
       ...preferences, kind:difficult ? "difficult" : preferences.kind,
       onChange() {

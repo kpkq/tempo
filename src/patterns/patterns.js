@@ -43,82 +43,77 @@
     a.href = href;
     return a;
   };
-  function catalog(root,tab,view) {
-    const {moduleId,label,groups,rows}=view;
-    const base="#"+tab+"/"+moduleId+"/topic/";
-    const section=text("section",root,"","vp-config vp-catalog");
-    text("p",section,"Grammar · "+(tab==="learn"?"Learn":"Practice"),"eyebrow");
-    text("h1",section,label);
-    const bar=text("div",section,"","vp-heading");
-    text("h2",bar,"Choose a topic");
-    const toggle=text("button",bar,"Select multiple","vp-toggle");
-    const list=text("div",section,"","vp-options");
-    const selected=new Set();
-    const proceed=text("button",section,"Continue","primary");
-    proceed.onclick=()=>{location.hash=base+[...selected].join(",")};
-    let multi=false;
-    function draw(){
-      list.replaceChildren();
-      toggle.textContent=multi?"Cancel":"Select multiple";
-      proceed.hidden=!multi;
-      proceed.disabled=!selected.size;
-      proceed.textContent="Continue ("+selected.size+")";
-      for(const {key,name,rows:answers} of [{key:"all",name:"All",rows},...groups]){
-        const row=multi?text("button",list,""):nav(list,base+key,"");
-        const all=key==="all";
-        const pressed=all?selected.size===groups.length:selected.has(key);
-        if(multi){
-          row.setAttribute("aria-pressed",String(pressed));
-          row.onclick=()=>{
-            if(all){
-              selected.clear();
-              if(!pressed)groups.forEach(g=>selected.add(g.key));
-            } else if(pressed)selected.delete(key);
-            else selected.add(key);
-            const index=[...list.children].indexOf(row);
-            draw();
-            list.children[index].focus();
-          };
-        }
-        const body=text("span",row,"");
-        text("strong",body,name);
-        const n=answers.length;
-        const rate=n?Math.round(answers.filter(r=>r.correct).length*100/n):null;
-        text("small",body,(rate===null?"—":rate+"%")+" accuracy · "+n+(n===1?" answer":" answers"));
-        const meter=text("progress",body,"");
-        meter.max=100;
-        meter.value=rate||0;
-        meter.setAttribute("aria-label",name+" accuracy");
-        text("b",row,multi?(pressed?"✓":"+"):"→").setAttribute("aria-hidden","true");
+  function groupPicker(parent, groups, selected, change) {
+    const bar=text("div",parent,"","vp-heading");
+    text("h2",bar,"Lessons");
+    const toggle=text("button",bar,"","vp-toggle");
+    const list=text("div",parent,"","mode-list card");
+    const boxes=groups.map(({key,name,rows,items})=>{
+      const row=text("label",list,"","mode-row");
+      const body=text("span",row,"");
+      text("strong",body,name);
+      const accuracy=rows.length?Math.round(rows.filter(r=>r.correct).length*100/rows.length)+"% accuracy · ":"";
+      text("small",body,items.length+" patterns · "+accuracy+rows.length+(rows.length===1?" answer":" answers"));
+      const box=text("input",row,"");
+      box.type="checkbox";
+      box.value=key;
+      box.checked=selected.has(key);
+      box.onchange=()=>{
+        if(box.checked)selected.add(key);else selected.delete(key);
+        refresh();
+        change();
+      };
+      return box;
+    });
+    function refresh(){toggle.textContent=selected.size===groups.length?"Clear all":"Select all"}
+    toggle.onclick=()=>{
+      const check=selected.size!==groups.length;
+      selected.clear();
+      for(const box of boxes){
+        box.checked=check;
+        if(check)selected.add(box.value);
       }
-    }
-    toggle.onclick=()=>{multi=!multi;selected.clear();draw()};
-    draw();
+      refresh();
+      change();
+    };
+    refresh();
+  }
+
+  function catalog(root,{moduleId,label,groups}) {
+    const section=text("section",root,"","vp-config");
+    text("p",section,"Grammar · Learn","eyebrow");
+    text("h1",section,label);
+    const selected=new Set(groups.map(g=>g.key));
+    groupPicker(section,groups,selected,()=>{proceed.disabled=!selected.size});
+    const proceed=text("button",section,"Browse rules","primary start-practice");
+    proceed.onclick=()=>{location.hash="#learn/"+moduleId+"/topic/"+[...selected].join(",")};
   }
 
   function practice(root, view, focus) {
-    const {moduleId,items,label,suffix,heading}=view;
+    const {moduleId,items,label,suffix,groups}=view;
     const base="#practice/"+moduleId;
     const selection=(!view.difficult && preferences.get(moduleId+suffix)) || {
-      modes:new Set(modes),length:focus?5:10,kind:view.difficult?"difficult":"smart"
+      selected:new Set(view.initialKeys),modes:new Set(modes),length:focus?5:10,kind:view.difficult?"difficult":"smart"
     };
     preferences.set(moduleId+suffix,selection);
     root.innerHTML = `<section class="vp-config">
       <div class="vp-heading"><div><p class="eyebrow">Grammar · Practice</p><h1></h1></div>
         <div class="vp-links"></div></div>
       <div class="vp-focus"></div>
-      <div class="vp-picker"></div>
+      <div class="vp-groups"></div>
       <fieldset class="vp-modes"><legend>Question formats</legend>
         <p>Pick one or more formats. Each question appears once.</p>
         <div class="mode-list card"></div></fieldset>
-      <div class="vp-start card"><span role="status"></span><button class="primary">Start practice</button></div>
+      <div class="vp-picker"></div>
+      <button class="primary start-practice">Start practice</button>
     </section>`;
     const get = selector=>root.querySelector(selector);
-    get("h1").textContent=focus?.title || heading;
-    get(".eyebrow").textContent=label+" · Practice";
-    nav(get(".vp-links"),base,"Change topic");
-    nav(get(".vp-links"),"#learn/"+moduleId+(focus?"/topic/"+view.groups[0].key:view.difficult?"/topic/all":suffix),"Browse rules →");
-    const start=get(".vp-start button"), status=get("[role=status]");
+    get("h1").textContent=focus?.title || label;
+    get(".eyebrow").textContent="Grammar · Practice";
+    if(focus)nav(get(".vp-links"),base,"All lessons");
+    const browse=nav(get(".vp-links"),"#learn/"+moduleId,"Browse rules");
+    const start=get(".start-practice");
+    if(!focus)groupPicker(get(".vp-groups"),groups,selection.selected,update);
     const modeBoxes = modes.map(k=>{
       const label=text("label",get(".vp-modes .mode-list"),"","mode-row");
       const box=text("input",label,"");
@@ -147,20 +142,23 @@
     });
     let entries;
     function update(){
-      const available=items.filter(p=>!engine.state(p.id).marked);
+      const chosen=groups.filter(g=>selection.selected.has(g.key));
+      browse.href="#learn/"+moduleId+(chosen.length?"/topic/"+chosen.map(g=>g.key).join(","):"");
+      const pool=focus?items:chosen.flatMap(g=>g.items);
+      const available=pool.filter(p=>!engine.state(p.id).marked);
       const compatible=new Set(available.flatMap(p=>p.tasks.map(engine.format)));
       const active=[];
       for(const box of modeBoxes){
         box.disabled=!compatible.has(box.value);
-        box.closest("label").hidden=box.disabled;
+        box.closest("label").hidden=box.disabled && !!available.length;
         if(!box.disabled&&box.checked)active.push(box.value);
       }
       selection.kind=picker.kind;
       selection.length=picker.length;
       entries=engine.select(available,active,picker);
       start.disabled=!entries.length;
-      status.textContent=!available.length?"All selected patterns are marked as known.":!active.length?"Choose a mode.":
-        !entries.length?"No questions match this selection.":entries.length+" question"+(entries.length===1?"":"s");
+      start.textContent=!pool.length?"Choose a lesson":!available.length?"All selected patterns are marked as known.":!active.length?"Choose a mode.":
+        !entries.length?"No questions match this selection.":"Start practice · "+entries.length+" question"+(entries.length===1?"":"s");
     }
     start.onclick=()=>runPatterns(root,entries,()=>{
       if(focus)location.hash=base;
@@ -226,11 +224,14 @@
       const items=g.items.filter(p=>keys.includes(p.id));
       return items.length?[{...g,items,name:items.map(p=>p.title).join(" · ")}]:[];
     });
-    if(!groups.length)return catalog(root,tab,view);
+    if(tab==="practice"){
+      const suffix=focus?"/"+encodeURIComponent(focus.id):difficult?"/difficult":groups.length?"/topic/"+topic:"";
+      const initialKeys=(groups.length?groups:view.groups).map(g=>g.key);
+      const scoped=view.groups.map(g=>groups.find(target=>target.key===g.key)||g);
+      return practice(root,{...view,suffix,difficult,initialKeys,groups:scoped,items:focus?[focus]:view.items},focus);
+    }
+    if(!groups.length)return catalog(root,view);
     const heading=groups.length===view.groups.length?"All topics":groups.map(g=>g.name).join(" · ");
-    const suffix=focus?"/"+encodeURIComponent(focus.id):difficult?"/difficult":"/topic/"+topic;
-    const selected={...view,groups,heading,suffix,difficult,items:focus?[focus]:groups.flatMap(g=>g.items)};
-    if(tab==="learn")return learnPatterns(root,selected);
-    practice(root,selected,focus);
+    learnPatterns(root,{...view,groups,heading,suffix:"/topic/"+topic,items:groups.flatMap(g=>g.items)});
   };
 })();
