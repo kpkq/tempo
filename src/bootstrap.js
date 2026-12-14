@@ -3,8 +3,14 @@
   const root = document.getElementById("app");
   root.setAttribute("aria-busy", "true");
   root.textContent = "Loading exercises…";
+  // Vite resolves each bank to a content-hashed URL. Keep plain HTTP development working.
+  const urls = import.meta.env?.PROD
+    ? import.meta.glob("../data/**/*.json", { eager:true, query:"?url", import:"default" })
+    : null;
   async function read(file) {
-    const response = await fetch("data/" + file);
+    const url = urls ? urls["../data/" + file] : "data/" + file;
+    if (!url) throw new Error("Missing bank: " + file);
+    const response = await fetch(url);
     if (!response.ok) throw new Error(file + " · HTTP " + response.status);
     try {
       return await response.json();

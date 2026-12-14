@@ -10,8 +10,8 @@ function device() {
     setItem: (key, value) => values.set(key, value),
     removeItem: key => values.delete(key)
   };
-  function load(hash) {
-    const window = {optionOrder: options => [...options].reverse()};
+  function load(hash,practiceModes) {
+    const window = {optionOrder: options => [...options].reverse(),practiceModes};
     vm.runInNewContext(code, {window, localStorage, location: {hash}});
     return window.tenseResume;
   }
@@ -22,6 +22,23 @@ const queue = ["one", "two", "three"].map(prompt => ({
   mode: {id:"use", title:"In context", questions:["whole bank"]},
   q: {skill:"Past Simple", prompt, answer:"walked"}
 }));
+
+test("a new release refreshes explanations without replacing progress or changed questions",()=>{
+  const {load}=device();
+  const hash="#mode/situation";
+  const mode={id:"situation",title:"Situation"};
+  const entries=queue.map(({q})=>({mode,q:{...q,why:"old",options:["walked","walk"]}}));
+  const first=load(hash).open("extra",entries);
+  first.advance(1);
+  const questions=entries.map(({q})=>({...q,why:"new",contrasts:{walk:"habit"}}));
+  questions[2].answer="walk";
+  const next=load(hash,[{...mode,questions}]).open("extra",[]);
+  assert.equal(next.index,1);
+  assert.equal(next.score,1);
+  assert.equal(next.queue[1].q.why,"new");
+  assert.equal(next.queue[1].q.contrasts.walk,"habit");
+  assert.equal(next.queue[2].q.why,"old");
+});
 
 test("reload keeps order, score and next unanswered question without copying mode banks", () => {
   const {values, load} = device();

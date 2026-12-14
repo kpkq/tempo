@@ -1,6 +1,29 @@
 (() => {
   const key = "tempo.tenses.session.v1";
   const route = /^#(?:mode|drill|pair|confusion|train(?!\/retry\/))\/[^#]+$/;
+  // Saved queues contain snapshots. Refresh only feedback for unchanged exercises.
+  function refreshFeedback(queue) {
+    let combined;
+    for (const {mode,q} of queue) {
+      const bank = window.practiceModes?.find(m=>m.id===mode.id);
+      if (!bank?.questions) continue;
+      const matches = item => item.skill===q.skill && item.sentence===q.sentence &&
+        item.prompt===q.prompt && item.answer===q.answer && item.form===q.form &&
+        item.context===q.context && (!q.id || item.id===q.id);
+      let current = bank.questions.find(matches);
+      if (!current && mode.id==="combine" && window.combineBank) {
+        combined ??= window.combineBank();
+        current = combined.find(matches);
+        if (current && window.tenseChoices) current = window.tenseChoices(current,mode);
+      }
+      if (!current || !["options","forms"].every(key =>
+        JSON.stringify([...(current[key] || [])].sort())===JSON.stringify([...(q[key] || [])].sort()))) continue;
+      for (const key of ["why","clue","contrasts","errors","incorrect","optionTenses","note"]) {
+        if (key in current) q[key] = current[key];
+        else delete q[key];
+      }
+    }
+  }
   function read() {
     try {
       const state = JSON.parse(localStorage.getItem(key));
@@ -46,6 +69,7 @@
     if (!route.test(hash)) return;
     const previous = read();
     const resume = previous?.hash === hash && previous.kind === kind;
+    if (resume) refreshFeedback(previous.queue);
     if (!resume && !entries.length) return;
     // Each mode holds a whole question bank. Save its display fields only.
     const state = resume ? previous : {

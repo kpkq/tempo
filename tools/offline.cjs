@@ -7,7 +7,7 @@ const modules = [...read("src/start.js").matchAll(/^import "(.+?)";/gm)].map(([,
   '<script>\n' + read(path.join("src",file)).replace(/<\/script/gi,"<\\/script") + '\n</script>');
 const html = read("index.html")
   .replace(/<link rel="stylesheet" href="(.+?)">/g, (_,file) => "<style>\n" + read(file) + "</style>")
-  .replace('<script defer src="src/bootstrap.js"></script>', "")
+  .replace('<script type="module" src="src/bootstrap.js"></script>', "")
   .replace("</body>", () => [
     '<script type="application/json" id="banks">' + banks + '</script>',
     '<script>Object.assign(window, JSON.parse(document.getElementById("banks").textContent))</script>',
