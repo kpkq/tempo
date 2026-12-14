@@ -11,10 +11,10 @@
   function direction(lesson, rival) {
     const skill = lesson.name;
     const questions = new Map();
-    function add(sentence, clue, form, other, why, contrast, note) {
+    function add(sentence, clue, form, other, why, contrast, rule, note) {
       const options = shuffle([skill, rival.name]);
       questions.set(sentence, {
-        skill, sentence, clue, why, options,
+        skill, sentence, clue, rule, why, options,
         forms: options.map(name => name === skill ? form : other),
         errors: { [other]: contrast }, review: [skill, rival.name],
         note: note || ["Remember", skill, lesson.tip, lesson.example]
@@ -26,25 +26,25 @@
       if (!names.includes(skill) || !names.includes(rival.name)) continue;
       for (const q of pair.drills) {
         if (q.skill === skill) add(q.sentence, q.clue, q.forms[names.indexOf(skill)],
-          q.forms[names.indexOf(rival.name)], q.why, q.contrast);
+          q.forms[names.indexOf(rival.name)], q.why, q.contrast, q.rule);
       }
     }
     for (const bank of [window.presentCases, window.pastCases, window.futureCases]) {
-      for (const [sentence, clue, form, name, other, why, contrast] of bank[skill] || []) {
-        if (name === rival.name) add(sentence, clue, form, other, why, contrast);
+      for (const [sentence, clue, form, name, other, why, contrast,,,,,,rule] of bank[skill] || []) {
+        if (name === rival.name) add(sentence, clue, form, other, why, contrast, rule);
       }
     }
     for (const mode of window.modes) {
       for (const q of mode.questions) {
         if (q.skill !== skill || !q.options?.includes(rival.name) || !q.options.includes(skill)) continue;
         const other = q.forms[q.options.indexOf(rival.name)];
-        add(q.sentence, q.clue, q.forms[q.options.indexOf(skill)], other, q.why, q.errors[other], q.note);
+        add(q.sentence, q.clue, q.forms[q.options.indexOf(skill)], other, q.why, q.errors[other], q.rule, q.note);
       }
     }
 
     const exact = shuffle([...questions.values()]);
-    for (const [sentence, clue, form, why] of shuffle([...extra[skill]])) {
-      add(sentence, clue, form, null, why, rival.name + " — " + rival.summary);
+    for (const [sentence, clue, form, why, rule] of shuffle([...extra[skill]])) {
+      add(sentence, clue, form, null, why, rival.name + " — " + rival.summary, rule);
       exact.push(questions.get(sentence));
     }
     return exact;

@@ -83,10 +83,10 @@
       if (panel.getBoundingClientRect().top < 0) panel.scrollIntoView();
     }
 
-    function rule(p) {
+    function rule(p, q) {
       const box = add(panel, "div", "pt-rule");
       add(box, "strong", "", p.title);
-      add(box, "p", "", p.rule);
+      add(box, "p", "", p.rules[q.rule]);
       add(box, "p", "pt-example", p.example);
       add(box, "p", "", p.guide);
       return box;
@@ -130,8 +130,9 @@
         const feedback = add(panel, "div", ok ? "pt-good" : "pt-fix");
         if (!ok) add(feedback, "p", "", "Your answer · " + answer);
         add(feedback, "strong", "", (ok ? "✓ " : "Correct answer · ") + q.answer);
+        add(feedback, "p", "", "Context clue · “" + q.clue + "”");
         add(feedback, "p", "", q.why);
-        rule(p);
+        rule(p, q);
         button(add(panel, "div", "pt-end"), queue.length ? "Next" : "See results", next, "pt-main").focus({preventScroll:true});
       }
       if (q.kind === "builder") {
@@ -190,7 +191,7 @@
       const hint = button(panel, "Show hint", () => {
         hinted = true;
         hint.hidden = true;
-        add(task, "p", "pt-note", p.tip || p.rule).setAttribute("role", "status");
+        add(task, "p", "pt-note", "Look at “" + q.clue + "”. " + p.rules[q.rule]).setAttribute("role", "status");
       }, "pt-link");
       check = actions(p, "Check answer", submit);
       check.disabled = true;

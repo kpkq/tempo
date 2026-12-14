@@ -64,9 +64,9 @@
   }
 
   function showHome(route = "") {
-    const [scope, encoded, use] = route.split("/");
+    const [scope, encoded, rule] = route.split("/");
     const lesson = scope === "tense" && window.lessons.find(l => encodeURIComponent(l.name) === encoded);
-    const filter = lesson ? {lesson:encoded, use} : {};
+    const filter = lesson ? {lesson:encoded, rule} : {};
     const candidates = window.taskPicker.tenseRows({...filter, all:true});
     const available = new Set(candidates.map(r=>r.mode.id));
     const formats = window.practiceModes.filter(m=>available.has(m.id));
@@ -76,7 +76,7 @@
     root.append(document.getElementById("home").content.cloneNode(true));
     if (lesson) {
       root.querySelector(".hero h1").textContent = lesson.name;
-      root.querySelector(".hero p:last-child").textContent = lesson.uses[use]?.title || "Choose the formats to practise for this tense.";
+      root.querySelector(".hero p:last-child").textContent = lesson.rules[rule]?.title || "Choose the formats to practise for this tense.";
       const all = document.createElement("a");
       all.href = "#practice";
       all.className = "catalog-back";
@@ -98,14 +98,14 @@
     });
     const targets = lesson ? () => encoded : tenseSelector(updateStart);
     function updateStart() {
-      const count = picker.select(window.taskPicker.tenseRows({modes:chosenModes(), lesson:targets(), use})).length;
+      const count = picker.select(window.taskPicker.tenseRows({modes:chosenModes(), lesson:targets(), rule})).length;
       start.disabled = count === 0;
       start.textContent = targets() === "" ? "Choose a tense" : !chosenModes().length ? "Choose a format" : `Start practice · ${count} question${count === 1 ? "" : "s"}`;
     }
     start.onclick = () => {
       const ids = chosenModes().map(mode => encodeURIComponent(mode.id)).join(",");
       const scope = targets();
-      location.hash = "mode/" + ids + "/" + picker.kind + "/" + picker.length + (scope ? "/" + scope + (use === undefined ? "" : "/" + use) : "");
+      location.hash = "mode/" + ids + "/" + picker.kind + "/" + picker.length + (scope ? "/" + scope + (rule === undefined ? "" : "/" + rule) : "");
     };
     formats.forEach((mode) => {
       const row = document.createElement("label");
@@ -308,8 +308,8 @@
     } else if (page === "confusion") trainConfusion(parts);
     else if (drill) window.startDrill(root, location.hash, record, finish, home);
     else if (modes.length) {
-      const [ , kind = "smart", count = "10", lesson, use] = parts;
-      const rows = window.taskPicker.tenseRows({modes, lesson, use});
+      const [ , kind = "smart", count = "10", lesson, rule] = parts;
+      const rows = window.taskPicker.tenseRows({modes, lesson, rule});
       const queue = window.taskPicker.pick(rows, kind, Number(count));
       window.runTenseQueue(root, queue, record, (...result) => finish(title, ...result), home, "practice");
     }

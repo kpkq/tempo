@@ -103,3 +103,26 @@ test("older use attempts join Choose & Build in reports without changing storage
   assert.equal(app.tenseHistory()[0].modeId,"combine");
   assert.equal(data.get(key),old);
 });
+
+test("Rule groups preserve older attempts and isolate lessons with the same rule number",()=>{
+  const {app,data}=setup();
+  const q=app.modes.find(m=>m.id==="meaning").questions[0];
+  const base={modeId:"combine",skill:"Past Simple",at:1,correct:true};
+  data.set(key,JSON.stringify([{...base,use:0},{...base,rule:1},
+    {...base,modeId:"meaning",expected:q.tenses[q.answer],questionId:"meaning-"+q.sentence}]));
+  const rows=app.tenseHistory();
+  assert.equal(rows[0].rule,0);
+  assert.equal(rows[1].rule,1);
+  assert.equal(rows[2].rule,q.rule);
+  assert.equal(rows[2].skill,q.tenses[q.answer]);
+  const s=app.articles[0], p=app.patterns[0];
+  const groups=app.ruleGroups([s,p],[
+    {id:s.id,question:s.questions[0].sentence,correct:false},
+    {id:s.id,rule:s.questions[0].rule,correct:true},
+    {id:p.id,taskIndex:0,correct:true},
+    {id:s.id,question:"unknown",correct:false}
+  ]);
+  assert.equal(groups[0].groups[0].name,s.rules[s.questions[0].rule]);
+  assert.equal(app.ruleScore(groups[0].groups[0].items),"50% · 1/2 missed");
+  assert.equal(groups[1].groups[0].items.length,1);
+});

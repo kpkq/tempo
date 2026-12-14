@@ -20,7 +20,9 @@
           "is going to",
           "is going"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 1,
+        "clue": "black clouds"
       },
       {
         "kind": "build",
@@ -29,7 +31,9 @@
         "why": "I takes am, and learn follows going to.",
         "accept": [
           "'m going to learn"
-        ]
+        ],
+        "rule": 0,
+        "clue": "for a plan"
       },
       {
         "kind": "meaning",
@@ -41,7 +45,9 @@
           "Reporting past damage",
           "Predicting a result from what they see"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 1,
+        "clue": "shelf is bending"
       },
       {
         "kind": "situation",
@@ -50,7 +56,9 @@
         "why": "They have already made the decision, and the plural subject takes are.",
         "accept": [
           "'re going to paint"
-        ]
+        ],
+        "rule": 0,
+        "clue": "bought paint and chosen a colour"
       },
       {
         "kind": "transform",
@@ -59,14 +67,18 @@
         "why": "Going to open expresses the existing plan to start a business.",
         "accept": [
           "'re going to open"
-        ]
+        ],
+        "rule": 0,
+        "clue": "We plan"
       },
       {
         "kind": "builder",
         "prompt": "State Mia's plan to study law. Start with Mia and use GO for her plan.",
         "answer": "Mia is going to study law.",
         "why": "Mia takes is. Study comes directly after going to.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Mia's plan"
       },
       {
         "kind": "dialogue",
@@ -78,8 +90,14 @@
           "am going to go",
           "going to go"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "booked a cabin"
       }
+    ],
+    "rules": [
+      "Use be going to + base verb for an intention or plan formed before speaking.",
+      "Use be going to + base verb to predict an outcome from present evidence."
     ]
   },
   {
@@ -103,14 +121,18 @@
           "is about to",
           "are about to"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Stand back"
       },
       {
         "kind": "build",
         "prompt": "Use ABOUT and RING. The school bell ___.",
         "answer": "is about to ring",
         "why": "One bell takes is. After about to, use ring.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "ABOUT and RING"
       },
       {
         "kind": "meaning",
@@ -122,7 +144,9 @@
           "I finished the call before you knocked.",
           "You knocked during our call."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 1,
+        "clue": "when you knocked"
       },
       {
         "kind": "situation",
@@ -131,7 +155,9 @@
         "why": "Her position shows that the action is only a moment away.",
         "accept": [
           "'s about to blow"
-        ]
+        ],
+        "rule": 0,
+        "clue": "whistle at her lips"
       },
       {
         "kind": "transform",
@@ -140,14 +166,18 @@
         "why": "Any second signals an immediate departure.",
         "accept": [
           "'re about to leave"
-        ]
+        ],
+        "rule": 0,
+        "clue": "any second"
       },
       {
         "kind": "builder",
         "prompt": "Warn that the baby will cry any moment. Start with The baby and use ABOUT.",
         "answer": "The baby is about to cry.",
         "why": "The baby takes is, followed by about to and the base verb cry.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "any moment"
       },
       {
         "kind": "dialogue",
@@ -159,8 +189,14 @@
           "is about for",
           "is about"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "at one per cent"
       }
+    ],
+    "rules": [
+      "Use be about to + base verb when something will happen very soon, often within seconds.",
+      "Use was or were about to + base verb for an action that was imminent at a past moment."
     ]
   },
   {
@@ -184,14 +220,18 @@
           "are due to",
           "is due for"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "According to the programme"
       },
       {
         "kind": "build",
         "prompt": "Use DUE and LAND. Both flights ___ before midnight.",
         "answer": "are due to land",
         "why": "Use are for the two flights and land for the scheduled action.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "before midnight"
       },
       {
         "kind": "meaning",
@@ -203,7 +243,9 @@
           "Friday is the expected publication date.",
           "Publication has been cancelled."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "on Friday"
       },
       {
         "kind": "situation",
@@ -212,21 +254,27 @@
         "why": "The booking sets the time when you are expected to see the doctor.",
         "accept": [
           "'re due to see"
-        ]
+        ],
+        "rule": 0,
+        "clue": "booked your appointment"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with DUE. The bridge is scheduled to reopen in May. → The bridge ___ in May.",
         "answer": "is due to reopen",
         "why": "The expected reopening is in May, so due to introduces reopen.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "scheduled to reopen"
       },
       {
         "kind": "builder",
         "prompt": "Give the scheduled finish time for the match. Start with The match, use DUE and FINISH, and end with at six.",
         "answer": "The match is due to finish at six.",
         "why": "Is due to finish links the match to its expected end time.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "scheduled finish time"
       },
       {
         "kind": "dialogue",
@@ -238,8 +286,13 @@
           "due to",
           "are due to"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "travel plans"
       }
+    ],
+    "rules": [
+      "Use be due to + base verb for an event expected at a particular time, often according to a schedule."
     ]
   }
 ]

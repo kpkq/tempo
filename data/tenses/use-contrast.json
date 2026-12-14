@@ -11,6 +11,14 @@
     [
       "Present Continuous",
       "A personal arrangement can take the continuous form. The simple form presents the event as part of a timetable."
+    ],
+    [
+      "Present Continuous",
+      "Ownership is a state, not an activity in progress."
+    ],
+    [
+      "Future Simple",
+      "Use the present after when or as soon as in a future time clause."
     ]
   ],
   "Present Continuous": [
@@ -25,6 +33,10 @@
     [
       "Future Simple",
       "Will can express a decision made as you speak. The continuous form shows that the arrangements are already in place."
+    ],
+    [
+      "Present Simple",
+      "A simple form would describe a regular pattern."
     ]
   ],
   "Present Perfect": [
@@ -97,6 +109,10 @@
     [
       "Past Simple",
       "A sequence of simple verbs can suggest one event followed another. The continuous forms make the overlap clear."
+    ],
+    [
+      "Past Simple",
+      "The simple form would present the stay as a whole."
     ]
   ],
   "Past Perfect": [
@@ -111,6 +127,10 @@
     [
       "Present Perfect",
       "The experience is measured up to a past moment. The present perfect would extend the period to today."
+    ],
+    [
+      "Present Perfect",
+      "The period ends at a past point instead of now."
     ]
   ],
   "Past Perfect Continuous": [

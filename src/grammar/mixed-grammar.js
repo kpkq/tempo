@@ -27,11 +27,12 @@
       const meaning = mode.id === "meaning";
       const answer = meaning ? q.options[q.answer] : q.answer;
       pool.push({
+        clue:q.clue, ruleText:window.lessons.find(l=>l.name===(meaning?q.tenses[q.answer]:q.skill))?.rules[q.rule]?.title,
         module:"tenses", label:"Tenses", id, history, prompt:q.sentence || q.prompt,
         context:q.context, options:q.options, answer, why:q.why, contrasts:q.contrasts,
         skill:meaning ? q.tenses[q.answer] : q.skill,
         save(correct, response) {
-          const attempt = {modeId:mode.id, questionId:id, skill:q.skill, use:q.use ?? null,
+          const attempt = {modeId:mode.id, questionId:id, skill:q.skill, rule:q.rule ?? q.use ?? null,
             hints:0, correct, response, at:Date.now()};
           if (meaning) {
             attempt.expected = q.tenses[q.answer];
@@ -49,9 +50,9 @@
         const attempts = rows.filter(a => a.id === section.id);
         for (const q of section.questions) {
           add({
-            module:topic, label:topic === "articles" ? "Articles" : "Conditionals",
+            clue:q.clue, ruleText:section.rules[q.rule], module:topic, label:topic === "articles" ? "Articles" : "Conditionals",
             prompt:q.sentence, options:q.options, answer:q.options[q.answer], errors:q.errors, why:q.why,
-            save:correct => window.recordGrammar(topic, section.id, correct, { question:q.sentence, mixed:true })
+            save:correct => window.recordGrammar(topic, section.id, correct, { rule:q.rule, question:q.sentence, mixed:true })
           }, attempts, a => a.question === q.sentence);
         }
       }
@@ -66,7 +67,7 @@
       p.tasks.forEach((q, index) => {
         if (!["choose","meaning","dialogue"].includes(q.kind) || !q.choices?.includes(q.answer)) return;
         add({
-          module, label:window.patternModules[module].label, prompt:q.prompt, options:q.choices,
+          clue:q.clue, ruleText:p.rules[q.rule], module, label:window.patternModules[module].label, prompt:q.prompt, options:q.choices,
           answer:q.answer, why:q.why, marked:state.marked,
           save(correct) {
             engine.record(p.id, q.kind, correct, false, index);
@@ -169,6 +170,7 @@
             else if (row === picked) row.classList.add("is-wrong");
           }
           window.showAnswer(feedback,q,correct,value,q.solution || format(q.answer),q.skill);
+          if (q.ruleText) feedback.append(el("p", "", q.ruleText));
           if (q.save(correct, value) === false) feedback.append(el("p", "", "Your progress may be lost when you leave."));
           index++;
           const advance = button(index === round.length ? "See results" : "Next question", next);

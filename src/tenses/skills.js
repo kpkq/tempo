@@ -7,11 +7,11 @@
     }
     return a;
   };
-  const path = (skill,use) => "#practice/tense/" + encodeURIComponent(skill) + "/" + use;
-  window.usePath = path;
+  const path = (skill,rule) => "#practice/tense/" + encodeURIComponent(skill) + "/" + rule;
+  window.rulePath = path;
   const catalogue = () => lessons.flatMap(l =>
-    l.uses.map((u,use) => ({skill:l.name,use,title:u.title})));
-  const key = a => a.skill+"-"+a.use;
+    l.rules.map((u,rule) => ({skill:l.name,rule,title:u.title})));
+  const key = a => a.skill+"-"+a.rule;
   const rank = a => !a.correct ? 0 : a.hints ? .35 : 1;
   function metrics(rows) {
     return catalogue().map(c=>{
@@ -29,18 +29,18 @@
   };
   window.skillHome = root => {
     root.querySelector("#mode-title").insertAdjacentHTML("afterend",
-      '<div class="skill-nav"><a href="#train">Explore all uses →</a></div>');
+      '<div class="skill-nav"><a href="#train">Explore all rules →</a></div>');
   };
   window.skillStats = (parent,rows) => {
     const section = document.createElement("section");
     section.className="card skill-summary";
     const groups=metrics(rows);
-    section.innerHTML=`<h2>By use</h2><p>Weakest first, based on the last 10 attempts per use. Hints reduce the practice score. Counts show all correct answers.</p>
+    section.innerHTML=`<h2>By rule</h2><p>Weakest first, based on the last 10 attempts per rule. Hints reduce the practice score. Accuracy includes all attempts.</p>
       <p>${rows.filter(a=>a.hints).length} with hints</p>`;
     for (const l of [...lessons].sort((a,b)=>groups.findIndex(g=>g.skill===a.name)-groups.findIndex(g=>g.skill===b.name))) {
       const list=groups.filter(g=>g.skill===l.name);
       const n=list.filter(g=>g.all.length).length;
-      section.insertAdjacentHTML("beforeend",`<details><summary>${l.name} · ${n}/${list.length} tried</summary>${list.map(g=>`<a href="${path(g.skill,g.use)}"><span>${g.title}</span><b>${g.all.length ? g.all.filter(a=>a.correct).length+"/"+g.all.length : "Start"} →</b></a>`).join("")}</details>`);
+      section.insertAdjacentHTML("beforeend",`<details><summary>${l.name} · ${n}/${list.length} tried</summary>${list.map(g=>`<a href="${path(g.skill,g.rule)}"><span>${g.title}</span><b>${g.all.length ? window.ruleScore(g.all) : "Start"} →</b></a>`).join("")}</details>`);
     }
     parent.append(section);
     const mistakes=document.createElement("details");
@@ -86,9 +86,9 @@
       }
       return home();
     }
-    const group=catalogue().find(c=>encodeURIComponent(c.skill)===name && String(c.use)===num);
+    const group=catalogue().find(c=>encodeURIComponent(c.skill)===name && String(c.rule)===num);
     if (!id || id==="use"&&!group) {
-      root.innerHTML="<h1>Practice by use</h1>";
+      root.innerHTML="<h1>Practice by rule</h1>";
       window.skillStats(root,window.tenseHistory());
       return;
     }
@@ -97,7 +97,7 @@
       entries=window.taskPicker.pick(window.taskPicker.tenseRows(),"smart",10);
       title="Smart Practice";
     } else if(id==="use"){
-      location.hash=path(group.skill,group.use);
+      location.hash=path(group.skill,group.rule);
       return;
     } else {
       const mode=extraModes.find(m=>m.id===id);

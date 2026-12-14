@@ -77,9 +77,9 @@
           ...['positive', 'negative', 'question'].map(key =>
             el('div', 'ln-form', el('strong', '', key), el('p', '', data[key])))),
         panel(heading('Timeline'), window.timeline(data.name))),
-      panel(heading('When to use it'), ...data.uses.map((use,i) =>
-        el('div', 'ln-line', el('div', '', el('h3', '', use.title), example(use.example)),
-          el('div','',note(use.why),link(window.usePath(data.name,i),'ln-link','Practice this use →')))),
+      panel(heading('When to use it'), ...data.rules.map((rule,i) =>
+        el('div', 'ln-line', el('div', '', el('h3', '', rule.title), example(rule.example)),
+          el('div','',note(rule.why),link(window.rulePath(data.name,i),'ln-link','Practice this rule →')))),
         el('h3', '', 'Common time expressions'),
         note('These are clues. The meaning of the whole sentence determines the tense.'),
         el('div', 'ln-tags', ...data.markers.map(marker => el('span', '', marker)))),

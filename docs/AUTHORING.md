@@ -2,6 +2,16 @@
 
 Язык интерфейса, заданий и объяснений — английский. Храни материал в JSON, в кодировке UTF-8. Инструкция по временам находится в [TENSES.md](TENSES.md).
 
+## Обязательные поля каждого грамматического задания
+
+Для времён, артиклей, условных предложений и всех конструкций заполняй два поля во всех форматах, включая выбор, ввод, сортировку, диалог и сборку предложения. Смешанная практика использует те же данные.
+
+- `rule` — индекс с нуля в `rules` родительского урока или конструкции. Правило объясняет, при каком условии нужна конкретная форма. Для времён см. [TENSES.md](TENSES.md). В остальных разделах `rules` — массив английских строк. Поле `rule` самого урока остаётся кратким обзором. Одинаковые условия в пределах урока получают один индекс. Если в задании несколько явлений, выбери одно основное, от которого зависит ответ.
+- `clue` — короткая дословная цитата из `sentence`, `prompt` или `context` конкретного задания. Сохрани регистр и пунктуацию. Выбирай значимую фразу, реплику или управляющий глагол. Не включай пропуск и готовый ответ. Подсказка может повториться в другом предложении, если там действительно та же фраза.
+- В `why` объясни, как подсказка связана с правилом в этом контексте. Не добавляй отдельные категории случая употребления, триггера или ошибки.
+
+История хранит индекс правила вместе с идентификатором урока или конструкции. Добавляй правила и задания в конец, сохраняй порядок и смысл опубликованных записей. Каждая попытка относится к одному правилу, включая ошибку во введённой форме. Перед публикацией запусти `node tests/rules.cjs` и проверь смысл каждой пары вручную.
+
 ## Куда добавлять материал
 
 [Манифест](../data/manifest.json) задаёт пути относительно `data/`. В существующем файле добавляй объект в соответствующий массив. Новый файл для конструкций подключай в список `patterns` манифеста. В каждом таком файле корневой элемент — массив, даже если в нём всего одна конструкция.
@@ -32,6 +42,8 @@
 
 ```json
 {
+  "rule": 0,
+  "clue": "electrician",
   "sentence": "We need ___ electrician. Any qualified person will do.",
   "options": ["a", "an", "the", "Ø"],
   "answer": 1,
@@ -51,6 +63,8 @@
 
 ```json
 {
+  "rule": 0,
+  "clue": "I would tell you",
   "sentence": "If I ___ the answer right now, I would tell you. I have no idea.",
   "verb": "know",
   "options": ["know", "knew", "had known", "would know", "will know"],
@@ -87,14 +101,15 @@
   "wrong": "Leo can't have sign the form in person.",
   "guide": "Leo was out of the country. That makes a visit to the office impossible.",
   "tip": "Check whether the evidence rules out the event or just makes it unlikely.",
+  "rules": ["Use can't have + past participle when evidence rules out a past event."],
   "tasks": [
-    {"kind":"choose","prompt":"This photo ___ taken yesterday. The tower in it was demolished last year.","answer":"can't have been","choices":["can't have been","can't have be","can't has been"],"why":"The tower was already gone. Use the past participle been in the passive."},
-    {"kind":"build","prompt":"The lift was broken all day. Nina ___ it this morning. (can't / use)","answer":"can't have used","why":"The broken lift rules out that trip. Put used after have."},
-    {"kind":"meaning","prompt":"Max can't have read my letter. What is the speaker saying?","answer":"The speaker is sure Max did not read it.","choices":["The speaker is sure Max did not read it.","Max is not allowed to read it."],"why":"Have read points back to an event. The speaker draws a conclusion about it."},
-    {"kind":"situation","prompt":"A shop closed in May. Someone claims to have bought a coat there in July. Complete your reply with can't and buy. You ___ it there in July.","answer":"can't have bought","why":"The shop had already closed. Bought is the past participle of buy."},
-    {"kind":"transform","prompt":"Rewrite with can't. It is impossible that Eva saw the eclipse. → Eva ___ the eclipse.","answer":"can't have seen","why":"Seen is the past participle. The sentence rules out a past sighting."},
-    {"kind":"builder","prompt":"Build a negative deduction about yesterday. Start with Tom and use can't, leave and early.","answer":"Tom can't have left early.","why":"Have comes after the modal and left follows have."},
-    {"kind":"dialogue","prompt":"A: Was that Mia at the door?\nB: It ___ Mia. She's still on a flight to Tokyo.","answer":"can't have been","choices":["can't have been","must have been"],"why":"Mia was on a plane when someone came to the door."}
+    {"rule":0,"clue":"demolished last year","kind":"choose","prompt":"This photo ___ taken yesterday. The tower in it was demolished last year.","answer":"can't have been","choices":["can't have been","can't have be","can't has been"],"why":"The tower was already gone. Use the past participle been in the passive."},
+    {"rule":0,"clue":"broken all day","kind":"build","prompt":"The lift was broken all day. Nina ___ it this morning. (can't / use)","answer":"can't have used","why":"The broken lift rules out that trip. Put used after have."},
+    {"rule":0,"clue":"can't have read","kind":"meaning","prompt":"Max can't have read my letter. What is the speaker saying?","answer":"The speaker is sure Max did not read it.","choices":["The speaker is sure Max did not read it.","Max is not allowed to read it."],"why":"Have read points back to an event. The speaker draws a conclusion about it."},
+    {"rule":0,"clue":"closed in May","kind":"situation","prompt":"A shop closed in May. Someone claims to have bought a coat there in July. Complete your reply with can't and buy. You ___ it there in July.","answer":"can't have bought","why":"The shop had already closed. Bought is the past participle of buy."},
+    {"rule":0,"clue":"It is impossible","kind":"transform","prompt":"Rewrite with can't. It is impossible that Eva saw the eclipse. → Eva ___ the eclipse.","answer":"can't have seen","why":"Seen is the past participle. The sentence rules out a past sighting."},
+    {"rule":0,"clue":"negative deduction about yesterday","kind":"builder","prompt":"Build a negative deduction about yesterday. Start with Tom and use can't, leave and early.","answer":"Tom can't have left early.","why":"Have comes after the modal and left follows have."},
+    {"rule":0,"clue":"still on a flight","kind":"dialogue","prompt":"A: Was that Mia at the door?\nB: It ___ Mia. She's still on a flight to Tokyo.","answer":"can't have been","choices":["can't have been","must have been"],"why":"Mia was on a plane when someone came to the door."}
   ]
 }
 ```

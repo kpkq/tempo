@@ -16,7 +16,7 @@
     const [sentence, clue, form, rival, other, why, contrast] = data;
     const options = shuffle([skill, rival]);
     return {
-      sentence, clue, skill, why, topic:data[11], use:data[12], note: note(lesson(skill)),
+      sentence, clue, skill, why, topic:data[11], rule:data[12], note: note(lesson(skill)),
       options,
       form: mode === "combine" ? form : undefined,
       forms: options.map(name => name === skill ? form : other),
@@ -25,11 +25,11 @@
   }
 
   const bank = Object.entries(cases).flatMap(([skill, rows]) => rows.map(data => ({ skill, data })));
-  const byUse = (window.combineCases || []).map(q => {
-    const rule = lesson(q.skill).uses[q.use];
+  const byRule = (window.combineCases || []).map(q => {
+    const rule = lesson(q.skill).rules[q.rule];
     return {...q, showForms:true, note:["Rule",rule.title,rule.why,rule.example]};
   });
-  window.combineBank = () => [...byUse, ...bank.map(({skill,data}) => question(skill,data,"combine"))];
+  window.combineBank = () => [...byRule, ...bank.map(({skill,data}) => question(skill,data,"combine"))];
   const bySentence = new Map(bank.map(({data}) => [data[0], data]));
   function caseChoices(q, row) {
     const [, , form, rival, other, , contrast, a, first, b, second] = row;
@@ -195,7 +195,7 @@
         dialog.innerHTML = `<button type="button" class="secondary">Resume practice</button>
           <h2>${name}</h2><p>${item.summary}</p>
           <p><strong>${item.positive}</strong></p>
-          ${item.uses.map(use => `<h3>${use.title}</h3><p><em>${use.example}</em> ${use.why}</p>`).join("")}
+          ${item.rules.map(rule => `<h3>${rule.title}</h3><p><em>${rule.example}</em> ${rule.why}</p>`).join("")}
           <p><strong>Remember</strong> · ${item.tip}</p>`;
         dialog.querySelectorAll("em").forEach(window.markTime);
         dialog.querySelector("h2").nextElementSibling.after(window.timeline(name));

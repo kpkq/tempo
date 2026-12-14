@@ -6,21 +6,31 @@
     "positive": "Subject + base verb (add -s or -es for he, she, it)",
     "negative": "Subject + do/does not + base verb",
     "question": "Do/Does + subject + base verb?",
-    "uses": [
+    "rules": [
       {
-        "title": "Regular actions",
+        "title": "Describe a routine or repeated action",
         "example": "We play tennis on Saturdays.",
         "why": "Saturday tennis is part of our routine."
       },
       {
-        "title": "General facts",
+        "title": "State a generally true fact",
         "example": "Light travels faster than sound.",
         "why": "This is true at any time."
       },
       {
-        "title": "Fixed schedules",
+        "title": "Give a time from a fixed timetable",
         "example": "The last train leaves at midnight.",
         "why": "The time comes from a timetable, even if the train leaves later today."
+      },
+      {
+        "title": "Describe a current state of ownership",
+        "example": "This scarf belongs to Nina.",
+        "why": "Belong describes a state, so use the simple form."
+      },
+      {
+        "title": "Use the present in a future time clause",
+        "example": "Call when you arrive.",
+        "why": "When introduces the time of a future action."
       }
     ],
     "markers": [
@@ -47,21 +57,26 @@
     "positive": "Subject + am/is/are + verb-ing",
     "negative": "Subject + am/is/are + not + verb-ing",
     "question": "Am/Is/Are + subject + verb-ing?",
-    "uses": [
+    "rules": [
       {
-        "title": "Happening now",
+        "title": "Describe an action happening now",
         "example": "Please be quiet. The baby is sleeping.",
         "why": "The baby is asleep as we speak."
       },
       {
-        "title": "Temporary situations",
+        "title": "Describe a temporary situation around now",
         "example": "I’m staying with my aunt this week.",
         "why": "I usually live somewhere else."
       },
       {
-        "title": "Future arrangements",
+        "title": "Describe a confirmed personal arrangement",
         "example": "We’re meeting Jo at six tomorrow.",
         "why": "We have already agreed on a time with Jo."
+      },
+      {
+        "title": "Describe a gradual change in progress",
+        "example": "The days are getting shorter.",
+        "why": "The change is unfolding now."
       }
     ],
     "markers": [
@@ -88,44 +103,44 @@
     "positive": "Subject + have/has + past participle",
     "negative": "Subject + have/has not + past participle",
     "question": "Have/Has + subject + past participle?",
-    "uses": [
+    "rules": [
       {
-        "title": "Life experience",
+        "title": "Report life experience without saying when",
         "example": "Have you ever seen a whale?",
         "why": "The question covers your whole life up to now."
       },
       {
-        "title": "A result now",
+        "title": "Link a past event to its present result",
         "example": "Sam has broken his arm, so he can’t play today.",
         "why": "The injury affects what Sam can do now."
       },
       {
-        "title": "A state that continues",
+        "title": "Describe a state that began earlier and still holds",
         "example": "We’ve known each other since school.",
         "why": "We met at school and still know each other today."
       },
       {
-        "title": "An unfinished period",
+        "title": "Report events in a period that is still open",
         "example": "I’ve spent £20 so far today.",
         "why": "The day is still in progress."
       },
       {
-        "title": "Recent events",
+        "title": "Announce a recent event without a finished past date",
         "example": "The train has just arrived.",
         "why": "We are announcing fresh news. American English often uses the simple past here too."
       },
       {
-        "title": "Repeated actions",
+        "title": "Count repeated actions up to now",
         "example": "I’ve called twice so far.",
         "why": "We count completed actions up to now."
       },
       {
-        "title": "A first experience",
+        "title": "Describe a first experience up to now",
         "example": "This is the first time I’ve sailed alone.",
         "why": "The present experience is compared with all previous ones."
       },
       {
-        "title": "Achievements",
+        "title": "Report achievements up to now",
         "example": "Our team has broken the world record.",
         "why": "The focus is on what the team has achieved up to now."
       }
@@ -155,14 +170,14 @@
     "positive": "Subject + have/has been + verb-ing",
     "negative": "Subject + have/has not been + verb-ing",
     "question": "Have/Has + subject + been + verb-ing?",
-    "uses": [
+    "rules": [
       {
-        "title": "Time spent on an activity",
+        "title": "Emphasise how long an activity has continued until now",
         "example": "How long have you been learning English?",
         "why": "You started in the past and are still learning."
       },
       {
-        "title": "Signs of recent activity",
+        "title": "Explain present evidence of recent activity",
         "example": "Your shoes are muddy. Have you been hiking?",
         "why": "The mud is a visible sign of what you were doing earlier."
       }
@@ -191,19 +206,19 @@
     "positive": "Subject + past form (regular verb + -ed or an irregular form)",
     "negative": "Subject + did not + base verb",
     "question": "Did + subject + base verb?",
-    "uses": [
+    "rules": [
       {
-        "title": "A finished event",
+        "title": "Report a completed event in a finished past period",
         "example": "We moved to Leeds in 2020.",
         "why": "The move happened in a year that is over."
       },
       {
-        "title": "A sequence of events",
+        "title": "Tell past events in the order they happened",
         "example": "I opened the door, stepped inside and turned on the light.",
         "why": "The actions happened one after another."
       },
       {
-        "title": "A past habit",
+        "title": "Describe a habit that belonged to a past period",
         "example": "As a child, I walked to school every day.",
         "why": "The routine belongs to a finished part of my life."
       }
@@ -232,21 +247,26 @@
     "positive": "Subject + was/were + verb-ing",
     "negative": "Subject + was/were + not + verb-ing",
     "question": "Was/Were + subject + verb-ing?",
-    "uses": [
+    "rules": [
       {
-        "title": "An action in progress",
+        "title": "Show an action in progress at a past moment",
         "example": "At nine last night, we were watching a film.",
         "why": "At nine we were in the middle of the film."
       },
       {
-        "title": "Background to an event",
+        "title": "Set the scene for another past event",
         "example": "It was raining when the taxi arrived.",
         "why": "The rain was already falling when the taxi reached us."
       },
       {
-        "title": "Two activities at once",
+        "title": "Show two past activities in progress together",
         "example": "I was reading while Ben was cooking.",
         "why": "Both activities were in progress at the same time."
+      },
+      {
+        "title": "Describe a temporary situation around a past moment",
+        "example": "We were staying with friends that week.",
+        "why": "The stay was temporary and ongoing at that point."
       }
     ],
     "markers": [
@@ -273,21 +293,26 @@
     "positive": "Subject + had + past participle",
     "negative": "Subject + had not + past participle",
     "question": "Had + subject + past participle?",
-    "uses": [
+    "rules": [
       {
-        "title": "An earlier event",
+        "title": "Show what had already happened before another past event",
         "example": "By the time I arrived, the shop had closed.",
         "why": "The shop closed first. I arrived later."
       },
       {
-        "title": "A reason for a past situation",
+        "title": "Explain a past situation through an earlier event",
         "example": "I couldn’t pay because I had forgotten my wallet.",
         "why": "Leaving my wallet at home explains the problem I had later."
       },
       {
-        "title": "Experience up to a past point",
+        "title": "Report experience up to a past point",
         "example": "Before that trip, I had never flown.",
         "why": "The trip marks the end of the period I am looking back on."
+      },
+      {
+        "title": "Measure a state up to a past point",
+        "example": "By 2019, I had owned the house for years.",
+        "why": "Ownership began earlier and lasted up to 2019."
       }
     ],
     "markers": [
@@ -314,14 +339,14 @@
     "positive": "Subject + had been + verb-ing",
     "negative": "Subject + had not been + verb-ing",
     "question": "Had + subject + been + verb-ing?",
-    "uses": [
+    "rules": [
       {
-        "title": "Duration before a past event",
+        "title": "Emphasise how long an activity continued before a past event",
         "example": "She had been waiting for half an hour when the doctor called her in.",
         "why": "We measure the wait up to the moment the doctor called."
       },
       {
-        "title": "Signs of an earlier activity",
+        "title": "Explain past evidence of an earlier activity",
         "example": "The ground was wet because it had been raining.",
         "why": "The wet ground showed the effects of the earlier rain."
       }
@@ -350,19 +375,19 @@
     "positive": "Subject + will + base verb",
     "negative": "Subject + will not + base verb",
     "question": "Will + subject + base verb?",
-    "uses": [
+    "rules": [
       {
-        "title": "A prediction",
+        "title": "Predict what will happen",
         "example": "I think our team will win.",
         "why": "This is my opinion about a future result."
       },
       {
-        "title": "A quick decision",
+        "title": "Make a decision or offer as you speak",
         "example": "The phone’s ringing. I’ll answer it.",
         "why": "I decide to answer as I hear the phone."
       },
       {
-        "title": "A promise",
+        "title": "Promise to do something",
         "example": "I’ll send you the photos tonight, I promise.",
         "why": "I give my word that I will do this."
       }
@@ -391,14 +416,14 @@
     "positive": "Subject + will be + verb-ing",
     "negative": "Subject + will not be + verb-ing",
     "question": "Will + subject + be + verb-ing?",
-    "uses": [
+    "rules": [
       {
-        "title": "In progress at a future moment",
+        "title": "Show an activity in progress at a future moment",
         "example": "At eight tonight, we’ll be eating dinner.",
         "why": "Eight o’clock falls in the middle of our meal."
       },
       {
-        "title": "A polite question about plans",
+        "title": "Ask politely about an existing plan",
         "example": "Will you be using the car this afternoon?",
         "why": "I want to know your plans before I ask to borrow the car."
       }
@@ -427,19 +452,19 @@
     "positive": "Subject + will have + past participle",
     "negative": "Subject + will not have + past participle",
     "question": "Will + subject + have + past participle?",
-    "uses": [
+    "rules": [
       {
-        "title": "A result by a deadline",
+        "title": "Show what will be complete by a deadline",
         "example": "By the time you wake up, we’ll have landed.",
         "why": "The plane will already be on the ground when you wake up."
       },
       {
-        "title": "A total reached by a future date",
+        "title": "Give the total that will be reached by a future date",
         "example": "By December, we’ll have sold a thousand tickets.",
         "why": "We predict the total number of sales up to December."
       },
       {
-        "title": "A state lasting up to a future point",
+        "title": "Describe a state lasting up to a future point",
         "example": "Next May, we’ll have known each other for ten years.",
         "why": "We count the years of friendship up to next May."
       }
@@ -468,14 +493,14 @@
     "positive": "Subject + will have been + verb-ing",
     "negative": "Subject + will not have been + verb-ing",
     "question": "Will + subject + have been + verb-ing?",
-    "uses": [
+    "rules": [
       {
-        "title": "Duration up to a future point",
+        "title": "Emphasise how long an activity will have continued by then",
         "example": "In June, I’ll have been teaching here for ten years.",
         "why": "June marks ten years since I started teaching here."
       },
       {
-        "title": "A reason for a future situation",
+        "title": "Explain a future situation through the activity leading up to it",
         "example": "You’ll be tired when you land. You’ll have been travelling all night.",
         "why": "The long journey explains how you will feel on arrival."
       }

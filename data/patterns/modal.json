@@ -20,7 +20,9 @@
           "have left",
           "had left"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "missed the train"
       },
       {
         "kind": "build",
@@ -30,7 +32,9 @@
         "choices": [],
         "accept": [
           "should've written"
-        ]
+        ],
+        "rule": 0,
+        "clue": "forgot her birthday"
       },
       {
         "kind": "meaning",
@@ -42,7 +46,9 @@
           "I didn't save a copy.",
           "I kept the file open."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "What do I regret"
       },
       {
         "kind": "situation",
@@ -52,7 +58,9 @@
         "choices": [],
         "accept": [
           "should've worn"
-        ]
+        ],
+        "rule": 0,
+        "clue": "without a coat and felt cold"
       },
       {
         "kind": "transform",
@@ -62,14 +70,18 @@
         "choices": [],
         "accept": [
           "should've eaten"
-        ]
+        ],
+        "rule": 0,
+        "clue": "was a mistake"
       },
       {
         "kind": "builder",
         "prompt": "Start with She. Use should and tell to express regret that she kept the truth from us. Use full forms.",
         "answer": "She should have told us the truth.",
         "why": "Told takes the listener us before the message the truth.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "kept the truth from us"
       },
       {
         "kind": "dialogue",
@@ -81,8 +93,13 @@
           "should have asked",
           "should have ask"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Why didn't you call"
       }
+    ],
+    "rules": [
+      "Use should + have + past participle to look back on a better choice that someone missed."
     ]
   },
   {
@@ -106,7 +123,9 @@
           "could had come",
           "could have come"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "but you stayed home"
       },
       {
         "kind": "build",
@@ -116,7 +135,9 @@
         "choices": [],
         "accept": [
           "could've given"
-        ]
+        ],
+        "rule": 0,
+        "clue": "room in the car"
       },
       {
         "kind": "meaning",
@@ -128,7 +149,9 @@
           "I had no choice.",
           "I went abroad to study."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "but I chose"
       },
       {
         "kind": "situation",
@@ -138,7 +161,9 @@
         "choices": [],
         "accept": [
           "could've saved"
-        ]
+        ],
+        "rule": 0,
+        "clue": "forgot your discount code"
       },
       {
         "kind": "transform",
@@ -148,14 +173,18 @@
         "choices": [],
         "accept": [
           "could've walked"
-        ]
+        ],
+        "rule": 0,
+        "clue": "but we took a taxi"
       },
       {
         "kind": "builder",
         "prompt": "Start with He. Use could and buy to say he had the chance to buy the flat but passed it up. Give only the missed option in full forms.",
         "answer": "He could have bought the flat.",
         "why": "Bought is the past participle needed for the earlier opportunity.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "passed it up"
       },
       {
         "kind": "dialogue",
@@ -167,8 +196,13 @@
           "must have borrowed",
           "could have borrow"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "bike was free"
       }
+    ],
+    "rules": [
+      "Use could + have + past participle for a past opportunity that was available but went unused."
     ]
   },
   {
@@ -192,7 +226,9 @@
           "must have rained",
           "must had rained"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "puddles everywhere"
       },
       {
         "kind": "build",
@@ -202,7 +238,9 @@
         "choices": [],
         "accept": [
           "must've stayed"
-        ]
+        ],
+        "rule": 0,
+        "clue": "gate is still locked"
       },
       {
         "kind": "meaning",
@@ -214,7 +252,9 @@
           "A future plan",
           "A strong conclusion"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "just replied"
       },
       {
         "kind": "situation",
@@ -224,7 +264,9 @@
         "choices": [],
         "accept": [
           "must've unlocked"
-        ]
+        ],
+        "rule": 0,
+        "clue": "Only Max had a key"
       },
       {
         "kind": "transform",
@@ -234,14 +276,18 @@
         "choices": [],
         "accept": [
           "must've seen"
-        ]
+        ],
+        "rule": 0,
+        "clue": "I'm sure"
       },
       {
         "kind": "builder",
         "prompt": "Start with You. Use must and run to conclude from my red face that I ran all the way. Use full forms.",
         "answer": "You must have run all the way.",
         "why": "The evidence points to an earlier run. The past participle is run.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "my red face"
       },
       {
         "kind": "dialogue",
@@ -253,8 +299,13 @@
           "must have ate",
           "must eat"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "cream on his nose"
       }
+    ],
+    "rules": [
+      "Use must + have + past participle when evidence makes you feel almost certain about a past event."
     ]
   },
   {
@@ -278,7 +329,9 @@
           "might had left",
           "might have left"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "only guessing"
       },
       {
         "kind": "build",
@@ -288,7 +341,9 @@
         "choices": [],
         "accept": [
           "might've gone"
-        ]
+        ],
+        "rule": 0,
+        "clue": "past possibility"
       },
       {
         "kind": "meaning",
@@ -300,7 +355,9 @@
           "The speaker is certain.",
           "The speaker rules it out."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "How sure"
       },
       {
         "kind": "situation",
@@ -310,7 +367,9 @@
         "choices": [],
         "accept": [
           "might've fallen"
-        ]
+        ],
+        "rule": 0,
+        "clue": "can't see anything"
       },
       {
         "kind": "transform",
@@ -320,14 +379,18 @@
         "choices": [],
         "accept": [
           "might've sent"
-        ]
+        ],
+        "rule": 0,
+        "clue": "Perhaps"
       },
       {
         "kind": "builder",
         "prompt": "Start with We. Use might and take to suggest that perhaps we took the wrong road. Use full forms.",
         "answer": "We might have taken the wrong road.",
         "why": "Taken follows have because the possible wrong turn happened earlier.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "perhaps"
       },
       {
         "kind": "dialogue",
@@ -339,8 +402,13 @@
           "might have forgotten",
           "must have forgotten"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I'm not sure"
       }
+    ],
+    "rules": [
+      "Use might + have + past participle to suggest a possible explanation for something in the past."
     ]
   },
   {
@@ -364,7 +432,9 @@
           "shouldn't have drank",
           "should have drunk"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "milk was out of date"
       },
       {
         "kind": "build",
@@ -374,7 +444,9 @@
         "choices": [],
         "accept": [
           "should not have told"
-        ]
+        ],
+        "rule": 0,
+        "clue": "regret sharing"
       },
       {
         "kind": "meaning",
@@ -386,7 +458,9 @@
           "We booked it and regret it.",
           "We wish we had booked it."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "such an expensive hotel"
       },
       {
         "kind": "situation",
@@ -396,7 +470,9 @@
         "choices": [],
         "accept": [
           "should not have stayed"
-        ]
+        ],
+        "rule": 0,
+        "clue": "now you're exhausted"
       },
       {
         "kind": "transform",
@@ -406,14 +482,18 @@
         "choices": [],
         "accept": [
           "should not have read"
-        ]
+        ],
+        "rule": 0,
+        "clue": "was wrong of you"
       },
       {
         "kind": "builder",
         "prompt": "Start with I. Use contracted negative should and spend to express regret about spending all my savings.",
         "answer": "I shouldn't have spent all my savings.",
         "why": "Spent is the past participle. The negative shows regret about the spending.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "express regret"
       },
       {
         "kind": "dialogue",
@@ -425,8 +505,13 @@
           "shouldn't have make",
           "shouldn't have made"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "hurt my feelings"
       }
+    ],
+    "rules": [
+      "Use shouldn't + have + past participle to say that a past action was a mistake."
     ]
   }
 ]

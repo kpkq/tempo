@@ -13,9 +13,9 @@ test("Each distractor has its own explanation",()=>{
     if (q.options || mode.id==="transform") for (const reason of Object.values(q.contrasts)) assert.ok(reason.length>15);
   }
 });
-test("All tense uses have a different, valid comparison",()=>{
+test("All tense rules have a different, valid comparison",()=>{
   for (const l of lessons) {
-    assert.equal(useContrast[l.name].length,l.uses.length);
+    assert.equal(useContrast[l.name].length,l.rules.length);
     for(const [name,reason] of useContrast[l.name]) {
       assert.ok(lessons.some(item=>item.name===name) && name!==l.name);
       assert.ok(reason.length>20);

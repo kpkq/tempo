@@ -20,14 +20,18 @@
           "washed",
           "washing"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "A cleaner comes"
       },
       {
         "kind": "build",
         "prompt": "The dentist saw me yesterday. I ___ my teeth checked. (have, past simple)",
         "answer": "had",
         "why": "Yesterday puts have in the past simple, had.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "dentist saw me"
       },
       {
         "kind": "meaning",
@@ -39,28 +43,36 @@
           "The designer",
           "A wedding guest"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "by a local designer"
       },
       {
         "kind": "situation",
         "prompt": "A technician will do the work. Complete with have and install. We will ___. (a new alarm)",
         "answer": "have a new alarm installed",
         "why": "After will, use have. The alarm receives the action.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "technician will do the work"
       },
       {
         "kind": "transform",
         "prompt": "A barber cuts Leo's hair every month. Rewrite with have. Leo ___ every month.",
         "answer": "has his hair cut",
         "why": "Leo takes has. Cut has the same form as its past participle.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "A barber cuts"
       },
       {
         "kind": "builder",
         "prompt": "Start with We. Use have in the past simple to say a shop framed our photo for us.",
         "answer": "We had our photo framed.",
         "why": "Our photo goes between had and framed because the shop did the work.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a shop framed"
       },
       {
         "kind": "dialogue",
@@ -72,8 +84,13 @@
           "have them print",
           "have them printed"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "at a print shop"
       }
+    ],
+    "rules": [
+      "Use have + object + past participle when you arrange for someone else to do a job."
     ]
   },
   {
@@ -97,14 +114,18 @@
           "copy",
           "to copy"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "get this key"
       },
       {
         "kind": "build",
         "prompt": "I got my boots ___ before the hike. (repair)",
         "answer": "repaired",
         "why": "The boots received the repair, so use the past participle.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "got my boots"
       },
       {
         "kind": "meaning",
@@ -116,7 +137,9 @@
           "The painting is finished.",
           "I only bought the paint."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 1,
+        "clue": "got the kitchen painted"
       },
       {
         "kind": "situation",
@@ -128,21 +151,27 @@
           "get my battery replaced",
           "get the battery replaced",
           "get the phone battery replaced"
-        ]
+        ],
+        "rule": 0,
+        "clue": "Ask a shop"
       },
       {
         "kind": "transform",
         "prompt": "A tailor shortened my jeans for me. Rewrite with get in the past simple. I ___.",
         "answer": "got my jeans shortened",
         "why": "Got shows past time and shortened describes the change to the jeans.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "A tailor shortened"
       },
       {
         "kind": "builder",
         "prompt": "Start with They. Use get in the past simple to say a garage fixed their van for them.",
         "answer": "They got their van fixed.",
         "why": "Their van is the object of the service, so it comes before fixed.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a garage fixed"
       },
       {
         "kind": "dialogue",
@@ -154,8 +183,14 @@
           "got it to renew",
           "got it renewed"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "last week"
       }
+    ],
+    "rules": [
+      "Use get + object + past participle to describe arranging a service.",
+      "Use get + object + past participle to emphasise that a task has been completed."
     ]
   }
 ]

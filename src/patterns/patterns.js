@@ -195,6 +195,7 @@
         text("b",row,(rate<=1?Math.round(rate*100)+"%":"—")+(g.href?" →":""));
       }
     }
+    window.addRuleStats(section, patterns, rows);
     table("By skill",["Recognition","Recall","Application"].map(name=>({name,rows:rows.filter(r=>r.skill===name)})));
     table("By topic",groups.map(g=>({name:g.name,href:base+"/topic/"+g.key,rows:g.rows})));
     table("By pattern",patterns.map(p=>{

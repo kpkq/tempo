@@ -115,6 +115,38 @@
   const rate = items => items.length ? count(items) / items.length : Infinity;
   const weakestFirst = (a, b) => rate(a.items) - rate(b.items) || b.items.length - a.items.length;
   const percent = items => Math.round(100 * rate(items)) + "%";
+  window.ruleScore = items => {
+    const errors = items.length - count(items);
+    return percent(items) + " · " + errors + "/" + items.length + " missed";
+  };
+
+  // Old histories identify the task by its sentence or position in the pattern.
+  window.ruleGroups = (sections, history) => sections.map(section => {
+    const groups = section.rules.map(name => ({name, items:[]}));
+    for (const a of history) {
+      if (a.id !== section.id) continue;
+      const rule = a.rule ?? section.tasks?.[a.taskIndex]?.rule ??
+        section.questions?.find(q => q.sentence === a.question)?.rule;
+      if (Number.isInteger(rule)) groups[rule]?.items.push(a);
+    }
+    return {title:section.title, groups:groups.sort(weakestFirst)};
+  }).sort((a,b) => weakestFirst(a.groups[0], b.groups[0]));
+
+  window.addRuleStats = (parent, sections, history) => {
+    const card = add(parent, "section", "card skill-summary");
+    add(card, "h2", "", "By rule");
+    add(card, "p", "", "Lowest accuracy first. Counts show mistakes out of all answers.");
+    for (const {title,groups} of window.ruleGroups(sections, history)) {
+      const block = add(card, "details", "");
+      const tried = groups.filter(g => g.items.length).length;
+      add(block, "summary", "", title + " · " + tried + "/" + groups.length + " tried");
+      for (const {name,items} of groups) {
+        const row = add(block, "div", "rule-result");
+        add(row, "span", "", name);
+        add(row, "b", "", items.length ? window.ruleScore(items) : "No answers yet");
+      }
+    }
+  };
 
   function add(parent, tag, className, text) {
     const el = document.createElement(tag);
@@ -127,6 +159,14 @@
   // Group legacy typing-only answers with the same question in Choose & Build.
   function currentAttempt(attempt) {
     const a = identify(attempt);
+    const question = a.retry || a.extraRetry;
+    const rule = a.rule ?? a.use ?? question?.rule ?? question?.use;
+    if (rule != null) return {...a, rule, modeId:a.modeId === "use" ? "combine" : a.modeId};
+    if (a.modeId === "meaning") {
+      const q = window.modes?.find(m => m.id === "meaning")?.questions.find(q =>
+        "meaning-" + q.sentence === a.questionId || q.sentence === question?.sentence);
+      if (q && q.tenses[q.answer] === a.skill) return {...a, rule:q.rule};
+    }
     return a.modeId === "use" ? {...a,modeId:"combine"} : a;
   }
   window.tenseHistory = () => { read(); return attempts.map(currentAttempt); };

@@ -94,7 +94,8 @@
   }
 
   function record(id, kind, correct, hinted = false, taskIndex = -1) {
-    apply({ id, kind, correct: !!correct, hinted: !!hinted, at: Date.now(), skill: skill(kind), taskIndex });
+    const rule = window.patterns.find(p => p.id === id)?.tasks[taskIndex]?.rule;
+    apply({ id, kind, rule, correct: !!correct, hinted: !!hinted, at: Date.now(), skill: skill(kind), taskIndex });
     save();
   }
 

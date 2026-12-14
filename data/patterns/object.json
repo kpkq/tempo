@@ -20,14 +20,18 @@
           "us to arrive",
           "us arrive"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "coach wants"
       },
       {
         "kind": "build",
         "prompt": "Dad wants ___ the dog. (me / walk)",
         "answer": "me to walk",
         "why": "Dad has the wish, but I will walk the dog. Put me before to walk.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Dad wants"
       },
       {
         "kind": "meaning",
@@ -39,28 +43,36 @@
           "Leo",
           "Both of them"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "as the driver"
       },
       {
         "kind": "situation",
         "prompt": "You need a second opinion. Complete your message using want / you / check. I ___ these figures.",
         "answer": "want you to check",
         "why": "You are telling the reader what you would like them to check.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "want / you / check"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with wants and a pronoun for the guests. Jo would like the guests to stay. → Jo ___.",
         "answer": "wants them to stay",
         "why": "Replace the guests with them and keep to before stay.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "would like the guests"
       },
       {
         "kind": "builder",
         "prompt": "Start with My aunt. Use want in the present simple, then my brother / call / her.",
         "answer": "My aunt wants my brother to call her.",
         "why": "My aunt takes wants. My brother is the person who should make the call.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "my brother / call"
       },
       {
         "kind": "dialogue",
@@ -72,8 +84,13 @@
           "you leaving",
           "you to leave"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I want"
       }
+    ],
+    "rules": [
+      "To say what you would like another person to do, put that person after want and use to + verb."
     ]
   },
   {
@@ -97,14 +114,18 @@
           "I to roll up",
           "me roll up"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "nurse asked"
       },
       {
         "kind": "build",
         "prompt": "We asked ___ the lock. (him / fix)",
         "answer": "him to fix",
         "why": "Him identifies the person we spoke to. To fix gives the action we requested.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "We asked"
       },
       {
         "kind": "meaning",
@@ -116,28 +137,36 @@
           "Eva refused.",
           "Ali made a request."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "asked Eva"
       },
       {
         "kind": "situation",
         "prompt": "The music was too loud. Report your request using ask / them / turn. I ___ the volume down last night.",
         "answer": "asked them to turn",
         "why": "Last night calls for asked. Them comes before the requested action, to turn.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Report your request"
       },
       {
         "kind": "transform",
         "prompt": "Report the request with asked. “Please don't touch the glass,” the guide said to us. → The guide ___ the glass.",
         "answer": "asked us not to touch",
         "why": "The guide made a negative request, so put not before to touch.",
-        "accept": []
+        "accept": [],
+        "rule": 1,
+        "clue": "Please don't touch"
       },
       {
         "kind": "builder",
         "prompt": "Start with We. Use ask in the past simple, then the waiter / bring / some water.",
         "answer": "We asked the waiter to bring some water.",
         "why": "The waiter received the request, so put the waiter between asked and to bring.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "the waiter / bring"
       },
       {
         "kind": "dialogue",
@@ -149,8 +178,14 @@
           "me to open",
           "me open"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Sam asked"
       }
+    ],
+    "rules": [
+      "Use ask + person + to + verb to report a request.",
+      "Use ask + person + not to + base verb to report a negative request."
     ]
   },
   {
@@ -174,14 +209,18 @@
           "watering",
           "water"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "made my eyes"
       },
       {
         "kind": "build",
         "prompt": "The teacher made ___ the essay. (us / rewrite)",
         "answer": "us rewrite",
         "why": "The teacher required another draft. Made takes us and the base verb rewrite.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "teacher made"
       },
       {
         "kind": "meaning",
@@ -192,28 +231,36 @@
           "No, he had to leave.",
           "Yes, he had permission to leave if he wanted."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "made Ben"
       },
       {
         "kind": "situation",
         "prompt": "The alarm was so sudden that you jumped. Use make / me / jump. The alarm ___.",
         "answer": "made me jump",
         "why": "The alarm caused an immediate reaction. Made carries the past tense, so jump stays in the base form.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "so sudden that you jumped"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite using made. The manager forced them to work late. → The manager ___ late.",
         "answer": "made them work",
         "why": "Forced takes to work. With made, drop to and keep them.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "forced them"
       },
       {
         "kind": "builder",
         "prompt": "Start with Cold weather. Use make in the present simple, then me / feel / sleepy.",
         "answer": "Cold weather makes me feel sleepy.",
         "why": "Weather takes makes. Use feel after me to describe the effect.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "me / feel"
       },
       {
         "kind": "dialogue",
@@ -225,8 +272,13 @@
           "me choose",
           "me chose"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "system made"
       }
+    ],
+    "rules": [
+      "Use make + person + base verb when someone forces an action or something causes a reaction."
     ]
   },
   {
@@ -250,14 +302,18 @@
           "you stay",
           "you staying"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "parents let"
       },
       {
         "kind": "build",
         "prompt": "Please let ___ the good news. (me / share)",
         "answer": "me share",
         "why": "The speaker is asking for permission. Put me before the base verb share.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Please let"
       },
       {
         "kind": "meaning",
@@ -269,28 +325,36 @@
           "Gave Maya permission to miss practice.",
           "Refused Maya's request."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "coach let Maya"
       },
       {
         "kind": "situation",
         "prompt": "Your little brother wants a turn on your bike. Give him permission using let / him / ride. I'll ___ it.",
         "answer": "let him ride",
         "why": "After I'll, use let followed by him and the base verb ride.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Give him permission"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with let. The guard allowed us to enter. → The guard ___.",
         "answer": "let us enter",
         "why": "The past form is let. Remove the to that followed allowed us.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "allowed us"
       },
       {
         "kind": "builder",
         "prompt": "Start with Our school. Use let in the present simple, then students / borrow / laptops.",
         "answer": "Our school lets students borrow laptops.",
         "why": "School takes lets. Students have permission, so borrow stays in the base form.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "students / borrow"
       },
       {
         "kind": "dialogue",
@@ -302,8 +366,13 @@
           "me to sit",
           "me sit"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "pilot let"
       }
+    ],
+    "rules": [
+      "Use let + person + base verb to give permission or say that someone allows an action."
     ]
   }
 ]

@@ -16,16 +16,19 @@ function unique(map, value, where) {
   if (check(!map.has(key), where, "duplicates " + map.get(key))) map.set(key, where);
 }
 const names = new Set(lessons.map(l => l.name));
-const expected = lessons.reduce((n, l) => n + l.uses.length, 0);
-check(expected === 37 && names.size === lessons.length, "theory", "expected 37 uses and distinct lessons");
+const expected = lessons.reduce((n, l) => n + l.rules.length, 0);
+check(expected === 42 && names.size === lessons.length, "theory", "expected 42 rules and distinct lessons");
 const sentences = new Map(), prompts = new Map(), questionIds = new Map();
 let complete = 0;
-for (const {name,uses} of lessons) {
-  for (const [i,use] of uses.entries()) {
-    const label = name + " / " + use.title;
-    const rows = combineCases.filter(q => q.skill === name && q.use === i);
+for (const {name,rules} of lessons) {
+  for (const [i,rule] of rules.entries()) {
+    const label = name + " / " + rule.title;
+    const rows = combineCases.filter(q => q.skill === name && q.rule === i);
     const start = failures;
-    check(rows.length >= 10, label, "expected at least ten questions");
+    const supplemental = [presentCases,pastCases,futureCases].flatMap(bank => bank[name] || []).filter(row => row[12] === i);
+    const extraOnly = i >= 3 && ["Present Simple","Present Continuous","Past Continuous","Past Perfect"].includes(name);
+    check(extraOnly ? supplemental.length > 0 : rows.length >= 10, label,
+      extraOnly ? "missing supplemental exercise" : "expected at least ten questions");
     for (const q of rows) {
       const where = q.id;
       check([q.id,q.verb,q.sentence,q.form,q.why].every(filled), where, "missing metadata");
@@ -58,7 +61,7 @@ for (const mode of extraModes) {
     if (!check(q && [q.prompt, q.answer, q.why].every(filled), where, "missing prompt, answer or explanation")) continue;
     unique(seen, q.prompt, where);
     const lesson = lessons.find(l => l.name === q.skill);
-    check(lesson && Number.isInteger(q.use) && lesson.uses[q.use], where, "invalid skill/use " + q.skill + "/" + q.use);
+    check(lesson && Number.isInteger(q.rule) && lesson.rules[q.rule], where, "invalid skill/rule " + q.skill + "/" + q.rule);
     if (q.accept !== undefined) check(Array.isArray(q.accept) && q.accept.every(filled), where, "invalid alternatives");
     if (id === "visual") check(q.timeline === q.skill && q.answer === q.skill, where, "timeline mismatch");
     if (id !== "visual") check(filled(q.context), where, "missing context");

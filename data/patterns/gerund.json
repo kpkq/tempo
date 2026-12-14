@@ -22,14 +22,18 @@
           "drawing",
           "draw"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Mia enjoys"
       },
       {
         "kind": "build",
         "prompt": "We enjoyed ___ the old town. (explore)",
         "answer": "exploring",
         "why": "Drop the final e in explore before adding -ing after enjoyed.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "We enjoyed"
       },
       {
         "kind": "meaning",
@@ -41,28 +45,36 @@
           "He likes it.",
           "He would prefer a team."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "enjoys working alone"
       },
       {
         "kind": "situation",
         "prompt": "Your friend asks why you cycle to work. Say you like the exercise. I enjoy ___ to work. (cycle)",
         "answer": "cycling",
         "why": "Cycling is the activity you enjoy. Cycle loses its final e before -ing.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I enjoy"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with enjoy. Cooking for friends is fun for me. → I ___ for friends.",
         "answer": "enjoy cooking",
         "why": "Use enjoy cooking to express the pleasure you get from cooking.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Cooking for friends is fun"
       },
       {
         "kind": "builder",
         "prompt": "Make a question with do. Ask whether you enjoy reading comics. Start with Do you.",
         "answer": "Do you enjoy reading comics?",
         "why": "Do comes before you. The main verb stays in its base form and reading follows enjoy.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "enjoy reading comics"
       },
       {
         "kind": "dialogue",
@@ -74,7 +86,9 @@
           "to meet",
           "meeting"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "really enjoyed"
       },
       {
         "kind": "same",
@@ -86,7 +100,9 @@
           "They enjoy hiking.",
           "They enjoy hike."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a hobby"
       },
       {
         "kind": "sort",
@@ -98,8 +114,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use enjoy + -ing to say that an activity gives you pleasure. I enjoy baking bread."
+        "why": "Use enjoy + -ing to say that an activity gives you pleasure. I enjoy baking bread.",
+        "rule": 0,
+        "clue": "enjoy"
       }
+    ],
+    "rules": [
+      "Use enjoy + -ing to say that an activity gives you pleasure."
     ]
   },
   {
@@ -125,14 +146,18 @@
           "touch",
           "to touch"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Please avoid"
       },
       {
         "kind": "build",
         "prompt": "How can we avoid ___ time? (waste)",
         "answer": "wasting",
         "why": "Use the -ing form after avoid. Waste drops its final e.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "we avoid"
       },
       {
         "kind": "meaning",
@@ -144,28 +169,36 @@
           "Leave my phone alone while I eat.",
           "Use my phone to order food."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "avoid checking"
       },
       {
         "kind": "situation",
         "prompt": "The baby is asleep. Explain why you whisper. I want to avoid ___ her up. (wake)",
         "answer": "waking",
         "why": "Want takes to avoid. The next verb depends on avoid, so use waking.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "want to avoid"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with avoid. We try to stay off busy roads. → We ___ busy roads. (use)",
         "answer": "avoid using",
         "why": "Avoid using expresses a deliberate effort to stay off those roads.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "try to stay off"
       },
       {
         "kind": "builder",
         "prompt": "Give a short instruction. Start with Avoid and use make + the same mistake.",
         "answer": "Avoid making the same mistake.",
         "why": "Start the instruction with avoid and change make to making.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Start with Avoid"
       },
       {
         "kind": "dialogue",
@@ -177,7 +210,9 @@
           "waiting",
           "to wait"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "To avoid"
       },
       {
         "kind": "same",
@@ -189,7 +224,9 @@
           "I avoid to eat late.",
           "I avoid eating late."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a daily habit"
       },
       {
         "kind": "sort",
@@ -201,8 +238,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use avoid + -ing when you take care to keep an action from happening. I avoid driving at night."
+        "why": "Use avoid + -ing when you take care to keep an action from happening. I avoid driving at night.",
+        "rule": 0,
+        "clue": "avoid"
       }
+    ],
+    "rules": [
+      "Use avoid + -ing when you take care to keep an action from happening."
     ]
   },
   {
@@ -228,14 +270,18 @@
           "to visit",
           "visiting"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Our guide suggested"
       },
       {
         "kind": "build",
         "prompt": "I suggest ___ the bill equally. (split)",
         "answer": "splitting",
         "why": "Double the final t in split when adding -ing after suggest.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I suggest"
       },
       {
         "kind": "meaning",
@@ -247,28 +293,36 @@
           "She proposed a new day.",
           "She cancelled the meeting."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "suggested moving"
       },
       {
         "kind": "situation",
         "prompt": "Your group needs a quiet place to study. Offer an idea. I suggest ___ the library. (try)",
         "answer": "trying",
         "why": "Use trying after suggest to offer the library as an option.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Offer an idea"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite as a suggestion with suggest. Let's order pizza. → I ___ pizza.",
         "answer": "suggest ordering",
         "why": "Suggest ordering presents the same idea as Let's order.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Let's order pizza"
       },
       {
         "kind": "builder",
         "prompt": "Report Ben's idea in the past. Start with Ben and use suggest + rent + a boat.",
         "answer": "Ben suggested renting a boat.",
         "why": "Suggested carries the past tense. Renting describes Ben's idea.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Ben's idea"
       },
       {
         "kind": "dialogue",
@@ -280,7 +334,9 @@
           "to restart",
           "restart"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I'd suggest"
       },
       {
         "kind": "same",
@@ -292,7 +348,9 @@
           "We suggest booking ahead.",
           "We suggest book ahead."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "gives advice"
       },
       {
         "kind": "sort",
@@ -304,8 +362,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use suggest + -ing to put forward an idea when it is clear who could act on it. I suggest taking a taxi."
+        "why": "Use suggest + -ing to put forward an idea when it is clear who could act on it. I suggest taking a taxi.",
+        "rule": 0,
+        "clue": "suggest"
       }
+    ],
+    "rules": [
+      "Use suggest + -ing to put forward an idea when it is clear who could act on it."
     ]
   },
   {
@@ -331,14 +394,18 @@
           "to accept",
           "accept"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I decided"
       },
       {
         "kind": "build",
         "prompt": "Has Eva decided ___ the team? (join)",
         "answer": "to join",
         "why": "Has decided is followed by to and the base form join.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Eva decided"
       },
       {
         "kind": "meaning",
@@ -350,7 +417,9 @@
           "To find a buyer.",
           "To decide later."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "decided not to sell"
       },
       {
         "kind": "situation",
@@ -360,21 +429,27 @@
         "choices": [],
         "accept": [
           "to not go"
-        ]
+        ],
+        "rule": 0,
+        "clue": "We decided"
       },
       {
         "kind": "transform",
         "prompt": "Use decided. We chose the train for our trip. → We ___ the train. (take)",
         "answer": "decided to take",
         "why": "Decided to take expresses the choice of transport in the past.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "We chose"
       },
       {
         "kind": "builder",
         "prompt": "Ask a past simple question. Start with Did and use Tom + decide + move + abroad.",
         "answer": "Did Tom decide to move abroad?",
         "why": "Did carries the past tense, so use decide followed by to move.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Tom + decide"
       },
       {
         "kind": "dialogue",
@@ -386,7 +461,9 @@
           "buying",
           "to buy"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I decided"
       },
       {
         "kind": "same",
@@ -398,7 +475,9 @@
           "She decided apply.",
           "She decided to apply."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a choice"
       },
       {
         "kind": "sort",
@@ -410,8 +489,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use decide + to + base verb to say which action someone chooses. We decided to stay home."
+        "why": "Use decide + to + base verb to say which action someone chooses. We decided to stay home.",
+        "rule": 0,
+        "clue": "decide"
       }
+    ],
+    "rules": [
+      "Use decide + to + base verb to say which action someone chooses."
     ]
   },
   {
@@ -437,14 +521,18 @@
           "returning",
           "return"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Max promised"
       },
       {
         "kind": "build",
         "prompt": "Do you promise ___ the truth? (tell)",
         "answer": "to tell",
         "why": "Do forms the question. Promise still needs to before tell.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you promise"
       },
       {
         "kind": "meaning",
@@ -456,7 +544,9 @@
           "Rosa promised and we will feed it.",
           "Rosa promised and she will feed it."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Rosa promised"
       },
       {
         "kind": "situation",
@@ -466,21 +556,27 @@
         "choices": [],
         "accept": [
           "to not tell"
-        ]
+        ],
+        "rule": 0,
+        "clue": "Give your word"
       },
       {
         "kind": "transform",
         "prompt": "Report this with promised. Liz said, “I'll help you, I give you my word.” → Liz ___ me.",
         "answer": "promised to help",
         "why": "Liz made the promise and offered the help, so use promised to help.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I give you my word"
       },
       {
         "kind": "builder",
         "prompt": "Make a present simple statement. Start with I and use promise + keep + your secret.",
         "answer": "I promise to keep your secret.",
         "why": "To keep states exactly what the speaker promises.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "promise + keep"
       },
       {
         "kind": "dialogue",
@@ -492,7 +588,9 @@
           "to drive",
           "drive"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you promise"
       },
       {
         "kind": "same",
@@ -504,7 +602,9 @@
           "He promised attending every game.",
           "He promised attend every game."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a commitment"
       },
       {
         "kind": "sort",
@@ -516,8 +616,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use promise + to + base verb to give your word that you will do something. I promise to call tonight."
+        "why": "Use promise + to + base verb to give your word that you will do something. I promise to call tonight.",
+        "rule": 0,
+        "clue": "promise"
       }
+    ],
+    "rules": [
+      "Use promise + to + base verb to give your word that you will do something."
     ]
   },
   {
@@ -543,14 +648,18 @@
           "falling",
           "to fall"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I managed"
       },
       {
         "kind": "build",
         "prompt": "Did you manage ___ the file? (recover)",
         "answer": "to recover",
         "why": "Use to recover after manage to ask whether the attempt succeeded.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you manage"
       },
       {
         "kind": "meaning",
@@ -562,28 +671,36 @@
           "She got it open.",
           "She only planned to try."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "managed to open"
       },
       {
         "kind": "situation",
         "prompt": "The hotel was almost full, but you got a room. Report your success. I managed ___ a room. (book)",
         "answer": "to book",
         "why": "To book gives the result you achieved despite the lack of rooms.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "got a room"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with managed. They succeeded in fixing the leak. → They ___ the leak.",
         "answer": "managed to fix",
         "why": "Succeeded in takes fixing. Managed takes the infinitive to fix.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "succeeded in fixing"
       },
       {
         "kind": "builder",
         "prompt": "Ask a question starting with How did. Use you + manage + solve + the puzzle.",
         "answer": "How did you manage to solve the puzzle?",
         "why": "Did takes the base form manage. To solve describes the difficult achievement.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "manage + solve"
       },
       {
         "kind": "dialogue",
@@ -595,7 +712,9 @@
           "reach",
           "reaching"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "didn't manage"
       },
       {
         "kind": "same",
@@ -607,7 +726,9 @@
           "We managed to reach the top.",
           "We managed reach the top."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a difficult climb"
       },
       {
         "kind": "sort",
@@ -619,8 +740,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use manage + to + base verb when someone succeeds in doing something difficult. We managed to catch the last bus."
+        "why": "Use manage + to + base verb when someone succeeds in doing something difficult. We managed to catch the last bus.",
+        "rule": 0,
+        "clue": "manage"
       }
+    ],
+    "rules": [
+      "Use manage + to + base verb when someone succeeds in doing something difficult."
     ]
   },
   {
@@ -646,7 +772,9 @@
           "clapping",
           "to clapping"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "audience began"
       },
       {
         "kind": "build",
@@ -656,7 +784,9 @@
         "choices": [],
         "accept": [
           "melting"
-        ]
+        ],
+        "rule": 0,
+        "clue": "snow began"
       },
       {
         "kind": "meaning",
@@ -668,7 +798,9 @@
           "Only the second says they tried.",
           "The meaning stays the same."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "began singing"
       },
       {
         "kind": "situation",
@@ -678,7 +810,9 @@
         "choices": [],
         "accept": [
           "to flicker"
-        ]
+        ],
+        "rule": 0,
+        "clue": "lights began"
       },
       {
         "kind": "transform",
@@ -688,14 +822,18 @@
         "choices": [],
         "accept": [
           "began writing"
-        ]
+        ],
+        "rule": 0,
+        "clue": "started work"
       },
       {
         "kind": "builder",
         "prompt": "Make a four-word past simple statement starting with The choir. Use begin + sing.",
         "answer": "The choir began singing.",
         "why": "Began is the past of begin. Singing gives the shorter version of began to sing.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "begin + sing"
       },
       {
         "kind": "dialogue",
@@ -707,7 +845,9 @@
           "to understand",
           "to understanding"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 1,
+        "clue": "I'm beginning"
       },
       {
         "kind": "same",
@@ -719,7 +859,9 @@
           "The wind began blow.",
           "The wind began to blowing."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a change in the weather"
       },
       {
         "kind": "sort",
@@ -731,8 +873,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Begin can take an -ing form or a to-infinitive. Both usually describe the same first moment of an activity. It began to rain."
+        "why": "Begin can take an -ing form or a to-infinitive. Both usually describe the same first moment of an activity. It began to rain.",
+        "rule": 0,
+        "clue": "begin"
       }
+    ],
+    "rules": [
+      "Begin can take an -ing form or a to-infinitive. Both usually describe the same first moment of an activity.",
+      "After the progressive form of begin, normally use a to-infinitive to avoid two consecutive -ing forms."
     ]
   },
   {
@@ -758,7 +906,9 @@
           "to barking",
           "to bark"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "dog started"
       },
       {
         "kind": "build",
@@ -768,7 +918,9 @@
         "choices": [],
         "accept": [
           "to swim"
-        ]
+        ],
+        "rule": 0,
+        "clue": "sister started"
       },
       {
         "kind": "meaning",
@@ -780,7 +932,9 @@
           "No, the second says he bought it.",
           "No, the first says he stopped saving."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "started saving"
       },
       {
         "kind": "situation",
@@ -790,7 +944,9 @@
         "choices": [],
         "accept": [
           "to make"
-        ]
+        ],
+        "rule": 0,
+        "clue": "It started"
       },
       {
         "kind": "transform",
@@ -800,14 +956,18 @@
         "choices": [],
         "accept": [
           "started to search"
-        ]
+        ],
+        "rule": 0,
+        "clue": "began our search"
       },
       {
         "kind": "builder",
         "prompt": "Make a five-word past simple sentence. Start with The baby and use start + cry.",
         "answer": "The baby started to cry.",
         "why": "Started gives the past tense. To cry uses the infinitive and makes five words.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "start + cry"
       },
       {
         "kind": "dialogue",
@@ -819,7 +979,9 @@
           "to feel",
           "to feeling"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 1,
+        "clue": "I'm starting"
       },
       {
         "kind": "same",
@@ -831,7 +993,9 @@
           "They started to collecting stamps.",
           "They started collecting stamps."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a new hobby"
       },
       {
         "kind": "sort",
@@ -843,8 +1007,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use start + -ing or start + to + base verb for the beginning of an activity or change. The meaning is usually the same. I started learning Spanish."
+        "why": "Use start + -ing or start + to + base verb for the beginning of an activity or change. The meaning is usually the same. I started learning Spanish.",
+        "rule": 0,
+        "clue": "start"
       }
+    ],
+    "rules": [
+      "Use start + -ing or start + to + base verb for the beginning of an activity or change. The meaning is usually the same.",
+      "After the progressive form of start, normally use a to-infinitive to avoid two consecutive -ing forms."
     ]
   },
   {
@@ -870,14 +1040,18 @@
           "sitting",
           "sit"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "still remember"
       },
       {
         "kind": "build",
         "prompt": "I remember ___ (hear) that song on our first date.",
         "answer": "hearing",
         "why": "The song brings back a past experience.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "on our first date"
       },
       {
         "kind": "meaning",
@@ -888,14 +1062,18 @@
           "I need to arrange a meeting.",
           "I can recall our meeting."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "remember meeting"
       },
       {
         "kind": "situation",
         "prompt": "You can still picture your first solo flight. Use fly. I remember ___ alone for the first time.",
         "answer": "flying",
         "why": "You are describing a memory of the flight.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "still picture"
       },
       {
         "kind": "transform",
@@ -905,14 +1083,18 @@
         "choices": [],
         "accept": [
           "having signed"
-        ]
+        ],
+        "rule": 0,
+        "clue": "clearly picture"
       },
       {
         "kind": "builder",
         "prompt": "Build a statement starting with I. Describe a memory of the day you lost your keys. Use remember and lose.",
         "answer": "I remember losing my keys.",
         "why": "Losing the keys happened before you recalled it.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a memory"
       },
       {
         "kind": "dialogue",
@@ -924,7 +1106,9 @@
           "to stay",
           "stay"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "as a child"
       },
       {
         "kind": "same",
@@ -935,7 +1119,9 @@
           "to lock",
           "locking"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "still hear the click"
       },
       {
         "kind": "sort",
@@ -947,8 +1133,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use remember + -ing when you look back on something you did or experienced. I remember seeing the sea for the first time."
+        "why": "Use remember + -ing when you look back on something you did or experienced. I remember seeing the sea for the first time.",
+        "rule": 1,
+        "clue": "remember"
       }
+    ],
+    "rules": [
+      "Use remember + -ing when you look back on something you did or experienced.",
+      "Both the -ing form and the to-infinitive can follow remember, with a change of meaning."
     ]
   },
   {
@@ -974,14 +1166,18 @@
           "switch off",
           "to switch off"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Before you leave"
       },
       {
         "kind": "build",
         "prompt": "Please remember ___ (feed) the cat after lunch.",
         "answer": "to feed",
         "why": "Feeding the cat is a task for later.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "after lunch"
       },
       {
         "kind": "meaning",
@@ -993,28 +1189,36 @@
           "Max still needs to pay the bill.",
           "Max only planned to pay the bill."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "remembered to pay"
       },
       {
         "kind": "situation",
         "prompt": "Remind a friend about tomorrow's trip. Use pack. Remember ___ a raincoat tonight.",
         "answer": "to pack",
         "why": "Packing is the action your friend needs to do.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Remind a friend"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite ‘Make sure you call Mum.’ Start with Remember. Remember ___ Mum.",
         "answer": "to call",
         "why": "Both instructions ask someone to make the call.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Make sure"
       },
       {
         "kind": "builder",
         "prompt": "Build a polite reminder starting with Please. Remind someone about the file. Use remember and save.",
         "answer": "Please remember to save the file.",
         "why": "The reminder comes before the file is saved.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a polite reminder"
       },
       {
         "kind": "dialogue",
@@ -1026,7 +1230,9 @@
           "to return",
           "return"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "before then"
       },
       {
         "kind": "same",
@@ -1037,7 +1243,9 @@
           "locking",
           "to lock"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "must be secure tonight"
       },
       {
         "kind": "sort",
@@ -1049,8 +1257,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use remember + to + verb to keep a task in mind and do it when needed. Please remember to bring your passport tomorrow."
+        "why": "Use remember + to + verb to keep a task in mind and do it when needed. Please remember to bring your passport tomorrow.",
+        "rule": 1,
+        "clue": "remember"
       }
+    ],
+    "rules": [
+      "Use remember + to + verb to keep a task in mind and do it when needed.",
+      "Both the -ing form and the to-infinitive can follow remember, with a change of meaning."
     ]
   },
   {
@@ -1076,14 +1290,18 @@
           "to talk",
           "talk"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "The room was silent"
       },
       {
         "kind": "build",
         "prompt": "The printer stopped ___ (work) halfway through the report.",
         "answer": "working",
         "why": "The printer was working and then it failed.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "halfway through"
       },
       {
         "kind": "meaning",
@@ -1094,28 +1312,36 @@
           "She took a break for a meal.",
           "She gave up meat."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "stopped eating"
       },
       {
         "kind": "situation",
         "prompt": "Your neighbour's music is keeping you awake. Use play. Could you stop ___ music for tonight?",
         "answer": "playing",
         "why": "You want the music that is already playing to end.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "keeping you awake"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite ‘We no longer use plastic bags.’ Use stopped and use. We stopped ___ plastic bags.",
         "answer": "using",
         "why": "Using plastic bags was a habit that ended.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "no longer"
       },
       {
         "kind": "builder",
         "prompt": "Build a past statement starting with The children. Say their laughter ended. Use laugh.",
         "answer": "The children stopped laughing.",
         "why": "Laughing is what the children were doing before they fell quiet.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "laughter ended"
       },
       {
         "kind": "dialogue",
@@ -1127,7 +1353,9 @@
           "leak",
           "leaking"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "after the repair"
       },
       {
         "kind": "same",
@@ -1138,7 +1366,9 @@
           "to take",
           "taking"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "battery died"
       },
       {
         "kind": "sort",
@@ -1150,8 +1380,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use stop + -ing to name the activity that ends. The baby stopped crying and fell asleep."
+        "why": "Use stop + -ing to name the activity that ends. The baby stopped crying and fell asleep.",
+        "rule": 1,
+        "clue": "stop"
       }
+    ],
+    "rules": [
+      "Use stop + -ing to name the activity that ends.",
+      "Both the -ing form and the to-infinitive can follow stop, with a change of meaning."
     ]
   },
   {
@@ -1177,14 +1413,18 @@
           "to catch",
           "catch"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "before climbing on"
       },
       {
         "kind": "build",
         "prompt": "On the drive home, I stopped ___ (buy) some milk at a shop.",
         "answer": "to buy",
         "why": "Buying milk was the reason for interrupting the drive.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "On the drive home"
       },
       {
         "kind": "meaning",
@@ -1195,28 +1435,36 @@
           "They finished drinking.",
           "They paused their run for a drink."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "stopped to drink"
       },
       {
         "kind": "situation",
         "prompt": "You pause your bike ride because a tourist needs directions. Use help. I stopped ___ a tourist.",
         "answer": "to help",
         "why": "You interrupted the ride so you could help.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "pause your bike ride"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite ‘She paused because she wanted a look at the sign.’ Use read to express purpose. She stopped ___ the sign.",
         "answer": "to read",
         "why": "The short infinitive still expresses purpose.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "to express purpose"
       },
       {
         "kind": "builder",
         "prompt": "Build a past statement starting with We. Say you paused your journey because you needed the map. Use stop and check.",
         "answer": "We stopped to check the map.",
         "why": "Checking the map explains the pause in the journey.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "because you needed"
       },
       {
         "kind": "dialogue",
@@ -1228,7 +1476,9 @@
           "answering",
           "answer"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Why did you pause"
       },
       {
         "kind": "same",
@@ -1239,7 +1489,9 @@
           "taking",
           "to take"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "before continuing"
       },
       {
         "kind": "sort",
@@ -1251,8 +1503,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use stop + to + verb to explain why you pause one activity to do something else. We were walking home when we stopped to tie our shoes."
+        "why": "Use stop + to + verb to explain why you pause one activity to do something else. We were walking home when we stopped to tie our shoes.",
+        "rule": 1,
+        "clue": "stop"
       }
+    ],
+    "rules": [
+      "Use stop + to + verb to explain why you pause one activity to do something else.",
+      "Both the -ing form and the to-infinitive can follow stop, with a change of meaning."
     ]
   },
   {
@@ -1278,14 +1536,18 @@
           "moving",
           "moved"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "see if that helps"
       },
       {
         "kind": "build",
         "prompt": "As a quick experiment, try ___ (change) the font and see which version looks clearer.",
         "answer": "changing",
         "why": "You can test the effect of a different font.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "quick experiment"
       },
       {
         "kind": "meaning",
@@ -1296,28 +1558,36 @@
           "I found it hard to start the timer.",
           "I tested a method for improving my focus."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "tried using"
       },
       {
         "kind": "situation",
         "prompt": "Suggest an experiment for a friend who sleeps badly. Use avoid. Try ___ coffee after lunch and see if you sleep better.",
         "answer": "avoiding",
         "why": "The experiment tests whether less caffeine helps.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "see if you sleep better"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite as a suggestion for an experiment. ‘What if you take a different route?’ Use take. Try ___ a different route.",
         "answer": "taking",
         "why": "A new route is one option to test.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "an experiment"
       },
       {
         "kind": "builder",
         "prompt": "Build a suggestion starting with Try. Suggest testing whether a restart helps. Use restart and the router.",
         "answer": "Try restarting the router.",
         "why": "A restart is a possible fix to test.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "testing whether"
       },
       {
         "kind": "dialogue",
@@ -1329,7 +1599,9 @@
           "added",
           "adding"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "see what you think"
       },
       {
         "kind": "same",
@@ -1340,7 +1612,9 @@
           "opening",
           "to open"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "To test"
       },
       {
         "kind": "sort",
@@ -1352,8 +1626,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use try + -ing to suggest or test a method and see whether it helps. As an experiment, try adding a little salt to the soup."
+        "why": "Use try + -ing to suggest or test a method and see whether it helps. As an experiment, try adding a little salt to the soup.",
+        "rule": 1,
+        "clue": "try"
       }
+    ],
+    "rules": [
+      "Use try + -ing to suggest or test a method and see whether it helps.",
+      "Both the -ing form and the to-infinitive can follow try, with a change of meaning."
     ]
   },
   {
@@ -1379,14 +1659,18 @@
           "stay",
           "to stay"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "tried my best"
       },
       {
         "kind": "build",
         "prompt": "She tried hard ___ (reach) the top shelf, but she was too short.",
         "answer": "to reach",
         "why": "The shelf was difficult to reach despite her effort.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "tried hard"
       },
       {
         "kind": "meaning",
@@ -1398,28 +1682,36 @@
           "Dan made an effort to win.",
           "Dan definitely won."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "tried to win"
       },
       {
         "kind": "situation",
         "prompt": "You ran as fast as you could but missed the bus. Use catch. I tried my best ___ the bus.",
         "answer": "to catch",
         "why": "Catching the bus was your goal.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "as fast as you could"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite ‘It took a lot of effort for them to remain calm.’ Use stay. They tried hard ___ calm.",
         "answer": "to stay",
         "why": "Staying calm was difficult and required effort.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a lot of effort"
       },
       {
         "kind": "builder",
         "prompt": "Build a past statement starting with I. Describe an effort you made with the puzzle. Use solve. Include hard immediately after tried.",
         "answer": "I tried hard to solve the puzzle.",
         "why": "Hard stresses the effort made to solve the puzzle.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "an effort"
       },
       {
         "kind": "dialogue",
@@ -1431,7 +1723,9 @@
           "to push",
           "pushed"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "wouldn't move an inch"
       },
       {
         "kind": "same",
@@ -1442,7 +1736,9 @@
           "opening",
           "to open"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "couldn't get it open"
       },
       {
         "kind": "sort",
@@ -1454,8 +1750,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use try + to + verb to describe an effort to achieve a goal. I tried to lift the box, but it was too heavy."
+        "why": "Use try + to + verb to describe an effort to achieve a goal. I tried to lift the box, but it was too heavy.",
+        "rule": 1,
+        "clue": "try"
       }
+    ],
+    "rules": [
+      "Use try + to + verb to describe an effort to achieve a goal.",
+      "Both the -ing form and the to-infinitive can follow try, with a change of meaning."
     ]
   },
   {
@@ -1481,14 +1783,18 @@
           "seeing",
           "see"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "never forget"
       },
       {
         "kind": "build",
         "prompt": "I'll never forget ___ (hold) my baby brother for the first time.",
         "answer": "holding",
         "why": "Holding the baby was a memorable experience.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "for the first time"
       },
       {
         "kind": "meaning",
@@ -1499,28 +1805,36 @@
           "I missed a meeting with Eva.",
           "We had met, but I had lost the memory of it."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "forgotten meeting"
       },
       {
         "kind": "situation",
         "prompt": "Your team won a final last year. Use win to describe a lasting memory. I'll never forget ___ that match.",
         "answer": "winning",
         "why": "You still remember the victory clearly.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a lasting memory"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite ‘I will always remember my first swim with dolphins.’ Use swim. I will never forget ___ with dolphins for the first time.",
         "answer": "swimming",
         "why": "Never forgetting the swim means the memory stays with you.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "always remember"
       },
       {
         "kind": "builder",
         "prompt": "Build a statement starting with I will never. Describe a lasting memory of a trip to Rome. Use forget and visit.",
         "answer": "I will never forget visiting Rome.",
         "why": "The visit happened and the memory will last.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a lasting memory"
       },
       {
         "kind": "dialogue",
@@ -1532,7 +1846,9 @@
           "to tell",
           "tell"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "told me that story yesterday"
       },
       {
         "kind": "same",
@@ -1543,7 +1859,9 @@
           "to send",
           "sending"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "my Sent folder"
       },
       {
         "kind": "sort",
@@ -1555,8 +1873,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use forget + -ing when an experience has happened and you are talking about the memory of it. I'll never forget hearing my daughter's first words."
+        "why": "Use forget + -ing when an experience has happened and you are talking about the memory of it. I'll never forget hearing my daughter's first words.",
+        "rule": 1,
+        "clue": "forget"
       }
+    ],
+    "rules": [
+      "Use forget + -ing when an experience has happened and you are talking about the memory of it.",
+      "Both the -ing form and the to-infinitive can follow forget, with a change of meaning."
     ]
   },
   {
@@ -1582,14 +1906,18 @@
           "charge",
           "to charge"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "battery is dead"
       },
       {
         "kind": "build",
         "prompt": "Don't forget ___ (bring) your ticket to the concert.",
         "answer": "to bring",
         "why": "The speaker reminds you about a task before the concert.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Don't forget"
       },
       {
         "kind": "meaning",
@@ -1600,28 +1928,36 @@
           "She booked a table and lost the details.",
           "She made no reservation because it slipped her mind."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "forgot to book"
       },
       {
         "kind": "situation",
         "prompt": "You left your umbrella at home by mistake. Use take. I forgot ___ my umbrella with me.",
         "answer": "to take",
         "why": "You meant to take the umbrella but left without it.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "by mistake"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite ‘Ben didn't water the plants because it slipped his mind.’ Use water. Ben forgot ___ the plants.",
         "answer": "to water",
         "why": "Ben missed the task, so the plants got no water.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "slipped his mind"
       },
       {
         "kind": "builder",
         "prompt": "Build a past statement starting with Mia. Say the letter went unposted because it slipped her mind. Use forget and post.",
         "answer": "Mia forgot to post the letter.",
         "why": "Posting was the intended action that Mia missed.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "went unposted"
       },
       {
         "kind": "dialogue",
@@ -1633,7 +1969,9 @@
           "to include",
           "include"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I'll send it now"
       },
       {
         "kind": "same",
@@ -1644,7 +1982,9 @@
           "to send",
           "sending"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "my Drafts folder"
       },
       {
         "kind": "sort",
@@ -1656,8 +1996,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use forget + to + verb when a task slips your mind and you miss it. I forgot to set my alarm, so I woke up late."
+        "why": "Use forget + to + verb when a task slips your mind and you miss it. I forgot to set my alarm, so I woke up late.",
+        "rule": 1,
+        "clue": "forget"
       }
+    ],
+    "rules": [
+      "Use forget + to + verb when a task slips your mind and you miss it.",
+      "Both the -ing form and the to-infinitive can follow forget, with a change of meaning."
     ]
   },
   {
@@ -1683,7 +2029,9 @@
           "cutting",
           "cut"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "grow back"
       },
       {
         "kind": "build",
@@ -1693,7 +2041,9 @@
         "choices": [],
         "accept": [
           "having left"
-        ]
+        ],
+        "rule": 0,
+        "clue": "missed the fireworks"
       },
       {
         "kind": "meaning",
@@ -1705,7 +2055,9 @@
           "He plans to give it away.",
           "He wishes he had kept it."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "regrets giving away"
       },
       {
         "kind": "situation",
@@ -1715,7 +2067,9 @@
         "choices": [],
         "accept": [
           "not having bought"
-        ]
+        ],
+        "rule": 0,
+        "clue": "when they were cheaper"
       },
       {
         "kind": "transform",
@@ -1725,14 +2079,18 @@
         "choices": [],
         "accept": [
           "having shouted"
-        ]
+        ],
+        "rule": 0,
+        "clue": "wish I hadn't"
       },
       {
         "kind": "builder",
         "prompt": "Make a present simple statement with Mia / regret / delete / the photos.",
         "answer": "Mia regrets deleting the photos.",
         "why": "Mia takes regrets. Deleting names the earlier action.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "regret / delete"
       },
       {
         "kind": "dialogue",
@@ -1744,7 +2102,9 @@
           "to make",
           "make"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Why did you apologise"
       },
       {
         "kind": "same",
@@ -1755,7 +2115,9 @@
           "to tell",
           "telling"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I told everyone"
       },
       {
         "kind": "sort",
@@ -1767,8 +2129,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use regret + -ing when you feel sorry about something you did earlier. I regret selling my bike."
+        "why": "Use regret + -ing when you feel sorry about something you did earlier. I regret selling my bike.",
+        "rule": 1,
+        "clue": "regret"
       }
+    ],
+    "rules": [
+      "Use regret + -ing when you feel sorry about something you did earlier.",
+      "Both the -ing form and the to-infinitive can follow regret, with a change of meaning."
     ]
   },
   {
@@ -1794,14 +2162,18 @@
           "to announce",
           "announced"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Dear guests"
       },
       {
         "kind": "build",
         "prompt": "Use inform in a formal notice. We regret ___ you that your flight has been cancelled.",
         "answer": "to inform",
         "why": "The airline uses the infinitive to introduce disappointing news.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "formal notice"
       },
       {
         "kind": "meaning",
@@ -1813,28 +2185,36 @@
           "Giving bad news politely.",
           "Offering a different tour."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "We regret to inform"
       },
       {
         "kind": "situation",
         "prompt": "You are writing to a customer for the first time. Use say. I regret ___ that we cannot repair your watch.",
         "answer": "to say",
         "why": "You are breaking the news about the watch in this message.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "writing to a customer"
       },
       {
         "kind": "transform",
         "prompt": "Make this notice formal using announce. Sadly, the festival is cancelled. → We regret ___ that the festival is cancelled.",
         "answer": "to announce",
         "why": "The organisers introduce a cancellation with regret and an infinitive.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "notice formal"
       },
       {
         "kind": "builder",
         "prompt": "Write a formal notice in the present simple. Use we / regret / inform / you / that / the shop / be / closed.",
         "answer": "We regret to inform you that the shop is closed.",
         "why": "Use to inform before the person receiving the news and is with the shop.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "formal notice"
       },
       {
         "kind": "dialogue",
@@ -1846,7 +2226,9 @@
           "tell",
           "to tell"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "board has rejected"
       },
       {
         "kind": "same",
@@ -1857,7 +2239,9 @@
           "to inform",
           "informing"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "first update"
       },
       {
         "kind": "sort",
@@ -1869,8 +2253,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use regret + to + verb to introduce bad news politely in a formal message. We regret to inform you that your application was unsuccessful."
+        "why": "Use regret + to + verb to introduce bad news politely in a formal message. We regret to inform you that your application was unsuccessful.",
+        "rule": 1,
+        "clue": "regret"
       }
+    ],
+    "rules": [
+      "Use regret + to + verb to introduce bad news politely in a formal message.",
+      "Both the -ing form and the to-infinitive can follow regret, with a change of meaning."
     ]
   },
   {
@@ -1896,14 +2286,18 @@
           "to get",
           "get"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Catching the first train means"
       },
       {
         "kind": "build",
         "prompt": "Use pay. A larger flat would mean ___ more rent.",
         "answer": "paying",
         "why": "Higher rent is a consequence of choosing a larger flat.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "larger flat would mean"
       },
       {
         "kind": "meaning",
@@ -1915,28 +2309,36 @@
           "Sunday practice is part of being on the team.",
           "Sunday practice is optional."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "means training"
       },
       {
         "kind": "situation",
         "prompt": "The lift is broken. Use climb. Getting to my office means ___ six flights of stairs.",
         "answer": "climbing",
         "why": "The broken lift makes climbing the stairs necessary.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Getting to my office means"
       },
       {
         "kind": "transform",
         "prompt": "Keep the meaning. If we take the shortcut, we'll have to cross a river. → Taking the shortcut will mean ___ a river.",
         "answer": "crossing",
         "why": "Crossing the river is part of taking this route.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "we'll have to"
       },
       {
         "kind": "builder",
         "prompt": "Explain a requirement in the present simple. Use this course / mean / read / two books a week.",
         "answer": "This course means reading two books a week.",
         "why": "This course takes means. Reading describes the work involved.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a requirement"
       },
       {
         "kind": "dialogue",
@@ -1948,7 +2350,9 @@
           "look",
           "looking"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "That would mean"
       },
       {
         "kind": "same",
@@ -1959,7 +2363,9 @@
           "to wait",
           "waiting"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "If we miss this bus"
       },
       {
         "kind": "sort",
@@ -1971,8 +2377,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use mean + -ing to describe what a choice involves or what its result will be. Taking this job means moving abroad."
+        "why": "Use mean + -ing to describe what a choice involves or what its result will be. Taking this job means moving abroad.",
+        "rule": 1,
+        "clue": "mean"
       }
+    ],
+    "rules": [
+      "Use mean + -ing to describe what a choice involves or what its result will be.",
+      "Both the -ing form and the to-infinitive can follow mean, with a change of meaning."
     ]
   },
   {
@@ -1998,14 +2410,18 @@
           "to wake",
           "wake"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "didn't mean"
       },
       {
         "kind": "build",
         "prompt": "Use bring. I meant ___ my camera, but I left it at home.",
         "answer": "to bring",
         "why": "The camera was part of the plan even though it stayed at home.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I meant"
       },
       {
         "kind": "meaning",
@@ -2017,28 +2433,36 @@
           "I sent a reply.",
           "I refused to reply."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "meant to reply"
       },
       {
         "kind": "situation",
         "prompt": "You stepped on a friend's foot by accident. Use hurt. I'm sorry. I didn't mean ___ you.",
         "answer": "to hurt",
         "why": "The apology makes clear that causing pain was never your aim.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "by accident"
       },
       {
         "kind": "transform",
         "prompt": "Keep the meaning. Use book. We planned on reserving a table. → We meant ___ a table.",
         "answer": "to book",
         "why": "Booking a table was our plan, so meant takes an infinitive.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "planned on"
       },
       {
         "kind": "builder",
         "prompt": "Describe an intention in the past simple. Use Leo / mean / invite / his neighbours.",
         "answer": "Leo meant to invite his neighbours.",
         "why": "Use meant for the past and to invite for Leo's plan.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "an intention"
       },
       {
         "kind": "dialogue",
@@ -2050,7 +2474,9 @@
           "sending",
           "to send"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "on purpose"
       },
       {
         "kind": "same",
@@ -2061,7 +2487,9 @@
           "leaving",
           "to leave"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "but my last meeting ran late"
       },
       {
         "kind": "sort",
@@ -2073,8 +2501,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use mean + to + verb to talk about what someone intends to do. I meant to call you yesterday."
+        "why": "Use mean + to + verb to talk about what someone intends to do. I meant to call you yesterday.",
+        "rule": 1,
+        "clue": "mean"
       }
+    ],
+    "rules": [
+      "Use mean + to + verb to talk about what someone intends to do.",
+      "Both the -ing form and the to-infinitive can follow mean, with a change of meaning."
     ]
   },
   {
@@ -2100,14 +2534,18 @@
           "playing",
           "play"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "when the lights failed"
       },
       {
         "kind": "build",
         "prompt": "Use rain. It was wet at dawn and it went on ___ all morning.",
         "answer": "raining",
         "why": "The rain continued from early morning until noon.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "wet at dawn"
       },
       {
         "kind": "meaning",
@@ -2119,28 +2557,36 @@
           "She was already typing.",
           "She was reading aloud."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "went on typing"
       },
       {
         "kind": "situation",
         "prompt": "Your friends are chatting during a film. Use talk. I can't hear the actors if you go on ___ like that.",
         "answer": "talking",
         "why": "You want your friends to stop a conversation already in progress.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "friends are chatting"
       },
       {
         "kind": "transform",
         "prompt": "Keep the meaning. The dog kept barking after we shut the gate. → The dog went on ___ after we shut the gate.",
         "answer": "barking",
         "why": "The barking continued even after the gate was shut.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "The dog kept"
       },
       {
         "kind": "builder",
         "prompt": "Say the same activity continued in the past simple. Use the children / go on / dance / until midnight.",
         "answer": "The children went on dancing until midnight.",
         "why": "Went is the past of go. Dancing continued until midnight.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "same activity continued"
       },
       {
         "kind": "dialogue",
@@ -2152,7 +2598,9 @@
           "to run",
           "run"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "at the same pace"
       },
       {
         "kind": "same",
@@ -2163,7 +2611,9 @@
           "to explain",
           "explaining"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "that same slide"
       },
       {
         "kind": "sort",
@@ -2175,8 +2625,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use go on + -ing when someone continues the same activity. She went on reading despite the noise."
+        "why": "Use go on + -ing when someone continues the same activity. She went on reading despite the noise.",
+        "rule": 1,
+        "clue": "go on"
       }
+    ],
+    "rules": [
+      "Use go on + -ing when someone continues the same activity.",
+      "Both the -ing form and the to-infinitive can follow go on, with a change of meaning."
     ]
   },
   {
@@ -2202,14 +2658,18 @@
           "start",
           "to start"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "After finishing"
       },
       {
         "kind": "build",
         "prompt": "Use discuss. Once we had approved the budget, we went on ___ the timetable.",
         "answer": "to discuss",
         "why": "The timetable was the next item after the budget.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Once we had approved"
       },
       {
         "kind": "meaning",
@@ -2221,28 +2681,36 @@
           "Kim trained nurses as a doctor.",
           "Kim only planned to become a doctor."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "went on to become"
       },
       {
         "kind": "situation",
         "prompt": "A chef has finished chopping the onions. Use fry for the next step. She then goes on ___ them in butter.",
         "answer": "to fry",
         "why": "Frying begins after the chopping is complete.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "the next step"
       },
       {
         "kind": "transform",
         "prompt": "Keep the sequence. Max won a local race and later broke a national record. → Max won a local race and went on ___ a national record.",
         "answer": "to break",
         "why": "Breaking the record was a later achievement.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "later broke"
       },
       {
         "kind": "builder",
         "prompt": "Describe two successive events in the past simple. Start with Nina. Use Nina / finish / her speech / and / go on / answer / questions.",
         "answer": "Nina finished her speech and went on to answer questions.",
         "why": "Finished and went place both events in the past. Answering questions came next.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "two successive events"
       },
       {
         "kind": "dialogue",
@@ -2254,7 +2722,9 @@
           "to show",
           "show"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "after welcoming everyone"
       },
       {
         "kind": "same",
@@ -2265,7 +2735,9 @@
           "to explain",
           "explaining"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "had finished the theory"
       },
       {
         "kind": "sort",
@@ -2277,8 +2749,14 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use go on + to + verb when someone finishes one activity and starts another. After introducing herself, she went on to describe the project."
+        "why": "Use go on + to + verb when someone finishes one activity and starts another. After introducing herself, she went on to describe the project.",
+        "rule": 1,
+        "clue": "go on"
       }
+    ],
+    "rules": [
+      "Use go on + to + verb when someone finishes one activity and starts another.",
+      "Both the -ing form and the to-infinitive can follow go on, with a change of meaning."
     ]
   },
   {
@@ -2304,7 +2782,9 @@
           "going",
           "go"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "driver admitted"
       },
       {
         "kind": "build",
@@ -2314,7 +2794,9 @@
         "choices": [],
         "accept": [
           "to forgetting"
-        ]
+        ],
+        "rule": 0,
+        "clue": "I admit"
       },
       {
         "kind": "meaning",
@@ -2326,7 +2808,9 @@
           "She blamed a classmate.",
           "She said she had copied it."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "admitted copying"
       },
       {
         "kind": "situation",
@@ -2336,7 +2820,9 @@
         "choices": [],
         "accept": [
           "to taking"
-        ]
+        ],
+        "rule": 0,
+        "clue": "Own up to it"
       },
       {
         "kind": "transform",
@@ -2348,14 +2834,18 @@
           "admitted to losing",
           "admitted having lost",
           "admitted to having lost"
-        ]
+        ],
+        "rule": 0,
+        "clue": "Yes, I lost the key"
       },
       {
         "kind": "builder",
         "prompt": "Make a four-word past simple statement. Use Kim + admit + cheat + once. Put the time word last.",
         "answer": "Kim admitted cheating once.",
         "why": "Double the t in admitted. Cheating names the act Kim confessed to.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "admit + cheat"
       },
       {
         "kind": "dialogue",
@@ -2367,7 +2857,9 @@
           "hit",
           "to hit"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "he admitted"
       },
       {
         "kind": "same",
@@ -2379,7 +2871,9 @@
           "I admitted reading her diary.",
           "I admitted to read her diary."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a confession"
       },
       {
         "kind": "sort",
@@ -2391,8 +2885,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use admit + -ing to say that you accept something is true, especially something you did wrong. I admitted breaking the vase."
+        "why": "Use admit + -ing to say that you accept something is true, especially something you did wrong. I admitted breaking the vase.",
+        "rule": 0,
+        "clue": "admit"
       }
+    ],
+    "rules": [
+      "Use admit + -ing to say that you accept something is true, especially something you did wrong."
     ]
   },
   {
@@ -2418,14 +2917,18 @@
           "do",
           "to do"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "don't mind"
       },
       {
         "kind": "build",
         "prompt": "Do you mind ___ a room? (share)",
         "answer": "sharing",
         "why": "Share loses its final e before the -ing ending required by mind.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Do you mind"
       },
       {
         "kind": "meaning",
@@ -2437,28 +2940,36 @@
           "I'm happy to wait.",
           "I need to leave now."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Would you mind waiting"
       },
       {
         "kind": "situation",
         "prompt": "You need both hands to tie your shoe. Ask for help politely. Would you mind ___ my bag? (hold)",
         "answer": "holding",
         "why": "Holding follows mind in this polite request.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Would you mind"
       },
       {
         "kind": "transform",
         "prompt": "Use mind and the short form of do not. Working late is fine with me. → I ___ late. (work)",
         "answer": "don't mind working",
         "why": "Don't mind working means you have no objection to working late.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "fine with me"
       },
       {
         "kind": "builder",
         "prompt": "Make a polite question. Start with Would you and use mind + move + your chair.",
         "answer": "Would you mind moving your chair?",
         "why": "Would comes before you. Mind takes moving to describe the favour.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "mind + move"
       },
       {
         "kind": "dialogue",
@@ -2470,7 +2981,9 @@
           "to take",
           "taking"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "don't mind"
       },
       {
         "kind": "same",
@@ -2482,7 +2995,9 @@
           "Would you mind lowering your voice?",
           "Would you mind lower your voice?"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "politely asks"
       },
       {
         "kind": "sort",
@@ -2494,8 +3009,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use mind + -ing to ask if an activity bothers someone or to say how you feel about it. Would you mind closing the door?"
+        "why": "Use mind + -ing to ask if an activity bothers someone or to say how you feel about it. Would you mind closing the door?",
+        "rule": 0,
+        "clue": "mind"
       }
+    ],
+    "rules": [
+      "Use mind + -ing to ask if an activity bothers someone or to say how you feel about it."
     ]
   },
   {
@@ -2521,14 +3041,18 @@
           "to eat",
           "eating"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you finish"
       },
       {
         "kind": "build",
         "prompt": "Have you finished ___ the report? (write)",
         "answer": "writing",
         "why": "Finished takes the -ing form. Drop the final e in write.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you finished"
       },
       {
         "kind": "meaning",
@@ -2540,28 +3064,36 @@
           "Omar still has half the fence left.",
           "Omar has only chosen the paint."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "finished painting"
       },
       {
         "kind": "situation",
         "prompt": "The last plate is clean. Tell your flatmate. I've finished ___ the dishes. (wash)",
         "answer": "washing",
         "why": "The job is complete, so use finished with washing.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "last plate is clean"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with finished. We completed the repairs to the roof. → We ___ the roof. (repair)",
         "answer": "finished repairing",
         "why": "Finished repairing expresses that all the repairs are done.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "completed the repairs"
       },
       {
         "kind": "builder",
         "prompt": "Ask a past simple question. Start with Did and use Alex + finish + read + the book.",
         "answer": "Did Alex finish reading the book?",
         "why": "Did carries the past tense. Finish stays in the base form and takes reading.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "finish + read"
       },
       {
         "kind": "dialogue",
@@ -2573,7 +3105,9 @@
           "tying",
           "tie"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Let me finish"
       },
       {
         "kind": "same",
@@ -2585,7 +3119,9 @@
           "She finished to edit the video.",
           "She finished editing the video."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "completed task"
       },
       {
         "kind": "sort",
@@ -2597,8 +3133,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use finish + -ing when you reach the end of an activity. I've finished packing my suitcase."
+        "why": "Use finish + -ing when you reach the end of an activity. I've finished packing my suitcase.",
+        "rule": 0,
+        "clue": "finish"
       }
+    ],
+    "rules": [
+      "Use finish + -ing when you reach the end of an activity."
     ]
   },
   {
@@ -2624,14 +3165,18 @@
           "getting",
           "get"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you considered"
       },
       {
         "kind": "build",
         "prompt": "We're considering ___ a flat. (rent)",
         "answer": "renting",
         "why": "Considering describes the thought process. Renting describes the possible action.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "We're considering"
       },
       {
         "kind": "meaning",
@@ -2643,28 +3188,36 @@
           "Yes, she has ruled it out.",
           "We only know she is thinking about it."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "considering changing"
       },
       {
         "kind": "situation",
         "prompt": "A bike is one possible way to cut travel costs. I'm considering ___ one. (buy)",
         "answer": "buying",
         "why": "Buying is the option you are thinking about, so it follows considering in the -ing form.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "one possible way"
       },
       {
         "kind": "transform",
         "prompt": "Use consider in the present continuous. We are thinking about joining a club. → We are ___ a club. (join)",
         "answer": "considering joining",
         "why": "Considering replaces thinking about. Joining still names the possible action.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "thinking about"
       },
       {
         "kind": "builder",
         "prompt": "Make a question starting with Would you. Use consider + teach + adults.",
         "answer": "Would you consider teaching adults?",
         "why": "Would takes the base form consider, which takes teaching.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "consider + teach"
       },
       {
         "kind": "dialogue",
@@ -2676,7 +3229,9 @@
           "sell",
           "to sell"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you considered"
       },
       {
         "kind": "same",
@@ -2688,7 +3243,9 @@
           "We might consider camping.",
           "We might consider to camp."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "possible holiday plan"
       },
       {
         "kind": "sort",
@@ -2700,8 +3257,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use consider + -ing to describe an action you are thinking about as a possible choice. We're considering moving abroad."
+        "why": "Use consider + -ing to describe an action you are thinking about as a possible choice. We're considering moving abroad.",
+        "rule": 0,
+        "clue": "consider"
       }
+    ],
+    "rules": [
+      "Use consider + -ing to describe an action you are thinking about as a possible choice."
     ]
   },
   {
@@ -2727,14 +3289,18 @@
           "to touch",
           "touch"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "player denied"
       },
       {
         "kind": "build",
         "prompt": "The company denies ___ the river. (pollute)",
         "answer": "polluting",
         "why": "Drop the final e in pollute to form polluting after denies.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "company denies"
       },
       {
         "kind": "meaning",
@@ -2746,7 +3312,9 @@
           "Jess said she didn't take it.",
           "Jess proved she was innocent."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "denied taking"
       },
       {
         "kind": "situation",
@@ -2756,7 +3324,9 @@
         "choices": [],
         "accept": [
           "having spread"
-        ]
+        ],
+        "rule": 0,
+        "clue": "Reject the claim"
       },
       {
         "kind": "transform",
@@ -2766,14 +3336,18 @@
         "choices": [],
         "accept": [
           "denied having sent"
-        ]
+        ],
+        "rule": 0,
+        "clue": "I didn't send"
       },
       {
         "kind": "builder",
         "prompt": "Make a past simple statement. Use Maya + deny + damage + the camera.",
         "answer": "Maya denied damaging the camera.",
         "why": "Deny becomes denied in the past. Damaging describes the act Maya rejects.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "deny + damage"
       },
       {
         "kind": "dialogue",
@@ -2785,7 +3359,9 @@
           "to know",
           "knowing"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "he denied"
       },
       {
         "kind": "same",
@@ -2797,7 +3373,9 @@
           "They denied break the rules.",
           "They denied to break the rules."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "rejects an accusation"
       },
       {
         "kind": "sort",
@@ -2809,8 +3387,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use deny + -ing to say that you did not do something people think you did. He denied opening the letter."
+        "why": "Use deny + -ing to say that you did not do something people think you did. He denied opening the letter.",
+        "rule": 0,
+        "clue": "deny"
       }
+    ],
+    "rules": [
+      "Use deny + -ing to say that you did not do something people think you did."
     ]
   },
   {
@@ -2836,14 +3419,18 @@
           "walking",
           "to walk"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I miss"
       },
       {
         "kind": "build",
         "prompt": "Do you miss ___ in a band? (sing)",
         "answer": "singing",
         "why": "Add -ing to sing after miss. Keep the whole base word.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you miss"
       },
       {
         "kind": "meaning",
@@ -2855,28 +3442,36 @@
           "I forgot to buy breakfast.",
           "I wish we could still eat together."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "miss having"
       },
       {
         "kind": "situation",
         "prompt": "Your old neighbours have moved away. You wish you could still talk to them. I miss ___ to them. (chat)",
         "answer": "chatting",
         "why": "Double the final t in chat before adding -ing to name the activity you miss.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "wish you could still"
       },
       {
         "kind": "transform",
         "prompt": "Use miss. I wish I could still ride my horse. → I ___ my horse. (ride)",
         "answer": "miss riding",
         "why": "Miss riding expresses the wish to return to a favourite activity.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "wish I could still"
       },
       {
         "kind": "builder",
         "prompt": "Make a present simple statement. Use Emma + miss + live + in London.",
         "answer": "Emma misses living in London.",
         "why": "Emma takes misses in the present simple. Living names the experience she wants back.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "miss + live"
       },
       {
         "kind": "dialogue",
@@ -2888,7 +3483,9 @@
           "to see",
           "see"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I miss"
       },
       {
         "kind": "same",
@@ -2900,7 +3497,9 @@
           "I miss to climb trees.",
           "I miss climbing trees."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a feeling about childhood"
       },
       {
         "kind": "sort",
@@ -2912,8 +3511,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use miss + -ing to say you feel sad because you no longer do something you enjoyed. I miss playing tennis."
+        "why": "Use miss + -ing to say you feel sad because you no longer do something you enjoyed. I miss playing tennis.",
+        "rule": 0,
+        "clue": "miss"
       }
+    ],
+    "rules": [
+      "Use miss + -ing to say you feel sad because you no longer do something you enjoyed."
     ]
   },
   {
@@ -2939,14 +3543,18 @@
           "to save",
           "saving"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "goalkeeper practises"
       },
       {
         "kind": "build",
         "prompt": "Let's practise ___ our names. (sign)",
         "answer": "signing",
         "why": "Signing follows practise. Keep the g in sign when you add -ing.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Let's practise"
       },
       {
         "kind": "meaning",
@@ -2958,14 +3566,18 @@
           "To avoid music lessons altogether.",
           "To find out what a scale is for the first time."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "practises playing"
       },
       {
         "kind": "situation",
         "prompt": "Your driving test is soon. Tell your instructor which skill needs work. I need to practise ___ in small spaces. (park)",
         "answer": "parking",
         "why": "Need takes to practise. Parking names the skill after practise.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "need to practise"
       },
       {
         "kind": "transform",
@@ -2975,14 +3587,18 @@
         "choices": [],
         "accept": [
           "practice saying"
-        ]
+        ],
+        "rule": 0,
+        "clue": "to improve my pronunciation"
       },
       {
         "kind": "builder",
         "prompt": "Use British spelling. Make a present simple statement with We + practise + ask + questions.",
         "answer": "We practise asking questions.",
         "why": "The British verb is practise. Asking describes the skill we repeat.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "practise + ask"
       },
       {
         "kind": "dialogue",
@@ -2994,7 +3610,9 @@
           "answering",
           "answer"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "get better at interviews"
       },
       {
         "kind": "same",
@@ -3006,7 +3624,9 @@
           "We practise drawing faces.",
           "We practise draw faces."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a skill exercise"
       },
       {
         "kind": "sort",
@@ -3018,8 +3638,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use practise + -ing when you repeat an activity to improve a skill. We practise speaking English."
+        "why": "Use practise + -ing when you repeat an activity to improve a skill. We practise speaking English.",
+        "rule": 0,
+        "clue": "practise"
       }
+    ],
+    "rules": [
+      "Use practise + -ing when you repeat an activity to improve a skill."
     ]
   },
   {
@@ -3045,14 +3670,18 @@
           "announce",
           "to announce"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "They postponed"
       },
       {
         "kind": "build",
         "prompt": "Can we postpone ___ the contract? (sign)",
         "answer": "signing",
         "why": "Can takes the base form postpone. The delayed activity follows as signing.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "we postpone"
       },
       {
         "kind": "meaning",
@@ -3064,28 +3693,36 @@
           "We plan to stay for a week.",
           "We plan to go a week later."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "postponed visiting"
       },
       {
         "kind": "situation",
         "prompt": "The soil is still frozen. Tell your neighbour about the delay. We'll postpone ___ the trees until March. (plant)",
         "answer": "planting",
         "why": "Planting describes the job that will have to wait until March.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "about the delay"
       },
       {
         "kind": "transform",
         "prompt": "Replace put off with postponed. We put off our decision until Friday. → We ___ a decision until Friday. (make)",
         "answer": "postponed making",
         "why": "Postponed takes making, and until Friday keeps the new date clear.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "put off our decision"
       },
       {
         "kind": "builder",
         "prompt": "Make a past simple statement. Use Sara + postpone + buy + a car.",
         "answer": "Sara postponed buying a car.",
         "why": "Postponed carries the past tense. Buying describes Sara's delayed plan.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "postpone + buy"
       },
       {
         "kind": "dialogue",
@@ -3097,7 +3734,9 @@
           "starting",
           "to start"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Let's postpone"
       },
       {
         "kind": "same",
@@ -3109,7 +3748,9 @@
           "They postponed to hire a manager.",
           "They postponed hiring a manager."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a delay at work"
       },
       {
         "kind": "sort",
@@ -3121,8 +3762,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use postpone + -ing to say you will do a planned activity later than you originally intended. We postponed launching the website."
+        "why": "Use postpone + -ing to say you will do a planned activity later than you originally intended. We postponed launching the website.",
+        "rule": 0,
+        "clue": "postpone"
       }
+    ],
+    "rules": [
+      "Use postpone + -ing to say you will do a planned activity later than you originally intended."
     ]
   },
   {
@@ -3148,14 +3794,18 @@
           "to find",
           "find"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "We hope"
       },
       {
         "kind": "build",
         "prompt": "I hope ___ the last train. (catch)",
         "answer": "to catch",
         "why": "The speaker wants to catch the train but may be too late.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I hope"
       },
       {
         "kind": "meaning",
@@ -3167,28 +3817,36 @@
           "She has a confirmed place.",
           "She wants to study abroad."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "hopes to study"
       },
       {
         "kind": "situation",
         "prompt": "The results come out tomorrow. Express your wish using pass. I hope ___ the exam.",
         "answer": "to pass",
         "why": "The result is uncertain, so hope introduces the desired outcome with to.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Express your wish"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with hope. We would love a business of our own one day. → We ___ our own business one day. (own)",
         "answer": "hope to own",
         "why": "We are the people who want the business and the future owners, so use hope to own.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "would love"
       },
       {
         "kind": "builder",
         "prompt": "Start with I. Express a wish about a future visit to Japan. Use hope and visit.",
         "answer": "I hope to visit Japan.",
         "why": "The same person has the wish and would make the visit.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Express a wish"
       },
       {
         "kind": "dialogue",
@@ -3200,7 +3858,9 @@
           "getting",
           "get"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I hope"
       },
       {
         "kind": "same",
@@ -3212,7 +3872,9 @@
           "We hope win.",
           "We hope to win."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a wish"
       },
       {
         "kind": "sort",
@@ -3224,8 +3886,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use hope + to + verb for something you want to happen but cannot be sure of. I hope to hear from you soon."
+        "why": "Use hope + to + verb for something you want to happen but cannot be sure of. I hope to hear from you soon.",
+        "rule": 0,
+        "clue": "hope"
       }
+    ],
+    "rules": [
+      "Use hope + to + verb for something you want to happen but cannot be sure of."
     ]
   },
   {
@@ -3251,14 +3918,18 @@
           "delay",
           "delaying"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "teams agreed"
       },
       {
         "kind": "build",
         "prompt": "The neighbours agreed ___ the cost of the fence. (share)",
         "answer": "to share",
         "why": "The neighbours accepted a plan to split the cost.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "neighbours agreed"
       },
       {
         "kind": "meaning",
@@ -3270,7 +3941,9 @@
           "She accepted the request.",
           "She turned down the request."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "agreed to lead"
       },
       {
         "kind": "situation",
@@ -3280,21 +3953,27 @@
         "choices": [],
         "accept": [
           "to organize"
-        ]
+        ],
+        "rule": 0,
+        "clue": "you said yes"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with agreed. ‘Yes, I'll cover your shift,’ said Eli. → Eli ___ my shift. (cover)",
         "answer": "agreed to cover",
         "why": "Eli said yes to a request about work, so use agreed to cover.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Yes, I'll cover"
       },
       {
         "kind": "builder",
         "prompt": "Start with They. Report a past agreement about a meeting at noon. Use agree and meet. Put the time last.",
         "answer": "They agreed to meet at noon.",
         "why": "Agreed marks the past. Meet stays in the base form after to.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "past agreement"
       },
       {
         "kind": "dialogue",
@@ -3306,7 +3985,9 @@
           "extend",
           "to extend"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "librarian agreed"
       },
       {
         "kind": "same",
@@ -3318,7 +3999,9 @@
           "Ava agreed to help.",
           "Ava agreed help."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "said yes"
       },
       {
         "kind": "sort",
@@ -3330,8 +4013,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use agree + to + verb when you say yes to a request or accept a plan. Sam agreed to drive us home."
+        "why": "Use agree + to + verb when you say yes to a request or accept a plan. Sam agreed to drive us home.",
+        "rule": 0,
+        "clue": "agree"
       }
+    ],
+    "rules": [
+      "Use agree + to + verb when you say yes to a request or accept a plan."
     ]
   },
   {
@@ -3357,14 +4045,18 @@
           "paying",
           "to pay"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "customer refused"
       },
       {
         "kind": "build",
         "prompt": "The guard refused ___ us in. (let)",
         "answer": "to let",
         "why": "Refused takes to let. The word in belongs after us.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "guard refused"
       },
       {
         "kind": "meaning",
@@ -3376,28 +4068,36 @@
           "She had lost her voice.",
           "She forgot the words."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "refused to sing"
       },
       {
         "kind": "situation",
         "prompt": "A reporter asked for a name, but you firmly said no. I refused ___ my source. (name)",
         "answer": "to name",
         "why": "Naming the source was the action you would not take.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "firmly said no"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with refused. ‘No, I won't sign this form,’ said Tom. → Tom ___ the form. (sign)",
         "answer": "refused to sign",
         "why": "Refused carries the negative meaning of won't, so sign needs only to.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "No, I won't"
       },
       {
         "kind": "builder",
         "prompt": "Start with The driver. Report a past refusal. Use refuse, open and the boot.",
         "answer": "The driver refused to open the boot.",
         "why": "Refused shows the driver's decision. To open names the action declined.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a past refusal"
       },
       {
         "kind": "dialogue",
@@ -3409,7 +4109,9 @@
           "to refund",
           "refund"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "they refused"
       },
       {
         "kind": "same",
@@ -3421,7 +4123,9 @@
           "Max refused leaving.",
           "Max refused leave."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "would not leave"
       },
       {
         "kind": "sort",
@@ -3433,8 +4137,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use refuse + to + verb when someone firmly says no or is unwilling to act. He refused to answer my question."
+        "why": "Use refuse + to + verb when someone firmly says no or is unwilling to act. He refused to answer my question.",
+        "rule": 0,
+        "clue": "refuse"
       }
+    ],
+    "rules": [
+      "Use refuse + to + verb when someone firmly says no or is unwilling to act."
     ]
   },
   {
@@ -3460,14 +4169,18 @@
           "to buy",
           "buy"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "can afford"
       },
       {
         "kind": "build",
         "prompt": "We couldn't afford ___ at that hotel. (stay)",
         "answer": "to stay",
         "why": "The hotel cost too much. Use to stay even after couldn't afford.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "couldn't afford"
       },
       {
         "kind": "meaning",
@@ -3479,28 +4192,36 @@
           "The train is late.",
           "Waiting could make us miss the train."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "leaves in five minutes"
       },
       {
         "kind": "situation",
         "prompt": "The quote is higher than your budget. Use replace. I can't afford ___ the roof this year.",
         "answer": "to replace",
         "why": "The budget rules out the work. Afford takes to replace.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "higher than your budget"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with can afford. We have enough money for a flight. → We ___ there. (fly)",
         "answer": "can afford to fly",
         "why": "Can afford expresses that the flight is within budget. Fly follows with to.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "enough money"
       },
       {
         "kind": "builder",
         "prompt": "Make a question starting with Can we. Ask if eating out fits our budget. Use afford and eat out.",
         "answer": "Can we afford to eat out?",
         "why": "Put can before we and keep to before eat out.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "fits our budget"
       },
       {
         "kind": "dialogue",
@@ -3512,7 +4233,9 @@
           "taking",
           "take"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "can't afford"
       },
       {
         "kind": "same",
@@ -3524,7 +4247,9 @@
           "We can afford moving.",
           "We can afford to move."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "within our budget"
       },
       {
         "kind": "sort",
@@ -3536,8 +4261,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use can afford + to + verb when you have enough money or time for an action. We can't afford to rent a bigger flat."
+        "why": "Use can afford + to + verb when you have enough money or time for an action. We can't afford to rent a bigger flat.",
+        "rule": 0,
+        "clue": "afford"
       }
+    ],
+    "rules": [
+      "Use can afford + to + verb when you have enough money or time for an action."
     ]
   },
   {
@@ -3563,7 +4293,9 @@
           "starting",
           "start"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "school plans"
       },
       {
         "kind": "build",
@@ -3573,7 +4305,9 @@
         "choices": [],
         "accept": [
           "on painting"
-        ]
+        ],
+        "rule": 0,
+        "clue": "We plan"
       },
       {
         "kind": "meaning",
@@ -3585,7 +4319,9 @@
           "Jules intends to run one.",
           "Jules has already entered the race."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "plans to run"
       },
       {
         "kind": "situation",
@@ -3595,7 +4331,9 @@
         "choices": [],
         "accept": [
           "on cycling"
-        ]
+        ],
+        "rule": 0,
+        "clue": "I plan"
       },
       {
         "kind": "transform",
@@ -3605,14 +4343,18 @@
         "choices": [],
         "accept": [
           "plan on spending"
-        ]
+        ],
+        "rule": 0,
+        "clue": "Our intention"
       },
       {
         "kind": "builder",
         "prompt": "Start with We. State a present intention about a future move to Leeds. Use plan and move. Put the city last.",
         "answer": "We plan to move to Leeds.",
         "why": "The first to introduces move. The second to marks the destination.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a present intention"
       },
       {
         "kind": "dialogue",
@@ -3624,7 +4366,9 @@
           "taking",
           "to take"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I plan"
       },
       {
         "kind": "same",
@@ -3636,7 +4380,9 @@
           "I plan to travel.",
           "I plan travel."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "an intention"
       },
       {
         "kind": "sort",
@@ -3648,8 +4394,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use plan + to + verb to describe an action you intend to take. They plan to build a greenhouse."
+        "why": "Use plan + to + verb to describe an action you intend to take. They plan to build a greenhouse.",
+        "rule": 0,
+        "clue": "plan"
       }
+    ],
+    "rules": [
+      "Use plan + to + verb to describe an action you intend to take."
     ]
   },
   {
@@ -3675,14 +4426,18 @@
           "giving",
           "to give"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Leo offered"
       },
       {
         "kind": "build",
         "prompt": "My aunt offered ___ my dog for the weekend. (look after)",
         "answer": "to look after",
         "why": "Put to before look and keep after as part of the phrasal verb.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "aunt offered"
       },
       {
         "kind": "meaning",
@@ -3694,28 +4449,36 @@
           "Pat asked someone else to wash them.",
           "Pat finished washing them."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "offered to wash"
       },
       {
         "kind": "situation",
         "prompt": "Your friend was busy, so you volunteered for the cooking. I offered ___ dinner. (cook)",
         "answer": "to cook",
         "why": "You were willing to do the cooking yourself, so use offered to cook.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you volunteered"
       },
       {
         "kind": "transform",
         "prompt": "Report the offer. ‘Shall I print the tickets?’ asked Eva. → Eva ___ the tickets. (offer, print)",
         "answer": "offered to print",
         "why": "Eva volunteered for the task. Put offer in the past and use to print.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Shall I print"
       },
       {
         "kind": "builder",
         "prompt": "Start with My brother. Report a past offer of help with a bike. Use offer, fix and my bike.",
         "answer": "My brother offered to fix my bike.",
         "why": "The brother volunteered and would do the repair himself.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "offer of help"
       },
       {
         "kind": "dialogue",
@@ -3727,7 +4490,9 @@
           "to drive",
           "drive"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "has offered"
       },
       {
         "kind": "same",
@@ -3739,7 +4504,9 @@
           "Kim offered translate.",
           "Kim offered translating."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "volunteer's offer"
       },
       {
         "kind": "sort",
@@ -3751,8 +4518,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use offer + to + verb when you say you are willing to do something for someone. Jo offered to carry my bag."
+        "why": "Use offer + to + verb when you say you are willing to do something for someone. Jo offered to carry my bag.",
+        "rule": 0,
+        "clue": "offer"
       }
+    ],
+    "rules": [
+      "Use offer + to + verb when you say you are willing to do something for someone."
     ]
   },
   {
@@ -3778,7 +4550,9 @@
           "to play",
           "play"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "is learning"
       },
       {
         "kind": "build",
@@ -3788,7 +4562,9 @@
         "choices": [],
         "accept": [
           "how to write"
-        ]
+        ],
+        "rule": 0,
+        "clue": "children learnt"
       },
       {
         "kind": "meaning",
@@ -3800,7 +4576,9 @@
           "He decided against riding.",
           "He gained a new skill."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "learnt to ride"
       },
       {
         "kind": "situation",
@@ -3810,7 +4588,9 @@
         "choices": [],
         "accept": [
           "how to sew"
-        ]
+        ],
+        "rule": 0,
+        "clue": "taking lessons"
       },
       {
         "kind": "transform",
@@ -3822,14 +4602,18 @@
           "learned to read",
           "learnt how to read",
           "learned how to read"
-        ]
+        ],
+        "rule": 0,
+        "clue": "gained the skill"
       },
       {
         "kind": "builder",
         "prompt": "Start with She is. Describe a driving skill in progress. Use learn and drive.",
         "answer": "She is learning to drive.",
         "why": "Is learning shows ongoing practice. To drive names the skill.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a driving skill"
       },
       {
         "kind": "dialogue",
@@ -3841,7 +4625,9 @@
           "bake",
           "bakes"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I learnt"
       },
       {
         "kind": "same",
@@ -3853,7 +4639,9 @@
           "Ben learnt to skis.",
           "Ben learnt to ski."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a skill Ben gained"
       },
       {
         "kind": "sort",
@@ -3865,8 +4653,13 @@
           "Both · similar meaning",
           "Both · different meanings"
         ],
-        "why": "Use learn + to + verb when you develop a skill through practice or experience. I learnt to swim at school."
+        "why": "Use learn + to + verb when you develop a skill through practice or experience. I learnt to swim at school.",
+        "rule": 0,
+        "clue": "learn"
       }
+    ],
+    "rules": [
+      "Use learn + to + verb when you develop a skill through practice or experience."
     ]
   }
 ]

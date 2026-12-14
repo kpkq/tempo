@@ -52,15 +52,15 @@ test("tense session limit covers all modes together and matches both styles of s
   assert.equal(pick(tenseRows({modes:app.practiceModes.slice(1,2)}),"new",10).length,10);
 });
 
-test("practice from a lesson respects the tense and optional use before applying the limit",()=>{
+test("practice from a lesson respects the tense and optional rule before applying the limit",()=>{
   app.tenseHistory=()=>[];
   const lesson=encodeURIComponent("Present Perfect");
   const rows=tenseRows({lesson});
   assert.ok(rows.length>10);
   assert.ok(rows.every(({q})=>(q.tenses?.[q.answer] || q.skill)==="Present Perfect"));
-  const group=tenseRows({lesson,use:"2"});
+  const group=tenseRows({lesson,rule:"2"});
   assert.ok(group.length>=10);
-  assert.ok(group.every(({q,mode})=>mode.id==="combine" && q.use===2));
+  assert.ok(group.every(({q})=>q.rule===2));
   assert.equal(pick(group,"smart",5).length,5);
 });
 

@@ -25,7 +25,8 @@
           "Meet → met → met",
           "The past form and the past participle are the same.",
           "I met Sam in May."
-        ]
+        ],
+        "rule": 0
       },
       {
         "sentence": "I ___ (know) Leo since 2018. We’re still friends.",
@@ -54,7 +55,8 @@
           "Since or for?",
           "“Since” gives the starting point. “For” tells us how long.",
           "I’ve known Ana since June. I’ve known Ben for years."
-        ]
+        ],
+        "rule": 2
       }
     ]
   },
@@ -92,7 +94,8 @@
           "Chase → chasing",
           "Drop the silent e in chase before adding -ing.",
           "The cat is chasing a leaf."
-        ]
+        ],
+        "rule": 0
       },
       {
         "sentence": "Yesterday, I ___ (buy) a new bike.",
@@ -119,7 +122,8 @@
           "Buy → bought → bought",
           "Use bought for both the past form and the past participle.",
           "We bought tickets last night."
-        ]
+        ],
+        "rule": 0
       }
     ]
   },
@@ -163,7 +167,8 @@
           "A period that continues",
           "Use the Present Perfect with for to say how long a situation has lasted so far.",
           "We’ve lived here for ten years."
-        ]
+        ],
+        "rule": 2
       },
       {
         "verb": "cook",
@@ -200,7 +205,8 @@
           "Two past actions",
           "Use the Past Continuous for the action in progress and the Past Simple for the event that happens during it.",
           "I was reading when the phone rang."
-        ]
+        ],
+        "rule": 1
       },
       {
         "verb": "write",
@@ -237,7 +243,8 @@
           "Earlier event",
           "Use had and the past participle for an earlier completed action.",
           "We had left by the time the rain started."
-        ]
+        ],
+        "rule": 0
       },
       {
         "verb": "run",
@@ -274,7 +281,8 @@
           "Future activity",
           "Use will be and the -ing form for an activity in progress.",
           "At six we will be eating dinner."
-        ]
+        ],
+        "rule": 0
       },
       {
         "verb": "inspect",
@@ -310,7 +318,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "Maya inspects the ropes."
-        ]
+        ],
+        "rule": 0,
+        "clue": "Maya’s usual safety duty"
       },
       {
         "verb": "cycle",
@@ -346,7 +356,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "I cycle to campus."
-        ]
+        ],
+        "rule": 0,
+        "clue": "normal way"
       },
       {
         "verb": "serve",
@@ -382,7 +394,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "The café serves breakfast."
-        ]
+        ],
+        "rule": 0,
+        "clue": "regular service"
       },
       {
         "verb": "sort",
@@ -418,7 +432,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "We sort the recycling."
-        ]
+        ],
+        "rule": 0,
+        "clue": "household routine"
       },
       {
         "verb": "coach",
@@ -454,7 +470,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "Eli coaches the juniors."
-        ]
+        ],
+        "rule": 0,
+        "clue": "Eli’s regular role at the club"
       },
       {
         "verb": "carry",
@@ -490,7 +508,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "The ferry carries bicycles."
-        ]
+        ],
+        "rule": 1,
+        "clue": "general fact"
       },
       {
         "verb": "collect",
@@ -526,7 +546,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "Nora collects old postcards."
-        ]
+        ],
+        "rule": 0,
+        "clue": "Nora’s hobby"
       },
       {
         "verb": "deliver",
@@ -562,7 +584,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "They deliver fresh bread."
-        ]
+        ],
+        "rule": 0,
+        "clue": "regular delivery service"
       },
       {
         "verb": "stop",
@@ -598,7 +622,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "The bus stops outside the library."
-        ]
+        ],
+        "rule": 0,
+        "clue": "normally stops"
       },
       {
         "verb": "teach",
@@ -634,7 +660,9 @@
           "Present Simple",
           "Talk about routines, facts and situations that are generally true.",
           "I teach piano."
-        ]
+        ],
+        "rule": 0,
+        "clue": "what I do for a living"
       },
       {
         "verb": "film",
@@ -670,7 +698,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "Eva is filming the parade."
-        ]
+        ],
+        "rule": 0,
+        "clue": "Eva behind the camera right now"
       },
       {
         "verb": "repair",
@@ -706,7 +736,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "They are repairing the lift."
-        ]
+        ],
+        "rule": 0,
+        "clue": "at this very moment"
       },
       {
         "verb": "stay",
@@ -742,7 +774,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "I am staying with my cousin."
-        ]
+        ],
+        "rule": 1,
+        "clue": "temporary"
       },
       {
         "verb": "paint",
@@ -778,7 +812,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "Ben is painting the ceiling."
-        ]
+        ],
+        "rule": 0,
+        "clue": "in the middle of now"
       },
       {
         "verb": "cross",
@@ -814,7 +850,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "We are crossing the border."
-        ]
+        ],
+        "rule": 0,
+        "clue": "a live update"
       },
       {
         "verb": "dig",
@@ -850,7 +888,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "A fox is digging under the fence."
-        ]
+        ],
+        "rule": 0,
+        "clue": "scene unfolding"
       },
       {
         "verb": "taste",
@@ -886,7 +926,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "The chef is tasting the broth."
-        ]
+        ],
+        "rule": 0,
+        "clue": "right now"
       },
       {
         "verb": "learn",
@@ -922,7 +964,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "I am learning sign language."
-        ]
+        ],
+        "rule": 1,
+        "clue": "currently under way"
       },
       {
         "verb": "unload",
@@ -958,7 +1002,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "They are unloading the van."
-        ]
+        ],
+        "rule": 0,
+        "clue": "in progress as we speak"
       },
       {
         "verb": "test",
@@ -994,7 +1040,9 @@
           "Present Continuous",
           "Show an action in progress now or a temporary situation around now.",
           "Rita is testing the microphone."
-        ]
+        ],
+        "rule": 0,
+        "clue": "at this instant"
       },
       {
         "verb": "break",
@@ -1030,7 +1078,9 @@
           "Present Perfect",
           "Connect a past experience, result or continuing state to the present.",
           "Sam has broken his glasses."
-        ]
+        ],
+        "rule": 1,
+        "clue": "cannot see now"
       },
       {
         "verb": "finish",
@@ -1066,7 +1116,9 @@
           "Present Perfect",
           "Connect a past experience, result or continuing state to the present.",
           "We have finished the survey."
-        ]
+        ],
+        "rule": 1,
+        "clue": "a result we can use now"
       },
       {
         "verb": "visit",
@@ -1102,7 +1154,9 @@
           "Present Perfect",
           "Connect a past experience, result or continuing state to the present.",
           "Ella has visited Iceland."
-        ]
+        ],
+        "rule": 0,
+        "clue": "experience up to now"
       },
       {
         "verb": "lose",
@@ -1138,7 +1192,9 @@
           "Present Perfect",
           "Connect a past experience, result or continuing state to the present.",
           "I have lost my ticket."
-        ]
+        ],
+        "rule": 1,
+        "clue": "my present problem"
       },
       {
         "verb": "approve",
@@ -1174,7 +1230,9 @@
           "Present Perfect",
           "Connect a past experience, result or continuing state to the present.",
           "They have approved the budget."
-        ]
+        ],
+        "rule": 1,
+        "clue": "that approval is now in place"
       },
       {
         "verb": "win",
@@ -1210,7 +1268,9 @@
           "Present Perfect",
           "Connect a past experience, result or continuing state to the present.",
           "Our team has won three medals."
-        ]
+        ],
+        "rule": 3,
+        "clue": "total so far"
       },
       {
         "verb": "try",
@@ -1246,7 +1306,9 @@
           "Present Perfect",
           "Connect a past experience, result or continuing state to the present.",
           "I have tried scuba diving."
-        ]
+        ],
+        "rule": 0,
+        "clue": "at least once in my life so far"
       },
       {
         "verb": "fall",
@@ -1282,7 +1344,9 @@
           "Present Perfect",
           "Connect a past experience, result or continuing state to the present.",
           "The price has fallen again."
-        ]
+        ],
+        "rule": 4,
+        "clue": "a fresh drop"
       },
       {
         "verb": "leave",
@@ -1318,7 +1382,9 @@
           "Present Perfect",
           "Connect a past experience, result or continuing state to the present.",
           "You have left your bag here."
-        ]
+        ],
+        "rule": 1,
+        "clue": "still here now"
       },
       {
         "verb": "bark",
@@ -1354,7 +1420,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "The dog has been barking for hours."
-        ]
+        ],
+        "rule": 0,
+        "clue": "now at hours of noise"
       },
       {
         "verb": "work",
@@ -1390,7 +1458,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "I have been working on the mural since March."
-        ]
+        ],
+        "rule": 0,
+        "clue": "from March up to the present"
       },
       {
         "verb": "look",
@@ -1426,7 +1496,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "We have been looking for the keys all morning."
-        ]
+        ],
+        "rule": 0,
+        "clue": "continues now"
       },
       {
         "verb": "practise",
@@ -1462,7 +1534,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "Leo has been practising the violin for weeks."
-        ]
+        ],
+        "rule": 0,
+        "clue": "weeks of practice"
       },
       {
         "verb": "argue",
@@ -1498,7 +1572,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "They have been arguing about the bill for ages."
-        ]
+        ],
+        "rule": 0,
+        "clue": "up to the moment of speaking"
       },
       {
         "verb": "rain",
@@ -1534,7 +1610,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "It has been raining since dawn."
-        ]
+        ],
+        "rule": 1,
+        "clue": "today’s puddles"
       },
       {
         "verb": "run",
@@ -1570,7 +1648,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "You have been running uphill."
-        ]
+        ],
+        "rule": 1,
+        "clue": "out of breath now"
       },
       {
         "verb": "bake",
@@ -1606,7 +1686,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "I have been baking bread."
-        ]
+        ],
+        "rule": 1,
+        "clue": "the kitchen smells good now"
       },
       {
         "verb": "swim",
@@ -1642,7 +1724,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "Jo has been swimming in the sea."
-        ]
+        ],
+        "rule": 1,
+        "clue": "Jo’s wet hair"
       },
       {
         "verb": "wait",
@@ -1678,7 +1762,9 @@
           "Present Perfect Continuous",
           "Focus on an activity that started earlier and continues now or has just stopped.",
           "We have been waiting for an answer for months."
-        ]
+        ],
+        "rule": 0,
+        "clue": "time spent waiting up to today"
       },
       {
         "verb": "send",
@@ -1714,7 +1800,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "I sent the invoice."
-        ]
+        ],
+        "rule": 0,
+        "clue": "finished past period"
       },
       {
         "verb": "board",
@@ -1750,7 +1838,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "We boarded the train."
-        ]
+        ],
+        "rule": 1,
+        "clue": "next completed action"
       },
       {
         "verb": "sell",
@@ -1786,7 +1876,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "Nina sold her car."
-        ]
+        ],
+        "rule": 0,
+        "clue": "finished past event"
       },
       {
         "verb": "catch",
@@ -1822,7 +1914,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "The goalkeeper caught the ball."
-        ]
+        ],
+        "rule": 1,
+        "clue": "one completed action"
       },
       {
         "verb": "open",
@@ -1858,7 +1952,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "They opened the exhibition."
-        ]
+        ],
+        "rule": 0,
+        "clue": "last year’s calendar"
       },
       {
         "verb": "meet",
@@ -1894,7 +1990,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "I met the director."
-        ]
+        ],
+        "rule": 0,
+        "clue": "last Friday"
       },
       {
         "verb": "drop",
@@ -1930,7 +2028,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "He dropped his wallet."
-        ]
+        ],
+        "rule": 0,
+        "clue": "single incident"
       },
       {
         "verb": "play",
@@ -1966,7 +2066,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "The band played an encore."
-        ]
+        ],
+        "rule": 1,
+        "clue": "what happened next"
       },
       {
         "verb": "choose",
@@ -2002,7 +2104,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "We chose the blue design."
-        ]
+        ],
+        "rule": 0,
+        "clue": "ended yesterday"
       },
       {
         "verb": "lock",
@@ -2038,7 +2142,9 @@
           "Past Simple",
           "Describe finished events, habits or situations in the past.",
           "Amir locked the gate."
-        ]
+        ],
+        "rule": 1,
+        "clue": "completed step in a story"
       },
       {
         "verb": "wash",
@@ -2074,7 +2180,9 @@
           "Past Continuous",
           "Show what was in progress at a particular moment in the past.",
           "I was washing the dishes."
-        ]
+        ],
+        "rule": 0,
+        "clue": "halfway through"
       },
       {
         "verb": "dance",
@@ -2110,7 +2218,9 @@
           "Past Continuous",
           "Show what was in progress at a particular moment in the past.",
           "They were dancing outside."
-        ]
+        ],
+        "rule": 1,
+        "clue": "background scene"
       },
       {
         "verb": "cheer",
@@ -2146,7 +2256,9 @@
           "Past Continuous",
           "Show what was in progress at a particular moment in the past.",
           "The crowd was cheering for the runners."
-        ]
+        ],
+        "rule": 1,
+        "clue": "already in progress"
       },
       {
         "verb": "eat",
@@ -2182,7 +2294,9 @@
           "Past Continuous",
           "Show what was in progress at a particular moment in the past.",
           "We were eating lunch."
-        ]
+        ],
+        "rule": 0,
+        "clue": "in the middle of lunch"
       },
       {
         "verb": "drive",
@@ -2218,7 +2332,9 @@
           "Past Continuous",
           "Show what was in progress at a particular moment in the past.",
           "Liam was driving home."
-        ]
+        ],
+        "rule": 0,
+        "clue": "when I called"
       },
       {
         "verb": "write",
@@ -2254,7 +2370,9 @@
           "Past Continuous",
           "Show what was in progress at a particular moment in the past.",
           "She was writing a letter."
-        ]
+        ],
+        "rule": 0,
+        "clue": "in progress at six yesterday"
       },
       {
         "verb": "draw",
@@ -2290,7 +2408,9 @@
           "Past Continuous",
           "Show what was in progress at a particular moment in the past.",
           "A child was drawing on the wall."
-        ]
+        ],
+        "rule": 1,
+        "clue": "when the teacher walked in"
       },
       {
         "verb": "carry",
@@ -2326,7 +2446,9 @@
           "Past Continuous",
           "Show what was in progress at a particular moment in the past.",
           "I was carrying a tray."
-        ]
+        ],
+        "rule": 1,
+        "clue": "sets the scene"
       },
       {
         "verb": "load",
@@ -2362,7 +2484,9 @@
           "Past Continuous",
           "Show what was in progress at a particular moment in the past.",
           "The crew was loading the ship."
-        ]
+        ],
+        "rule": 0,
+        "clue": "in progress when the storm hit"
       },
       {
         "verb": "land",
@@ -2398,7 +2522,9 @@
           "Past Perfect",
           "Look back from a past moment to something that happened earlier.",
           "The plane had landed safely."
-        ]
+        ],
+        "rule": 0,
+        "clue": "before a second event"
       },
       {
         "verb": "book",
@@ -2434,7 +2560,9 @@
           "Past Perfect",
           "Look back from a past moment to something that happened earlier.",
           "Mia had booked a room."
-        ]
+        ],
+        "rule": 0,
+        "clue": "a booking already made"
       },
       {
         "verb": "miss",
@@ -2470,7 +2598,9 @@
           "Past Perfect",
           "Look back from a past moment to something that happened earlier.",
           "We had missed the last bus."
-        ]
+        ],
+        "rule": 1,
+        "clue": "looking further back"
       },
       {
         "verb": "read",
@@ -2506,7 +2636,9 @@
           "Past Perfect",
           "Look back from a past moment to something that happened earlier.",
           "He had read the report."
-        ]
+        ],
+        "rule": 0,
+        "clue": "complete before"
       },
       {
         "verb": "close",
@@ -2542,7 +2674,9 @@
           "Past Perfect",
           "Look back from a past moment to something that happened earlier.",
           "They had closed the account."
-        ]
+        ],
+        "rule": 1,
+        "clue": "an earlier closure"
       },
       {
         "verb": "melt",
@@ -2578,7 +2712,9 @@
           "Past Perfect",
           "Look back from a past moment to something that happened earlier.",
           "The snow had melted completely."
-        ]
+        ],
+        "rule": 0,
+        "clue": "by the time"
       },
       {
         "verb": "see",
@@ -2614,7 +2750,9 @@
           "Past Perfect",
           "Look back from a past moment to something that happened earlier.",
           "I had seen the play twice."
-        ]
+        ],
+        "rule": 2,
+        "clue": "up to an earlier point"
       },
       {
         "verb": "change",
@@ -2650,7 +2788,9 @@
           "Past Perfect",
           "Look back from a past moment to something that happened earlier.",
           "Ava had changed the password."
-        ]
+        ],
+        "rule": 1,
+        "clue": "why the old password failed"
       },
       {
         "verb": "pack",
@@ -2686,7 +2826,9 @@
           "Past Perfect",
           "Look back from a past moment to something that happened earlier.",
           "We had packed our bags."
-        ]
+        ],
+        "rule": 0,
+        "clue": "before a knock"
       },
       {
         "verb": "study",
@@ -2722,7 +2864,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "I had been studying for three hours."
-        ]
+        ],
+        "rule": 0,
+        "clue": "study time up to a break"
       },
       {
         "verb": "travel",
@@ -2758,7 +2902,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "They had been travelling all night."
-        ]
+        ],
+        "rule": 1,
+        "clue": "yesterday’s exhaustion"
       },
       {
         "verb": "train",
@@ -2794,7 +2940,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "Max had been training for months."
-        ]
+        ],
+        "rule": 0,
+        "clue": "long preparation leading up to"
       },
       {
         "verb": "climb",
@@ -2830,7 +2978,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "We had been climbing for two hours."
-        ]
+        ],
+        "rule": 0,
+        "clue": "duration of a climb"
       },
       {
         "verb": "run",
@@ -2866,7 +3016,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "The engine had been running for a week."
-        ]
+        ],
+        "rule": 0,
+        "clue": "running time before"
       },
       {
         "verb": "cry",
@@ -2902,7 +3054,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "Sara had been crying in the car."
-        ]
+        ],
+        "rule": 1,
+        "clue": "Sara’s red eyes"
       },
       {
         "verb": "work",
@@ -2938,7 +3092,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "The builders had been working since sunrise."
-        ]
+        ],
+        "rule": 0,
+        "clue": "noon yesterday"
       },
       {
         "verb": "wait",
@@ -2974,7 +3130,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "I had been waiting for a taxi for an hour."
-        ]
+        ],
+        "rule": 0,
+        "clue": "a wait that led up to"
       },
       {
         "verb": "cook",
@@ -3010,7 +3168,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "Tom had been cooking all afternoon."
-        ]
+        ],
+        "rule": 1,
+        "clue": "tired by dinner yesterday"
       },
       {
         "verb": "search",
@@ -3046,7 +3206,9 @@
           "Past Perfect Continuous",
           "Describe an activity that continued for some time before a past moment.",
           "They had been searching for survivors for days."
-        ]
+        ],
+        "rule": 0,
+        "clue": "leading up to last week’s rescue"
       },
       {
         "verb": "help",
@@ -3082,7 +3244,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "I will help with the boxes."
-        ]
+        ],
+        "rule": 1,
+        "clue": "offers help at the moment"
       },
       {
         "verb": "call",
@@ -3118,7 +3282,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "We will call a taxi."
-        ]
+        ],
+        "rule": 1,
+        "clue": "decision made just now"
       },
       {
         "verb": "reach",
@@ -3154,7 +3320,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "The team will reach the final."
-        ]
+        ],
+        "rule": 0,
+        "clue": "simple prediction"
       },
       {
         "verb": "pay",
@@ -3190,7 +3358,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "I will pay for lunch."
-        ]
+        ],
+        "rule": 1,
+        "clue": "offers to cover the bill"
       },
       {
         "verb": "snow",
@@ -3226,7 +3396,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "It will snow in the hills."
-        ]
+        ],
+        "rule": 0,
+        "clue": "a simple forecast for tomorrow"
       },
       {
         "verb": "win",
@@ -3262,7 +3434,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "She will win the election."
-        ]
+        ],
+        "rule": 0,
+        "clue": "without setting a deadline"
       },
       {
         "verb": "keep",
@@ -3298,7 +3472,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "I will keep your secret."
-        ]
+        ],
+        "rule": 2,
+        "clue": "makes a promise"
       },
       {
         "verb": "like",
@@ -3334,7 +3510,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "They will like the surprise."
-        ]
+        ],
+        "rule": 0,
+        "clue": "their reaction"
       },
       {
         "verb": "answer",
@@ -3370,7 +3548,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "I will answer the door."
-        ]
+        ],
+        "rule": 1,
+        "clue": "spontaneous response"
       },
       {
         "verb": "rise",
@@ -3406,7 +3586,9 @@
           "Future Simple",
           "Use will for predictions, promises and decisions made as you speak.",
           "Sales will rise again."
-        ]
+        ],
+        "rule": 0,
+        "clue": "straightforward prediction"
       },
       {
         "verb": "fly",
@@ -3442,7 +3624,9 @@
           "Future Continuous",
           "Picture an activity in progress at a particular future time.",
           "We will be flying over Spain."
-        ]
+        ],
+        "rule": 0,
+        "clue": "in mid-flight"
       },
       {
         "verb": "sleep",
@@ -3478,7 +3662,9 @@
           "Future Continuous",
           "Picture an activity in progress at a particular future time.",
           "I will be sleeping in the tent."
-        ]
+        ],
+        "rule": 0,
+        "clue": "at midnight tonight"
       },
       {
         "verb": "rehearse",
@@ -3514,7 +3700,9 @@
           "Future Continuous",
           "Picture an activity in progress at a particular future time.",
           "The orchestra will be rehearsing on stage."
-        ]
+        ],
+        "rule": 0,
+        "clue": "in progress at six tomorrow"
       },
       {
         "verb": "interview",
@@ -3550,7 +3738,9 @@
           "Future Continuous",
           "Picture an activity in progress at a particular future time.",
           "She will be interviewing a candidate."
-        ]
+        ],
+        "rule": 0,
+        "clue": "busy when you call tomorrow"
       },
       {
         "verb": "sail",
@@ -3586,7 +3776,9 @@
           "Future Continuous",
           "Picture an activity in progress at a particular future time.",
           "They will be sailing across the bay."
-        ]
+        ],
+        "rule": 0,
+        "clue": "halfway across"
       },
       {
         "verb": "work",
@@ -3622,7 +3814,9 @@
           "Future Continuous",
           "Picture an activity in progress at a particular future time.",
           "Noah will be working at the front desk."
-        ]
+        ],
+        "rule": 0,
+        "clue": "when we arrive tomorrow"
       },
       {
         "verb": "give",
@@ -3658,7 +3852,9 @@
           "Future Continuous",
           "Picture an activity in progress at a particular future time.",
           "I will be giving a lecture."
-        ]
+        ],
+        "rule": 0,
+        "clue": "in the middle of a talk"
       },
       {
         "verb": "drive",
@@ -3694,7 +3890,9 @@
           "Future Continuous",
           "Picture an activity in progress at a particular future time.",
           "We will be driving through the Alps."
-        ]
+        ],
+        "rule": 0,
+        "clue": "at this time tomorrow"
       },
       {
         "verb": "watch",
@@ -3730,7 +3928,9 @@
           "Future Continuous",
           "Picture an activity in progress at a particular future time.",
           "The class will be watching a documentary."
-        ]
+        ],
+        "rule": 0,
+        "clue": "screening in progress"
       },
       {
         "verb": "finish",
@@ -3766,7 +3966,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "The printer will have finished the run."
-        ]
+        ],
+        "rule": 0,
+        "clue": "tomorrow’s deadline"
       },
       {
         "verb": "save",
@@ -3802,7 +4004,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "We will have saved enough money."
-        ]
+        ],
+        "rule": 1,
+        "clue": "already be met by June"
       },
       {
         "verb": "write",
@@ -3838,7 +4042,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "I will have written ten chapters."
-        ]
+        ],
+        "rule": 1,
+        "clue": "completed total"
       },
       {
         "verb": "build",
@@ -3874,7 +4080,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "They will have built the bridge."
-        ]
+        ],
+        "rule": 0,
+        "clue": "already complete by next summer"
       },
       {
         "verb": "submit",
@@ -3910,7 +4118,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "Mila will have submitted her application."
-        ]
+        ],
+        "rule": 0,
+        "clue": "already sent"
       },
       {
         "verb": "leave",
@@ -3946,7 +4156,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "The guests will have left the hotel."
-        ]
+        ],
+        "rule": 0,
+        "clue": "already be gone"
       },
       {
         "verb": "pay",
@@ -3982,7 +4194,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "He will have paid the final instalment."
-        ]
+        ],
+        "rule": 0,
+        "clue": "before a future appointment"
       },
       {
         "verb": "plant",
@@ -4018,7 +4232,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "We will have planted a hundred trees."
-        ]
+        ],
+        "rule": 1,
+        "clue": "by next winter"
       },
       {
         "verb": "complete",
@@ -4054,7 +4270,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "I will have completed the course."
-        ]
+        ],
+        "rule": 0,
+        "clue": "finished by then"
       },
       {
         "verb": "cover",
@@ -4090,7 +4308,9 @@
           "Future Perfect",
           "Look ahead to a future point and describe what will be complete by then.",
           "The tide will have covered the path."
-        ]
+        ],
+        "rule": 0,
+        "clue": "by the time we return"
       },
       {
         "verb": "walk",
@@ -4126,7 +4346,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "We will have been walking for six hours."
-        ]
+        ],
+        "rule": 0,
+        "clue": "walking time up to a rest stop"
       },
       {
         "verb": "teach",
@@ -4162,7 +4384,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "I will have been teaching here for a decade."
-        ]
+        ],
+        "rule": 0,
+        "clue": "up to next September"
       },
       {
         "verb": "sleep",
@@ -4198,7 +4422,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "The baby will have been sleeping for two hours."
-        ]
+        ],
+        "rule": 0,
+        "clue": "the nap up to then"
       },
       {
         "verb": "dig",
@@ -4234,7 +4460,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "They will have been digging for a month."
-        ]
+        ],
+        "rule": 0,
+        "clue": "time spent digging"
       },
       {
         "verb": "train",
@@ -4270,7 +4498,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "Anna will have been training for a year."
-        ]
+        ],
+        "rule": 0,
+        "clue": "training up to her first race"
       },
       {
         "verb": "run",
@@ -4306,7 +4536,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "The machine will have been running for 48 hours."
-        ]
+        ],
+        "rule": 0,
+        "clue": "running time accumulated"
       },
       {
         "verb": "drive",
@@ -4342,7 +4574,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "We will have been driving since dawn."
-        ]
+        ],
+        "rule": 1,
+        "clue": "tired when we arrive tonight"
       },
       {
         "verb": "practise",
@@ -4378,7 +4612,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "The musicians will have been practising for weeks."
-        ]
+        ],
+        "rule": 0,
+        "clue": "leading up to next month’s show"
       },
       {
         "verb": "stand",
@@ -4414,7 +4650,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "I will have been standing for four hours."
-        ]
+        ],
+        "rule": 0,
+        "clue": "measures time on my feet"
       },
       {
         "verb": "collect",
@@ -4450,7 +4688,9 @@
           "Future Perfect Continuous",
           "Look ahead and say how long an activity will have been in progress by then.",
           "The research team will have been collecting samples for a year."
-        ]
+        ],
+        "rule": 0,
+        "clue": "up to a future review"
       }
     ]
   }

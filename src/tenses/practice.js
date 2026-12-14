@@ -26,7 +26,8 @@
         return;
       }
       if (solution && q.clue && part.includes(q.clue)) {
-        const [before, after] = part.split(q.clue);
+        const start = part.indexOf(q.clue);
+        const before = part.slice(0,start), after = part.slice(start+q.clue.length);
         prompt.append(before);
         add(prompt, "mark", "", q.clue);
         prompt.append(after);
@@ -44,7 +45,8 @@
     if (formOK && !choiceOK && q.form) detail = "Your verb form is correct. Check the tense name.";
     if (!formOK && typed && Object.hasOwn(q.errors,typed) && !q.forms.includes(typed)) detail = q.errors[typed];
     window.showAnswer(feedback,q,correct,response,q.form || q.forms[target],tense,detail);
-    const [tag, title, rule, example] = q.note;
+    const entry = window.lessons.find(l => l.name === tense)?.rules[q.rule ?? q.use];
+    const [tag, title, rule, example] = entry ? ["Rule",entry.title,entry.why,entry.example] : q.note;
     const note = add(feedback, "aside", "practice-note");
     add(note, "span", "note-tag", tag);
     add(note, "strong", "", title);
@@ -137,8 +139,8 @@
       const tools = add(form,"div","skill-tools");
       const hint = add(tools,"button","secondary","Hint");
       hint.type = "button";
-      const lesson = window.lessons.find(l=>l.name===q.skill);
-      const hints = [q.clue && "Look at “"+q.clue+"”.",lesson?.uses[q.use]?.title,
+      const lesson = window.lessons.find(l=>l.name===(q.tenses?.[q.answer] || q.skill));
+      const hints = [q.clue && "Look at “"+q.clue+"”.",lesson?.rules[q.rule]?.title,
         lesson?.summary,lesson?.positive || q.note[2]].filter(Boolean);
       let used = 0;
       hint.onclick = () => {
@@ -179,7 +181,7 @@
         next.focus({ preventScroll: true });
         prompt.scrollIntoView({ block: "start" });
         const attempt = { modeId: mode.id, skill: q.skill, correct, at: Date.now(),
-          hints:used,use:q.use??null,
+          hints:used,rule:q.rule ?? q.use ?? null,
           questionId:q.id || mode.id+"-"+q.sentence };
         if (!correct) {
           attempt.retry = q;

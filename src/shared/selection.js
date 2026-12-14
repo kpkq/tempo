@@ -141,7 +141,7 @@
     return items;
   }
 
-  function tenseRows({modes = window.practiceModes, all = false, lesson, use} = {}) {
+  function tenseRows({modes = window.practiceModes, all = false, lesson, rule} = {}) {
     const history = new Map();
     for (const attempt of window.tenseHistory()) {
       if (!attempt.questionId) continue;
@@ -153,7 +153,7 @@
       const questions = mode.id === "combine" ? [...mode.questions, ...window.combineBank()] : mode.questions;
       const scoped = targets ? questions.filter(q =>
         targets.has(encodeURIComponent(q.tenses?.[q.answer] || q.skill)) &&
-        (use === undefined || (mode.id === "combine" && String(q.use) === use))) : questions;
+        (rule === undefined || String(q.rule) === rule)) : questions;
       return shuffle((all ? scoped : window.irregularFilter(scoped)).map(q => {
         const id = q.id || mode.id + "-" + q.sentence;
         return {id, mode, q, history:history.get(id) || []};

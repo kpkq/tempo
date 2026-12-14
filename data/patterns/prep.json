@@ -20,14 +20,18 @@
           "hearing",
           "heard"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "look forward to"
       },
       {
         "kind": "build",
         "prompt": "I'm looking forward ___ my own room. (have, include the preposition)",
         "answer": "to having",
         "why": "Look forward takes to. Drop the final e of have before adding -ing.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "looking forward"
       },
       {
         "kind": "meaning",
@@ -39,28 +43,36 @@
           "I wish I could avoid it.",
           "I miss my college days."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "looking forward to starting"
       },
       {
         "kind": "situation",
         "prompt": "Your holiday starts tomorrow and you're excited. Use look forward / swim. I'm ___ in the sea.",
         "answer": "looking forward to swimming",
         "why": "I'm needs looking here. After forward to, double the m in swimming.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you're excited"
       },
       {
         "kind": "transform",
         "prompt": "Use look forward and meet. We're excited about meeting the team. → We're ___ the team.",
         "answer": "looking forward to meeting",
         "why": "Looking forward takes the preposition to, so meeting keeps its -ing ending.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "excited about"
       },
       {
         "kind": "builder",
         "prompt": "Start with I am. Use look forward, then visit / the museum.",
         "answer": "I am looking forward to visiting the museum.",
         "why": "Am takes looking. The preposition to introduces visiting the museum.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "look forward"
       },
       {
         "kind": "dialogue",
@@ -72,8 +84,13 @@
           "for sleeping",
           "to sleeping"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "most excited about"
       }
+    ],
+    "rules": [
+      "Use look forward to + -ing when you feel happy about something that will happen later."
     ]
   },
   {
@@ -97,14 +114,18 @@
           "in open",
           "in opening"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I succeeded"
       },
       {
         "kind": "build",
         "prompt": "The charity succeeded ___ enough money. (raise, include the preposition)",
         "answer": "in raising",
         "why": "Use in for the goal achieved and drop the final e in raising.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "charity succeeded"
       },
       {
         "kind": "meaning",
@@ -116,28 +137,36 @@
           "Costs stayed the same.",
           "The team gave up."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "succeeded in cutting"
       },
       {
         "kind": "situation",
         "prompt": "Yesterday your team finally got the old engine running. Use succeed / start. We ___ the engine.",
         "answer": "succeeded in starting",
         "why": "Yesterday puts succeed in the past. In starting describes what the team achieved.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "finally got"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with succeeded. Kim managed to book the last seat. → Kim ___ the last seat.",
         "answer": "succeeded in booking",
         "why": "Change managed to book to succeeded in booking to keep the same successful result.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "managed to book"
       },
       {
         "kind": "builder",
         "prompt": "Start with The scientists. Use succeed in the past simple, then solve / the puzzle.",
         "answer": "The scientists succeeded in solving the puzzle.",
         "why": "Succeeded reports the result. In introduces the action solving the puzzle.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Use succeed"
       },
       {
         "kind": "dialogue",
@@ -149,8 +178,13 @@
           "on restoring",
           "to restore"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I succeeded"
       }
+    ],
+    "rules": [
+      "Use succeed in + -ing to say that someone achieved a goal, often after some difficulty."
     ]
   },
   {
@@ -174,14 +208,18 @@
           "in joining",
           "in join"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you interested"
       },
       {
         "kind": "build",
         "prompt": "My cousins are interested ___ a small business. (run, include the preposition)",
         "answer": "in running",
         "why": "Use in after interested and double the n when forming running.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "are interested"
       },
       {
         "kind": "meaning",
@@ -193,28 +231,36 @@
           "He owns the flat.",
           "He likes the idea of renting it."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "interested in renting"
       },
       {
         "kind": "situation",
         "prompt": "You like the idea of helping at an animal shelter. Use interested / volunteer. I'm ___ at the shelter.",
         "answer": "interested in volunteering",
         "why": "Interested describes your feelings. In volunteering names the activity you want to try.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "like the idea"
       },
       {
         "kind": "transform",
         "prompt": "Use interested and take. Would you like to take a cooking class? → Would you be ___ a cooking class?",
         "answer": "interested in taking",
         "why": "After would you be, use the adjective interested and follow it with in taking.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Would you like"
       },
       {
         "kind": "builder",
         "prompt": "Start with My sister. Use be in the present simple, then interested / design / clothes.",
         "answer": "My sister is interested in designing clothes.",
         "why": "My sister takes is. Designing follows the preposition in.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "interested / design"
       },
       {
         "kind": "dialogue",
@@ -226,8 +272,13 @@
           "on seeing",
           "in seeing"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I'm interested"
       }
+    ],
+    "rules": [
+      "Use be interested in + -ing to say that an activity appeals to you or that you would like to try it."
     ]
   },
   {
@@ -251,14 +302,18 @@
           "to eat",
           "in eating"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "they insisted"
       },
       {
         "kind": "build",
         "prompt": "Lena insists ___ her own bags. (carry, include the preposition)",
         "answer": "on carrying",
         "why": "Use on after insists. Keep the y when adding -ing to carry.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Lena insists"
       },
       {
         "kind": "meaning",
@@ -270,28 +325,36 @@
           "To cook without help.",
           "To order dinner."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "insisted on cooking"
       },
       {
         "kind": "situation",
         "prompt": "Yesterday your friend refused a lift and was determined to go home on foot. Use insist / walk. She ___ home.",
         "answer": "insisted on walking",
         "why": "The decision was in the past, so use insisted. On walking shows what she chose to do.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "determined to go"
       },
       {
         "kind": "transform",
         "prompt": "Rewrite with insisted and speak. The customer demanded to speak to the manager. → The customer ___ to the manager.",
         "answer": "insisted on speaking",
         "why": "Demanded takes an infinitive here. With insisted, use on speaking and keep to before the manager.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "demanded to speak"
       },
       {
         "kind": "builder",
         "prompt": "Start with Our director. Use insist in the present simple, then read / every report.",
         "answer": "Our director insists on reading every report.",
         "why": "The singular director takes insists. The action after on is reading.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Use insist"
       },
       {
         "kind": "dialogue",
@@ -303,8 +366,13 @@
           "on stopping",
           "on stop"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Max insisted"
       }
+    ],
+    "rules": [
+      "Use insist on + -ing when someone is determined to do something even if others disagree."
     ]
   }
 ]

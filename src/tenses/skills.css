@@ -12,6 +12,8 @@
 .skill-summary summary {cursor:pointer;font-weight:600;padding:14px 0}
 .skill-summary a {padding:10px 0;font-size:14px}
 .skill-summary b {white-space:nowrap}
+.rule-result {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;font-size:14px}
+@media(max-width:600px){.rule-result,.skill-summary details a{flex-direction:column;align-items:flex-start;gap:4px}}
 .skill-tools {margin:14px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .skill-tools label {font-size:14px;cursor:pointer}
 .skill-tools p {width:100%;color:var(--muted)}

@@ -31,8 +31,7 @@ for (const [skill, rows] of Object.entries(cases)) {
         const continuous = skill.replace(" Simple", "") + " Continuous";
         assert.match(full.forms[full.options.indexOf(continuous)], /ing$/, q.sentence);
       }
-      // Some original examples cover uses outside the lesson.
-      assert.ok(q.use === null || (Number.isInteger(q.use) && lesson.uses[q.use]), q.sentence);
+      assert.ok((Number.isInteger(q.rule) && lesson.rules[q.rule]), q.sentence);
     }
   };
   startDrill(null, "#drill/" + encodeURIComponent(skill) + "/combine");
@@ -41,7 +40,7 @@ for (const [skill, rows] of Object.entries(cases)) {
   for (const row of rows) {
     const [sentence, clue, form, rival, other] = row;
     assert.equal(row.length, 13, sentence);
-    assert.ok(row[12] === null || lesson.uses[row[12]], sentence);
+    assert.ok(lesson.rules[row[12]], sentence);
     const verb = sentence.match(/___ \(([a-z]+)\)/)[1];
     const topic = row[11];
     assert.ok(!verbs.has(verb), skill + " repeats " + verb);

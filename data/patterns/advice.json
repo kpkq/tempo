@@ -20,14 +20,18 @@
           "open",
           "opening"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "than turn on the fan"
       },
       {
         "kind": "build",
         "prompt": "Use RATHER and STAY in the full form. We ___ indoors tonight.",
         "answer": "would rather stay",
         "why": "Would rather introduces the group's own preference, followed by stay.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "RATHER and STAY"
       },
       {
         "kind": "meaning",
@@ -39,7 +43,9 @@
           "Neither activity",
           "Reading"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "first choice"
       },
       {
         "kind": "situation",
@@ -48,7 +54,9 @@
         "why": "Not goes immediately before say to express a polite refusal.",
         "accept": [
           "'d rather not say"
-        ]
+        ],
+        "rule": 1,
+        "clue": "Decline politely"
       },
       {
         "kind": "transform",
@@ -57,14 +65,18 @@
         "why": "Take loses the infinitive marker to after would rather.",
         "accept": [
           "'d rather take"
-        ]
+        ],
+        "rule": 0,
+        "clue": "would prefer"
       },
       {
         "kind": "builder",
         "prompt": "Say you prefer to cook instead of ordering pizza. Start with I, use RATHER and compare the two actions with THAN.",
         "answer": "I would rather cook than order pizza.",
         "why": "Cook and order are parallel base verbs on either side of than.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "instead of ordering pizza"
       },
       {
         "kind": "dialogue",
@@ -76,8 +88,14 @@
           "to have",
           "have"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I'd rather"
       }
+    ],
+    "rules": [
+      "Use would rather + base verb to say what you prefer to do. Introduce the other option with than.",
+      "Put not after would rather and before the base verb to express a negative preference."
     ]
   },
   {
@@ -101,14 +119,18 @@
           "to run",
           "run"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "last bus leaves in five minutes"
       },
       {
         "kind": "build",
         "prompt": "Give strong advice with BETTER and SAVE. Use the full form. You ___ your work before the update.",
         "answer": "had better save",
         "why": "Had better save warns that the update could cause a loss of work.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "strong advice"
       },
       {
         "kind": "meaning",
@@ -120,7 +142,9 @@
           "The shop requires you to buy another pair.",
           "The shoes are definitely too small."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "in case the shoes don't fit"
       },
       {
         "kind": "situation",
@@ -129,7 +153,9 @@
         "why": "Put not after better to warn against an action that could cause a fall.",
         "accept": [
           "'d better not run"
-        ]
+        ],
+        "rule": 1,
+        "clue": "floor is wet"
       },
       {
         "kind": "transform",
@@ -138,14 +164,18 @@
         "why": "The risk of losing the seats makes had better appropriate.",
         "accept": [
           "'d better book"
-        ]
+        ],
+        "rule": 0,
+        "clue": "or lose our seats"
       },
       {
         "kind": "builder",
         "prompt": "Warn Sam to check the address. Begin with Sam as the subject and use the full form with BETTER.",
         "answer": "Sam had better check the address.",
         "why": "Even with Sam as the subject, use had and the base verb check.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Warn Sam"
       },
       {
         "kind": "dialogue",
@@ -157,8 +187,14 @@
           "had better",
           "had better to"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "or you'll get a fine"
       }
+    ],
+    "rules": [
+      "Use had better + base verb for strong advice about a specific situation. There is often a risk if you ignore it.",
+      "Use had better not + base verb to warn someone against an action."
     ]
   },
   {
@@ -182,14 +218,18 @@
           "to",
           "from"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "prefer cycling"
       },
       {
         "kind": "build",
         "prompt": "Compare two activities using PREFER, READ and WRITE in that order. Use two -ing forms. I ___.",
         "answer": "prefer reading to writing",
         "why": "Reading comes first because it is the favourite. Write drops its final e before -ing.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Compare two activities"
       },
       {
         "kind": "meaning",
@@ -200,28 +240,36 @@
           "A job that requires constant teamwork",
           "A job he can do independently"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "prefers working alone"
       },
       {
         "kind": "situation",
         "prompt": "Your friends enjoy camping more than staying in hotels. Use PREFER and CAMP. They ___ staying in hotels.",
         "answer": "prefer camping to",
         "why": "Camping is their favourite, and to introduces the alternative.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "more than staying"
       },
       {
         "kind": "transform",
         "prompt": "Use PREFER with two -ing forms. Ana likes singing more than dancing. → Ana ___.",
         "answer": "prefers singing to dancing",
         "why": "Ana takes prefers. Singing stays first, and to replaces the comparison with more than.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "more than dancing"
       },
       {
         "kind": "builder",
         "prompt": "Compare two activities with PREFER and two -ing forms. Start with We. Your first choice is to bake bread and your second is to buy it.",
         "answer": "We prefer baking bread to buying it.",
         "why": "Baking bread is the first choice. Buying it follows the preposition to.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "first choice"
       },
       {
         "kind": "dialogue",
@@ -233,8 +281,13 @@
           "called",
           "calling"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "prefer texting"
       }
+    ],
+    "rules": [
+      "Use prefer + verb-ing + to + verb-ing to compare two activities. Put the activity you like more first."
     ]
   },
   {
@@ -258,14 +311,18 @@
           "didn't used",
           "didn't use"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I'd rather you"
       },
       {
         "kind": "build",
         "prompt": "Use the past form of BRING. We'd rather Max ___ his own lunch tomorrow.",
         "answer": "brought",
         "why": "Max is the person doing the action. The past form of bring is brought, even for tomorrow.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "We'd rather Max"
       },
       {
         "kind": "meaning",
@@ -277,14 +334,18 @@
           "I would like you to sit here now.",
           "I want to sit in your seat."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you sat here"
       },
       {
         "kind": "situation",
         "prompt": "You want your neighbour to turn the music down now. Complete the polite request with YOU and the past form of TURN. I'd rather ___ the music down.",
         "answer": "you turned",
         "why": "You names the person who controls the music. Turned makes the request indirect.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "your neighbour"
       },
       {
         "kind": "transform",
@@ -293,14 +354,18 @@
         "why": "Ben is the new subject, so to drive changes to the past form drove.",
         "accept": [
           "'d rather Ben drove"
-        ]
+        ],
+        "rule": 0,
+        "clue": "prefer Ben to drive"
       },
       {
         "kind": "builder",
         "prompt": "Ask indirectly for a call tomorrow. Start with I, use RATHER with you as the second subject and CALL in the past simple. End with me tomorrow.",
         "answer": "I would rather you called me tomorrow.",
         "why": "Called follows the second subject you. Tomorrow makes the future meaning clear.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "you as the second subject"
       },
       {
         "kind": "dialogue",
@@ -312,8 +377,13 @@
           "to keep",
           "keeping"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "I'd rather you"
       }
+    ],
+    "rules": [
+      "Use would rather + another subject + past simple to say what you want someone else to do now or in the future."
     ]
   }
 ]

@@ -195,7 +195,7 @@
         else form.append(...(topic === "conditionals" ? window.optionOrder(choices) : choices));
         const help = button("Show hint", () => {
           hinted = true;
-          help.replaceWith(el("p", "gr-help", section.tip + " " + section.rule));
+          help.replaceWith(el("p", "gr-help", "Look at “" + q.clue + "”. " + section.rules[q.rule]));
         }, "gr-hint");
         form.append(help);
         form.append(feedback, check);
@@ -234,7 +234,7 @@
           window.showAnswer(feedback,q,correct,typed ? field.value.trim() : q.options[picked],
             answer === "Ø" ? "No article" : answer);
           feedback.append(el("aside", "practice-note", el("span", "note-tag", "Rule"), el("strong", "", section.title),
-              p(section.rule), el("em", "", section.example), p(section.tip)));
+              p(section.rules[q.rule]), el("em", "", section.example), p(section.tip)));
           const last = index + 1 === queue.length;
           const next = button(last ? "See results" : "Next question", () => {
             index++;
@@ -251,7 +251,7 @@
           const due = correct && early ? lastAttempt.due : Date.now() + days * 86400000;
           feedback.append(el("p", "gr-review", (hinted ? "Hint used. " : "") +
             "Level " + nextLevel + " · Review " + new Date(due).toLocaleDateString("en-GB", { day:"numeric", month:"short" })));
-          window.recordGrammar(topic, section.id, correct, { smart, question:q.sentence, level:nextLevel, due, hinted });
+          window.recordGrammar(topic, section.id, correct, { smart, rule:q.rule, question:q.sentence, level:nextLevel, due, hinted });
         };
         show(card);
       }
@@ -278,6 +278,7 @@
       const summary = intro(name, history.length ? history.filter(a => a.correct).length + " of " + history.length + " correct. Your lowest scores come first." :
         "Practice a lesson to see your progress here.");
       window.renderTrends?.(summary, [{id:topic,label:name}]);
+      window.addRuleStats(list, sections, history);
       show(summary, list);
     }
 

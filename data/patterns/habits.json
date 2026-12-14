@@ -20,14 +20,18 @@
           "used to be",
           "would being"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "before it became a café"
       },
       {
         "kind": "build",
         "prompt": "Complete with a form of use and collect. I ___ stamps, but I sold my whole collection.",
         "answer": "used to collect",
         "why": "Collect describes an old hobby. Keep it in the base form.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "sold my whole collection"
       },
       {
         "kind": "meaning",
@@ -39,28 +43,36 @@
           "She probably needs to look it up now.",
           "She is learning it now."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "used to know"
       },
       {
         "kind": "situation",
         "prompt": "Your brother loves olives now. Describe his old feelings using use and hate. He ___ olives.",
         "answer": "used to hate",
         "why": "Hate describes a feeling that has changed.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "his old feelings"
       },
       {
         "kind": "transform",
         "prompt": "Ask about an old routine using use. You walked to school as a child. → Did you ___ to school as a child?",
         "answer": "use to walk",
         "why": "Did carries the past tense, so use has no final d.",
-        "accept": []
+        "accept": [],
+        "rule": 1,
+        "clue": "Did you"
       },
       {
         "kind": "builder",
         "prompt": "Make a statement about a former home using use. Start with We. Include live and near the station.",
         "answer": "We used to live near the station.",
         "why": "Live describes the former situation. The place follows live.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a former home"
       },
       {
         "kind": "dialogue",
@@ -72,7 +84,9 @@
           "used to playing",
           "used to play"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "but I gave it up"
       },
       {
         "kind": "same",
@@ -84,8 +98,14 @@
           "used to know",
           "am getting used to knowing"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "barely recognise"
       }
+    ],
+    "rules": [
+      "Use used to + base verb for a past situation or repeated action that is no longer true.",
+      "In questions about a former habit, use did + subject + use to + base verb."
     ]
   },
   {
@@ -109,14 +129,18 @@
           "would read",
           "would reading"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "every night"
       },
       {
         "kind": "build",
         "prompt": "Use would and ring. At my old school, the bell ___ at noon.",
         "answer": "would ring",
         "why": "The daily signal was part of school life. Ring stays in the base form.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "At my old school"
       },
       {
         "kind": "meaning",
@@ -128,28 +152,36 @@
           "A regular part of those trips",
           "A condition for going camping"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "During our camping trips"
       },
       {
         "kind": "situation",
         "prompt": "Recall a family tradition with would and sing. On each birthday, my sisters ___ a song for me.",
         "answer": "would sing",
         "why": "Each birthday gave the sisters another chance to repeat the action.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "On each birthday"
       },
       {
         "kind": "transform",
         "prompt": "Retell this memory with would. In those days we met every Friday. → In those days we ___ every Friday.",
         "answer": "would meet",
         "why": "The past form met changes to meet after would.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "every Friday"
       },
       {
         "kind": "builder",
         "prompt": "Describe a repeated action with would. Start with As a child, then use I, feed and the ducks.",
         "answer": "As a child, I would feed the ducks.",
         "why": "As a child sets the time for the repeated visits to feed the ducks.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "a repeated action"
       },
       {
         "kind": "dialogue",
@@ -161,7 +193,9 @@
           "would to play",
           "would play"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "rainy afternoons back then"
       },
       {
         "kind": "same",
@@ -173,8 +207,13 @@
           "would run",
           "got used to running"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Whenever the doorbell rang"
       }
+    ],
+    "rules": [
+      "Set the scene in the past, then use would + base verb to describe what happened regularly."
     ]
   },
   {
@@ -198,14 +237,18 @@
           "taken",
           "took"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "every morning"
       },
       {
         "kind": "build",
         "prompt": "Use the past simple of teach. Last term, Lea ___ two classes a day.",
         "answer": "taught",
         "why": "Teach has the irregular past form taught.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "two classes a day"
       },
       {
         "kind": "meaning",
@@ -217,28 +260,36 @@
           "We made regular visits during that period.",
           "We still visit every July."
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "every July in the 1990s"
       },
       {
         "kind": "situation",
         "prompt": "Report a routine from last year's training log. Use the past simple of run. I ___ five kilometres each Monday.",
         "answer": "ran",
         "why": "Ran places the Monday runs in last year's training period.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "each Monday"
       },
       {
         "kind": "transform",
         "prompt": "Move the routine into the past simple. Ben buys bread daily. → Last year, Ben ___ bread daily.",
         "answer": "bought",
         "why": "Bought replaces buys because the year is over.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "Last year"
       },
       {
         "kind": "builder",
         "prompt": "Write a past simple statement. Start with Our team, use train, then twice a week and last season.",
         "answer": "Our team trained twice a week last season.",
         "why": "Trained places the sessions in the past. Twice a week gives their frequency.",
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "twice a week and last season"
       },
       {
         "kind": "dialogue",
@@ -250,7 +301,9 @@
           "call",
           "have called"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "twice a week"
       },
       {
         "kind": "same",
@@ -262,8 +315,13 @@
           "checked",
           "have checked"
         ],
-        "accept": []
+        "accept": [],
+        "rule": 0,
+        "clue": "hourly"
       }
+    ],
+    "rules": [
+      "Use the past simple with phrases like every day or twice a week to report a past routine. The time phrase shows repetition."
     ]
   }
 ]

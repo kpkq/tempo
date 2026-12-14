@@ -64,7 +64,10 @@
     if (tense && tense!==answer) add("span","fb-tense",tense);
     add("h3","fb-label","Why it works");
     const panel = box.closest(".practice");
-    if (tense && panel) {
+    if (q.clue) {
+      const line = add("div","fb-cues","Context clue");
+      add("mark","",q.clue,line);
+    } else if (tense && panel) {
       const cues = [...panel.querySelectorAll(".practice-prompt,.extra-context,.mix-prompt")].flatMap(mark);
       const clue = panel.querySelector(".practice-prompt mark")?.textContent;
       const labels = [...new Set([clue,...cues].filter(Boolean))];
@@ -88,7 +91,7 @@
       q.options.forEach((o,i)=>{ if (q.errors[i] && i!==q.answer) rivals.push([o,q.errors[i]]); });
     }
     if (!rivals.length && tense) {
-      const pair = window.useContrast?.[tense]?.[q.use ?? q.drillUse];
+      const pair = window.useContrast?.[tense]?.[q.rule ?? q.use ?? q.drillUse];
       if (pair) rivals.push(pair);
     }
     const match = ([label,,form])=>!!response && (response===label || response===form);

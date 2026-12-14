@@ -59,6 +59,7 @@
       const q = window.tenseChoices(original,mode);
       const lesson = window.lessons?.find(item => item.name === q.skill);
       const hints = clues(q, lesson);
+      if (q.clue) hints.unshift("Look at “" + q.clue + "”.");
       let used = 0, checked = false;
       root.replaceChildren();
       const panel = add(root, "section", "practice card extra-ui");
@@ -142,9 +143,11 @@
         tools.remove();
         check.remove();
         window.showAnswer(feedback,q,correct,value,q.answer,visual ? undefined : lesson?.name);
+        const rule = lesson?.rules[q.rule ?? q.use];
+        if (rule) add(feedback, "p", "fb-why", rule.title);
         if (lesson) window.addRuleReview?.(feedback, q);
         const attempt = {
-          modeId: mode.id, questionId: q.id, skill: q.skill, use: q.use ?? null,
+          modeId: mode.id, questionId: q.id, skill: q.skill, rule: q.rule ?? q.use ?? null,
           response:value, correct, at: Date.now(), hints: used,
           extraRetry: correct ? undefined : q
         };

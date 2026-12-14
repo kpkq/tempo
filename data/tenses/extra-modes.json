@@ -6,7 +6,7 @@
     "questions": [
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "prompt": "Eva drives to work on Mondays.",
         "answer": "Does Eva drive to work on Mondays?",
         "why": "Start with does for Eva and change drives to drive.",
@@ -14,11 +14,12 @@
         "context": "Make a yes/no question.",
         "contrasts": {
           "Does Eva drives to work on Mondays?": "Does already carries the -s ending for Eva. Use drive after it."
-        }
+        },
+        "clue": "on Mondays"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "prompt": "They sold their car last week.",
         "answer": "They did not sell their car last week.",
         "why": "Did carries the past tense, so sold becomes sell.",
@@ -28,11 +29,12 @@
         "context": "Make the sentence negative.",
         "contrasts": {
           "They didn't sold their car last week.": "Didn't already puts the sale in the past. Use sell after didn't."
-        }
+        },
+        "clue": "last week"
       },
       {
         "skill": "Present Continuous",
-        "use": 1,
+        "rule": 1,
         "prompt": "Your cousins are staying with you this month.",
         "answer": "Are your cousins staying with you this month?",
         "why": "Move are before your cousins and keep staying in the -ing form.",
@@ -40,11 +42,12 @@
         "context": "Make a yes/no question.",
         "contrasts": {
           "Do your cousins staying with you this month?": "Staying needs a form of be. Start with are because your cousins is plural."
-        }
+        },
+        "clue": "this month"
       },
       {
         "skill": "Present Perfect",
-        "use": 1,
+        "rule": 1,
         "prompt": "Liam has found his keys.",
         "answer": "Liam has not found his keys.",
         "why": "Put not after has. The past participle found stays the same.",
@@ -55,11 +58,12 @@
         "context": "Make the sentence negative.",
         "contrasts": {
           "Liam doesn't have his keys.": "This says Liam has no keys with him. He may have found them and left them at home."
-        }
+        },
+        "clue": "has found"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "prompt": "The tickets were expensive last year.",
         "answer": "Were the tickets expensive last year?",
         "why": "With the verb be, move were before the subject. You do not need did.",
@@ -67,11 +71,12 @@
         "context": "Make a yes/no question.",
         "contrasts": {
           "Did the tickets were expensive last year?": "Were can start the question on its own. Adding did gives the question two past tense verbs."
-        }
+        },
+        "clue": "last year"
       },
       {
         "skill": "Future Simple",
-        "use": 0,
+        "rule": 0,
         "prompt": "It will snow tonight.",
         "answer": "It will not snow tonight.",
         "why": "Add not after will. The short form of will not is won't.",
@@ -82,11 +87,12 @@
         "context": "Make the sentence negative.",
         "contrasts": {
           "It won't be snow tonight.": "Snow is a verb in this prediction. Use it directly after won't. In won't be snowing, be needs the -ing form."
-        }
+        },
+        "clue": "tonight"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "prompt": "The band has been rehearsing since noon.",
         "answer": "Has the band been rehearsing since noon?",
         "why": "Move only has to the front. Keep been rehearsing together.",
@@ -94,11 +100,12 @@
         "context": "Make a yes/no question.",
         "contrasts": {
           "Is the band rehearsing since noon?": "Is the band rehearsing asks about now. Since noon connects a past starting time to now, so use has been rehearsing."
-        }
+        },
+        "clue": "since noon"
       },
       {
         "skill": "Past Continuous",
-        "use": 0,
+        "rule": 0,
         "prompt": "We were sleeping at midnight.",
         "answer": "We were not sleeping at midnight.",
         "why": "Put not between were and sleeping.",
@@ -108,11 +115,12 @@
         "context": "Make the sentence negative.",
         "contrasts": {
           "We didn't sleep at midnight.": "The original describes what was in progress at midnight. Didn't sleep changes the tense and loses that focus."
-        }
+        },
+        "clue": "at midnight"
       },
       {
         "skill": "Past Perfect",
-        "use": 0,
+        "rule": 0,
         "prompt": "The guests had left before the concert ended.",
         "answer": "Had the guests left before the concert ended?",
         "why": "Move had before the guests. Leave the clause beginning with before unchanged.",
@@ -120,11 +128,12 @@
         "context": "Make a yes/no question.",
         "contrasts": {
           "Had the guests leave before the concert ended?": "Had needs the past participle left to ask about the earlier event. Leave is the base form."
-        }
+        },
+        "clue": "before the concert ended"
       },
       {
         "skill": "Present Simple",
-        "use": 2,
+        "rule": 2,
         "prompt": "The museum opens at nine on Sundays.",
         "answer": "The museum does not open at nine on Sundays.",
         "why": "Use does not with the singular subject the museum, then use open.",
@@ -134,11 +143,12 @@
         "context": "Make the sentence negative.",
         "contrasts": {
           "The museum isn't open at nine on Sundays.": "This says the museum is closed at nine. Saying it doesn't open at nine leaves another possibility. It might open earlier."
-        }
+        },
+        "clue": "on Sundays"
       },
       {
         "skill": "Future Continuous",
-        "use": 1,
+        "rule": 1,
         "prompt": "You will be using the meeting room this afternoon.",
         "answer": "Will you be using the meeting room this afternoon?",
         "why": "Start with will you be using to ask politely about someone's plans.",
@@ -146,11 +156,12 @@
         "context": "Make a yes/no question.",
         "contrasts": {
           "Will you use the meeting room this afternoon?": "Will you use can sound like a request. Will you be using asks about plans the other person already has."
-        }
+        },
+        "clue": "this afternoon"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "prompt": "She had been working there for a full year when the office closed.",
         "answer": "She had not been working there for a full year when the office closed.",
         "why": "Put not after had to show that she had worked there for less than a year.",
@@ -161,11 +172,12 @@
         "context": "Make the sentence negative.",
         "contrasts": {
           "She hasn't been working there for a full year when the office closed.": "Hasn't been working measures time up to now. The office closed in the past, so measure back from that day with hadn't been working."
-        }
+        },
+        "clue": "when the office closed"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "prompt": "They will have repaired the bridge by June.",
         "answer": "Will they have repaired the bridge by June?",
         "why": "Move will before they and leave have repaired together.",
@@ -173,11 +185,12 @@
         "context": "Make a yes/no question.",
         "contrasts": {
           "Will they be repairing the bridge by June?": "This asks whether work will be underway by June. The original sentence says the repairs will be complete by then."
-        }
+        },
+        "clue": "by June"
       },
       {
         "skill": "Present Continuous",
-        "use": 2,
+        "rule": 2,
         "prompt": "I am joining the tour tomorrow.",
         "answer": "I am not joining the tour tomorrow.",
         "why": "Put not after am. You can shorten I am to I'm.",
@@ -187,7 +200,8 @@
         "context": "Make the sentence negative.",
         "contrasts": {
           "I don't join the tour tomorrow.": "Don't join sounds like a routine or a schedule. I'm not joining describes your personal arrangement for tomorrow."
-        }
+        },
+        "clue": "tomorrow"
       }
     ]
   },
@@ -198,7 +212,7 @@
     "questions": [
       {
         "skill": "Present Simple",
-        "use": 2,
+        "rule": 2,
         "context": "A tourist wants the regular departure time printed on the ferry timetable.",
         "prompt": "What time does the last ferry leave?",
         "answer": "The last ferry leaves at 9:15 every night.",
@@ -220,11 +234,12 @@
           "The last ferry is leaving at 9:15 every night.": "This suggests a temporary arrangement, perhaps during repairs at the port.",
           "The last ferry will leave at 9:15 every night.": "This can announce a new schedule. The tourist wants the one already in force.",
           "The last ferry left at 9:15 every night.": "This describes an earlier schedule. It might have changed."
-        }
+        },
+        "clue": "ferry timetable"
       },
       {
         "skill": "Present Continuous",
-        "use": 1,
+        "rule": 1,
         "context": "Painters are working in your flat. You've moved into your cousin's spare room for just this week.",
         "prompt": "Where are you living while the painters work?",
         "answer": "I'm staying with my cousin until Friday.",
@@ -246,11 +261,12 @@
           "I stay with my cousin during the week.": "This sounds like your normal weekday routine.",
           "I stayed with my cousin until Friday.": "This looks back on a visit that has ended. You're still there.",
           "I'll stay with my cousin until Friday.": "This sounds like a decision about where to go. You've already moved in."
-        }
+        },
+        "clue": "for just this week"
       },
       {
         "skill": "Present Perfect",
-        "use": 1,
+        "rule": 1,
         "context": "You're at the front door with empty pockets. Use British English and emphasise the present result.",
         "prompt": "Why can't you open the door?",
         "answer": "Oh no, I've lost my keys!",
@@ -272,11 +288,12 @@
           "Oh no, I lost my keys!": "This reports the event and is common in American English. I've lost brings the present result into focus.",
           "I'd lost my keys.": "This would explain why you couldn't open the door at a past moment.",
           "I've been losing my keys.": "This suggests several incidents. You're explaining one missing set of keys."
-        }
+        },
+        "clue": "with empty pockets"
       },
       {
         "skill": "Past Continuous",
-        "use": 1,
+        "rule": 1,
         "context": "You were halfway through the park on your bike when a friend called.",
         "prompt": "Why didn't you answer your phone?",
         "answer": "I was cycling through the park when you rang.",
@@ -298,11 +315,12 @@
           "I cycled through the park when you rang.": "This can sound as if you started cycling in response to the call.",
           "I had cycled through the park when you rang.": "This puts the whole ride through the park before the call.",
           "I had been cycling through the park before you rang.": "This tells us about the ride leading up to the call. It leaves open whether you were still riding."
-        }
+        },
+        "clue": "halfway through the park"
       },
       {
         "skill": "Future Simple",
-        "use": 1,
+        "rule": 1,
         "context": "The doorbell rings during dinner. Make a spontaneous offer before anyone gets up.",
         "prompt": "Who can answer the door?",
         "answer": "Sit tight. I'll get it!",
@@ -324,11 +342,12 @@
           "Sit tight. I'm getting it!": "This suggests you're already on your way to the door.",
           "I usually get it.": "This describes a household routine. The family needs someone to volunteer right now.",
           "I'll be getting it.": "This sounds like a duty you already expect to have. The doorbell prompts a new offer."
-        }
+        },
+        "clue": "spontaneous offer"
       },
       {
         "skill": "Past Perfect",
-        "use": 0,
+        "rule": 0,
         "context": "The film started at 7:00. You sat down at 7:10. Tell a friend about that evening.",
         "prompt": "What happened before you took your seat?",
         "answer": "The film had already started when I sat down.",
@@ -350,11 +369,12 @@
           "The film started when I sat down.": "This suggests the two events happened together.",
           "The film was just starting when I sat down.": "This puts you in your seat during the opening moments. You missed ten minutes.",
           "The film has already started.": "This tells someone the film is on now. You're looking back from the moment you sat down."
-        }
+        },
+        "clue": "film started at 7:00. You sat down at 7:10"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "context": "It's still morning. The last loaf is in the oven. Stress the time you've spent on this activity.",
         "prompt": "Why is there flour all over your hands?",
         "answer": "I've been baking bread all morning.",
@@ -376,11 +396,12 @@
           "I was baking bread all morning.": "This sounds like a description of a past morning. You're counting the time right up to now.",
           "I've baked three loaves this morning.": "This counts finished loaves. The focus here is the time spent baking.",
           "I'm baking bread all morning.": "This could describe your plan for the morning, even if you've just started."
-        }
+        },
+        "clue": "time you've spent on this activity"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "context": "Your driving test runs from ten to eleven tomorrow. A friend plans to call halfway through it.",
         "prompt": "What will you be doing at 10:30?",
         "answer": "At 10:30 I'll be taking my driving test.",
@@ -402,11 +423,12 @@
           "By 10:30 I'll have taken my driving test.": "This puts the end before 10:30. You still have half an hour left then.",
           "I'm taking my driving test at 10:30.": "This sounds like the booked start time. The appointment is at ten.",
           "I'll take my driving test at 10:30.": "This sounds like a decision to start at half past ten. You'll already be driving."
-        }
+        },
+        "clue": "halfway through it"
       },
       {
         "skill": "Past Simple",
-        "use": 2,
+        "rule": 2,
         "context": "You're showing an old school photo. Sum up a settled routine throughout your school years as a finished past habit.",
         "prompt": "How did you get to school back then?",
         "answer": "Back then, we walked to school together every day.",
@@ -428,11 +450,12 @@
           "Back then, we were walking to school together every day.": "This can suggest a temporary routine at that stage. You're summing up a long-standing habit.",
           "We've walked to school together every day.": "This counts walks up to now. Your school years are over.",
           "We'd walked to school together every day.": "This would look back from another past event, such as a move to a new town. Here the walks themselves are the story."
-        }
+        },
+        "clue": "throughout your school years"
       },
       {
         "skill": "Present Perfect",
-        "use": 2,
+        "rule": 2,
         "context": "You met your business partner in 2018 and are still friends. Include the starting year.",
         "prompt": "How long have you known each other?",
         "answer": "We've known each other since 2018.",
@@ -454,11 +477,12 @@
           "We knew each other in 2018.": "This tells us about that year alone. It leaves open whether you are still in touch.",
           "We'd known each other since 2018.": "This measures the friendship up to another past moment. The question asks about today.",
           "By December we'll have known each other for eight years.": "This counts forward to a future milestone. The question asks how long you've been friends as of now."
-        }
+        },
+        "clue": "in 2018 and are still friends"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "context": "Your report will be ready at noon. Look ahead to the meeting at two and stress the work will already be complete.",
         "prompt": "Will the report be ready by the time the meeting starts?",
         "answer": "By then I'll have finished the report.",
@@ -480,11 +504,12 @@
           "At two I'll be finishing the report.": "This puts the last part of the work at two. You'll be done by noon.",
           "I'll finish the report by two.": "This can promise to meet the deadline. I'll have finished gives the requested view back from two.",
           "I'm finishing the report at two.": "This gives two as the planned finishing time. That's when the meeting starts."
-        }
+        },
+        "clue": "will already be complete"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "context": "Yesterday you reached the bus stop at five. The bus finally came at six. Stress the whole stretch of time leading up to its arrival.",
         "prompt": "How long were you at the stop before the bus came?",
         "answer": "When the bus came, I'd been waiting for an hour.",
@@ -506,11 +531,12 @@
           "I've been waiting for an hour.": "This counts the waiting time up to now. Your wait ended yesterday.",
           "I was waiting when the bus came.": "This shows what you were doing at six. It leaves out the hour you spent there.",
           "I waited for an hour.": "This gives the total as one finished event. Had been waiting puts us at the moment the bus arrived and looks back over that hour."
-        }
+        },
+        "clue": "whole stretch of time leading up to its arrival"
       },
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "check",
         "context": "Explain your normal opening routine at the theatre.",
         "prompt": "What do you do before the audience comes in?",
@@ -532,11 +558,12 @@
           "I am checking the fire exits.": "“am checking” puts us in the middle of an activity now or describes a current arrangement.",
           "I checked the fire exits.": "“checked” reports an event in a finished past period.",
           "I will check the fire exits.": "“will check” makes a prediction, offer or decision about the future."
-        }
+        },
+        "clue": "normal opening routine"
       },
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "run",
         "context": "Introduce Nadia’s regular responsibility at the library.",
         "prompt": "Who organises the monthly meetings?",
@@ -558,11 +585,12 @@
           "Nadia will run the book club.": "“will run” makes a prediction, offer or decision about the future.",
           "Nadia is running the book club.": "“is running” puts us in the middle of an activity now or describes a current arrangement.",
           "Nadia ran the book club.": "“ran” reports an event in a finished past period."
-        }
+        },
+        "clue": "regular responsibility"
       },
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "reuse",
         "context": "Describe the shop’s standard policy for returned boxes.",
         "prompt": "How do you cut down on waste?",
@@ -584,11 +612,12 @@
           "We reused the packaging.": "“reused” reports an event in a finished past period.",
           "We will reuse the packaging.": "“will reuse” makes a prediction, offer or decision about the future.",
           "We are reusing the packaging.": "“are reusing” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "standard policy"
       },
       {
         "skill": "Present Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "produce",
         "context": "List a permanent feature of the machine.",
         "prompt": "What does this model print?",
@@ -610,11 +639,12 @@
           "The printer produced colour labels.": "“produced” reports an event in a finished past period.",
           "The printer will produce colour labels.": "“will produce” makes a prediction, offer or decision about the future.",
           "The printer is producing colour labels.": "“is producing” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "permanent feature"
       },
       {
         "skill": "Present Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "open",
         "context": "Explain what the spare key is for.",
         "prompt": "Which entrance can I use?",
@@ -636,11 +666,12 @@
           "This key is opening the side door.": "“is opening” puts us in the middle of an activity now or describes a current arrangement.",
           "This key opened the side door.": "“opened” reports an event in a finished past period.",
           "This key will open the side door.": "“will open” makes a prediction, offer or decision about the future."
-        }
+        },
+        "clue": "what the spare key is for"
       },
       {
         "skill": "Present Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "offer",
         "context": "Describe an ongoing service listed on the clinic website.",
         "prompt": "What is available without a fee?",
@@ -662,11 +693,12 @@
           "The clinic is offering free tests.": "“is offering” puts us in the middle of an activity now or describes a current arrangement.",
           "The clinic offered free tests.": "“offered” reports an event in a finished past period.",
           "The clinic will offer free tests.": "“will offer” makes a prediction, offer or decision about the future."
-        }
+        },
+        "clue": "ongoing service"
       },
       {
         "skill": "Present Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "begin",
         "context": "Read the regular starting location from the programme.",
         "prompt": "Where does the group meet?",
@@ -688,11 +720,12 @@
           "The tour is beginning at reception.": "“is beginning” puts us in the middle of an activity now or describes a current arrangement.",
           "The tour began at reception.": "“began” reports an event in a finished past period.",
           "The tour had begun at reception.": "“had begun” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "from the programme"
       },
       {
         "skill": "Present Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "leave",
         "context": "Give the usual morning departure from the timetable.",
         "prompt": "When is the first shuttle?",
@@ -714,11 +747,12 @@
           "The shuttle had left at half past six.": "“had left” looks back at a completed event from a later past point.",
           "The shuttle is leaving at half past six.": "“is leaving” puts us in the middle of an activity now or describes a current arrangement.",
           "The shuttle left at half past six.": "“left” reports an event in a finished past period."
-        }
+        },
+        "clue": "from the timetable"
       },
       {
         "skill": "Present Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "close",
         "context": "Give the permanent weekend hours on the sign.",
         "prompt": "How late can I borrow a book on Saturday?",
@@ -740,11 +774,12 @@
           "The library closed at noon on Saturdays.": "“closed” reports an event in a finished past period.",
           "The library had closed at noon on Saturdays.": "“had closed” looks back at a completed event from a later past point.",
           "The library is closing at noon on Saturdays.": "“is closing” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "permanent weekend hours"
       },
       {
         "skill": "Present Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "measure",
         "context": "A customer can hear your tape measure sliding out right now.",
         "prompt": "What are you doing in the bedroom?",
@@ -766,11 +801,12 @@
           "I was measuring the window.": "“was measuring” shows what was in progress at a past moment.",
           "I will be measuring the window.": "“will be measuring” shows an activity in progress at a particular future time.",
           "I measure the window.": "“measure” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "right now"
       },
       {
         "skill": "Present Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "move",
         "context": "You can see the movers struggling with a heavy instrument right now.",
         "prompt": "Why is the hallway blocked?",
@@ -792,11 +828,12 @@
           "They move the piano.": "“move” describes a routine, a fact or a regular schedule.",
           "They were moving the piano.": "“were moving” shows what was in progress at a past moment.",
           "They will be moving the piano.": "“will be moving” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "right now"
       },
       {
         "skill": "Present Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "change",
         "context": "Report what you can see through the open hospital door.",
         "prompt": "What is happening at the bedside?",
@@ -818,11 +855,12 @@
           "The nurse changes the dressing.": "“changes” describes a routine, a fact or a regular schedule.",
           "The nurse was changing the dressing.": "“was changing” shows what was in progress at a past moment.",
           "The nurse will be changing the dressing.": "“will be changing” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "can see through the open hospital door"
       },
       {
         "skill": "Present Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "rent",
         "context": "Your flat is under repair. Explain your temporary housing this month.",
         "prompt": "Where are you living during the repairs?",
@@ -844,11 +882,12 @@
           "We rent a small studio.": "“rent” describes a routine, a fact or a regular schedule.",
           "We were renting a small studio.": "“were renting” shows what was in progress at a past moment.",
           "We will be renting a small studio.": "“will be renting” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "temporary housing this month"
       },
       {
         "skill": "Present Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "cover",
         "context": "Omar is filling in for a colleague this week only.",
         "prompt": "Who is taking the late calls this week?",
@@ -870,11 +909,12 @@
           "Omar will be covering the night shift.": "“will be covering” shows an activity in progress at a particular future time.",
           "Omar covers the night shift.": "“covers” describes a routine, a fact or a regular schedule.",
           "Omar was covering the night shift.": "“was covering” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "this week only"
       },
       {
         "skill": "Present Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "use",
         "context": "Your usual phone is at the repair shop. Explain the unfamiliar number.",
         "prompt": "Why are you calling from a different number?",
@@ -896,11 +936,12 @@
           "I was using a borrowed phone.": "“was using” shows what was in progress at a past moment.",
           "I will be using a borrowed phone.": "“will be using” shows an activity in progress at a particular future time.",
           "I use a borrowed phone.": "“use” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "usual phone is at the repair shop"
       },
       {
         "skill": "Present Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "meet",
         "context": "You have a confirmed appointment for tomorrow morning.",
         "prompt": "What have you arranged for tomorrow?",
@@ -922,11 +963,12 @@
           "We were meeting the architect at ten.": "“were meeting” shows what was in progress at a past moment.",
           "We had met the architect at ten.": "“had met” looks back at a completed event from a later past point.",
           "We meet the architect at ten.": "“meet” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "confirmed appointment for tomorrow"
       },
       {
         "skill": "Present Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "fly",
         "context": "Liv has a ticket and a confirmed seat for this coming Friday.",
         "prompt": "What travel plans has Liv made?",
@@ -948,11 +990,12 @@
           "Liv flies to Oslo on Friday.": "“flies” describes a routine, a fact or a regular schedule.",
           "Liv was flying to Oslo on Friday.": "“was flying” shows what was in progress at a past moment.",
           "Liv had flown to Oslo on Friday.": "“had flown” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "confirmed seat for this coming Friday"
       },
       {
         "skill": "Present Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "bring",
         "context": "Two guests have agreed to provide the final course this evening.",
         "prompt": "What have our friends arranged to bring?",
@@ -974,11 +1017,12 @@
           "They bring dessert tonight.": "“bring” describes a routine, a fact or a regular schedule.",
           "They were bringing dessert tonight.": "“were bringing” shows what was in progress at a past moment.",
           "They had brought dessert tonight.": "“had brought” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "have agreed to provide the final course this evening"
       },
       {
         "skill": "Present Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "climb",
         "context": "Share an experience from your life so far without saying when.",
         "prompt": "What unusual outdoor activity have you tried?",
@@ -1000,11 +1044,12 @@
           "I climb a volcano.": "“climb” describes a routine, a fact or a regular schedule.",
           "I had climbed a volcano.": "“had climbed” looks back at a completed event from a later past point.",
           "I will have climbed a volcano.": "“will have climbed” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "your life so far"
       },
       {
         "skill": "Present Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "visit",
         "context": "Give a lifetime travel total up to today.",
         "prompt": "How much of the world have you seen?",
@@ -1026,11 +1071,12 @@
           "We will have visited four continents.": "“will have visited” looks forward to a result already achieved by a future point.",
           "We visit four continents.": "“visit” describes a routine, a fact or a regular schedule.",
           "We had visited four continents.": "“had visited” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "lifetime travel total up to today"
       },
       {
         "skill": "Present Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "fix",
         "context": "Report a fresh result. It is safe to turn the water back on now.",
         "prompt": "Why can we use the sink again?",
@@ -1052,11 +1098,12 @@
           "The plumber had fixed the leak.": "“had fixed” looks back at a completed event from a later past point.",
           "The plumber will have fixed the leak.": "“will have fixed” looks forward to a result already achieved by a future point.",
           "The plumber fixed the leak.": "“fixed” reports an event in a finished past period."
-        }
+        },
+        "clue": "safe to turn the water back on now"
       },
       {
         "skill": "Present Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "forget",
         "context": "Explain the present problem keeping you outside the office.",
         "prompt": "Why are you still waiting by the keypad?",
@@ -1078,11 +1125,12 @@
           "I had forgotten the access code.": "“had forgotten” looks back at a completed event from a later past point.",
           "I will have forgotten the access code.": "“will have forgotten” looks forward to a result already achieved by a future point.",
           "I forgot the access code.": "“forgot” reports an event in a finished past period."
-        }
+        },
+        "clue": "present problem"
       },
       {
         "skill": "Present Perfect",
-        "use": 3,
+        "rule": 3,
         "verb": "write",
         "context": "It is only Wednesday. Give the number completed so far.",
         "prompt": "How productive has our critic been?",
@@ -1104,11 +1152,12 @@
           "She wrote five reviews this week.": "“wrote” reports an event in a finished past period.",
           "She had written five reviews this week.": "“had written” looks back at a completed event from a later past point.",
           "She will have written five reviews this week.": "“will have written” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "completed so far"
       },
       {
         "skill": "Present Perfect",
-        "use": 4,
+        "rule": 4,
         "verb": "announce",
         "context": "Share breaking news about an extra bus service.",
         "prompt": "What is the latest transport news?",
@@ -1130,11 +1179,12 @@
           "The council announces a new route.": "“announces” describes a routine, a fact or a regular schedule.",
           "The council had announced a new route.": "“had announced” looks back at a completed event from a later past point.",
           "The council will have announced a new route.": "“will have announced” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "breaking news"
       },
       {
         "skill": "Present Perfect",
-        "use": 5,
+        "rule": 5,
         "verb": "cancel",
         "context": "The month is still in progress. Count cancellations to date.",
         "prompt": "How reliable have the organisers been lately?",
@@ -1156,11 +1206,12 @@
           "They cancel twice this month.": "“cancel” describes a routine, a fact or a regular schedule.",
           "They had cancelled twice this month.": "“had cancelled” looks back at a completed event from a later past point.",
           "They will have cancelled twice this month.": "“will have cancelled” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "month is still in progress"
       },
       {
         "skill": "Present Perfect",
-        "use": 7,
+        "rule": 7,
         "verb": "win",
         "context": "Announce a new achievement at assembly without giving a past date.",
         "prompt": "What has the school achieved?",
@@ -1182,11 +1233,12 @@
           "Our school will have won a national prize.": "“will have won” looks forward to a result already achieved by a future point.",
           "Our school wins a national prize.": "“wins” describes a routine, a fact or a regular schedule.",
           "Our school had won a national prize.": "“had won” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "new achievement"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "practise",
         "context": "It is noon and you are still at the piano. Stress the time spent playing.",
         "prompt": "How long have you been at the keyboard?",
@@ -1208,11 +1260,12 @@
           "I had been practising my scales since breakfast.": "“had been practising” looks back from a past moment at the duration of an activity.",
           "I will have been practising my scales since breakfast.": "“will have been practising” measures how long an activity will have been going on by a future point.",
           "I am practising my scales since breakfast.": "“am practising” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "still at the piano"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "restore",
         "context": "The bike is still in pieces. Emphasise the effort up to now.",
         "prompt": "How long has the project been going on?",
@@ -1234,11 +1287,12 @@
           "He had been restoring the motorbike for months.": "“had been restoring” looks back from a past moment at the duration of an activity.",
           "He will have been restoring the motorbike for months.": "“will have been restoring” measures how long an activity will have been going on by a future point.",
           "He is restoring the motorbike for months.": "“is restoring” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "effort up to now"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "monitor",
         "context": "The monitoring began on Monday and continues today.",
         "prompt": "How long has the team been on flood duty?",
@@ -1260,11 +1314,12 @@
           "They are monitoring the river since Monday.": "“are monitoring” puts us in the middle of an activity now or describes a current arrangement.",
           "They had been monitoring the river since Monday.": "“had been monitoring” looks back from a past moment at the duration of an activity.",
           "They will have been monitoring the river since Monday.": "“will have been monitoring” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "began on Monday and continues today"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "prepare",
         "context": "The preparation continues. Explain why everyone is busy today.",
         "prompt": "What has been taking up your time?",
@@ -1286,11 +1341,12 @@
           "We are preparing for the audit all week.": "“are preparing” puts us in the middle of an activity now or describes a current arrangement.",
           "We had been preparing for the audit all week.": "“had been preparing” looks back from a past moment at the duration of an activity.",
           "We will have been preparing for the audit all week.": "“will have been preparing” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "preparation continues"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "sand",
         "context": "Explain the dust on your clothes by mentioning the recent activity.",
         "prompt": "Why are your trousers covered in sawdust?",
@@ -1312,11 +1368,12 @@
           "I am sanding the floor.": "“am sanding” puts us in the middle of an activity now or describes a current arrangement.",
           "I had been sanding the floor.": "“had been sanding” looks back from a past moment at the duration of an activity.",
           "I will have been sanding the floor.": "“will have been sanding” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "dust on your clothes"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "peel",
         "context": "Her eyes are watering now. Describe the activity responsible.",
         "prompt": "Why are her eyes so red?",
@@ -1338,11 +1395,12 @@
           "She will have been peeling onions.": "“will have been peeling” measures how long an activity will have been going on by a future point.",
           "She is peeling onions.": "“is peeling” puts us in the middle of an activity now or describes a current arrangement.",
           "She had been peeling onions.": "“had been peeling” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "eyes are watering now"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "jump",
         "context": "Their shoes are wet now. Focus on the recent activity.",
         "prompt": "What have the children been doing outside?",
@@ -1364,11 +1422,12 @@
           "The children had been jumping in puddles.": "“had been jumping” looks back from a past moment at the duration of an activity.",
           "The children will have been jumping in puddles.": "“will have been jumping” measures how long an activity will have been going on by a future point.",
           "The children are jumping in puddles.": "“are jumping” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "shoes are wet now"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "lift",
         "context": "Someone looks flushed and is still wearing gym gloves. Infer recent activity.",
         "prompt": "What explains the sweat on my forehead?",
@@ -1390,11 +1449,12 @@
           "You had been lifting weights.": "“had been lifting” looks back from a past moment at the duration of an activity.",
           "You will have been lifting weights.": "“will have been lifting” measures how long an activity will have been going on by a future point.",
           "You are lifting weights.": "“are lifting” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "looks flushed"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "pick",
         "context": "Show why your fingers are stained now by naming the activity.",
         "prompt": "Where did those purple marks come from?",
@@ -1416,11 +1476,12 @@
           "We are picking blackberries.": "“are picking” puts us in the middle of an activity now or describes a current arrangement.",
           "We had been picking blackberries.": "“had been picking” looks back from a past moment at the duration of an activity.",
           "We will have been picking blackberries.": "“will have been picking” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "fingers are stained now"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "return",
         "context": "Give the exact finished day of the return.",
         "prompt": "When did you take the equipment back?",
@@ -1442,11 +1503,12 @@
           "I have returned the camera yesterday.": "“have returned” connects a result or experience to the present.",
           "I was returning the camera yesterday.": "“was returning” shows what was in progress at a past moment.",
           "I had returned the camera yesterday.": "“had returned” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "exact finished day"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "open",
         "context": "Name an event at a specific point in local history.",
         "prompt": "What happened here in 2012?",
@@ -1468,11 +1530,12 @@
           "The mayor has opened the park in 2012.": "“has opened” connects a result or experience to the present.",
           "The mayor was opening the park in 2012.": "“was opening” shows what was in progress at a past moment.",
           "The mayor had opened the park in 2012.": "“had opened” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "specific point in local history"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "find",
         "context": "Report the outcome of yesterday’s search.",
         "prompt": "When did you locate the missing pet?",
@@ -1494,11 +1557,12 @@
           "We had found the dog last night.": "“had found” looks back at a completed event from a later past point.",
           "We have found the dog last night.": "“have found” connects a result or experience to the present.",
           "We were finding the dog last night.": "“were finding” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "yesterday’s search"
       },
       {
         "skill": "Past Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "press",
         "context": "Continue yesterday’s story with the next completed action after reading the instructions.",
         "prompt": "What did he do next?",
@@ -1520,11 +1584,12 @@
           "He was pressing the red button.": "“was pressing” shows what was in progress at a past moment.",
           "He had pressed the red button.": "“had pressed” looks back at a completed event from a later past point.",
           "He has pressed the red button.": "“has pressed” connects a result or experience to the present."
-        }
+        },
+        "clue": "next completed action"
       },
       {
         "skill": "Past Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "tear",
         "context": "Narrate the next event after the letter arrived yesterday.",
         "prompt": "How did she react to the letter?",
@@ -1546,11 +1611,12 @@
           "She was tearing the envelope open.": "“was tearing” shows what was in progress at a past moment.",
           "She had torn the envelope open.": "“had torn” looks back at a completed event from a later past point.",
           "She has torn the envelope open.": "“has torn” connects a result or experience to the present."
-        }
+        },
+        "clue": "next event after the letter arrived"
       },
       {
         "skill": "Past Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "lower",
         "context": "Report the final step of last night’s ceremony.",
         "prompt": "How did the ceremony end?",
@@ -1572,11 +1638,12 @@
           "They have lowered the flag.": "“have lowered” connects a result or experience to the present.",
           "They were lowering the flag.": "“were lowering” shows what was in progress at a past moment.",
           "They had lowered the flag.": "“had lowered” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "final step of last night’s ceremony"
       },
       {
         "skill": "Past Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "walk",
         "context": "Describe your childhood routine in a village you left long ago.",
         "prompt": "How did you travel to your village school?",
@@ -1598,11 +1665,12 @@
           "I have walked to school every day.": "“have walked” connects a result or experience to the present.",
           "I was walking to school every day.": "“was walking” shows what was in progress at a past moment.",
           "I had walked to school every day.": "“had walked” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "childhood routine"
       },
       {
         "skill": "Past Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "keep",
         "context": "Describe a hobby your uncle gave up before retirement.",
         "prompt": "What did he do in his spare time in the 1980s?",
@@ -1624,11 +1692,12 @@
           "My uncle has kept bees.": "“has kept” connects a result or experience to the present.",
           "My uncle was keeping bees.": "“was keeping” shows what was in progress at a past moment.",
           "My uncle had kept bees.": "“had kept” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "before retirement"
       },
       {
         "skill": "Past Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "share",
         "context": "Recall a school arrangement that ended years ago.",
         "prompt": "How did you manage in that tiny classroom?",
@@ -1650,11 +1719,12 @@
           "We had shared a desk.": "“had shared” looks back at a completed event from a later past point.",
           "We have shared a desk.": "“have shared” connects a result or experience to the present.",
           "We were sharing a desk.": "“were sharing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "ended years ago"
       },
       {
         "skill": "Past Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "iron",
         "context": "Describe what you were halfway through at seven yesterday.",
         "prompt": "What were you doing at seven?",
@@ -1676,11 +1746,12 @@
           "I am ironing a shirt.": "“am ironing” puts us in the middle of an activity now or describes a current arrangement.",
           "I had been ironing a shirt.": "“had been ironing” looks back from a past moment at the duration of an activity.",
           "I ironed a shirt.": "“ironed” reports an event in a finished past period."
-        }
+        },
+        "clue": "halfway through at seven yesterday"
       },
       {
         "skill": "Past Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "cycle",
         "context": "Describe Kira’s location and ongoing activity at noon yesterday.",
         "prompt": "What was Kira doing by the water?",
@@ -1702,11 +1773,12 @@
           "Kira is cycling along the canal.": "“is cycling” puts us in the middle of an activity now or describes a current arrangement.",
           "Kira had been cycling along the canal.": "“had been cycling” looks back from a past moment at the duration of an activity.",
           "Kira cycled along the canal.": "“cycled” reports an event in a finished past period."
-        }
+        },
+        "clue": "ongoing activity at noon yesterday"
       },
       {
         "skill": "Past Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "record",
         "context": "Explain what was in progress in the studio when you passed it.",
         "prompt": "What was going on behind the glass?",
@@ -1728,11 +1800,12 @@
           "They recorded a podcast.": "“recorded” reports an event in a finished past period.",
           "They are recording a podcast.": "“are recording” puts us in the middle of an activity now or describes a current arrangement.",
           "They had been recording a podcast.": "“had been recording” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "in progress in the studio"
       },
       {
         "skill": "Past Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "watch",
         "context": "Set the scene at the instant the power failed last night.",
         "prompt": "What were you watching when the screen went dark?",
@@ -1754,11 +1827,12 @@
           "We watched the final.": "“watched” reports an event in a finished past period.",
           "We are watching the final.": "“are watching” puts us in the middle of an activity now or describes a current arrangement.",
           "We had been watching the final.": "“had been watching” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "at the instant the power failed"
       },
       {
         "skill": "Past Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "carry",
         "context": "Describe the background activity at the moment he tripped.",
         "prompt": "Why were his hands full when he fell?",
@@ -1780,11 +1854,12 @@
           "He carried a ladder.": "“carried” reports an event in a finished past period.",
           "He is carrying a ladder.": "“is carrying” puts us in the middle of an activity now or describes a current arrangement.",
           "He had been carrying a ladder.": "“had been carrying” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "at the moment he tripped"
       },
       {
         "skill": "Past Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "count",
         "context": "Explain what the customer interrupted yesterday.",
         "prompt": "What were you doing when the customer called out?",
@@ -1806,11 +1881,12 @@
           "I had been counting the change.": "“had been counting” looks back from a past moment at the duration of an activity.",
           "I counted the change.": "“counted” reports an event in a finished past period.",
           "I am counting the change.": "“am counting” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "customer interrupted yesterday"
       },
       {
         "skill": "Past Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "mix",
         "context": "Two activities were in progress together yesterday. I was cleaning brushes.",
         "prompt": "What was she doing at the same time?",
@@ -1832,11 +1908,12 @@
           "She is mixing the paint.": "“is mixing” puts us in the middle of an activity now or describes a current arrangement.",
           "She had been mixing the paint.": "“had been mixing” looks back from a past moment at the duration of an activity.",
           "She mixed the paint.": "“mixed” reports an event in a finished past period."
-        }
+        },
+        "clue": "in progress together yesterday"
       },
       {
         "skill": "Past Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "build",
         "context": "Describe the children’s ongoing activity while the adults were cooking at camp.",
         "prompt": "What were the children making while we cooked?",
@@ -1858,11 +1935,12 @@
           "The children are building a den.": "“are building” puts us in the middle of an activity now or describes a current arrangement.",
           "The children had been building a den.": "“had been building” looks back from a past moment at the duration of an activity.",
           "The children built a den.": "“built” reports an event in a finished past period."
-        }
+        },
+        "clue": "while the adults were cooking"
       },
       {
         "skill": "Past Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "pack",
         "context": "Describe the ongoing warehouse work while the driver was checking the van.",
         "prompt": "What were you doing alongside the driver’s checks?",
@@ -1884,11 +1962,12 @@
           "We packed the orders.": "“packed” reports an event in a finished past period.",
           "We are packing the orders.": "“are packing” puts us in the middle of an activity now or describes a current arrangement.",
           "We had been packing the orders.": "“had been packing” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "while the driver was checking the van"
       },
       {
         "skill": "Past Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "charge",
         "context": "By the time the lights failed last night, charging was already complete.",
         "prompt": "What had you done before the blackout?",
@@ -1910,11 +1989,12 @@
           "I charged the battery.": "“charged” reports an event in a finished past period.",
           "I have charged the battery.": "“have charged” connects a result or experience to the present.",
           "I will have charged the battery.": "“will have charged” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "charging was already complete"
       },
       {
         "skill": "Past Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "prepare",
         "context": "The sauce was ready when the first guests arrived yesterday.",
         "prompt": "Which task was already complete at opening time?",
@@ -1936,11 +2016,12 @@
           "The chef prepared the sauce.": "“prepared” reports an event in a finished past period.",
           "The chef has prepared the sauce.": "“has prepared” connects a result or experience to the present.",
           "The chef will have prepared the sauce.": "“will have prepared” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "ready when the first guests arrived"
       },
       {
         "skill": "Past Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "sign",
         "context": "The agreement was already final when we toured the building last week.",
         "prompt": "What had the tenants done before the tour?",
@@ -1962,11 +2043,12 @@
           "They will have signed the lease.": "“will have signed” looks forward to a result already achieved by a future point.",
           "They signed the lease.": "“signed” reports an event in a finished past period.",
           "They have signed the lease.": "“have signed” connects a result or experience to the present."
-        }
+        },
+        "clue": "already final when we toured the building"
       },
       {
         "skill": "Past Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "leave",
         "context": "Explain why we got lost yesterday by looking back to an earlier oversight.",
         "prompt": "Why were we unable to check the route?",
@@ -1988,11 +2070,12 @@
           "We have left the map at home.": "“have left” connects a result or experience to the present.",
           "We will have left the map at home.": "“will have left” looks forward to a result already achieved by a future point.",
           "We left the map at home.": "“left” reports an event in a finished past period."
-        }
+        },
+        "clue": "earlier oversight"
       },
       {
         "skill": "Past Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "miss",
         "context": "Explain his confusion during yesterday’s meeting using an earlier event.",
         "prompt": "Why did he know so little about the plan?",
@@ -2014,11 +2097,12 @@
           "He has missed the briefing.": "“has missed” connects a result or experience to the present.",
           "He will have missed the briefing.": "“will have missed” looks forward to a result already achieved by a future point.",
           "He missed the briefing.": "“missed” reports an event in a finished past period."
-        }
+        },
+        "clue": "using an earlier event"
       },
       {
         "skill": "Past Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "lock",
         "context": "Look back at the cause of my problem when I got to the car yesterday.",
         "prompt": "Why was I unable to get in?",
@@ -2040,11 +2124,12 @@
           "I locked my keys inside.": "“locked” reports an event in a finished past period.",
           "I have locked my keys inside.": "“have locked” connects a result or experience to the present.",
           "I will have locked my keys inside.": "“will have locked” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "cause of my problem"
       },
       {
         "skill": "Past Perfect",
-        "use": 2,
+        "rule": 2,
         "verb": "direct",
         "context": "Count films completed before she received her first award in 2015.",
         "prompt": "How much directing experience did she have then?",
@@ -2066,11 +2151,12 @@
           "She directed three films.": "“directed” reports an event in a finished past period.",
           "She has directed three films.": "“has directed” connects a result or experience to the present.",
           "She will have directed three films.": "“will have directed” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "before she received her first award"
       },
       {
         "skill": "Past Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "complete",
         "context": "Look back from his first day on site last week to training already finished.",
         "prompt": "What had he completed before his first shift?",
@@ -2092,11 +2178,12 @@
           "He completed the safety course.": "“completed” reports an event in a finished past period.",
           "He has completed the safety course.": "“has completed” connects a result or experience to the present.",
           "He will have completed the safety course.": "“will have completed” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "training already finished"
       },
       {
         "skill": "Past Perfect",
-        "use": 2,
+        "rule": 2,
         "verb": "work",
         "context": "Count places of employment up to the point when we moved to Spain in 2018.",
         "prompt": "What experience did we have before the move?",
@@ -2118,11 +2205,12 @@
           "We will have worked in two countries.": "“will have worked” looks forward to a result already achieved by a future point.",
           "We worked in two countries.": "“worked” reports an event in a finished past period.",
           "We have worked in two countries.": "“have worked” connects a result or experience to the present."
-        }
+        },
+        "clue": "up to the point when we moved"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "queue",
         "context": "The counter closed yesterday. Measure the wait leading up to that moment.",
         "prompt": "How long had you been in line?",
@@ -2144,11 +2232,12 @@
           "I have been queuing for forty minutes.": "“have been queuing” looks back from now at the time spent on an activity.",
           "I will have been queuing for forty minutes.": "“will have been queuing” measures how long an activity will have been going on by a future point.",
           "I was queuing for forty minutes.": "“was queuing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "wait leading up to that moment"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "row",
         "context": "Yesterday a storm forced them ashore. Focus on how long they had been rowing.",
         "prompt": "How much time had they spent on the water?",
@@ -2170,11 +2259,12 @@
           "They have been rowing for an hour.": "“have been rowing” looks back from now at the time spent on an activity.",
           "They will have been rowing for an hour.": "“will have been rowing” measures how long an activity will have been going on by a future point.",
           "They were rowing for an hour.": "“were rowing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "Yesterday a storm forced them ashore"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "rehearse",
         "context": "The show was cancelled at noon yesterday. Describe his effort up to then.",
         "prompt": "When had the rehearsal started?",
@@ -2196,11 +2286,12 @@
           "Sam was rehearsing since dawn.": "“was rehearsing” shows what was in progress at a past moment.",
           "Sam has been rehearsing since dawn.": "“has been rehearsing” looks back from now at the time spent on an activity.",
           "Sam will have been rehearsing since dawn.": "“will have been rehearsing” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "effort up to then"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "drive",
         "context": "We stopped at a motel last night. Measure the journey up to that stop.",
         "prompt": "How long had you been on the road?",
@@ -2222,11 +2313,12 @@
           "We were driving for five hours.": "“were driving” shows what was in progress at a past moment.",
           "We have been driving for five hours.": "“have been driving” looks back from now at the time spent on an activity.",
           "We will have been driving for five hours.": "“will have been driving” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "journey up to that stop"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "dig",
         "context": "His hands were muddy when I saw him yesterday. Focus on the preceding activity.",
         "prompt": "Why were his hands dirty?",
@@ -2248,11 +2340,12 @@
           "He was digging in the garden.": "“was digging” shows what was in progress at a past moment.",
           "He has been digging in the garden.": "“has been digging” looks back from now at the time spent on an activity.",
           "He will have been digging in the garden.": "“will have been digging” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "hands were muddy"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "chop",
         "context": "Explain why my fingers were burning at dinner last night.",
         "prompt": "What had I been doing before dinner?",
@@ -2274,11 +2367,12 @@
           "I will have been chopping chillies.": "“will have been chopping” measures how long an activity will have been going on by a future point.",
           "I was chopping chillies.": "“was chopping” shows what was in progress at a past moment.",
           "I have been chopping chillies.": "“have been chopping” looks back from now at the time spent on an activity."
-        }
+        },
+        "clue": "fingers were burning"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "train",
         "context": "Their kit was soaked when they came indoors yesterday. Describe the earlier activity.",
         "prompt": "Why was their kit so wet?",
@@ -2300,11 +2394,12 @@
           "The team has been training in the rain.": "“has been training” looks back from now at the time spent on an activity.",
           "The team will have been training in the rain.": "“will have been training” measures how long an activity will have been going on by a future point.",
           "The team was training in the rain.": "“was training” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "kit was soaked"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "run",
         "context": "Explain why she was breathless when she arrived at yesterday’s interview.",
         "prompt": "What had she been doing just beforehand?",
@@ -2326,11 +2421,12 @@
           "She has been running up the stairs.": "“has been running” looks back from now at the time spent on an activity.",
           "She will have been running up the stairs.": "“will have been running” measures how long an activity will have been going on by a future point.",
           "She was running up the stairs.": "“was running” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "breathless when she arrived"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "burn",
         "context": "Explain the smoke we could smell when we reached the farm yesterday.",
         "prompt": "What was the source of the smoke?",
@@ -2352,11 +2448,12 @@
           "They were burning leaves.": "“were burning” shows what was in progress at a past moment.",
           "They have been burning leaves.": "“have been burning” looks back from now at the time spent on an activity.",
           "They will have been burning leaves.": "“will have been burning” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "smoke we could smell"
       },
       {
         "skill": "Future Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "carry",
         "context": "You see someone struggling with a bag. Offer help immediately.",
         "prompt": "Who can help me with this bag?",
@@ -2378,11 +2475,12 @@
           "I carried your suitcase.": "“carried” reports an event in a finished past period.",
           "I carry your suitcase.": "“carry” describes a routine, a fact or a regular schedule.",
           "I will have carried your suitcase.": "“will have carried” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "Offer help immediately"
       },
       {
         "skill": "Future Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "take",
         "context": "The fish is sold out. Make a decision on the spot.",
         "prompt": "What would you like instead?",
@@ -2404,11 +2502,12 @@
           "I took the vegetarian option.": "“took” reports an event in a finished past period.",
           "I take the vegetarian option.": "“take” describes a routine, a fact or a regular schedule.",
           "I will have taken the vegetarian option.": "“will have taken” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "decision on the spot"
       },
       {
         "skill": "Future Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "get",
         "context": "Your guest has just said they feel cold. Offer a solution now.",
         "prompt": "Could you help me warm up?",
@@ -2430,11 +2529,12 @@
           "I will have got a blanket.": "“will have got” looks forward to a result already achieved by a future point.",
           "I got a blanket.": "“got” reports an event in a finished past period.",
           "I get a blanket.": "“get” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "Offer a solution now"
       },
       {
         "skill": "Future Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "refund",
         "context": "Give a customer a firm promise about their money.",
         "prompt": "Can you guarantee I will get my money back?",
@@ -2456,11 +2556,12 @@
           "We refund your payment.": "“refund” describes a routine, a fact or a regular schedule.",
           "We have refunded your payment.": "“have refunded” connects a result or experience to the present.",
           "We refunded your payment.": "“refunded” reports an event in a finished past period."
-        }
+        },
+        "clue": "firm promise"
       },
       {
         "skill": "Future Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "send",
         "context": "Promise to show a friend the new flat later.",
         "prompt": "How can I see it from abroad?",
@@ -2482,11 +2583,12 @@
           "I send a photo.": "“send” describes a routine, a fact or a regular schedule.",
           "I have sent a photo.": "“have sent” connects a result or experience to the present.",
           "I sent a photo.": "“sent” reports an event in a finished past period."
-        }
+        },
+        "clue": "Promise to show"
       },
       {
         "skill": "Future Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "feed",
         "context": "Reassure a neighbour by making a promise before their trip.",
         "prompt": "Who will look after the cat while I am away?",
@@ -2508,11 +2610,12 @@
           "I fed the cat.": "“fed” reports an event in a finished past period.",
           "I feed the cat.": "“feed” describes a routine, a fact or a regular schedule.",
           "I have fed the cat.": "“have fed” connects a result or experience to the present."
-        }
+        },
+        "clue": "making a promise"
       },
       {
         "skill": "Future Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "pass",
         "context": "Make a simple prediction based on your opinion.",
         "prompt": "What do you think the weather will do?",
@@ -2534,11 +2637,12 @@
           "The storm passed by evening.": "“passed” reports an event in a finished past period.",
           "The storm passes by evening.": "“passes” describes a routine, a fact or a regular schedule.",
           "The storm will have passed by evening.": "“will have passed” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "prediction based on your opinion"
       },
       {
         "skill": "Future Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "reach",
         "context": "Predict the team’s chances this season.",
         "prompt": "How far do you think the team will go?",
@@ -2560,11 +2664,12 @@
           "They reached the playoffs.": "“reached” reports an event in a finished past period.",
           "They reach the playoffs.": "“reach” describes a routine, a fact or a regular schedule.",
           "They will have reached the playoffs.": "“will have reached” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "Predict the team’s chances"
       },
       {
         "skill": "Future Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "double",
         "context": "Give a prediction about future ticket prices.",
         "prompt": "What do you expect to happen to the price?",
@@ -2586,11 +2691,12 @@
           "The price will have doubled next year.": "“will have doubled” looks forward to a result already achieved by a future point.",
           "The price doubled next year.": "“doubled” reports an event in a finished past period.",
           "The price doubles next year.": "“doubles” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "prediction about future ticket prices"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "take",
         "context": "Explain why you expect to be busy at ten tomorrow.",
         "prompt": "What will you be doing at ten?",
@@ -2612,11 +2718,12 @@
           "I am taking an exam.": "“am taking” puts us in the middle of an activity now or describes a current arrangement.",
           "I will have been taking an exam.": "“will have been taking” measures how long an activity will have been going on by a future point.",
           "I was taking an exam.": "“was taking” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "busy at ten tomorrow"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "cross",
         "context": "Picture the expedition halfway through the crossing next Tuesday.",
         "prompt": "Where will the expedition be next Tuesday?",
@@ -2638,11 +2745,12 @@
           "They are crossing the desert.": "“are crossing” puts us in the middle of an activity now or describes a current arrangement.",
           "They will have been crossing the desert.": "“will have been crossing” measures how long an activity will have been going on by a future point.",
           "They were crossing the desert.": "“were crossing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "halfway through the crossing next Tuesday"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "have",
         "context": "A friend wants to ring at eight tomorrow. Describe the activity in progress then.",
         "prompt": "Why is eight a bad time to call?",
@@ -2664,11 +2772,12 @@
           "We were having dinner.": "“were having” shows what was in progress at a past moment.",
           "We are having dinner.": "“are having” puts us in the middle of an activity now or describes a current arrangement.",
           "We will have been having dinner.": "“will have been having” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "activity in progress then"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "present",
         "context": "Picture the host on stage halfway through tomorrow’s ceremony.",
         "prompt": "What will she be doing on stage?",
@@ -2690,11 +2799,12 @@
           "She was presenting the awards.": "“was presenting” shows what was in progress at a past moment.",
           "She is presenting the awards.": "“is presenting” puts us in the middle of an activity now or describes a current arrangement.",
           "She will have been presenting the awards.": "“will have been presenting” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "halfway through tomorrow’s ceremony"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "test",
         "context": "Describe work in progress when visitors arrive tomorrow afternoon.",
         "prompt": "What will be happening in the workshop?",
@@ -2716,11 +2826,12 @@
           "The engineers were testing the brakes.": "“were testing” shows what was in progress at a past moment.",
           "The engineers are testing the brakes.": "“are testing” puts us in the middle of an activity now or describes a current arrangement.",
           "The engineers will have been testing the brakes.": "“will have been testing” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "in progress when visitors arrive"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "work",
         "context": "Describe tomorrow’s journey at the moment the conference call starts.",
         "prompt": "Where will you be working during the call?",
@@ -2742,11 +2853,12 @@
           "I will have been working from the train.": "“will have been working” measures how long an activity will have been going on by a future point.",
           "I was working from the train.": "“was working” shows what was in progress at a past moment.",
           "I am working from the train.": "“am working” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "at the moment the conference call starts"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "perform",
         "context": "A festival set runs from eight to ten tomorrow. Picture nine o’clock.",
         "prompt": "What will the band be doing at nine?",
@@ -2768,11 +2880,12 @@
           "The band is performing on the main stage.": "“is performing” puts us in the middle of an activity now or describes a current arrangement.",
           "The band will have been performing on the main stage.": "“will have been performing” measures how long an activity will have been going on by a future point.",
           "The band was performing on the main stage.": "“was performing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "from eight to ten tomorrow. Picture nine o’clock"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "ski",
         "context": "Imagine your holiday in progress this time next week.",
         "prompt": "What will you be doing a week from now?",
@@ -2794,11 +2907,12 @@
           "We are skiing in the mountains.": "“are skiing” puts us in the middle of an activity now or describes a current arrangement.",
           "We will have been skiing in the mountains.": "“will have been skiing” measures how long an activity will have been going on by a future point.",
           "We were skiing in the mountains.": "“were skiing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "this time next week"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "install",
         "context": "Tomorrow the job runs from six until ten. Describe the scene at eight.",
         "prompt": "What work will be under way at eight?",
@@ -2820,11 +2934,12 @@
           "The crew was installing the lights.": "“was installing” shows what was in progress at a past moment.",
           "The crew is installing the lights.": "“is installing” puts us in the middle of an activity now or describes a current arrangement.",
           "The crew will have been installing the lights.": "“will have been installing” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "from six until ten. Describe the scene at eight"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "finish",
         "context": "Look ahead to Friday and describe the roof as already complete.",
         "prompt": "What will the builders have done by Friday?",
@@ -2846,11 +2961,12 @@
           "They had finished the roof.": "“had finished” looks back at a completed event from a later past point.",
           "They have finished the roof.": "“have finished” connects a result or experience to the present.",
           "They will be finishing the roof.": "“will be finishing” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "already complete"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "depart",
         "context": "Imagine arriving at noon tomorrow, ten minutes after departure.",
         "prompt": "What will already have happened by noon?",
@@ -2872,11 +2988,12 @@
           "The train had departed.": "“had departed” looks back at a completed event from a later past point.",
           "The train has departed.": "“has departed” connects a result or experience to the present.",
           "The train will be departing.": "“will be departing” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "ten minutes after departure"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "submit",
         "context": "Promise a completed result before the next meeting.",
         "prompt": "What will be ready by the time we meet?",
@@ -2898,11 +3015,12 @@
           "I will be submitting the report.": "“will be submitting” shows an activity in progress at a particular future time.",
           "I had submitted the report.": "“had submitted” looks back at a completed event from a later past point.",
           "I have submitted the report.": "“have submitted” connects a result or experience to the present."
-        }
+        },
+        "clue": "completed result before the next meeting"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "remove",
         "context": "Describe the completed change visitors will see on opening day.",
         "prompt": "What will be gone by opening day?",
@@ -2924,11 +3042,12 @@
           "We have removed the scaffolding.": "“have removed” connects a result or experience to the present.",
           "We will be removing the scaffolding.": "“will be removing” shows an activity in progress at a particular future time.",
           "We had removed the scaffolding.": "“had removed” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "completed change"
       },
       {
         "skill": "Future Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "run",
         "context": "Include next month’s race in a completed total.",
         "prompt": "How many marathons will she have completed by then?",
@@ -2950,11 +3069,12 @@
           "She has run ten marathons.": "“has run” connects a result or experience to the present.",
           "She will be running ten marathons.": "“will be running” shows an activity in progress at a particular future time.",
           "She had run ten marathons.": "“had run” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "completed total"
       },
       {
         "skill": "Future Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "read",
         "context": "Count the books you expect to finish before next term.",
         "prompt": "How much of the series will you have finished?",
@@ -2976,11 +3096,12 @@
           "I had read all six books.": "“had read” looks back at a completed event from a later past point.",
           "I have read all six books.": "“have read” connects a result or experience to the present.",
           "I will be reading all six books.": "“will be reading” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "finish before next term"
       },
       {
         "skill": "Future Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "deliver",
         "context": "Count completed deliveries by the end of tomorrow.",
         "prompt": "What delivery milestone will you have reached?",
@@ -3002,11 +3123,12 @@
           "We had delivered a thousand parcels.": "“had delivered” looks back at a completed event from a later past point.",
           "We have delivered a thousand parcels.": "“have delivered” connects a result or experience to the present.",
           "We will be delivering a thousand parcels.": "“will be delivering” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "by the end of tomorrow"
       },
       {
         "skill": "Future Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "sell",
         "context": "Give a predicted total by closing time tomorrow.",
         "prompt": "How many rolls will the bakery have sold by then?",
@@ -3028,11 +3150,12 @@
           "The bakery had sold five hundred rolls.": "“had sold” looks back at a completed event from a later past point.",
           "The bakery has sold five hundred rolls.": "“has sold” connects a result or experience to the present.",
           "The bakery will be selling five hundred rolls.": "“will be selling” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "total by closing time tomorrow"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "save",
         "context": "Look ahead to his birthday and describe the savings goal as achieved.",
         "prompt": "What will he have managed by his birthday?",
@@ -3054,11 +3177,12 @@
           "He will be saving enough for a bike.": "“will be saving” shows an activity in progress at a particular future time.",
           "He had saved enough for a bike.": "“had saved” looks back at a completed event from a later past point.",
           "He has saved enough for a bike.": "“has saved” connects a result or experience to the present."
-        }
+        },
+        "clue": "savings goal as achieved"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "study",
         "context": "Measure the length of your studies up to next June.",
         "prompt": "How long will you have been studying by June?",
@@ -3080,11 +3204,12 @@
           "I have been studying here for three years.": "“have been studying” looks back from now at the time spent on an activity.",
           "I will be studying here for three years.": "“will be studying” shows an activity in progress at a particular future time.",
           "I had been studying here for three years.": "“had been studying” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "length of your studies up to next June"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "sail",
         "context": "Look ahead to the next port and measure time at sea.",
         "prompt": "How long will the voyage have been going on?",
@@ -3106,11 +3231,12 @@
           "We have been sailing for ten days.": "“have been sailing” looks back from now at the time spent on an activity.",
           "We will be sailing for ten days.": "“will be sailing” shows an activity in progress at a particular future time.",
           "We had been sailing for ten days.": "“had been sailing” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "measure time at sea"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "teach",
         "context": "Measure Nora’s teaching career up to next spring.",
         "prompt": "How long will she have been teaching then?",
@@ -3132,11 +3258,12 @@
           "Nora had been teaching for twenty years.": "“had been teaching” looks back from a past moment at the duration of an activity.",
           "Nora has been teaching for twenty years.": "“has been teaching” looks back from now at the time spent on an activity.",
           "Nora will be teaching for twenty years.": "“will be teaching” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "teaching career up to next spring"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "work",
         "context": "Explain why the crew will be exhausted when dawn comes.",
         "prompt": "Why will they need a break at sunrise?",
@@ -3158,11 +3285,12 @@
           "The crew had been working since midnight.": "“had been working” looks back from a past moment at the duration of an activity.",
           "The crew has been working since midnight.": "“has been working” looks back from now at the time spent on an activity.",
           "The crew will be working since midnight.": "“will be working” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "exhausted when dawn comes"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "drive",
         "context": "Predict why he will need rest when he reaches the border.",
         "prompt": "Why will he be tired by the border?",
@@ -3184,11 +3312,12 @@
           "He had been driving for eight hours.": "“had been driving” looks back from a past moment at the duration of an activity.",
           "He has been driving for eight hours.": "“has been driving” looks back from now at the time spent on an activity.",
           "He will be driving for eight hours.": "“will be driving” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "need rest when he reaches the border"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "camp",
         "context": "Look ahead to the final morning and stress time spent outdoors.",
         "prompt": "How long will they have been camping then?",
@@ -3210,11 +3339,12 @@
           "They will be camping for a fortnight.": "“will be camping” shows an activity in progress at a particular future time.",
           "They had been camping for a fortnight.": "“had been camping” looks back from a past moment at the duration of an activity.",
           "They have been camping for a fortnight.": "“have been camping” looks back from now at the time spent on an activity."
-        }
+        },
+        "clue": "time spent outdoors"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "stand",
         "context": "Explain why my feet will hurt by the end of tomorrow’s fair.",
         "prompt": "Why will I want a seat afterwards?",
@@ -3236,11 +3366,12 @@
           "I have been standing all day.": "“have been standing” looks back from now at the time spent on an activity.",
           "I will be standing all day.": "“will be standing” shows an activity in progress at a particular future time.",
           "I had been standing all day.": "“had been standing” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "feet will hurt by the end"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "practise",
         "context": "Measure the preparation leading up to next year’s recital.",
         "prompt": "How long will they have been preparing?",
@@ -3262,11 +3393,12 @@
           "The children have been practising for six months.": "“have been practising” looks back from now at the time spent on an activity.",
           "The children will be practising for six months.": "“will be practising” shows an activity in progress at a particular future time.",
           "The children had been practising for six months.": "“had been practising” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "leading up to next year’s recital"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "walk",
         "context": "Look forward to dinner and explain why everyone will be hungry.",
         "prompt": "Why will everyone be ready for a big meal?",
@@ -3288,11 +3420,12 @@
           "We had been walking since breakfast.": "“had been walking” looks back from a past moment at the duration of an activity.",
           "We have been walking since breakfast.": "“have been walking” looks back from now at the time spent on an activity.",
           "We will be walking since breakfast.": "“will be walking” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "everyone will be hungry"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "manage",
         "context": "Measure the length of her work as manager up to next Monday.",
         "prompt": "How long will she have been managing it?",
@@ -3314,7 +3447,8 @@
           "She had been managing the shop for a year.": "“had been managing” looks back from a past moment at the duration of an activity.",
           "She has been managing the shop for a year.": "“has been managing” looks back from now at the time spent on an activity.",
           "She will be managing the shop for a year.": "“will be managing” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "length of her work as manager up to next Monday"
       }
     ]
   },
@@ -3325,7 +3459,7 @@
     "questions": [
       {
         "skill": "Present Perfect",
-        "use": 0,
+        "rule": 0,
         "context": "Ask about the person's whole life up to today. B: Yes, twice. The second time was in June.",
         "prompt": "A: ___ to Lisbon?",
         "answer": "Have you ever been",
@@ -3340,22 +3474,24 @@
           "Had you ever been": "This asks about visits before a past point, such as a move abroad. You're counting visits up to today.",
           "Have you just been": "Just asks about a very recent trip. You want to include visits made years ago.",
           "Did you ever go": "You might ask this about a finished period, such as the years your friend lived in Portugal. Have you ever been makes the whole period up to today clear."
-        }
+        },
+        "clue": "whole life up to today"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "context": "A: Where did you leave the spare key yesterday?",
         "prompt": "B: I ___ (hide) it under the blue pot.",
         "answer": "hid",
         "why": "Yesterday gives a finished time. The past form of hide is hid.",
         "contrasts": {
           "hidden": "Hidden needs a helper such as have. For yesterday's action, the past form on its own is hid."
-        }
+        },
+        "clue": "yesterday"
       },
       {
         "skill": "Present Continuous",
-        "use": 0,
+        "rule": 0,
         "context": "You've just noticed the ticket near your friend's face. Ask about this exact moment. B: I'm trying to read the tiny print.",
         "prompt": "A: Why ___ it so close to your face?",
         "answer": "are you holding",
@@ -3370,11 +3506,12 @@
           "do you hold": "This asks about a usual way of holding tickets. You've only noticed this one occasion.",
           "have you been holding": "This suggests you've noticed the position over a period of time. You just looked up and saw it.",
           "were you holding": "This asks about an earlier moment. You can still see the ticket right next to your friend's face."
-        }
+        },
+        "clue": "this exact moment"
       },
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "context": "A: Does your brother usually cook on weekdays?",
         "prompt": "B: No, he ___. He eats at work.",
         "answer": "doesn't",
@@ -3385,11 +3522,12 @@
         ],
         "contrasts": {
           "don't": "Don't goes with I, you, we or they. The question begins with Does your brother, so reply with he doesn't."
-        }
+        },
+        "clue": "usually"
       },
       {
         "skill": "Past Continuous",
-        "use": 0,
+        "rule": 0,
         "context": "Ask what was in progress at the stroke of midnight. B: At midnight? I was still packing my suitcase.",
         "prompt": "A: What ___ at midnight last night?",
         "answer": "were you doing",
@@ -3404,11 +3542,12 @@
           "did you do": "This asks what action you took at midnight. The reply describes packing that was already under way.",
           "had you been doing": "This looks back at the activity leading up to midnight. You want a picture of that exact moment.",
           "had you done": "This asks what was already complete by midnight. Your friend still had a suitcase to finish packing."
-        }
+        },
+        "clue": "in progress at the stroke of midnight"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "context": "A: How long have you been learning Italian?",
         "prompt": "B: I ___ (learn) it for six months, and I'm still taking classes.",
         "answer": "have been learning",
@@ -3418,11 +3557,12 @@
         ],
         "contrasts": {
           "am learning": "I'm learning it for six months can describe a planned course length. Six months have already passed here."
-        }
+        },
+        "clue": "How long"
       },
       {
         "skill": "Past Perfect",
-        "use": 1,
+        "rule": 1,
         "context": "Show which event happened first. A: Why couldn't you pay for lunch?",
         "prompt": "B: I realised I ___ my wallet at home.",
         "answer": "had left",
@@ -3437,11 +3577,12 @@
           "left": "Left can work in casual speech when the order is clear. Had left explicitly puts the mistake before the discovery.",
           "have left": "I've left my wallet at home fits a discovery you make now. Here you're recalling what you realised at lunch.",
           "was leaving": "This would put you in the middle of leaving the wallet behind. At lunch the wallet was already at home."
-        }
+        },
+        "clue": "which event happened first"
       },
       {
         "skill": "Future Simple",
-        "use": 2,
+        "rule": 2,
         "context": "A: Can you promise to keep this a secret?",
         "prompt": "B: Of course. I ___ (not / tell) anyone, I promise.",
         "answer": "won't tell",
@@ -3453,11 +3594,12 @@
         ],
         "contrasts": {
           "don't tell": "I don't tell describes your usual behaviour. Your friend wants a promise about what you'll do with this secret."
-        }
+        },
+        "clue": "promise"
       },
       {
         "skill": "Future Continuous",
-        "use": 1,
+        "rule": 1,
         "context": "Ask politely about an activity that might be in progress when you need the car. B: No, the car's free tomorrow morning. You can borrow it.",
         "prompt": "A: ___ the car at ten tomorrow morning?",
         "answer": "Will you be using",
@@ -3472,11 +3614,12 @@
           "Will you use": "This can sound like a request to use the car or a question about a decision. You're checking whether it will be free.",
           "Are you going to use": "This asks about an intention. Will you be using focuses on whether the car will be in use at ten.",
           "Will you have used": "This asks whether a use of the car will be over by ten. You need to know if the other person will be using it at ten itself."
-        }
+        },
+        "clue": "Ask politely"
       },
       {
         "skill": "Past Perfect",
-        "use": 2,
+        "rule": 2,
         "context": "A: Had you ever flown before that trip to Rome?",
         "prompt": "B: No, I ___. That was my first flight.",
         "answer": "hadn't",
@@ -3487,11 +3630,12 @@
         ],
         "contrasts": {
           "haven't": "No, I haven't would deny any flight experience up to now. The trip to Rome was your first flight."
-        }
+        },
+        "clue": "before that trip to Rome"
       },
       {
         "skill": "Present Continuous",
-        "use": 2,
+        "rule": 2,
         "context": "Stress the fixed arrangement. A: Is your appointment with the designer confirmed?",
         "prompt": "B: Yes, we ___ her at her studio tomorrow at ten.",
         "answer": "are meeting",
@@ -3506,11 +3650,12 @@
           "will meet": "Will meet states a future fact. Are meeting makes the agreed appointment sound like an entry in your diary.",
           "are going to meet": "This stresses your plan to meet. The focus here is the time and place you've agreed with the designer.",
           "will be meeting": "This also works for an expected event in tomorrow's schedule. We're meeting puts the emphasis on the appointment you have already made."
-        }
+        },
+        "clue": "fixed arrangement"
       },
       {
         "skill": "Future Perfect",
-        "use": 1,
+        "rule": 1,
         "context": "A: How many races will you have run by the end of the season?",
         "prompt": "B: By then I ___ (run) six races in total.",
         "answer": "will have run",
@@ -3520,11 +3665,12 @@
         ],
         "contrasts": {
           "will have ran": "Ran is the simple past, as in I ran yesterday. After will have, use the participle run."
-        }
+        },
+        "clue": "by the end of the season"
       },
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "water",
         "context": "A: How do you start your morning in the garden?",
         "prompt": "B: I ___ the herbs before work every day.",
@@ -3546,11 +3692,12 @@
           "am watering": "“am watering” puts us in the middle of an activity now or describes a current arrangement.",
           "watered": "“watered” reports an event in a finished past period.",
           "will water": "“will water” makes a prediction, offer or decision about the future."
-        }
+        },
+        "clue": "start your morning"
       },
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "ride",
         "context": "A: How does Priya normally get to the station?",
         "prompt": "B: She ___ (ride) her bike there most mornings.",
@@ -3560,11 +3707,12 @@
           "will ride": "“will ride” makes a prediction, offer or decision about the future.",
           "is riding": "“is riding” puts us in the middle of an activity now or describes a current arrangement.",
           "rode": "“rode” reports an event in a finished past period."
-        }
+        },
+        "clue": "normally"
       },
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "hold",
         "context": "A: How often do you review expenses?",
         "prompt": "B: We ___ a meeting every Friday.",
@@ -3586,11 +3734,12 @@
           "held": "“held” reports an event in a finished past period.",
           "will hold": "“will hold” makes a prediction, offer or decision about the future.",
           "are holding": "“are holding” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "How often"
       },
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "fix",
         "context": "A: What does Luca do for a living?",
         "prompt": "B: He ___ (fix) radios for a local shop.",
@@ -3600,11 +3749,12 @@
           "fixed": "“fixed” reports an event in a finished past period.",
           "will fix": "“will fix” makes a prediction, offer or decision about the future.",
           "is fixing": "“is fixing” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "for a living"
       },
       {
         "skill": "Present Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "ring",
         "context": "A: What time does school normally start?",
         "prompt": "B: The bell ___ at eight every weekday.",
@@ -3626,11 +3776,12 @@
           "is ringing": "“is ringing” puts us in the middle of an activity now or describes a current arrangement.",
           "rang": "“rang” reports an event in a finished past period.",
           "had rung": "“had rung” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "normally"
       },
       {
         "skill": "Present Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "leave",
         "context": "A: What does the timetable say about the last tram?",
         "prompt": "B: The last tram ___ (leave) at midnight on Sundays.",
@@ -3640,11 +3791,12 @@
           "is leaving": "“is leaving” puts us in the middle of an activity now or describes a current arrangement.",
           "left": "“left” reports an event in a finished past period.",
           "had left": "“had left” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "timetable"
       },
       {
         "skill": "Present Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "open",
         "context": "A: When can people start swimming on weekdays?",
         "prompt": "B: The pool ___ at six every weekday.",
@@ -3666,11 +3818,12 @@
           "is opening": "“is opening” puts us in the middle of an activity now or describes a current arrangement.",
           "opened": "“opened” reports an event in a finished past period.",
           "had opened": "“had opened” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "on weekdays"
       },
       {
         "skill": "Present Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "lower",
         "context": "A: Why do people put salt on icy roads?",
         "prompt": "B: Salt ___ (lower) the freezing point of water.",
@@ -3680,11 +3833,12 @@
           "will lower": "“will lower” makes a prediction, offer or decision about the future.",
           "is lowering": "“is lowering” puts us in the middle of an activity now or describes a current arrangement.",
           "lowered": "“lowered” reports an event in a finished past period."
-        }
+        },
+        "clue": "salt on icy roads"
       },
       {
         "skill": "Present Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "carry",
         "context": "A: How do bees help plants reproduce?",
         "prompt": "B: Bees ___ pollen between flowers.",
@@ -3706,11 +3860,12 @@
           "carried": "“carried” reports an event in a finished past period.",
           "will carry": "“will carry” makes a prediction, offer or decision about the future.",
           "are carrying": "“are carrying” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "bees help plants reproduce"
       },
       {
         "skill": "Present Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "wrap",
         "context": "A: Why do you need both hands right now?",
         "prompt": "B: I ___ (wrap) a gift for Dad right now.",
@@ -3720,11 +3875,12 @@
           "was wrapping": "“was wrapping” shows what was in progress at a past moment.",
           "will be wrapping": "“will be wrapping” shows an activity in progress at a particular future time.",
           "wrap": "“wrap” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "right now"
       },
       {
         "skill": "Present Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "wash",
         "context": "A: Where is Yusuf? I can hear the hose.",
         "prompt": "B: He ___ the car outside at the moment.",
@@ -3746,11 +3902,12 @@
           "washes": "“washes” describes a routine, a fact or a regular schedule.",
           "was washing": "“was washing” shows what was in progress at a past moment.",
           "will be washing": "“will be washing” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "I can hear the hose"
       },
       {
         "skill": "Present Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "test",
         "context": "A: What is that noise in the corridor?",
         "prompt": "B: They ___ (test) the alarm right now.",
@@ -3760,11 +3917,12 @@
           "test": "“test” describes a routine, a fact or a regular schedule.",
           "were testing": "“were testing” shows what was in progress at a past moment.",
           "will be testing": "“will be testing” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "that noise"
       },
       {
         "skill": "Present Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "draw",
         "context": "A: What is Zoe doing with my pencil?",
         "prompt": "B: She ___ a map for the visitors.",
@@ -3786,11 +3944,12 @@
           "draws": "“draws” describes a routine, a fact or a regular schedule.",
           "was drawing": "“was drawing” shows what was in progress at a past moment.",
           "will be drawing": "“will be drawing” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "What is Zoe doing"
       },
       {
         "skill": "Present Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "share",
         "context": "A: Where are you living while your house is being built?",
         "prompt": "B: I ___ (share) a flat with two friends for now.",
@@ -3800,11 +3959,12 @@
           "will be sharing": "“will be sharing” shows an activity in progress at a particular future time.",
           "share": "“share” describes a routine, a fact or a regular schedule.",
           "was sharing": "“was sharing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "while your house is being built"
       },
       {
         "skill": "Present Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "work",
         "context": "A: Where are you based while the office is closed?",
         "prompt": "B: We ___ in the library this week.",
@@ -3826,11 +3986,12 @@
           "were working": "“were working” shows what was in progress at a past moment.",
           "will be working": "“will be working” shows an activity in progress at a particular future time.",
           "work": "“work” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "while the office is closed"
       },
       {
         "skill": "Present Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "meet",
         "context": "A: What have you arranged for tomorrow morning?",
         "prompt": "B: I ___ (meet) my tutor at nine. The appointment is confirmed.",
@@ -3840,11 +4001,12 @@
           "was meeting": "“was meeting” shows what was in progress at a past moment.",
           "had met": "“had met” looks back at a completed event from a later past point.",
           "meet": "“meet” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "arranged for tomorrow morning"
       },
       {
         "skill": "Present Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "fly",
         "context": "A: What have the musicians booked for Friday?",
         "prompt": "B: They ___ to Berlin on Friday morning. I have their tickets.",
@@ -3866,11 +4028,12 @@
           "fly": "“fly” describes a routine, a fact or a regular schedule.",
           "were flying": "“were flying” shows what was in progress at a past moment.",
           "had flown": "“had flown” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "booked for Friday"
       },
       {
         "skill": "Present Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "see",
         "context": "A: Have you ever spotted anything unusual at sea?",
         "prompt": "B: I ___ (see) a whale twice in my life.",
@@ -3880,11 +4043,12 @@
           "see": "“see” describes a routine, a fact or a regular schedule.",
           "had seen": "“had seen” looks back at a completed event from a later past point.",
           "will have seen": "“will have seen” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "ever"
       },
       {
         "skill": "Present Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "try",
         "context": "A: Do you know the pros and cons of each route?",
         "prompt": "B: We ___ both routes, so we can compare them.",
@@ -3906,11 +4070,12 @@
           "try": "“try” describes a routine, a fact or a regular schedule.",
           "had tried": "“had tried” looks back at a completed event from a later past point.",
           "will have tried": "“will have tried” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "pros and cons of each route"
       },
       {
         "skill": "Present Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "lose",
         "context": "A: Why is Finn still at the embassy?",
         "prompt": "B: He ___ (lose) his passport and needs a replacement.",
@@ -3920,11 +4085,12 @@
           "will have lost": "“will have lost” looks forward to a result already achieved by a future point.",
           "lost": "“lost” reports an event in a finished past period.",
           "had lost": "“had lost” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "still at the embassy"
       },
       {
         "skill": "Present Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "repair",
         "context": "A: Can trains use the line again?",
         "prompt": "B: They ___ the track, so the line is open now.",
@@ -3946,11 +4112,12 @@
           "had repaired": "“had repaired” looks back at a completed event from a later past point.",
           "will have repaired": "“will have repaired” looks forward to a result already achieved by a future point.",
           "repaired": "“repaired” reports an event in a finished past period."
-        }
+        },
+        "clue": "use the line again"
       },
       {
         "skill": "Present Perfect",
-        "use": 3,
+        "rule": 3,
         "verb": "send",
         "context": "A: How is the job search going this week?",
         "prompt": "B: I ___ (send) six applications so far this week.",
@@ -3960,11 +4127,12 @@
           "had sent": "“had sent” looks back at a completed event from a later past point.",
           "will have sent": "“will have sent” looks forward to a result already achieved by a future point.",
           "sent": "“sent” reports an event in a finished past period."
-        }
+        },
+        "clue": "this week"
       },
       {
         "skill": "Present Perfect",
-        "use": 4,
+        "rule": 4,
         "verb": "break",
         "context": "A: What is the big news from the stadium?",
         "prompt": "B: She ___ the record! The new time is on the screen.",
@@ -3986,25 +4154,27 @@
           "breaks": "“breaks” describes a routine, a fact or a regular schedule.",
           "had broken": "“had broken” looks back at a completed event from a later past point.",
           "will have broken": "“will have broken” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "big news"
       },
       {
         "skill": "Present Perfect",
-        "use": 5,
+        "rule": 5,
         "verb": "use",
         "context": "A: How often have you tried this courier?",
         "prompt": "B: We ___ (use) this service three times so far.",
         "answer": "have used",
         "why": "“have used” is the Present Perfect form of use. The speaker counts repeated events up to now.",
         "contrasts": {
-          "use": "“use” describes a routine, a fact or a regular schedule.",
+          "rule": "“use” describes a routine, a fact or a regular schedule.",
           "had used": "“had used” looks back at a completed event from a later past point.",
           "will have used": "“will have used” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "How often"
       },
       {
         "skill": "Present Perfect",
-        "use": 7,
+        "rule": 7,
         "verb": "win",
         "context": "A: What has your brother achieved this year?",
         "prompt": "B: My brother ___ a scholarship to study music.",
@@ -4026,11 +4196,12 @@
           "wins": "“wins” describes a routine, a fact or a regular schedule.",
           "had won": "“had won” looks back at a completed event from a later past point.",
           "will have won": "“will have won” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "achieved this year"
       },
       {
         "skill": "Present Perfect",
-        "use": 7,
+        "rule": 7,
         "verb": "visit",
         "context": "A: How far have you got with your travel project?",
         "prompt": "B: I ___ (visit) every national park in the country now.",
@@ -4040,11 +4211,12 @@
           "will have visited": "“will have visited” looks forward to a result already achieved by a future point.",
           "visit": "“visit” describes a routine, a fact or a regular schedule.",
           "had visited": "“had visited” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "How far"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "wait",
         "context": "A: How long have you been outside the theatre?",
         "prompt": "B: We ___ here since the doors closed. We are still here.",
@@ -4066,11 +4238,12 @@
           "had been waiting": "“had been waiting” looks back from a past moment at the duration of an activity.",
           "will have been waiting": "“will have been waiting” measures how long an activity will have been going on by a future point.",
           "are waiting": "“are waiting” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "How long"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "work",
         "context": "A: Why are you still at the table?",
         "prompt": "B: I ___ (work) on the puzzle for hours and I am still not done.",
@@ -4080,11 +4253,12 @@
           "had been working": "“had been working” looks back from a past moment at the duration of an activity.",
           "will have been working": "“will have been working” measures how long an activity will have been going on by a future point.",
           "am working": "“am working” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "still at the table"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "learn",
         "context": "A: How long has Ada been studying that language?",
         "prompt": "B: She ___ Korean since January and still enjoys it.",
@@ -4106,11 +4280,12 @@
           "is learning": "“is learning” puts us in the middle of an activity now or describes a current arrangement.",
           "had been learning": "“had been learning” looks back from a past moment at the duration of an activity.",
           "will have been learning": "“will have been learning” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "How long"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "build",
         "context": "A: Why are the children still out in the garden?",
         "prompt": "B: They ___ (build) a tree house all afternoon.",
@@ -4120,11 +4295,12 @@
           "are building": "“are building” puts us in the middle of an activity now or describes a current arrangement.",
           "had been building": "“had been building” looks back from a past moment at the duration of an activity.",
           "will have been building": "“will have been building” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "still out in the garden"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "train",
         "context": "A: Why does Luis look so fit these days?",
         "prompt": "B: He ___ for a race for the past six months.",
@@ -4146,11 +4322,12 @@
           "is training": "“is training” puts us in the middle of an activity now or describes a current arrangement.",
           "had been training": "“had been training” looks back from a past moment at the duration of an activity.",
           "will have been training": "“will have been training” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "look so fit these days"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "paint",
         "context": "A: Why is there green paint on your hands?",
         "prompt": "B: I ___ (paint) the fence all morning. I need a wash.",
@@ -4160,11 +4337,12 @@
           "will have been painting": "“will have been painting” measures how long an activity will have been going on by a future point.",
           "am painting": "“am painting” puts us in the middle of an activity now or describes a current arrangement.",
           "had been painting": "“had been painting” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "green paint on your hands"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "bake",
         "context": "A: What smells so good in here?",
         "prompt": "B: We ___ biscuits. The last tray is cooling now.",
@@ -4186,11 +4364,12 @@
           "had been baking": "“had been baking” looks back from a past moment at the duration of an activity.",
           "will have been baking": "“will have been baking” measures how long an activity will have been going on by a future point.",
           "are baking": "“are baking” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "smells so good"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "work",
         "context": "A: Why is there mud on her apron?",
         "prompt": "B: She ___ (work) with clay in the pottery studio.",
@@ -4200,11 +4379,12 @@
           "had been working": "“had been working” looks back from a past moment at the duration of an activity.",
           "will have been working": "“will have been working” measures how long an activity will have been going on by a future point.",
           "is working": "“is working” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "mud on her apron"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "run",
         "context": "A: Why are the players dripping wet?",
         "prompt": "B: They ___ in the rain for the last half hour.",
@@ -4226,11 +4406,12 @@
           "are running": "“are running” puts us in the middle of an activity now or describes a current arrangement.",
           "had been running": "“had been running” looks back from a past moment at the duration of an activity.",
           "will have been running": "“will have been running” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "dripping wet"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "buy",
         "context": "A: Where did you get that lamp?",
         "prompt": "B: I ___ (buy) it at a market last Saturday.",
@@ -4240,11 +4421,12 @@
           "have bought": "“have bought” connects a result or experience to the present.",
           "was buying": "“was buying” shows what was in progress at a past moment.",
           "had bought": "“had bought” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "Where did you get"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "catch",
         "context": "A: How did you get to Madrid yesterday?",
         "prompt": "B: We ___ the early flight from Rome.",
@@ -4266,11 +4448,12 @@
           "have caught": "“have caught” connects a result or experience to the present.",
           "were catching": "“were catching” shows what was in progress at a past moment.",
           "had caught": "“had caught” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "yesterday"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "call",
         "context": "A: When did Bea confirm the reservation?",
         "prompt": "B: She ___ (call) the hotel an hour ago.",
@@ -4280,11 +4463,12 @@
           "had called": "“had called” looks back at a completed event from a later past point.",
           "has called": "“has called” connects a result or experience to the present.",
           "was calling": "“was calling” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "When did Bea"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "find",
         "context": "A: Did the search end yesterday?",
         "prompt": "B: They ___ the missing bike near the river yesterday.",
@@ -4306,11 +4490,12 @@
           "were finding": "“were finding” shows what was in progress at a past moment.",
           "had found": "“had found” looks back at a completed event from a later past point.",
           "have found": "“have found” connects a result or experience to the present."
-        }
+        },
+        "clue": "yesterday"
       },
       {
         "skill": "Past Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "open",
         "context": "A: What did the manager do after checking your ID?",
         "prompt": "B: He ___ (open) the safe and handed me the envelope.",
@@ -4320,11 +4505,12 @@
           "was opening": "“was opening” shows what was in progress at a past moment.",
           "had opened": "“had opened” looks back at a completed event from a later past point.",
           "has opened": "“has opened” connects a result or experience to the present."
-        }
+        },
+        "clue": "after checking your ID"
       },
       {
         "skill": "Past Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "write",
         "context": "A: What happened after you rang the bell and nobody answered?",
         "prompt": "B: I ___ a note and slipped it under the door.",
@@ -4346,11 +4532,12 @@
           "have written": "“have written” connects a result or experience to the present.",
           "was writing": "“was writing” shows what was in progress at a past moment.",
           "had written": "“had written” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "after you rang the bell"
       },
       {
         "skill": "Past Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "take",
         "context": "A: How did you reach the island every summer as children?",
         "prompt": "B: We ___ (take) the ferry every July back then.",
@@ -4360,11 +4547,12 @@
           "have taken": "“have taken” connects a result or experience to the present.",
           "were taking": "“were taking” shows what was in progress at a past moment.",
           "had taken": "“had taken” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "every summer as children"
       },
       {
         "skill": "Past Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "play",
         "context": "A: What was Clara’s favourite hobby at primary school?",
         "prompt": "B: She ___ chess every afternoon in those days.",
@@ -4386,11 +4574,12 @@
           "has played": "“has played” connects a result or experience to the present.",
           "was playing": "“was playing” shows what was in progress at a past moment.",
           "had played": "“had played” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "at primary school"
       },
       {
         "skill": "Past Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "sell",
         "context": "A: What did your parents do before they retired?",
         "prompt": "B: They ___ (sell) fruit at the old market for years.",
@@ -4400,11 +4589,12 @@
           "had sold": "“had sold” looks back at a completed event from a later past point.",
           "have sold": "“have sold” connects a result or experience to the present.",
           "were selling": "“were selling” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "before they retired"
       },
       {
         "skill": "Past Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "read",
         "context": "A: What were you doing when the waiter dropped the tray?",
         "prompt": "B: I ___ the menu when I heard the crash.",
@@ -4426,11 +4616,12 @@
           "am reading": "“am reading” puts us in the middle of an activity now or describes a current arrangement.",
           "had been reading": "“had been reading” looks back from a past moment at the duration of an activity.",
           "read": "“read” reports an event in a finished past period."
-        }
+        },
+        "clue": "when the waiter dropped the tray"
       },
       {
         "skill": "Past Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "travel",
         "context": "A: Where were you at this time last year?",
         "prompt": "B: We ___ (travel) through Italy at the time.",
@@ -4440,11 +4631,12 @@
           "are travelling": "“are travelling” puts us in the middle of an activity now or describes a current arrangement.",
           "had been travelling": "“had been travelling” looks back from a past moment at the duration of an activity.",
           "travelled": "“travelled” reports an event in a finished past period."
-        }
+        },
+        "clue": "at this time last year"
       },
       {
         "skill": "Past Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "talk",
         "context": "A: Why couldn’t Rosa pick up when I rang?",
         "prompt": "B: She ___ to a customer when you called.",
@@ -4466,11 +4658,12 @@
           "talked": "“talked” reports an event in a finished past period.",
           "is talking": "“is talking” puts us in the middle of an activity now or describes a current arrangement.",
           "had been talking": "“had been talking” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "when I rang"
       },
       {
         "skill": "Past Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "carry",
         "context": "A: Why didn’t Kyle wave back yesterday?",
         "prompt": "B: He ___ (carry) a mirror with both hands when you saw him.",
@@ -4480,11 +4673,12 @@
           "carried": "“carried” reports an event in a finished past period.",
           "is carrying": "“is carrying” puts us in the middle of an activity now or describes a current arrangement.",
           "had been carrying": "“had been carrying” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "yesterday"
       },
       {
         "skill": "Past Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "play",
         "context": "A: What were the guests doing at midnight?",
         "prompt": "B: They ___ cards in the lounge at midnight.",
@@ -4506,11 +4700,12 @@
           "played": "“played” reports an event in a finished past period.",
           "are playing": "“are playing” puts us in the middle of an activity now or describes a current arrangement.",
           "had been playing": "“had been playing” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "at midnight"
       },
       {
         "skill": "Past Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "make",
         "context": "A: What were you doing while Dan was laying the table?",
         "prompt": "B: I ___ (make) tea while he was doing that.",
@@ -4520,11 +4715,12 @@
           "had been making": "“had been making” looks back from a past moment at the duration of an activity.",
           "made": "“made” reports an event in a finished past period.",
           "am making": "“am making” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "while Dan was laying the table"
       },
       {
         "skill": "Past Continuous",
-        "use": 2,
+        "rule": 2,
         "verb": "sleep",
         "context": "A: What were the dogs doing while it was snowing?",
         "prompt": "B: The dogs ___ by the fire while the snow was falling.",
@@ -4546,11 +4742,12 @@
           "are sleeping": "“are sleeping” puts us in the middle of an activity now or describes a current arrangement.",
           "had been sleeping": "“had been sleeping” looks back from a past moment at the duration of an activity.",
           "slept": "“slept” reports an event in a finished past period."
-        }
+        },
+        "clue": "while it was snowing"
       },
       {
         "skill": "Past Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "listen",
         "context": "A: What did the power cut interrupt?",
         "prompt": "B: We ___ (listen) to the news when the radio suddenly stopped.",
@@ -4560,11 +4757,12 @@
           "are listening": "“are listening” puts us in the middle of an activity now or describes a current arrangement.",
           "had been listening": "“had been listening” looks back from a past moment at the duration of an activity.",
           "listened": "“listened” reports an event in a finished past period."
-        }
+        },
+        "clue": "power cut interrupt"
       },
       {
         "skill": "Past Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "check",
         "context": "A: What was the accountant doing at eleven yesterday?",
         "prompt": "B: She ___ the figures at her desk at eleven.",
@@ -4586,11 +4784,12 @@
           "checked": "“checked” reports an event in a finished past period.",
           "is checking": "“is checking” puts us in the middle of an activity now or describes a current arrangement.",
           "had been checking": "“had been checking” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "at eleven yesterday"
       },
       {
         "skill": "Past Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "eat",
         "context": "A: Why was the box empty when you came home yesterday?",
         "prompt": "B: They ___ (eat) all the pizza before I got back.",
@@ -4600,11 +4799,12 @@
           "ate": "“ate” reports an event in a finished past period.",
           "have eaten": "“have eaten” connects a result or experience to the present.",
           "will have eaten": "“will have eaten” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "empty when you came home yesterday"
       },
       {
         "skill": "Past Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "finish",
         "context": "A: Were you free when your friend arrived last night?",
         "prompt": "B: I ___ my homework by the time she arrived.",
@@ -4626,11 +4826,12 @@
           "finished": "“finished” reports an event in a finished past period.",
           "have finished": "“have finished” connects a result or experience to the present.",
           "will have finished": "“will have finished” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "when your friend arrived last night"
       },
       {
         "skill": "Past Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "leave",
         "context": "A: Why couldn’t the police find him inside?",
         "prompt": "B: He ___ (leave) the building before the officers arrived.",
@@ -4640,11 +4841,12 @@
           "will have left": "“will have left” looks forward to a result already achieved by a future point.",
           "left": "“left” reports an event in a finished past period.",
           "has left": "“has left” connects a result or experience to the present."
-        }
+        },
+        "clue": "couldn’t the police find him"
       },
       {
         "skill": "Past Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "book",
         "context": "A: Why was the restaurant expecting you yesterday?",
         "prompt": "B: We ___ a table online the previous evening.",
@@ -4666,11 +4868,12 @@
           "have booked": "“have booked” connects a result or experience to the present.",
           "will have booked": "“will have booked” looks forward to a result already achieved by a future point.",
           "booked": "“booked” reports an event in a finished past period."
-        }
+        },
+        "clue": "expecting you yesterday"
       },
       {
         "skill": "Past Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "begin",
         "context": "A: Did you see the opening scene last night?",
         "prompt": "B: The film ___ (begin) by the time we got to our seats.",
@@ -4680,11 +4883,12 @@
           "has begun": "“has begun” connects a result or experience to the present.",
           "will have begun": "“will have begun” looks forward to a result already achieved by a future point.",
           "began": "“began” reports an event in a finished past period."
-        }
+        },
+        "clue": "opening scene last night"
       },
       {
         "skill": "Past Perfect",
-        "use": 2,
+        "rule": 2,
         "verb": "read",
         "context": "A: How did Lena know the ending before the film started?",
         "prompt": "B: She ___ the novel twice before we saw the film.",
@@ -4706,11 +4910,12 @@
           "read": "“read” reports an event in a finished past period.",
           "has read": "“has read” connects a result or experience to the present.",
           "will have read": "“will have read” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "before the film started"
       },
       {
         "skill": "Past Perfect",
-        "use": 2,
+        "rule": 2,
         "verb": "meet",
         "context": "A: Did you recognise anyone on last month’s tour?",
         "prompt": "B: I ___ (meet) the guide once before the trip.",
@@ -4720,11 +4925,12 @@
           "met": "“met” reports an event in a finished past period.",
           "have met": "“have met” connects a result or experience to the present.",
           "will have met": "“will have met” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "last month’s tour"
       },
       {
         "skill": "Past Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "sell",
         "context": "A: Why did you turn people away at the concert?",
         "prompt": "B: We ___ all the tickets by the time they arrived.",
@@ -4746,11 +4952,12 @@
           "sold": "“sold” reports an event in a finished past period.",
           "have sold": "“have sold” connects a result or experience to the present.",
           "will have sold": "“will have sold” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "turn people away at the concert"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "cycle",
         "context": "A: Why were you so tired when you reached the village?",
         "prompt": "B: I ___ (cycle) uphill for two hours before I got there.",
@@ -4760,11 +4967,12 @@
           "will have been cycling": "“will have been cycling” measures how long an activity will have been going on by a future point.",
           "was cycling": "“was cycling” shows what was in progress at a past moment.",
           "have been cycling": "“have been cycling” looks back from now at the time spent on an activity."
-        }
+        },
+        "clue": "so tired when you reached the village"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "study",
         "context": "A: How long had Mia been working before the lights failed?",
         "prompt": "B: She ___ in the library since breakfast.",
@@ -4786,11 +4994,12 @@
           "has been studying": "“has been studying” looks back from now at the time spent on an activity.",
           "will have been studying": "“will have been studying” measures how long an activity will have been going on by a future point.",
           "was studying": "“was studying” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "before the lights failed"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "play",
         "context": "A: Why were their gloves wet when they came inside?",
         "prompt": "B: They ___ (play) in the snow for hours.",
@@ -4800,11 +5009,12 @@
           "have been playing": "“have been playing” looks back from now at the time spent on an activity.",
           "will have been playing": "“will have been playing” measures how long an activity will have been going on by a future point.",
           "were playing": "“were playing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "gloves wet when they came inside"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "wait",
         "context": "A: How long had you been waiting when the flight was cancelled?",
         "prompt": "B: We ___ at the gate for three hours by then.",
@@ -4826,11 +5036,12 @@
           "were waiting": "“were waiting” shows what was in progress at a past moment.",
           "have been waiting": "“have been waiting” looks back from now at the time spent on an activity.",
           "will have been waiting": "“will have been waiting” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "when the flight was cancelled"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "repair",
         "context": "A: Why were your fingers oily at dinner yesterday?",
         "prompt": "B: I ___ (repair) the bike just before dinner.",
@@ -4840,11 +5051,12 @@
           "was repairing": "“was repairing” shows what was in progress at a past moment.",
           "have been repairing": "“have been repairing” looks back from now at the time spent on an activity.",
           "will have been repairing": "“will have been repairing” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "fingers oily at dinner yesterday"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "rehearse",
         "context": "A: How long had the cast been working when the director arrived?",
         "prompt": "B: The actors ___ the scene since six that morning.",
@@ -4866,11 +5078,12 @@
           "were rehearsing": "“were rehearsing” shows what was in progress at a past moment.",
           "have been rehearsing": "“have been rehearsing” looks back from now at the time spent on an activity.",
           "will have been rehearsing": "“will have been rehearsing” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "when the director arrived"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "dig",
         "context": "A: Why was he covered in soil when you met him?",
         "prompt": "B: He ___ (dig) a trench all morning before I saw him.",
@@ -4880,11 +5093,12 @@
           "will have been digging": "“will have been digging” measures how long an activity will have been going on by a future point.",
           "was digging": "“was digging” shows what was in progress at a past moment.",
           "has been digging": "“has been digging” looks back from now at the time spent on an activity."
-        }
+        },
+        "clue": "covered in soil"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "drive",
         "context": "A: Why were you so tense when you reached the hotel?",
         "prompt": "B: We ___ through fog for miles before we arrived.",
@@ -4906,11 +5120,12 @@
           "have been driving": "“have been driving” looks back from now at the time spent on an activity.",
           "will have been driving": "“will have been driving” measures how long an activity will have been going on by a future point.",
           "were driving": "“were driving” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "so tense when you reached the hotel"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "rain",
         "context": "A: Why was the pitch muddy at the start of yesterday’s match?",
         "prompt": "B: It ___ (rain) heavily for hours before kick-off.",
@@ -4920,11 +5135,12 @@
           "has been raining": "“has been raining” looks back from now at the time spent on an activity.",
           "will have been raining": "“will have been raining” measures how long an activity will have been going on by a future point.",
           "was raining": "“was raining” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "pitch muddy"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "teach",
         "context": "A: How long had you been there when the school closed?",
         "prompt": "B: I ___ at that school for twelve years by then.",
@@ -4946,11 +5162,12 @@
           "was teaching": "“was teaching” shows what was in progress at a past moment.",
           "have been teaching": "“have been teaching” looks back from now at the time spent on an activity.",
           "will have been teaching": "“will have been teaching” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "when the school closed"
       },
       {
         "skill": "Future Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "open",
         "context": "A: It’s hot in here. Can someone help?",
         "prompt": "B: I ___ (open) the window for you now.",
@@ -4960,11 +5177,12 @@
           "opened": "“opened” reports an event in a finished past period.",
           "open": "“open” describes a routine, a fact or a regular schedule.",
           "will have opened": "“will have opened” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "Can someone help"
       },
       {
         "skill": "Future Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "lend",
         "context": "A: I forgot my pen. What can I do?",
         "prompt": "B: I ___ you mine. Here you go.",
@@ -4986,11 +5204,12 @@
           "lent": "“lent” reports an event in a finished past period.",
           "lend": "“lend” describes a routine, a fact or a regular schedule.",
           "will have lent": "“will have lent” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "I forgot my pen"
       },
       {
         "skill": "Future Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "wait",
         "context": "A: I might be ten minutes late. Can you promise not to leave?",
         "prompt": "B: We ___ (wait) for you, I promise.",
@@ -5000,11 +5219,12 @@
           "have waited": "“have waited” connects a result or experience to the present.",
           "waited": "“waited” reports an event in a finished past period.",
           "wait": "“wait” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "promise"
       },
       {
         "skill": "Future Simple",
-        "use": 2,
+        "rule": 2,
         "verb": "tell",
         "context": "A: Will you let me know as soon as the scores are out?",
         "prompt": "B: I ___ you the result as soon as I hear, I promise.",
@@ -5026,11 +5246,12 @@
           "tell": "“tell” describes a routine, a fact or a regular schedule.",
           "have told": "“have told” connects a result or experience to the present.",
           "told": "“told” reports an event in a finished past period."
-        }
+        },
+        "clue": "as soon as the scores are out"
       },
       {
         "skill": "Future Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "bring",
         "context": "A: There aren’t enough seats. Who can help?",
         "prompt": "B: I ___ (bring) some chairs from next door right away.",
@@ -5040,11 +5261,12 @@
           "bring": "“bring” describes a routine, a fact or a regular schedule.",
           "will have brought": "“will have brought” looks forward to a result already achieved by a future point.",
           "brought": "“brought” reports an event in a finished past period."
-        }
+        },
+        "clue": "Who can help"
       },
       {
         "skill": "Future Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "enjoy",
         "context": "A: What do you think Ella will think of the surprise tickets?",
         "prompt": "B: She ___ the concert, I’m sure.",
@@ -5066,11 +5288,12 @@
           "enjoyed": "“enjoyed” reports an event in a finished past period.",
           "enjoys": "“enjoys” describes a routine, a fact or a regular schedule.",
           "will have enjoyed": "“will have enjoyed” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "What do you think"
       },
       {
         "skill": "Future Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "win",
         "context": "A: What’s your prediction for next season?",
         "prompt": "B: They ___ (win) the cup, I think.",
@@ -5080,11 +5303,12 @@
           "won": "“won” reports an event in a finished past period.",
           "win": "“win” describes a routine, a fact or a regular schedule.",
           "will have won": "“will have won” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "prediction for next season"
       },
       {
         "skill": "Future Simple",
-        "use": 0,
+        "rule": 0,
         "verb": "last",
         "context": "A: How much longer do you think we have before the phone dies?",
         "prompt": "B: The battery ___ another hour, I reckon.",
@@ -5106,11 +5330,12 @@
           "lasted": "“lasted” reports an event in a finished past period.",
           "lasts": "“lasts” describes a routine, a fact or a regular schedule.",
           "will have lasted": "“will have lasted” looks forward to a result already achieved by a future point."
-        }
+        },
+        "clue": "do you think"
       },
       {
         "skill": "Future Simple",
-        "use": 1,
+        "rule": 1,
         "verb": "take",
         "context": "A: The lift is broken. What are you going to do now?",
         "prompt": "B: I ___ (take) the stairs, then.",
@@ -5120,11 +5345,12 @@
           "will have taken": "“will have taken” looks forward to a result already achieved by a future point.",
           "took": "“took” reports an event in a finished past period.",
           "take": "“take” describes a routine, a fact or a regular schedule."
-        }
+        },
+        "clue": "The lift is broken"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "fly",
         "context": "A: Where will you be at noon tomorrow?",
         "prompt": "B: We ___ to Canada at that very moment.",
@@ -5146,11 +5372,12 @@
           "are flying": "“are flying” puts us in the middle of an activity now or describes a current arrangement.",
           "will have been flying": "“will have been flying” measures how long an activity will have been going on by a future point.",
           "were flying": "“were flying” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "at noon tomorrow"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "teach",
         "context": "A: Can I call you at nine tomorrow?",
         "prompt": "B: I ___ (teach) a class then, so please call later.",
@@ -5160,11 +5387,12 @@
           "am teaching": "“am teaching” puts us in the middle of an activity now or describes a current arrangement.",
           "will have been teaching": "“will have been teaching” measures how long an activity will have been going on by a future point.",
           "was teaching": "“was teaching” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "at nine tomorrow"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "drive",
         "context": "A: Why can’t Erin join the video call at six tomorrow?",
         "prompt": "B: She ___ to the airport at six.",
@@ -5186,11 +5414,12 @@
           "was driving": "“was driving” shows what was in progress at a past moment.",
           "is driving": "“is driving” puts us in the middle of an activity now or describes a current arrangement.",
           "will have been driving": "“will have been driving” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "at six tomorrow"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "have",
         "context": "A: What will the delegates be doing at one tomorrow?",
         "prompt": "B: They ___ (have) lunch with the organisers then.",
@@ -5200,11 +5429,12 @@
           "were having": "“were having” shows what was in progress at a past moment.",
           "are having": "“are having” puts us in the middle of an activity now or describes a current arrangement.",
           "will have been having": "“will have been having” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "at one tomorrow"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "sit",
         "context": "A: Where should I look for you during tomorrow’s show?",
         "prompt": "B: I ___ in the front row right by the stage.",
@@ -5226,11 +5456,12 @@
           "was sitting": "“was sitting” shows what was in progress at a past moment.",
           "am sitting": "“am sitting” puts us in the middle of an activity now or describes a current arrangement.",
           "will have been sitting": "“will have been sitting” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "during tomorrow’s show"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "train",
         "context": "A: What will the players be doing when we arrive tomorrow?",
         "prompt": "B: The team ___ (train) outdoors when you get here.",
@@ -5240,11 +5471,12 @@
           "will have been training": "“will have been training” measures how long an activity will have been going on by a future point.",
           "was training": "“was training” shows what was in progress at a past moment.",
           "is training": "“is training” puts us in the middle of an activity now or describes a current arrangement."
-        }
+        },
+        "clue": "when we arrive tomorrow"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "cross",
         "context": "A: Can I reach you at four tomorrow afternoon?",
         "prompt": "B: We ___ the channel then and the signal is poor.",
@@ -5266,11 +5498,12 @@
           "are crossing": "“are crossing” puts us in the middle of an activity now or describes a current arrangement.",
           "will have been crossing": "“will have been crossing” measures how long an activity will have been going on by a future point.",
           "were crossing": "“were crossing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "at four tomorrow afternoon"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "perform",
         "context": "A: Can Theo answer questions at eight tomorrow?",
         "prompt": "B: He ___ (perform) on stage at eight, halfway through his set.",
@@ -5280,11 +5513,12 @@
           "is performing": "“is performing” puts us in the middle of an activity now or describes a current arrangement.",
           "will have been performing": "“will have been performing” measures how long an activity will have been going on by a future point.",
           "was performing": "“was performing” shows what was in progress at a past moment."
-        }
+        },
+        "clue": "at eight tomorrow"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "run",
         "context": "A: What will you be doing this time on Sunday?",
         "prompt": "B: I ___ the half marathon at this time on Sunday.",
@@ -5306,11 +5540,12 @@
           "was running": "“was running” shows what was in progress at a past moment.",
           "am running": "“am running” puts us in the middle of an activity now or describes a current arrangement.",
           "will have been running": "“will have been running” measures how long an activity will have been going on by a future point."
-        }
+        },
+        "clue": "this time on Sunday"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "finish",
         "context": "A: Can we read the whole draft tomorrow afternoon?",
         "prompt": "B: I ___ (finish) the draft by lunchtime tomorrow.",
@@ -5320,11 +5555,12 @@
           "had finished": "“had finished” looks back at a completed event from a later past point.",
           "have finished": "“have finished” connects a result or experience to the present.",
           "will be finishing": "“will be finishing” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "whole draft tomorrow afternoon"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "leave",
         "context": "A: Can we meet the hikers at the campsite at noon tomorrow?",
         "prompt": "B: They ___ the camp by then. They set off at dawn.",
@@ -5346,11 +5582,12 @@
           "had left": "“had left” looks back at a completed event from a later past point.",
           "have left": "“have left” connects a result or experience to the present.",
           "will be leaving": "“will be leaving” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "at noon tomorrow"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "complete",
         "context": "A: Will Kim still be studying when we visit next May?",
         "prompt": "B: She ___ (complete) the course by the time we visit.",
@@ -5360,11 +5597,12 @@
           "will be completing": "“will be completing” shows an activity in progress at a particular future time.",
           "had completed": "“had completed” looks back at a completed event from a later past point.",
           "has completed": "“has completed” connects a result or experience to the present."
-        }
+        },
+        "clue": "when we visit next May"
       },
       {
         "skill": "Future Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "write",
         "context": "A: What will his total be when the new book comes out?",
         "prompt": "B: He ___ three books by that point.",
@@ -5386,11 +5624,12 @@
           "has written": "“has written” connects a result or experience to the present.",
           "will be writing": "“will be writing” shows an activity in progress at a particular future time.",
           "had written": "“had written” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "total be when the new book comes out"
       },
       {
         "skill": "Future Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "plant",
         "context": "A: What will the final count be after tomorrow’s planting session?",
         "prompt": "B: We ___ (plant) two hundred roses by closing time.",
@@ -5400,11 +5639,12 @@
           "have planted": "“have planted” connects a result or experience to the present.",
           "will be planting": "“will be planting” shows an activity in progress at a particular future time.",
           "had planted": "“had planted” looks back at a completed event from a later past point."
-        }
+        },
+        "clue": "final count"
       },
       {
         "skill": "Future Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "visit",
         "context": "A: Will this trip take you to your tenth country?",
         "prompt": "B: I ___ ten countries by the time I get back.",
@@ -5426,11 +5666,12 @@
           "had visited": "“had visited” looks back at a completed event from a later past point.",
           "have visited": "“have visited” connects a result or experience to the present.",
           "will be visiting": "“will be visiting” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "tenth country"
       },
       {
         "skill": "Future Perfect",
-        "use": 1,
+        "rule": 1,
         "verb": "sell",
         "context": "A: What milestone do you expect the bookshop to reach tomorrow?",
         "prompt": "B: The shop ___ (sell) a thousand copies by tomorrow evening.",
@@ -5440,11 +5681,12 @@
           "had sold": "“had sold” looks back at a completed event from a later past point.",
           "has sold": "“has sold” connects a result or experience to the present.",
           "will be selling": "“will be selling” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "milestone"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "reach",
         "context": "A: Will we still be inland at midday tomorrow?",
         "prompt": "B: The train ___ the coast by then.",
@@ -5466,11 +5708,12 @@
           "had reached": "“had reached” looks back at a completed event from a later past point.",
           "has reached": "“has reached” connects a result or experience to the present.",
           "will be reaching": "“will be reaching” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "at midday tomorrow"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "verb": "save",
         "context": "A: Can she afford the fees when term starts next year?",
         "prompt": "B: She ___ (save) enough for tuition by the start of term.",
@@ -5480,11 +5723,12 @@
           "will be saving": "“will be saving” shows an activity in progress at a particular future time.",
           "had saved": "“had saved” looks back at a completed event from a later past point.",
           "has saved": "“has saved” connects a result or experience to the present."
-        }
+        },
+        "clue": "when term starts next year"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "work",
         "context": "A: How long will you have been on the staff next April?",
         "prompt": "B: I ___ here for six years by then.",
@@ -5506,11 +5750,12 @@
           "have been working": "“have been working” looks back from now at the time spent on an activity.",
           "will be working": "“will be working” shows an activity in progress at a particular future time.",
           "had been working": "“had been working” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "next April"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "walk",
         "context": "A: Why will we be ready for a rest when we reach the river?",
         "prompt": "B: We ___ (walk) through the forest for five hours by then.",
@@ -5520,11 +5765,12 @@
           "have been walking": "“have been walking” looks back from now at the time spent on an activity.",
           "will be walking": "“will be walking” shows an activity in progress at a particular future time.",
           "had been walking": "“had been walking” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "ready for a rest when we reach the river"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "study",
         "context": "A: How long will Mara have been studying by next autumn?",
         "prompt": "B: She ___ medicine for four years by then.",
@@ -5546,11 +5792,12 @@
           "had been studying": "“had been studying” looks back from a past moment at the duration of an activity.",
           "has been studying": "“has been studying” looks back from now at the time spent on an activity.",
           "will be studying": "“will be studying” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "by next autumn"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "coach",
         "context": "A: How long will the coach have been in charge by May?",
         "prompt": "B: He ___ (coach) the team for ten seasons by then.",
@@ -5560,11 +5807,12 @@
           "had been coaching": "“had been coaching” looks back from a past moment at the duration of an activity.",
           "has been coaching": "“has been coaching” looks back from now at the time spent on an activity.",
           "will be coaching": "“will be coaching” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "by May"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "drive",
         "context": "A: Why will the drivers be exhausted when they get here tonight?",
         "prompt": "B: They ___ across the country for twelve hours by then.",
@@ -5586,11 +5834,12 @@
           "had been driving": "“had been driving” looks back from a past moment at the duration of an activity.",
           "have been driving": "“have been driving” looks back from now at the time spent on an activity.",
           "will be driving": "“will be driving” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "exhausted when they get here tonight"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "sail",
         "context": "A: How long will we have been at sea when we reach the next port?",
         "prompt": "B: We ___ (sail) north for a week by then.",
@@ -5600,11 +5849,12 @@
           "will be sailing": "“will be sailing” shows an activity in progress at a particular future time.",
           "had been sailing": "“had been sailing” looks back from a past moment at the duration of an activity.",
           "have been sailing": "“have been sailing” looks back from now at the time spent on an activity."
-        }
+        },
+        "clue": "when we reach the next port"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "practise",
         "context": "A: Why will your voice need a rest before tonight’s dinner?",
         "prompt": "B: I ___ my speech for hours by then.",
@@ -5626,11 +5876,12 @@
           "have been practising": "“have been practising” looks back from now at the time spent on an activity.",
           "will be practising": "“will be practising” shows an activity in progress at a particular future time.",
           "had been practising": "“had been practising” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "need a rest before tonight’s dinner"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "film",
         "context": "A: How long will the crew have been filming by Friday?",
         "prompt": "B: The crew ___ (film) in the desert for three weeks by then.",
@@ -5640,11 +5891,12 @@
           "has been filming": "“has been filming” looks back from now at the time spent on an activity.",
           "will be filming": "“will be filming” shows an activity in progress at a particular future time.",
           "had been filming": "“had been filming” looks back from a past moment at the duration of an activity."
-        }
+        },
+        "clue": "by Friday"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "verb": "rehearse",
         "context": "A: How long will the cast have been rehearsing by opening night?",
         "prompt": "B: They ___ together for two months by then.",
@@ -5666,11 +5918,12 @@
           "had been rehearsing": "“had been rehearsing” looks back from a past moment at the duration of an activity.",
           "have been rehearsing": "“have been rehearsing” looks back from now at the time spent on an activity.",
           "will be rehearsing": "“will be rehearsing” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "by opening night"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 1,
+        "rule": 1,
         "verb": "travel",
         "context": "A: Why will you want to stretch your legs when you arrive tomorrow?",
         "prompt": "B: I ___ (travel) by train for nine hours by then.",
@@ -5680,7 +5933,8 @@
           "had been travelling": "“had been travelling” looks back from a past moment at the duration of an activity.",
           "have been travelling": "“have been travelling” looks back from now at the time spent on an activity.",
           "will be travelling": "“will be travelling” shows an activity in progress at a particular future time."
-        }
+        },
+        "clue": "stretch your legs when you arrive tomorrow"
       }
     ]
   },
@@ -5691,7 +5945,7 @@
     "questions": [
       {
         "skill": "Present Simple",
-        "use": 0,
+        "rule": 0,
         "why": "The dots repeat on both sides of Now. Together they show a regular routine.",
         "timeline": "Present Simple",
         "answer": "Present Simple",
@@ -5706,11 +5960,12 @@
           "Present Continuous": "One bar crossing Now would show a single activity happening at this moment.",
           "Past Simple": "An isolated past event would sit entirely to the left of Now. This pattern continues into the future.",
           "Present Perfect": "A link back from Now would highlight a result or experience up to the present. The repeated dots extend beyond Now."
-        }
+        },
+        "clue": "dots repeat on both sides of Now"
       },
       {
         "skill": "Past Simple",
-        "use": 0,
+        "rule": 0,
         "why": "One dot to the left of Now shows a single past event, viewed as a whole.",
         "timeline": "Past Simple",
         "answer": "Past Simple",
@@ -5725,11 +5980,12 @@
           "Past Continuous": "A bar crossing a marked past moment would show an action in progress.",
           "Present Perfect": "A dashed curve to Now would link the past event to a present result.",
           "Past Perfect": "That would need another point in the past from which to look back at the event."
-        }
+        },
+        "clue": "One dot to the left of Now"
       },
       {
         "skill": "Future Simple",
-        "use": 0,
+        "rule": 0,
         "why": "One dot to the right of Now shows a future event viewed as a whole.",
         "timeline": "Future Simple",
         "answer": "Future Simple",
@@ -5744,11 +6000,12 @@
           "Future Continuous": "A bar crossing a future point would show an activity in progress then.",
           "Future Perfect": "That would place the dot before a second future point and link the two.",
           "Present Simple": "The routine diagram has repeated dots on both sides of Now. Here there is just one future event."
-        }
+        },
+        "clue": "One dot to the right of Now"
       },
       {
         "skill": "Present Continuous",
-        "use": 0,
+        "rule": 0,
         "why": "The bar crosses Now, showing an activity in progress at the moment of speaking.",
         "timeline": "Present Continuous",
         "answer": "Present Continuous",
@@ -5763,11 +6020,12 @@
           "Present Simple": "A regular habit would have repeated dots. This is a snapshot of one activity.",
           "Present Perfect Continuous": "A duration measured up to Now would have a dashed curve ending there.",
           "Past Continuous": "A past snapshot would put the whole bar and its reference point to the left of Now."
-        }
+        },
+        "clue": "bar crosses Now"
       },
       {
         "skill": "Past Continuous",
-        "use": 0,
+        "rule": 0,
         "why": "The bar crosses a marked point in the past. The action was already happening then and continued afterwards.",
         "timeline": "Past Continuous",
         "answer": "Past Continuous",
@@ -5782,11 +6040,12 @@
           "Past Simple": "A single dot would present the event as a whole. The marked time falls inside an activity.",
           "Past Perfect Continuous": "A dashed curve and a bar leading up to the past marker would emphasise duration before that moment.",
           "Present Continuous": "A present snapshot would place Now inside the bar. This activity lies entirely in the past."
-        }
+        },
+        "clue": "bar crosses a marked point in the past"
       },
       {
         "skill": "Future Continuous",
-        "use": 0,
+        "rule": 0,
         "why": "The future marker sits inside the bar. The activity will already be happening at that moment.",
         "timeline": "Future Continuous",
         "answer": "Future Continuous",
@@ -5801,11 +6060,12 @@
           "Future Simple": "One dot would present a whole future event. The marker here falls partway through it.",
           "Present Continuous": "A snapshot of what is happening now would put the bar across Now. Here the bar starts later.",
           "Future Perfect Continuous": "That diagram measures duration up to a future point. Here the marker falls in the middle of the activity."
-        }
+        },
+        "clue": "future marker sits inside the bar"
       },
       {
         "skill": "Present Perfect",
-        "use": 1,
+        "rule": 1,
         "why": "The dashed curve links an earlier event to Now. The focus is its present result.",
         "timeline": "Present Perfect",
         "answer": "Present Perfect",
@@ -5820,11 +6080,12 @@
           "Past Simple": "An isolated dot in the past would describe when the event happened. The curve adds a link to Now.",
           "Present Continuous": "A bar crossing Now would mean the action is happening as we speak.",
           "Present Perfect Continuous": "A bar would show time spent on an activity leading up to Now. The dot shows a result."
-        }
+        },
+        "clue": "dashed curve links an earlier event to Now"
       },
       {
         "skill": "Past Perfect",
-        "use": 0,
+        "rule": 0,
         "why": "The curve connects an earlier event to a later point, both before Now. The event was already complete at that point.",
         "timeline": "Past Perfect",
         "answer": "Past Perfect",
@@ -5839,11 +6100,12 @@
           "Past Simple": "A single past dot would report an event without looking back from another past point.",
           "Present Perfect": "The curve would end at Now. This one ends earlier.",
           "Past Perfect Continuous": "A bar would emphasise how long an activity lasted before the past marker. Here the earlier event is a dot."
-        }
+        },
+        "clue": "both before Now"
       },
       {
         "skill": "Future Perfect",
-        "use": 0,
+        "rule": 0,
         "why": "Both points are after Now. The curve shows a result that will already be complete by the later point.",
         "timeline": "Future Perfect",
         "answer": "Future Perfect",
@@ -5858,11 +6120,12 @@
           "Future Simple": "One future dot would simply predict an event. Here another future point sets a deadline.",
           "Future Continuous": "A bar crossing the future marker would show an activity still in progress at that time.",
           "Future Perfect Continuous": "A bar leading to the marker would measure time spent on an activity. The dot highlights completion."
-        }
+        },
+        "clue": "Both points are after Now"
       },
       {
         "skill": "Present Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "why": "The curve spans a bar leading up to Now. The focus is how long the activity has been going on.",
         "timeline": "Present Perfect Continuous",
         "answer": "Present Perfect Continuous",
@@ -5877,11 +6140,12 @@
           "Present Continuous": "A bar crossing Now without a curve would show what is happening this instant.",
           "Present Perfect": "A dot linked to Now would highlight a result. The bar focuses on time spent on an activity.",
           "Past Perfect Continuous": "A duration measured up to a past point would end to the left of Now."
-        }
+        },
+        "clue": "bar leading up to Now"
       },
       {
         "skill": "Past Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "why": "The curve spans a bar leading up to a past marker. It measures the time spent on an activity before that moment.",
         "timeline": "Past Perfect Continuous",
         "answer": "Past Perfect Continuous",
@@ -5896,11 +6160,12 @@
           "Past Continuous": "A bar crossing the marker would show what was happening then. Here the curve measures the duration leading up to it.",
           "Past Perfect": "A dot linked to a past marker would highlight a completed result. The bar highlights an ongoing activity.",
           "Present Perfect Continuous": "The curve would reach Now. Here its endpoint is in the past."
-        }
+        },
+        "clue": "bar leading up to a past marker"
       },
       {
         "skill": "Future Perfect Continuous",
-        "use": 0,
+        "rule": 0,
         "why": "The curve spans a bar leading up to a future marker. It shows how long an activity will have been going on by then.",
         "timeline": "Future Perfect Continuous",
         "answer": "Future Perfect Continuous",
@@ -5915,7 +6180,8 @@
           "Future Continuous": "A bar crossing the marker would show what will be happening then. The curve measures the duration leading up to it.",
           "Future Perfect": "A dot linked to a future marker would emphasise a completed result. The bar shows time spent on the activity.",
           "Present Perfect Continuous": "That duration would reach Now. Here the entire interval lies to the right of Now."
-        }
+        },
+        "clue": "bar leading up to a future marker"
       }
     ]
   }

@@ -18,7 +18,8 @@
         ],
         "clue": "last Saturday",
         "why": "The meeting happened on a specific day that is over.",
-        "contrast": "We do not use the Present Perfect with a finished time like last Saturday."
+        "contrast": "We do not use the Present Perfect with a finished time like last Saturday.",
+        "rule": 0
       },
       {
         "sentence": "I ___ (know) Sara since 2018, and we are still close friends.",
@@ -29,7 +30,8 @@
         ],
         "clue": "since 2018",
         "why": "Our friendship started in 2018 and continues today.",
-        "contrast": "Knew would put the relationship in a finished period."
+        "contrast": "Knew would put the relationship in a finished period.",
+        "rule": 2
       }
     ]
   },
@@ -52,7 +54,8 @@
         ],
         "clue": "with a loud bang",
         "why": "The balloon burst in one short moment during the meal.",
-        "contrast": "Was bursting would show a process. Here we hear one sudden bang."
+        "contrast": "Was bursting would show a process. Here we hear one sudden bang.",
+        "rule": 0
       },
       {
         "sentence": "When I walked in, Leo ___ (paint) the wall. He was only halfway through.",
@@ -63,7 +66,8 @@
         ],
         "clue": "only halfway through",
         "why": "Leo started before I arrived and was still busy when I saw him.",
-        "contrast": "Painted would present the job as a whole event, but I saw it in progress."
+        "contrast": "Painted would present the job as a whole event, but I saw it in progress.",
+        "rule": 0
       }
     ]
   },
@@ -86,7 +90,8 @@
         ],
         "clue": "As a rule",
         "why": "This is Tom's normal routine.",
-        "contrast": "Is walking would suggest a current trip or a temporary change."
+        "contrast": "Is walking would suggest a current trip or a temporary change.",
+        "rule": 0
       },
       {
         "sentence": "Please be quiet. The baby ___ (sleep) in the next room right now.",
@@ -97,7 +102,8 @@
         ],
         "clue": "right now",
         "why": "The baby is asleep at the moment we are speaking.",
-        "contrast": "Sleeps would tell us where the baby usually sleeps."
+        "contrast": "Sleeps would tell us where the baby usually sleeps.",
+        "rule": 0
       }
     ]
   },
@@ -120,7 +126,8 @@
         ],
         "clue": "All six are ready",
         "why": "We are counting the reports Nina has finished.",
-        "contrast": "Has been writing describes the work but does not tell us that she finished all six."
+        "contrast": "Has been writing describes the work but does not tell us that she finished all six.",
+        "rule": 1
       },
       {
         "sentence": "I ___ (write) this email for an hour, and I still haven't finished it.",
@@ -131,7 +138,8 @@
         ],
         "clue": "still haven't finished",
         "why": "The hour measures time spent working on one unfinished email.",
-        "contrast": "Have written this email would suggest the email is complete."
+        "contrast": "Have written this email would suggest the email is complete.",
+        "rule": 0
       }
     ]
   },
@@ -154,7 +162,8 @@
         ],
         "clue": "and then",
         "why": "Unlocking the door is the next step after taking out the key.",
-        "contrast": "Had unlocked would look back to an earlier step in the story."
+        "contrast": "Had unlocked would look back to an earlier step in the story.",
+        "rule": 1
       },
       {
         "sentence": "When we met again in 2020, we ___ (not see) each other since 2010.",
@@ -165,7 +174,8 @@
         ],
         "clue": "since 2010",
         "why": "We look back from our meeting in 2020 at the ten years before it.",
-        "contrast": "Did not see would fit a closed period like 2010 to 2020. Since links the start to our past meeting."
+        "contrast": "Did not see would fit a closed period like 2010 to 2020. Since links the start to our past meeting.",
+        "rule": 3
       }
     ]
   },
@@ -188,7 +198,8 @@
         ],
         "clue": "This is the first time",
         "why": "I am talking about my experience up to this moment.",
-        "contrast": "Had seen would fit a past point of view, such as that was the first time."
+        "contrast": "Had seen would fit a past point of view, such as that was the first time.",
+        "rule": 6
       },
       {
         "sentence": "By the time the shop closed yesterday, we ___ (sell) every bike.",
@@ -199,7 +210,8 @@
         ],
         "clue": "closed yesterday",
         "why": "All the bikes were gone before closing time yesterday.",
-        "contrast": "Have sold would count sales up to now. Our end point is yesterday."
+        "contrast": "Have sold would count sales up to now. Our end point is yesterday.",
+        "rule": 0
       }
     ]
   },
@@ -222,7 +234,8 @@
         ],
         "clue": "with five hours left",
         "why": "Noon falls inside the shift, so the work will still be in progress.",
-        "contrast": "Will have worked my shift would mean the whole shift is over."
+        "contrast": "Will have worked my shift would mean the whole shift is over.",
+        "rule": 0
       },
       {
         "sentence": "By noon tomorrow, even the last runner ___ (cross) the finish line, and the track will be empty.",
@@ -233,7 +246,8 @@
         ],
         "clue": "the track will be empty",
         "why": "We look back from noon at a race that will already be over.",
-        "contrast": "Will be crossing would put the last runner at the finish line at noon."
+        "contrast": "Will be crossing would put the last runner at the finish line at noon.",
+        "rule": 0
       }
     ]
   }
