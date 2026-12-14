@@ -10,12 +10,12 @@ function setup() {
     setItem:(k,v)=>data.set(k,v),
     removeItem:k=>data.delete(k)
   };
-  const app={extraModes:[],usageBank:{},localStorage,structuredClone};
+  const app={localStorage,structuredClone};
   app.window=app;
-  for (const id of ["theory","present","past","future","uses-present","uses-perfect",
-                    "uses-past","uses-future","speaking","visual-drills","alternatives-speaking",
-                    "alternatives-visual-drills","stats","backup"]) {
-    vm.runInNewContext(fs.readFileSync(require.resolve("../"+id+".js"),"utf8"),app);
+  require("../tools/banks.cjs").load(app);
+  for (const id of ["stats","backup"]) {
+
+    vm.runInNewContext(fs.readFileSync(require("./helpers/source.cjs")(id),"utf8"),app);
   }
   return {app,data};
 }
@@ -94,4 +94,12 @@ test("clear statistics preserves known marks, vocabulary, other sites and prefer
   assert.equal(data.get("tempo.grammar.articles.v1"),"[]");
   assert.deepEqual(JSON.parse(data.get("engapp.patterns.v1")),{history:[],marked:["x"]});
   for (const [k,v] of Object.entries(kept)) assert.equal(data.get(k),v);
+});
+
+test("older use attempts join Choose & Build in reports without changing storage",()=>{
+  const {app,data}=setup();
+  const old=JSON.stringify([{modeId:"use",questionId:"Present Simple-0-0",skill:"Present Simple",at:123,correct:false}]);
+  data.set(key,old);
+  assert.equal(app.tenseHistory()[0].modeId,"combine");
+  assert.equal(data.get(key),old);
 });

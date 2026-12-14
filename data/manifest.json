@@ -1,0 +1,29 @@
+{
+  "pairExtras": "tenses/pair-extras.json",
+  "lessons": "tenses/theory.json",
+  "comparisons": "tenses/comparisons.json",
+  "presentCases": "tenses/present.json",
+  "pastCases": "tenses/past.json",
+  "futureCases": "tenses/future.json",
+  "modes": "tenses/modes.json",
+  "transformBank": "tenses/transform-bank.json",
+  "useContrast": "tenses/use-contrast.json",
+  "combineCases": "tenses/combine.json",
+  "extraModes": "tenses/extra-modes.json",
+  "articles": "grammar/articles.json",
+  "conditionals": "grammar/conditionals.json",
+  "chunks": "vocabulary/chunks.json",
+  "patternTopics": "patterns/topics.json",
+  "patternModes": "patterns/kinds.json",
+  "patterns": [
+    "patterns/gerund.json",
+    "patterns/habits.json",
+    "patterns/adapt.json",
+    "patterns/future.json",
+    "patterns/advice.json",
+    "patterns/cause.json",
+    "patterns/modal.json",
+    "patterns/object.json",
+    "patterns/prep.json"
+  ]
+}

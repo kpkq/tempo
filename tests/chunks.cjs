@@ -1,7 +1,7 @@
 const assert = require("node:assert/strict");
 const { test } = require("node:test");
 const vm = require("node:vm");
-const source = require("node:fs").readFileSync(require.resolve("../chunk-engine.js"), "utf8");
+const source = require("node:fs").readFileSync(require.resolve("../src/vocabulary/chunk-engine.js"), "utf8");
 const ids = ["a", "b", "c", "d", "e", "f"];
 const chunks = ids.map(id => ({
   id, phrase: "take a break", meaning: "stop working for a short time",
@@ -163,4 +163,19 @@ test("mix keeps the daily cap specific to smart, including single-mode sessions"
   assert.deepEqual([...e.mix(ids, ["smart", "errors"], 5, 1)], ["a"]);
   assert.equal(e.mix(ids, ["smart", "new"], 5, 1).length, 5);
   assert.equal(e.mix(ids, ["new"], 5, 1).length, 5);
+});
+
+test("shared picker retains item histories through reload, filters marks and caps smart only", () => {
+  const { engine:e,boot,answer }=setup();
+  answer("a",false);
+  answer("a",true,true);
+  e.mark("b",true);
+  const restored=boot();
+  const picker={kind:"smart",select:rows=>{
+    assert.equal(rows.length,1);
+    assert.deepEqual([...rows[0].history].map(a=>[a.correct,a.hinted]),[[false,false],[true,true]]);
+    return rows;
+  }};
+  assert.deepEqual([...restored.select(ids,picker,1)],["a"]);
+  assert.equal(restored.select(ids,{kind:"all",select:rows=>rows},1).length,5);
 });

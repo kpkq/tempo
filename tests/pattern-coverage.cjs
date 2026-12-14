@@ -1,10 +1,6 @@
 // Run with node tests/pattern-coverage.cjs
-const fs = require("node:fs");
-const path = require("node:path");
 global.window = global;
-require("../pattern-data.js");
-const html = fs.readFileSync(path.join(__dirname, "../index.html"), "utf8");
-const scripts = [...html.matchAll(/<script\b[^>]*\bsrc=["'](?:\.\/)?(vp-[\w-]+\.js)["']/gi)].map(m => m[1]);
+require("../tools/banks.cjs").load(window);
 let errors = 0;
 function check(ok, label, detail) {
   if (!ok) {
@@ -12,16 +8,6 @@ function check(ok, label, detail) {
     errors++;
   }
   return ok;
-}
-check(new Set(scripts).size === scripts.length, "index.html", "duplicate data script");
-for (const file of scripts) {
-  const before = patterns.length;
-  try {
-    require("../" + file);
-    check(patterns.length > before, file, "no patterns registered");
-  } catch (e) {
-    check(false, file, e.message.split("\n")[0]);
-  }
 }
 const topics = ["gerund", "habits", "adapt", "future", "advice", "cause", "modal", "object", "prep"];
 const base = ["choose", "build", "meaning", "situation", "transform", "builder", "dialogue"];
@@ -32,9 +18,9 @@ const counts = new Map(), ids = new Set(), prompts = new Map(), totals = new Map
 check(patterns.length === 65, "Expected 65 patterns, got", patterns.length);
 check(new Set(patterns.filter(p=>p.topic==="gerund").map(p=>p.verb)).size === 30, "Verb Sorting", "Expected 30 verbs");
 check(Object.keys(patternTopics).length === 9, "Expected 9 topics, got", Object.keys(patternTopics).length);
-for (const mode of [...base, "sort", "same", "smart"]) check(filled(patternModes[mode]), mode, "missing mode");
+for (const mode of [...base, "sort", "same"]) check(filled(patternModes[mode]), mode, "missing task kind");
 for (const p of patterns) {
-  for (const field of ["id", "topic", "title", "level", "rule", "example", "wrong", "tip"]) {
+  for (const field of ["id", "topic", "title", "level", "rule", "example", "guide", "wrong", "tip"]) {
     check(filled(p[field]), p.id, "invalid " + field);
   }
   check(!ids.has(p.id), p.id, "duplicate id");

@@ -1,6 +1,6 @@
 const {test} = require("node:test");
 const assert = require("node:assert/strict");
-const lookup = require("../dictionary");
+const lookup = require("../src/vocabulary/dictionary");
 
 test("word glosses handle inflections, apostrophes, and unknown text", () => {
   assert.equal(lookup("Ferry"), "паром");

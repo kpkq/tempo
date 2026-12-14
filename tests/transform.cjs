@@ -3,8 +3,7 @@ const assert = require("node:assert/strict");
 
 test("transformation tiles reproduce all original answers with distinct distractors", () => {
   const app = global.window = { extraModes: [] };
-  require("../corrections.js");
-  require("../transform-bank.js");
+  require("../tools/banks.cjs").load(window);
   const questions = app.extraModes.find(mode => mode.id === "transform").questions;
   assert.equal(questions.length, 14);
   assert.deepEqual(Object.keys(app.transformBank).sort(), questions.map(q => q.prompt).sort());

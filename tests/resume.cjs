@@ -1,7 +1,7 @@
 const {test} = require("node:test");
 const assert = require("node:assert/strict");
 const vm = require("node:vm");
-const code = require("node:fs").readFileSync(require.resolve("../resume.js"), "utf8");
+const code = require("node:fs").readFileSync(require.resolve("../src/tenses/resume.js"), "utf8");
 
 function device() {
   const values = new Map();
@@ -72,4 +72,19 @@ test("malformed checkpoints and single mistake retries cannot replace a live pra
   assert.equal(api.open("practice", pair).index, 1);
   values.set([...values.keys()][0], "{");
   assert.equal(api.open("practice", pair).index, 0);
+});
+
+test("a filtered session resumes its saved queue even when no new candidates match", () => {
+  const {values} = device();
+  const window = {practiceModes:[{id:"use"}]};
+  const location = {hash:"#mode/use/errors/5"};
+  const localStorage = {getItem:k => values.get(k),setItem:(k,v) => values.set(k,v)};
+  vm.runInNewContext(code,{window,location,localStorage});
+  window.tenseResume.open("practice",queue).advance(1);
+  const resumed = window.tenseResume.open("practice",[]);
+  assert.equal(resumed.index,1);
+  assert.equal(resumed.queue.length,3);
+  assert.equal(resumed.score,1);
+  location.hash = "#mode/use/review/10";
+  assert.equal(window.tenseResume.open("practice",[]),undefined);
 });

@@ -1,0 +1,161 @@
+[
+  {
+    "id": "cause-have-something-done",
+    "topic": "cause",
+    "title": "Have something done",
+    "level": "B1",
+    "rule": "Use have + object + past participle when you arrange for someone else to do a job.",
+    "example": "I had my bike repaired.",
+    "wrong": "I had my bike repair.",
+    "guide": "I arranged the work, the bike received it and someone else did the repair. Had puts the arrangement in the past.",
+    "tip": "Change have to show the time. The object receives the action, so use repaired even for a job you arrange every week.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "A cleaner comes every Friday. We have our windows ___ then.",
+        "answer": "washed",
+        "why": "The cleaner washes the windows, so the windows go before washed.",
+        "choices": [
+          "wash",
+          "washed",
+          "washing"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The dentist saw me yesterday. I ___ my teeth checked. (have, past simple)",
+        "answer": "had",
+        "why": "Yesterday puts have in the past simple, had.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Nina had her wedding dress made by a local designer. Who made it?",
+        "answer": "The designer",
+        "why": "Nina arranged the work and the designer made the dress.",
+        "choices": [
+          "Nina",
+          "The designer",
+          "A wedding guest"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "A technician will do the work. Complete with have and install. We will ___. (a new alarm)",
+        "answer": "have a new alarm installed",
+        "why": "After will, use have. The alarm receives the action.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "A barber cuts Leo's hair every month. Rewrite with have. Leo ___ every month.",
+        "answer": "has his hair cut",
+        "why": "Leo takes has. Cut has the same form as its past participle.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with We. Use have in the past simple to say a shop framed our photo for us.",
+        "answer": "We had our photo framed.",
+        "why": "Our photo goes between had and framed because the shop did the work.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Do you print the menus yourself?\nB: No, I ___ at a print shop.",
+        "answer": "have them printed",
+        "why": "Them refers to the menus that the shop prints.",
+        "choices": [
+          "have printed them myself",
+          "have them print",
+          "have them printed"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "cause-get-something-done",
+    "topic": "cause",
+    "title": "Get something done",
+    "level": "B1",
+    "rule": "Use get + object + past participle to talk informally about arranging a service or making sure a job is finished.",
+    "example": "We got the lock changed.",
+    "wrong": "We got the lock change.",
+    "guide": "The lock comes before changed because it received the action. The sentence leaves the locksmith unnamed.",
+    "tip": "Compare get the mechanic to check the car and get the car checked. The mechanic acts and the car receives the action.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Can you get this key ___ at the shop?",
+        "answer": "copied",
+        "why": "The shop copies the key. Use copied after the object.",
+        "choices": [
+          "copied",
+          "copy",
+          "to copy"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "I got my boots ___ before the hike. (repair)",
+        "answer": "repaired",
+        "why": "The boots received the repair, so use the past participle.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I finally got the kitchen painted. What is certain?",
+        "answer": "The painting is finished.",
+        "why": "Get can stress the result without saying who held the brush.",
+        "choices": [
+          "I painted it alone.",
+          "The painting is finished.",
+          "I only bought the paint."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your phone battery is dead. Ask a shop about a service using get and replace. Can I ___ here?",
+        "answer": "get my phone battery replaced",
+        "why": "After can, use get followed by the battery and replaced.",
+        "choices": [],
+        "accept": [
+          "get my battery replaced",
+          "get the battery replaced",
+          "get the phone battery replaced"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "A tailor shortened my jeans for me. Rewrite with get in the past simple. I ___.",
+        "answer": "got my jeans shortened",
+        "why": "Got shows past time and shortened describes the change to the jeans.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with They. Use get in the past simple to say a garage fixed their van for them.",
+        "answer": "They got their van fixed.",
+        "why": "Their van is the object of the service, so it comes before fixed.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Is your passport still out of date?\nB: No, I ___ last week.",
+        "answer": "got it renewed",
+        "why": "The passport office renewed it. Last week calls for got.",
+        "choices": [
+          "get it renewed",
+          "got it to renew",
+          "got it renewed"
+        ],
+        "accept": []
+      }
+    ]
+  }
+]

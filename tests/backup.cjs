@@ -1,7 +1,7 @@
 ﻿const {test}=require("node:test");
 const assert=require("node:assert/strict");
 const vm=require("node:vm");
-const code=require("node:fs").readFileSync(require.resolve("../backup.js"),"utf8");
+const code=require("node:fs").readFileSync(require.resolve("../src/progress/backup.js"),"utf8");
 
 function device() {
   const values=new Map();
@@ -69,4 +69,18 @@ test("storage failure rolls back completed writes",()=>{
   localStorage.setItem=(k,v)=>{if(++n===3)throw Error("quota");write(k,v)};
   assert.throws(()=>api.apply(b,"replace"),/restored/);
   assert.deepEqual([...values],[["tempo.chunkTrainer.dailyLimit","9"]]);
+});
+
+test("merging dated phrase attempts preserves both devices without duplicating them",()=>{
+  const {api,values}=device();
+  const local={...chunk,history:[{at:100,correct:false}]};
+  values.set(chunkKey,JSON.stringify({items:[["one",local]]}));
+  const backup=api.read();
+  backup.data.chunks.items=[["one",{...chunk,last:200,correct:1,history:[{at:200,correct:true}]}]];
+  api.apply(backup,"merge");
+  api.apply(backup,"merge");
+  const merged=JSON.parse(values.get(chunkKey)).items[0][1];
+  assert.equal(merged.attempts,2);
+  assert.equal(merged.correct,1);
+  assert.deepEqual(merged.history.map(a=>a.at),[100,200]);
 });

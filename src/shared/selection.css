@@ -1,0 +1,18 @@
+.tense-controls {margin-top:20px}
+.task-picker.card {padding:clamp(14px,3vw,22px);min-width:0;font-size:15px}
+.task-picker .tp-count {display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:16px;padding-bottom:16px}
+.task-picker [role=group] {display:flex;gap:8px;flex-wrap:wrap}
+.task-picker > [role=group] {margin-top:10px}
+.task-picker.card button {padding:7px 13px;border:1px solid #d6d7e8;border-radius:20px;background:white;color:#44476a;min-width:42px;font-size:14px;font-weight:600;line-height:1.45;font-variant-numeric:tabular-nums}
+.task-picker.card button:hover {border-color:var(--accent)}
+.task-picker.card button[aria-pressed=true] {color:white;background:var(--accent);border-color:var(--accent)}
+.task-picker.card .tp-help {margin:12px 0;color:var(--muted);font-size:14px}
+.task-picker .tp-bar {display:flex;gap:2px;height:10px;border-radius:10px;overflow:hidden}
+.task-picker .tp-bar:empty {background:#f0f2f7}
+.task-picker .tp-key {display:flex;flex-wrap:wrap;gap:5px 16px;color:var(--muted);font-size:13px;margin-top:8px}
+.task-picker .tp-key span::before {content:"";display:inline-block;width:9px;height:9px;background:var(--dot);border-radius:50%;margin-right:6px}
+@media(max-width:520px) {
+  .task-picker > [role=group] {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .task-picker.card button {min-height:42px;padding:8px}
+  .task-picker.card .tp-count button {padding:7px 12px}
+}

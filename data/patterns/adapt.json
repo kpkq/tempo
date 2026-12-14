@@ -1,0 +1,269 @@
+[
+  {
+    "id": "adapt-be-used-to",
+    "topic": "adapt",
+    "title": "Be used to doing",
+    "level": "B1",
+    "rule": "Use be used to + noun or -ing form when something feels normal or familiar.",
+    "example": "I am used to working nights.",
+    "guide": "Am tells you how I feel now. Working nights already feels normal to me.",
+    "wrong": "I am used to work nights.",
+    "tip": "Here to is a preposition. Change be to show when something felt familiar, and keep the following action in the -ing form.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The noise never bothers me. I am used to ___ above a busy shop.",
+        "answer": "living",
+        "why": "After am used to, the activity takes the -ing form.",
+        "choices": [
+          "live",
+          "living",
+          "lived"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use be, used and drive in the present. After ten years in London, Mia ___ on the left.",
+        "answer": "is used to driving",
+        "why": "Mia takes is. Driving on the left now feels familiar.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I'm used to speaking in public. What does the speaker mean?",
+        "answer": "Speaking to an audience feels normal.",
+        "why": "The speaker describes familiarity with public speaking.",
+        "choices": [
+          "I have stopped giving talks.",
+          "Speaking to an audience feels normal.",
+          "I am about to give my first talk."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Long queues feel normal to your group. Use be, used and wait in the present. We ___ in line.",
+        "answer": "are used to waiting",
+        "why": "We takes are, and waiting names the familiar experience.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with be and used. Sharing a room felt normal to Kim then. → Back then, Kim ___ a room.",
+        "answer": "was used to sharing",
+        "why": "Was puts the feeling of familiarity in the past.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Say that early starts feel normal now. Start with I, use the full present form of be, used, get up and early.",
+        "answer": "I am used to getting up early.",
+        "why": "Getting up names the familiar activity. Get doubles its final t before -ing.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Does travelling alone still worry Sam?\nB: No, he ___ it now. It feels completely normal.",
+        "answer": "is used to",
+        "why": "It refers to travelling alone, which now feels familiar.",
+        "choices": [
+          "used to",
+          "is used to",
+          "is used"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "We still cycle in heavy traffic every day. It already feels completely normal. We ___ in heavy traffic.",
+        "answer": "are used to cycling",
+        "why": "The routine continues and the adjustment is complete.",
+        "choices": [
+          "used to cycle",
+          "are getting used to cycling",
+          "are used to cycling"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "adapt-get-used-to",
+    "topic": "adapt",
+    "title": "Get used to doing",
+    "level": "B1",
+    "rule": "Use get used to + noun or -ing form for the change from unfamiliar to familiar.",
+    "example": "She is getting used to wearing glasses.",
+    "guide": "Is getting shows a change in progress. Wearing glasses feels a little more natural each day.",
+    "wrong": "She is getting used to wear glasses.",
+    "tip": "Getting shows a change in progress. Got can describe a completed change. The action after to still needs -ing.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "It took us a month to get used to ___ in the heat.",
+        "answer": "training",
+        "why": "Training names the activity that gradually became easier.",
+        "choices": [
+          "train",
+          "trained",
+          "training"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use get, used and cook in the present continuous. Tom ___ for one.",
+        "answer": "is getting used to cooking",
+        "why": "Is getting shows an ongoing change in Tom's routine.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I finally got used to sleeping on the train. What changed?",
+        "answer": "Sleeping on the train became normal for me.",
+        "why": "Finally marks the end of a period of adjustment.",
+        "choices": [
+          "I stopped sleeping on trains.",
+          "Sleeping on the train became normal for me.",
+          "I still find it just as strange."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Reassure a new colleague about video calls. Use get, used and speak. You'll soon ___ on camera.",
+        "answer": "get used to speaking",
+        "why": "After will, use get. Speaking is the skill that will feel more natural.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite using the past simple of get and used. Eating late became normal for us. → We ___ late.",
+        "answer": "got used to eating",
+        "why": "Got expresses the change. Eating names the new routine.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Describe an ongoing adjustment. Start with They, use the full present continuous of get, then used, work and together.",
+        "answer": "They are getting used to working together.",
+        "why": "Are getting describes a process that is still happening.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: How's the new flat?\nB: The street is still a bit loud, but I'm slowly ___ the noise.",
+        "answer": "getting used to",
+        "why": "Slowly points to gradual progress with a new sound.",
+        "choices": [
+          "used to",
+          "getting used to",
+          "getting use to"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "It's my first week at sea. I still feel strange, but each night is easier. I ___ on a boat.",
+        "answer": "am getting used to sleeping",
+        "why": "Each night is easier shows that adjustment is still in progress.",
+        "choices": [
+          "am used to sleeping",
+          "used to sleep",
+          "am getting used to sleeping"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "adapt-used-to-do",
+    "topic": "adapt",
+    "title": "Used to do or be used to doing?",
+    "level": "B2",
+    "rule": "Use used to + base verb for something you did before and have stopped doing. Be used to describes familiarity and get used to describes a change in familiarity.",
+    "example": "I used to work from home, but now I go to the office.",
+    "guide": "But now marks the change. Work describes the old routine and go describes the new one.",
+    "wrong": "I used to working from home, but now I go to the office.",
+    "tip": "Look for a contrast between then and now. Without be or get, the past habit takes a base verb after to.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Eva ___ a paper diary, but now she only uses an app.",
+        "answer": "used to keep",
+        "why": "Eva has replaced her old habit with a digital one.",
+        "choices": [
+          "is getting used to keeping",
+          "used to keep",
+          "is used to keeping"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use used and ride for a former routine. Before I bought a car, I ___ a scooter to work.",
+        "answer": "used to ride",
+        "why": "The speaker recalls an earlier way of travelling. Ride stays in the base form.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Leo used to teach online. How does this differ from saying that online teaching feels familiar to him?",
+        "answer": "It describes a former job or routine.",
+        "why": "Used to followed by teach looks back at what Leo did.",
+        "choices": [
+          "It describes a former job or routine.",
+          "It says he feels comfortable teaching online now.",
+          "It says he is slowly gaining confidence."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You gave up coffee last year. Describe your previous habit using used and drink. I ___ three cups a day.",
+        "answer": "used to drink",
+        "why": "Giving up coffee ended the habit of drinking three cups daily.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with used. We regularly rented a cottage, but we no longer do. → We ___ a cottage.",
+        "answer": "used to rent",
+        "why": "The past routine has ended, so rent follows used to directly.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Describe a former hobby with used. Start with My uncle, then use paint and portraits.",
+        "answer": "My uncle used to paint portraits.",
+        "why": "Paint is the base verb for the hobby the uncle has given up.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Do you still bake your own bread?\nB: No. I ___ it every Sunday, but now I buy it.",
+        "answer": "used to bake",
+        "why": "The speaker has switched from baking to buying bread.",
+        "choices": [
+          "am used to baking",
+          "used to bake",
+          "am getting used to baking"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "I haven't played tennis for years. I ___ twice a week, though.",
+        "answer": "used to play",
+        "why": "The long break rules out a current routine or an ongoing adjustment.",
+        "choices": [
+          "am getting used to playing",
+          "am used to playing",
+          "used to play"
+        ],
+        "accept": []
+      }
+    ]
+  }
+]

@@ -14,8 +14,10 @@ function setup(data=new Map()) {
   const app={document:{createElement:element},chunks:[],scrollTo(){},
     localStorage:{getItem:key=>data.get(key),setItem:(key,value)=>data.set(key,value)}};
   app.window=app;
-  for(const name of ["conditionals","grammar","library","stats"])
-    vm.runInNewContext(fs.readFileSync(require.resolve("../"+name+".js"),"utf8"),app);
+  require("../tools/banks.cjs").load(app);
+  app.chunks = [];
+  for (const name of ["grammar","library","stats"])
+    vm.runInNewContext(fs.readFileSync(require("./helpers/source.cjs")(name),"utf8"),app);
   return {app,root:element()};
 }
 
@@ -24,13 +26,43 @@ test("all six conditional types have five distinct choices with aligned feedback
   assert.equal(app.conditionals.length,6);
   for(const section of app.conditionals){
     assert.equal(section.questions.length,5);
+    for (const key of ["mood","when","then","note"]) assert.ok(section.timeline[key]?.trim());
     for(const q of section.questions){
+      assert.match(q.verb,/^(?:not )?[a-z]+$/);
       assert.equal(q.options.length,5);
       assert.equal(new Set(q.options).size,5);
       assert.equal(q.errors.length,5);
       assert.ok(q.options[q.answer]);
       q.errors.forEach((reason,i)=>assert.equal(Boolean(reason),i!==q.answer));
     }
+  }
+});
+
+test("lesson links, mixed answers and weak-question links use the same question history",()=>{
+  const {app,root}=setup();
+  vm.runInNewContext(fs.readFileSync(require("./helpers/source.cjs")("selection"),"utf8"),app);
+  const groups=[];
+  app.taskPicker.mount=(_,options)=>({
+    ...options,
+    select(rows){
+      const selected=app.taskPicker.pick(rows,this.kind,this.length);
+      groups.push({kind:this.kind,rows,selected});
+      return selected;
+    }
+  });
+  for (const topic of ["articles","conditionals"]) {
+    const [lesson]=app[topic];
+    const question=lesson.questions[0].sentence;
+    app.recordGrammar(topic,lesson.id,false,{question,mixed:true});
+    app.renderGrammar(root,topic,"practice",lesson.id);
+    const focused=groups.at(-1);
+    assert.ok(focused.rows.every(row=>row.s===lesson));
+    assert.equal(focused.selected.length,Math.min(5,lesson.questions.length));
+    app.renderGrammar(root,topic,"practice","difficult");
+    const weak=groups.at(-1);
+    assert.equal(weak.kind,"difficult");
+    assert.equal(weak.selected.length,1);
+    assert.equal(weak.selected[0].q.sentence,question);
   }
 });
 

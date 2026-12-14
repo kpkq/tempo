@@ -1,9 +1,9 @@
 // Run with node tests/cases.cjs from the project root.
 const assert = require("node:assert/strict");
 global.window = global;
-for (const file of ["practice", "theory", "comparisons", "present", "past", "future", "integration"]) {
-  require("../" + file + ".js");
-}
+require("../tools/banks.cjs").load(window);
+require("../src/tenses/practice.js");
+require("../src/tenses/integration.js");
 const cases = { ...presentCases, ...pastCases, ...futureCases };
 const names = lessons.map(l => l.name);
 assert.deepEqual(Object.keys(cases).sort(), names.slice().sort());
@@ -40,7 +40,8 @@ for (const [skill, rows] of Object.entries(cases)) {
   const topics = new Set();
   for (const row of rows) {
     const [sentence, clue, form, rival, other] = row;
-    assert.equal(row.length, 12, sentence);
+    assert.equal(row.length, 13, sentence);
+    assert.ok(row[12] === null || lesson.uses[row[12]], sentence);
     const verb = sentence.match(/___ \(([a-z]+)\)/)[1];
     const topic = row[11];
     assert.ok(!verbs.has(verb), skill + " repeats " + verb);
@@ -50,7 +51,7 @@ for (const [skill, rows] of Object.entries(cases)) {
     const key = sentence.toLowerCase().replace(/___ \([^)]+\)/, "").replace(/[^a-z]+/g, " ");
     assert.ok(!situations.has(key), sentence);
     situations.add(key);
-    assert.ok(row.every(s => typeof s === "string" && s.trim()), sentence);
+    assert.ok(row.slice(0,12).every(s => typeof s === "string" && s.trim()), sentence);
     assert.ok(!sentences.has(sentence), sentence);
     sentences.add(sentence);
     const parts = sentence.split(/___ \([^)]+\)/);

@@ -1,0 +1,92 @@
+const {test} = require("node:test");
+const assert = require("node:assert/strict");
+const vm = require("node:vm");
+const fs = require("node:fs");
+const app = {localStorage:{getItem:()=>null}};
+app.window = app;
+require("../tools/banks.cjs").load(app);
+for (const name of ["irregular", "practice", "integration", "skills", "selection"]) {
+  vm.runInNewContext(fs.readFileSync(require("./helpers/source.cjs")(name), "utf8"), app);
+}
+app.prepareSkills();
+const {pick, state, tenseRows} = app.taskPicker;
+const answer = (day, correct = true) => ({at: new Date(2026, 2, day, 12).getTime(), correct});
+
+test("difficult items clear only after three separate unassisted days since the last error", () => {
+  const history = [answer(1,false), answer(2), answer(2), {...answer(3),hinted:true}, answer(4)];
+  assert.equal(state(history).days,2);
+  assert.equal(state(history).difficult,true);
+  history.push(answer(5));
+  assert.equal(state(history).learned,true);
+  assert.equal(state(history).difficult,false);
+  history.push(answer(6,false));
+  assert.equal(state(history).days,0);
+  assert.equal(state(history).lastError,true);
+});
+
+test("smart allocates disjoint sets and fills spare slots without duplicates", () => {
+  const rows = Array.from({length:60}, (_,id)=>({id,history:id < 20 ? [] : [answer(1,id >= 40)]}));
+  const chosen = pick(rows,"smart",10);
+  assert.equal(chosen.filter(r=>!r.history.length).length,2);
+  assert.equal(chosen.filter(r=>state(r.history).difficult).length,3);
+  assert.equal(chosen.filter(r=>r.history[0]?.correct).length,5);
+  assert.equal(pick(rows,"review",30).length,30);
+  assert.equal(pick(rows,"errors",30).length,20);
+  assert.equal(pick(rows,"new",30).length,20);
+  assert.equal(new Set(pick(rows.slice(0,20),"smart",30)).size,20);
+});
+
+test("tense session limit covers all modes together and matches both styles of saved question ID", () => {
+  app.tenseHistory = () => [];
+  const rows = tenseRows();
+  assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
+  for (const n of [5,10,20,30]) {
+    const queue = pick(rows,"smart",n);
+    assert.equal(queue.length,n);
+    assert.equal(new Set(queue.map(r=>r.mode.id)).size,4);
+  }
+  const missed = rows.slice(0,4).map(r=>({...answer(1,false),questionId:r.id}));
+  app.tenseHistory = () => missed;
+  assert.equal(pick(tenseRows(),"difficult",10).length,4);
+  assert.equal(pick(tenseRows(),"errors",10).length,4);
+  assert.equal(pick(tenseRows({modes:app.practiceModes.slice(1,2)}),"new",10).length,10);
+});
+
+test("practice from a lesson respects the tense and optional use before applying the limit",()=>{
+  app.tenseHistory=()=>[];
+  const lesson=encodeURIComponent("Present Perfect");
+  const rows=tenseRows({lesson});
+  assert.ok(rows.length>10);
+  assert.ok(rows.every(({q})=>(q.tenses?.[q.answer] || q.skill)==="Present Perfect"));
+  const group=tenseRows({lesson,use:"2"});
+  assert.ok(group.length>=10);
+  assert.ok(group.every(({q,mode})=>mode.id==="combine" && q.use===2));
+  assert.equal(pick(group,"smart",5).length,5);
+});
+
+test("the four live formats have full coverage and migrated answers keep their original ID",()=>{
+  const question=app.combineCases.find(q=>q.id==="Present Simple-0-0");
+  app.tenseHistory=()=>[{modeId:"use",questionId:question.id,...answer(1,false)}];
+  const rows=tenseRows();
+  assert.equal(rows.length,852);
+  const review=pick(rows,"errors",5);
+  assert.equal(review.length,1);
+  assert.equal(review[0].mode.id,"combine");
+  assert.equal(review[0].q.form,"collects");
+  assert.equal(review[0].q.options.length,4);
+  for (const id of ["meaning","qa","situation"]) {
+    const subset=rows.filter(r=>r.mode.id===id);
+    assert.equal(subset.length,120);
+    for(const lesson of app.lessons) {
+      assert.equal(subset.filter(({q})=>(q.tenses?.[q.answer]||q.skill)===lesson.name).length,10,lesson.name);
+    }
+    for (const {q} of subset) {
+      if(id==="meaning"){
+        assert.equal(q.tenses.length,4);
+        assert.equal(new Set(q.options).size,4);
+        assert.ok(q.options[q.answer] && q.forms[q.answer] && q.why);
+        q.forms.forEach((f,i)=>{if (i!==q.answer) assert.ok(q.errors[f],q.sentence)});
+      }
+    }
+  }
+});

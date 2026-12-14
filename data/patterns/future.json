@@ -1,0 +1,245 @@
+[
+  {
+    "id": "future-going-to",
+    "topic": "future",
+    "title": "Be going to",
+    "level": "B1",
+    "rule": "Use am, is or are + going to + base verb for a plan you have already made or a prediction based on evidence you can see now.",
+    "example": "We are going to rent a flat.",
+    "wrong": "We are going to renting a flat.",
+    "guide": "The speakers have already decided to rent. We takes are, and rent gives the planned action.",
+    "tip": "Going stays the same. Match be to the subject and keep the action verb in its base form.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Look at those black clouds! It ___ rain.",
+        "answer": "is going to",
+        "why": "The clouds are evidence for the prediction. It takes is.",
+        "choices": [
+          "are going to",
+          "is going to",
+          "is going"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use GO for a plan and include LEARN. I ___ Spanish this summer.",
+        "answer": "am going to learn",
+        "why": "I takes am, and learn follows going to.",
+        "accept": [
+          "'m going to learn"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "That shelf is bending. It's going to break! What is the speaker doing?",
+        "answer": "Predicting a result from what they see",
+        "why": "The bend in the shelf is a visible warning sign.",
+        "choices": [
+          "Announcing a repair plan",
+          "Reporting past damage",
+          "Predicting a result from what they see"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The twins have bought paint and chosen a colour. Describe their plan with GO and PAINT. They ___ the kitchen.",
+        "answer": "are going to paint",
+        "why": "They have already made the decision, and the plural subject takes are.",
+        "accept": [
+          "'re going to paint"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite our plan using GO and OPEN. We plan to open a café. → We ___ a café.",
+        "answer": "are going to open",
+        "why": "Going to open expresses the existing plan to start a business.",
+        "accept": [
+          "'re going to open"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "State Mia's plan to study law. Start with Mia and use GO for her plan.",
+        "answer": "Mia is going to study law.",
+        "why": "Mia takes is. Study comes directly after going to.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Why have you packed your boots?\nB: I ___ hiking with Ben on Saturday. We've booked a cabin.",
+        "answer": "am going to go",
+        "why": "The booking shows a plan. The second go belongs to the phrase go hiking.",
+        "choices": [
+          "am going to going",
+          "am going to go",
+          "going to go"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "future-about-to",
+    "topic": "future",
+    "title": "Be about to",
+    "level": "B1",
+    "rule": "Use be about to + base verb when something will happen very soon, often within seconds.",
+    "example": "The film is about to start.",
+    "wrong": "The film is about starting.",
+    "guide": "Imagine the lights going down in the cinema. The film will start any moment.",
+    "tip": "About to means almost now. For a timetable with an exact time, use due to instead.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Stand back! The doors ___ close.",
+        "answer": "are about to",
+        "why": "Use are for the two doors. The warning means they will close any moment.",
+        "choices": [
+          "are about",
+          "is about to",
+          "are about to"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use ABOUT and RING. The school bell ___.",
+        "answer": "is about to ring",
+        "why": "One bell takes is. After about to, use ring.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I was about to call you when you knocked. What happened first?",
+        "answer": "You knocked before I made the call.",
+        "why": "The knock interrupted me just before I started the call.",
+        "choices": [
+          "You knocked before I made the call.",
+          "I finished the call before you knocked.",
+          "You knocked during our call."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The referee has the whistle at her lips. Use ABOUT and BLOW. She ___ the whistle.",
+        "answer": "is about to blow",
+        "why": "Her position shows that the action is only a moment away.",
+        "accept": [
+          "'s about to blow"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use ABOUT and LEAVE. We will leave any second. → We ___.",
+        "answer": "are about to leave",
+        "why": "Any second signals an immediate departure.",
+        "accept": [
+          "'re about to leave"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Warn that the baby will cry any moment. Start with The baby and use ABOUT.",
+        "answer": "The baby is about to cry.",
+        "why": "The baby takes is, followed by about to and the base verb cry.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Can I ask you a quick question?\nB: Make it quick. My phone ___ die. It's at one per cent.",
+        "answer": "is about to",
+        "why": "The battery is nearly empty, so the phone could switch off in seconds.",
+        "choices": [
+          "is about to",
+          "is about for",
+          "is about"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "future-due-to",
+    "topic": "future",
+    "title": "Be due to",
+    "level": "B2",
+    "rule": "Use be due to + base verb for an event expected at a particular time, often according to a schedule.",
+    "example": "The ferry is due to arrive at noon.",
+    "wrong": "The ferry is due to arriving at noon.",
+    "guide": "At noon gives the expected arrival time. The ferry could still be late.",
+    "tip": "Look at what follows due to. A verb can describe a scheduled event. A noun in due to fog gives a reason.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "According to the programme, the awards ceremony ___ begin at eight.",
+        "answer": "is due to",
+        "why": "The programme gives a planned start time for one ceremony.",
+        "choices": [
+          "is due to",
+          "are due to",
+          "is due for"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use DUE and LAND. Both flights ___ before midnight.",
+        "answer": "are due to land",
+        "why": "Use are for the two flights and land for the scheduled action.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "The report is due to come out on Friday. What do we know?",
+        "answer": "Friday is the expected publication date.",
+        "why": "Due to come out gives an expected date without guaranteeing publication.",
+        "choices": [
+          "It came out last Friday.",
+          "Friday is the expected publication date.",
+          "Publication has been cancelled."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The clinic has booked your appointment for ten. Use DUE and SEE. You ___ Dr Green at ten.",
+        "answer": "are due to see",
+        "why": "The booking sets the time when you are expected to see the doctor.",
+        "accept": [
+          "'re due to see"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with DUE. The bridge is scheduled to reopen in May. → The bridge ___ in May.",
+        "answer": "is due to reopen",
+        "why": "The expected reopening is in May, so due to introduces reopen.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Give the scheduled finish time for the match. Start with The match, use DUE and FINISH, and end with at six.",
+        "answer": "The match is due to finish at six.",
+        "why": "Is due to finish links the match to its expected end time.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: When can we expect the guests?\nB: Their travel plans say they ___ arrive at four.",
+        "answer": "are due to",
+        "why": "Use are with they. The travel plans give an expected arrival time.",
+        "choices": [
+          "are due for",
+          "due to",
+          "are due to"
+        ],
+        "accept": []
+      }
+    ]
+  }
+]

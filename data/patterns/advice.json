@@ -1,0 +1,319 @@
+[
+  {
+    "id": "advice-would-rather",
+    "topic": "advice",
+    "title": "Would rather",
+    "level": "B1",
+    "rule": "Use would rather + base verb to say what you prefer to do. Introduce the other option with than.",
+    "example": "I would rather walk than wait.",
+    "wrong": "I would rather to walk than wait.",
+    "guide": "Walk and wait are the two options. The speaker puts the preferred one before than.",
+    "tip": "For a negative preference, put not after rather. In I'd rather, 'd means would.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I'd rather ___ a window than turn on the fan.",
+        "answer": "open",
+        "why": "The speaker will do the action, so rather takes the base verb open.",
+        "choices": [
+          "to open",
+          "open",
+          "opening"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use RATHER and STAY in the full form. We ___ indoors tonight.",
+        "answer": "would rather stay",
+        "why": "Would rather introduces the group's own preference, followed by stay.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I'd rather read than watch TV. Which activity is my first choice?",
+        "answer": "Reading",
+        "why": "The preferred activity comes before than.",
+        "choices": [
+          "Watching TV",
+          "Neither activity",
+          "Reading"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You want to keep your salary private. Decline politely using RATHER, NOT and SAY. I ___.",
+        "answer": "would rather not say",
+        "why": "Not goes immediately before say to express a polite refusal.",
+        "accept": [
+          "'d rather not say"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use RATHER. I would prefer to take the stairs. → I ___ the stairs.",
+        "answer": "would rather take",
+        "why": "Take loses the infinitive marker to after would rather.",
+        "accept": [
+          "'d rather take"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Say you prefer to cook instead of ordering pizza. Start with I, use RATHER and compare the two actions with THAN.",
+        "answer": "I would rather cook than order pizza.",
+        "why": "Cook and order are parallel base verbs on either side of than.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Shall I send you a voice message?\nB: Thanks, but I'd rather ___ the details in writing.",
+        "answer": "have",
+        "why": "B is expressing a personal preference, so have follows rather directly.",
+        "choices": [
+          "having",
+          "to have",
+          "have"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "advice-had-better",
+    "topic": "advice",
+    "title": "Had better",
+    "level": "B1",
+    "rule": "Use had better + base verb for strong advice about a specific situation. There is often a risk if you ignore it.",
+    "example": "You had better hurry.",
+    "wrong": "You had better to hurry.",
+    "guide": "Imagine the last bus is leaving soon. The risk of missing it makes hurry urgent.",
+    "tip": "Had stays the same for every subject, even when the advice concerns the future. In you'd better, 'd means had.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The last bus leaves in five minutes. We'd better ___ now.",
+        "answer": "run",
+        "why": "Missing the bus is a real risk. Better takes the base verb run.",
+        "choices": [
+          "running",
+          "to run",
+          "run"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Give strong advice with BETTER and SAVE. Use the full form. You ___ your work before the update.",
+        "answer": "had better save",
+        "why": "Had better save warns that the update could cause a loss of work.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "You'd better keep the receipt in case the shoes don't fit. Why keep it?",
+        "answer": "You may need it to return the shoes.",
+        "why": "The advice highlights a possible problem if you lose the receipt.",
+        "choices": [
+          "You may need it to return the shoes.",
+          "The shop requires you to buy another pair.",
+          "The shoes are definitely too small."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The floor is wet. Warn the children using BETTER, NOT and RUN. You ___ in here.",
+        "answer": "had better not run",
+        "why": "Put not after better to warn against an action that could cause a fall.",
+        "accept": [
+          "'d better not run"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Make the advice stronger with BETTER. We should book now or lose our seats. → We ___ now or lose our seats.",
+        "answer": "had better book",
+        "why": "The risk of losing the seats makes had better appropriate.",
+        "accept": [
+          "'d better book"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Warn Sam to check the address. Begin with Sam as the subject and use the full form with BETTER.",
+        "answer": "Sam had better check the address.",
+        "why": "Even with Sam as the subject, use had and the base verb check.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: The library closes in ten minutes, and this book is due today.\nB: Then you ___ take it back now or you'll get a fine.",
+        "answer": "had better",
+        "why": "The possible fine explains why B gives urgent advice.",
+        "choices": [
+          "would better",
+          "had better",
+          "had better to"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "advice-prefer-doing",
+    "topic": "advice",
+    "title": "Prefer doing to doing",
+    "level": "B1",
+    "rule": "Use prefer + verb-ing + to + verb-ing to compare two activities. Put the activity you like more first.",
+    "example": "I prefer swimming to running.",
+    "wrong": "I prefer swimming to run.",
+    "guide": "Swimming and running name two activities. Using the same form on both sides of to makes the comparison clear.",
+    "tip": "To connects the two activities here. It is a preposition, so use an -ing form after it.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I prefer cycling ___ driving in heavy traffic.",
+        "answer": "to",
+        "why": "To connects cycling with the less attractive option, driving.",
+        "choices": [
+          "than",
+          "to",
+          "from"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Compare two activities using PREFER, READ and WRITE in that order. Use two -ing forms. I ___.",
+        "answer": "prefer reading to writing",
+        "why": "Reading comes first because it is the favourite. Write drops its final e before -ing.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Leo prefers working alone to working in a team. Which job would suit him better?",
+        "answer": "A job he can do independently",
+        "why": "Working alone comes before to, so it is Leo's first choice.",
+        "choices": [
+          "A job that requires constant teamwork",
+          "A job he can do independently"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your friends enjoy camping more than staying in hotels. Use PREFER and CAMP. They ___ staying in hotels.",
+        "answer": "prefer camping to",
+        "why": "Camping is their favourite, and to introduces the alternative.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use PREFER with two -ing forms. Ana likes singing more than dancing. → Ana ___.",
+        "answer": "prefers singing to dancing",
+        "why": "Ana takes prefers. Singing stays first, and to replaces the comparison with more than.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Compare two activities with PREFER and two -ing forms. Start with We. Your first choice is to bake bread and your second is to buy it.",
+        "answer": "We prefer baking bread to buying it.",
+        "why": "Baking bread is the first choice. Buying it follows the preposition to.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Do you usually call your cousins?\nB: No, I prefer texting them to ___ them.",
+        "answer": "calling",
+        "why": "Calling matches texting because both activities are linked by the preposition to.",
+        "choices": [
+          "call",
+          "called",
+          "calling"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "advice-rather-someone-did",
+    "topic": "advice",
+    "title": "Would rather someone did",
+    "level": "B2",
+    "rule": "Use would rather + another subject + past simple to say what you want someone else to do now or in the future.",
+    "example": "I'd rather you came tomorrow.",
+    "wrong": "I'd rather you to come tomorrow.",
+    "guide": "I have the preference and you will act. Tomorrow shows that came refers to a future visit.",
+    "tip": "The past form makes the request less direct. For a negative request, put didn't + base verb after the second subject.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I'd rather you ___ my laptop without asking. Please check with me first.",
+        "answer": "didn't use",
+        "why": "The speaker wants someone else to avoid an action, so use didn't plus use.",
+        "choices": [
+          "not to use",
+          "didn't used",
+          "didn't use"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use the past form of BRING. We'd rather Max ___ his own lunch tomorrow.",
+        "answer": "brought",
+        "why": "Max is the person doing the action. The past form of bring is brought, even for tomorrow.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I'd rather you sat here next to me. What does the speaker mean?",
+        "answer": "I would like you to sit here now.",
+        "why": "Sat expresses a present preference about the listener's action.",
+        "choices": [
+          "I remember where you sat yesterday.",
+          "I would like you to sit here now.",
+          "I want to sit in your seat."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You want your neighbour to turn the music down now. Complete the polite request with YOU and the past form of TURN. I'd rather ___ the music down.",
+        "answer": "you turned",
+        "why": "You names the person who controls the music. Turned makes the request indirect.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use RATHER and the past simple. I would prefer Ben to drive tonight. → I ___ tonight.",
+        "answer": "would rather Ben drove",
+        "why": "Ben is the new subject, so to drive changes to the past form drove.",
+        "accept": [
+          "'d rather Ben drove"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Ask indirectly for a call tomorrow. Start with I, use RATHER with you as the second subject and CALL in the past simple. End with me tomorrow.",
+        "answer": "I would rather you called me tomorrow.",
+        "why": "Called follows the second subject you. Tomorrow makes the future meaning clear.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Shall I tell everyone about the surprise?\nB: I'd rather you ___ it a secret until Friday.",
+        "answer": "kept",
+        "why": "B wants A to keep the secret, so the second subject you takes the past form kept.",
+        "choices": [
+          "kept",
+          "to keep",
+          "keeping"
+        ],
+        "accept": []
+      }
+    ]
+  }
+]

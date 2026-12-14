@@ -1,0 +1,3872 @@
+[
+  {
+    "id": "gerund-enjoy",
+    "topic": "gerund",
+    "title": "enjoy doing",
+    "level": "B1",
+    "verb": "enjoy",
+    "category": "doing",
+    "rule": "Use enjoy + -ing to say that an activity gives you pleasure.",
+    "example": "I enjoy baking bread.",
+    "wrong": "I enjoy to bake bread.",
+    "guide": "Ask what gives me pleasure. Baking bread names the activity, so baking follows enjoy.",
+    "tip": "Even when enjoy is in the past, the activity keeps its -ing form.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Mia enjoys ___ portraits.",
+        "answer": "drawing",
+        "why": "Drawing names the activity Mia likes. Enjoy takes the -ing form.",
+        "choices": [
+          "to draw",
+          "drawing",
+          "draw"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "We enjoyed ___ the old town. (explore)",
+        "answer": "exploring",
+        "why": "Drop the final e in explore before adding -ing after enjoyed.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Leo enjoys working alone. How does he feel about it?",
+        "answer": "He likes it.",
+        "why": "Enjoy tells us that working alone is pleasant for Leo.",
+        "choices": [
+          "He finds it stressful.",
+          "He likes it.",
+          "He would prefer a team."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your friend asks why you cycle to work. Say you like the exercise. I enjoy ___ to work. (cycle)",
+        "answer": "cycling",
+        "why": "Cycling is the activity you enjoy. Cycle loses its final e before -ing.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with enjoy. Cooking for friends is fun for me. → I ___ for friends.",
+        "answer": "enjoy cooking",
+        "why": "Use enjoy cooking to express the pleasure you get from cooking.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a question with do. Ask whether you enjoy reading comics. Start with Do you.",
+        "answer": "Do you enjoy reading comics?",
+        "why": "Do comes before you. The main verb stays in its base form and reading follows enjoy.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: How was your first day at school?\nB: Great! I really enjoyed ___ my classmates.",
+        "answer": "meeting",
+        "why": "Enjoyed takes meeting even though the first day is over.",
+        "choices": [
+          "meet",
+          "to meet",
+          "meeting"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence describes a hobby correctly?",
+        "answer": "They enjoy hiking.",
+        "why": "Hiking follows enjoy in the -ing form.",
+        "choices": [
+          "They enjoy to hike.",
+          "They enjoy hiking.",
+          "They enjoy hike."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "enjoy",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use enjoy + -ing to say that an activity gives you pleasure. I enjoy baking bread."
+      }
+    ]
+  },
+  {
+    "id": "gerund-avoid",
+    "topic": "gerund",
+    "title": "avoid doing",
+    "level": "B1",
+    "verb": "avoid",
+    "category": "doing",
+    "rule": "Use avoid + -ing when you take care to keep an action from happening.",
+    "example": "I avoid driving at night.",
+    "wrong": "I avoid to drive at night.",
+    "guide": "Driving at night is what I try to keep out of my routine. At night tells you when I avoid driving.",
+    "tip": "Avoid already means you try to stay away from something. Adding a negative can reverse your meaning.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Please avoid ___ the wet paint.",
+        "answer": "touching",
+        "why": "Touching is the action you should keep from doing. It follows avoid.",
+        "choices": [
+          "touching",
+          "touch",
+          "to touch"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "How can we avoid ___ time? (waste)",
+        "answer": "wasting",
+        "why": "Use the -ing form after avoid. Waste drops its final e.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I avoid checking my phone during meals. What do I try to do?",
+        "answer": "Leave my phone alone while I eat.",
+        "why": "Avoid checking means making an effort to leave the phone alone.",
+        "choices": [
+          "Check my phone before each bite.",
+          "Leave my phone alone while I eat.",
+          "Use my phone to order food."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The baby is asleep. Explain why you whisper. I want to avoid ___ her up. (wake)",
+        "answer": "waking",
+        "why": "Want takes to avoid. The next verb depends on avoid, so use waking.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with avoid. We try to stay off busy roads. → We ___ busy roads. (use)",
+        "answer": "avoid using",
+        "why": "Avoid using expresses a deliberate effort to stay off those roads.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Give a short instruction. Start with Avoid and use make + the same mistake.",
+        "answer": "Avoid making the same mistake.",
+        "why": "Start the instruction with avoid and change make to making.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Why did you book online?\nB: To avoid ___ in line.",
+        "answer": "waiting",
+        "why": "To introduces the purpose. After avoid, the action is waiting.",
+        "choices": [
+          "wait",
+          "waiting",
+          "to wait"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Choose the correct sentence about a daily habit.",
+        "answer": "I avoid eating late.",
+        "why": "Eating names the action the speaker tries to avoid.",
+        "choices": [
+          "I avoid eat late.",
+          "I avoid to eat late.",
+          "I avoid eating late."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "avoid",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use avoid + -ing when you take care to keep an action from happening. I avoid driving at night."
+      }
+    ]
+  },
+  {
+    "id": "gerund-suggest",
+    "topic": "gerund",
+    "title": "suggest doing",
+    "level": "B1",
+    "verb": "suggest",
+    "category": "doing",
+    "rule": "Use suggest + -ing to put forward an idea when it is clear who could act on it.",
+    "example": "I suggest taking a taxi.",
+    "wrong": "I suggest to take a taxi.",
+    "guide": "Taking a taxi is the proposed plan. The listener can work out from the conversation who will take it.",
+    "tip": "To name the person, use a clause such as I suggest you take a taxi. Avoid suggest you to take.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Our guide suggested ___ the castle first.",
+        "answer": "visiting",
+        "why": "The guide proposed an activity, so use visiting after suggested.",
+        "choices": [
+          "visit",
+          "to visit",
+          "visiting"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "I suggest ___ the bill equally. (split)",
+        "answer": "splitting",
+        "why": "Double the final t in split when adding -ing after suggest.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Nina suggested moving the meeting to Friday. What did Nina do?",
+        "answer": "She proposed a new day.",
+        "why": "Suggested introduces an idea. The group may still need to agree.",
+        "choices": [
+          "She confirmed the change.",
+          "She proposed a new day.",
+          "She cancelled the meeting."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your group needs a quiet place to study. Offer an idea. I suggest ___ the library. (try)",
+        "answer": "trying",
+        "why": "Use trying after suggest to offer the library as an option.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite as a suggestion with suggest. Let's order pizza. → I ___ pizza.",
+        "answer": "suggest ordering",
+        "why": "Suggest ordering presents the same idea as Let's order.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Report Ben's idea in the past. Start with Ben and use suggest + rent + a boat.",
+        "answer": "Ben suggested renting a boat.",
+        "why": "Suggested carries the past tense. Renting describes Ben's idea.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: The printer still won't work.\nB: I'd suggest ___ it.",
+        "answer": "restarting",
+        "why": "Would keeps suggest in the base form. Restarting is the proposed action.",
+        "choices": [
+          "restarting",
+          "to restart",
+          "restart"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence gives advice about a popular restaurant correctly?",
+        "answer": "We suggest booking ahead.",
+        "why": "Booking follows suggest directly and names the proposed action.",
+        "choices": [
+          "We suggest to book ahead.",
+          "We suggest booking ahead.",
+          "We suggest book ahead."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "suggest",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use suggest + -ing to put forward an idea when it is clear who could act on it. I suggest taking a taxi."
+      }
+    ]
+  },
+  {
+    "id": "gerund-decide",
+    "topic": "gerund",
+    "title": "decide to do",
+    "level": "B1",
+    "verb": "decide",
+    "category": "to do",
+    "rule": "Use decide + to + base verb to say which action someone chooses.",
+    "example": "We decided to stay home.",
+    "wrong": "We decided staying home.",
+    "guide": "Decided tells you when we made the choice. To stay tells you what we chose.",
+    "tip": "For a choice against an action, put not before to. Decide not to go means you chose to stay away.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "After the interview, I decided ___ the job.",
+        "answer": "to accept",
+        "why": "To accept gives the action you chose after the interview.",
+        "choices": [
+          "accepting",
+          "to accept",
+          "accept"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Has Eva decided ___ the team? (join)",
+        "answer": "to join",
+        "why": "Has decided is followed by to and the base form join.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Sam decided not to sell his bike. What was his choice?",
+        "answer": "To keep the bike.",
+        "why": "Not before to sell shows that Sam chose against selling.",
+        "choices": [
+          "To keep the bike.",
+          "To find a buyer.",
+          "To decide later."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The tickets cost too much. Tell a friend about your choice. We decided ___ to the festival. (not go)",
+        "answer": "not to go",
+        "why": "Put not before the infinitive to go to show the negative choice.",
+        "choices": [],
+        "accept": [
+          "to not go"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use decided. We chose the train for our trip. → We ___ the train. (take)",
+        "answer": "decided to take",
+        "why": "Decided to take expresses the choice of transport in the past.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Ask a past simple question. Start with Did and use Tom + decide + move + abroad.",
+        "answer": "Did Tom decide to move abroad?",
+        "why": "Did carries the past tense, so use decide followed by to move.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Which dress did you pick?\nB: I decided ___ the blue one.",
+        "answer": "to buy",
+        "why": "To buy tells us what the speaker chose to do.",
+        "choices": [
+          "buy",
+          "buying",
+          "to buy"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly reports a choice about a scholarship?",
+        "answer": "She decided to apply.",
+        "why": "The choice is expressed with decided and the to-infinitive to apply.",
+        "choices": [
+          "She decided applying.",
+          "She decided apply.",
+          "She decided to apply."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "decide",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use decide + to + base verb to say which action someone chooses. We decided to stay home."
+      }
+    ]
+  },
+  {
+    "id": "gerund-promise",
+    "topic": "gerund",
+    "title": "promise to do",
+    "level": "B1",
+    "verb": "promise",
+    "category": "to do",
+    "rule": "Use promise + to + base verb to give your word that you will do something.",
+    "example": "I promise to call tonight.",
+    "wrong": "I promise calling tonight.",
+    "guide": "I am giving my word now. To call names the action I will take tonight.",
+    "tip": "The person making the promise is the one who will act. Use promise not to for an action you agree to avoid.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Max promised ___ my book on Monday.",
+        "answer": "to return",
+        "why": "Max gave his word about a future action, so use to return.",
+        "choices": [
+          "to return",
+          "returning",
+          "return"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Do you promise ___ the truth? (tell)",
+        "answer": "to tell",
+        "why": "Do forms the question. Promise still needs to before tell.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Rosa promised to feed our cat. Who gave their word, and who will feed the cat?",
+        "answer": "Rosa promised and she will feed it.",
+        "why": "Rosa is the subject of promised and the person responsible for feeding the cat.",
+        "choices": [
+          "We promised and Rosa will feed it.",
+          "Rosa promised and we will feed it.",
+          "Rosa promised and she will feed it."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "A friend shares a secret. Give your word. I promise ___ anyone. (not tell)",
+        "answer": "not to tell",
+        "why": "Not before to tell makes this a promise to keep quiet.",
+        "choices": [],
+        "accept": [
+          "to not tell"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Report this with promised. Liz said, “I'll help you, I give you my word.” → Liz ___ me.",
+        "answer": "promised to help",
+        "why": "Liz made the promise and offered the help, so use promised to help.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a present simple statement. Start with I and use promise + keep + your secret.",
+        "answer": "I promise to keep your secret.",
+        "why": "To keep states exactly what the speaker promises.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Can I borrow your car?\nB: Only if you promise ___ carefully.",
+        "answer": "to drive",
+        "why": "The condition asks for a commitment, expressed by promise to drive.",
+        "choices": [
+          "driving",
+          "to drive",
+          "drive"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly describes a commitment to a team?",
+        "answer": "He promised to attend every game.",
+        "why": "To attend names the action he committed to.",
+        "choices": [
+          "He promised to attend every game.",
+          "He promised attending every game.",
+          "He promised attend every game."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "promise",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use promise + to + base verb to give your word that you will do something. I promise to call tonight."
+      }
+    ]
+  },
+  {
+    "id": "gerund-manage",
+    "topic": "gerund",
+    "title": "manage to do",
+    "level": "B1",
+    "verb": "manage",
+    "category": "to do",
+    "rule": "Use manage + to + base verb when someone succeeds in doing something difficult.",
+    "example": "We managed to catch the last bus.",
+    "wrong": "We managed catching the last bus.",
+    "guide": "We caught the last bus. Managed to suggests there was a real chance we would miss it.",
+    "tip": "Tried tells us about the effort. Managed to tells us the effort succeeded. Didn't manage to means it failed.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Despite the noise, I managed ___ asleep.",
+        "answer": "to fall",
+        "why": "To fall completes managed and shows that sleep finally came.",
+        "choices": [
+          "fall",
+          "falling",
+          "to fall"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Did you manage ___ the file? (recover)",
+        "answer": "to recover",
+        "why": "Use to recover after manage to ask whether the attempt succeeded.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Jo managed to open the jar. What happened?",
+        "answer": "She got it open.",
+        "why": "Managed to means she succeeded even though the lid was difficult to move.",
+        "choices": [
+          "She gave up.",
+          "She got it open.",
+          "She only planned to try."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The hotel was almost full, but you got a room. Report your success. I managed ___ a room. (book)",
+        "answer": "to book",
+        "why": "To book gives the result you achieved despite the lack of rooms.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with managed. They succeeded in fixing the leak. → They ___ the leak.",
+        "answer": "managed to fix",
+        "why": "Succeeded in takes fixing. Managed takes the infinitive to fix.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Ask a question starting with How did. Use you + manage + solve + the puzzle.",
+        "answer": "How did you manage to solve the puzzle?",
+        "why": "Did takes the base form manage. To solve describes the difficult achievement.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Did you speak to Dana?\nB: No, I didn't manage ___ her.",
+        "answer": "to reach",
+        "why": "Didn't manage to reach means the attempt to contact Dana failed.",
+        "choices": [
+          "to reach",
+          "reach",
+          "reaching"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly describes a difficult climb?",
+        "answer": "We managed to reach the top.",
+        "why": "Managed to reach confirms that the climbers got to the top.",
+        "choices": [
+          "We managed reaching the top.",
+          "We managed to reach the top.",
+          "We managed reach the top."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "manage",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use manage + to + base verb when someone succeeds in doing something difficult. We managed to catch the last bus."
+      }
+    ]
+  },
+  {
+    "id": "gerund-begin",
+    "topic": "gerund",
+    "title": "begin doing / to do",
+    "level": "B2",
+    "verb": "begin",
+    "category": "both",
+    "rule": "Begin can take an -ing form or a to-infinitive. Both usually describe the same first moment of an activity.",
+    "example": "It began to rain.",
+    "wrong": "It began rain.",
+    "guide": "It began raining describes the same change in the weather. Began carries the past tense in both versions.",
+    "tip": "It began raining works too. After is beginning, the to-infinitive usually sounds more natural because it avoids two -ing forms together.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The audience began ___ as the curtain fell.",
+        "answer": "clapping",
+        "why": "Began can take clapping or to clap. Only clapping appears here.",
+        "choices": [
+          "clap",
+          "clapping",
+          "to clapping"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The snow began ___ at noon. (melt)",
+        "answer": "to melt",
+        "why": "To melt and melting both describe the first stage of the change.",
+        "choices": [],
+        "accept": [
+          "melting"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Compare The birds began singing and The birds began to sing. What changes?",
+        "answer": "The meaning stays the same.",
+        "why": "Both sentences tell us when the singing started. Neither tells us how long it lasted.",
+        "choices": [
+          "Only the first says they finished.",
+          "Only the second says they tried.",
+          "The meaning stays the same."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The power went out during dinner. Describe what the lights did just before that. The lights began ___. (flicker)",
+        "answer": "flickering",
+        "why": "Flickering and to flicker both describe the first signs of the problem.",
+        "choices": [],
+        "accept": [
+          "to flicker"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Replace started with began and keep the meaning. Ella started work on her novel in May. → Ella ___ her novel in May. (write)",
+        "answer": "began to write",
+        "why": "Began to write and began writing both place the start of the work in May.",
+        "choices": [],
+        "accept": [
+          "began writing"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a four-word past simple statement starting with The choir. Use begin + sing.",
+        "answer": "The choir began singing.",
+        "why": "Began is the past of begin. Singing gives the shorter version of began to sing.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Does the map make sense now?\nB: Yes, I'm beginning ___ it.",
+        "answer": "to understand",
+        "why": "To understand sounds natural after beginning, especially with a verb about a mental state.",
+        "choices": [
+          "understand",
+          "to understand",
+          "to understanding"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Choose the correct sentence about a change in the weather.",
+        "answer": "The wind began to blow.",
+        "why": "Began to blow is correct. Began blowing would also work.",
+        "choices": [
+          "The wind began to blow.",
+          "The wind began blow.",
+          "The wind began to blowing."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "begin",
+        "answer": "Both · similar meaning",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Begin can take an -ing form or a to-infinitive. Both usually describe the same first moment of an activity. It began to rain."
+      }
+    ]
+  },
+  {
+    "id": "gerund-start",
+    "topic": "gerund",
+    "title": "start doing / to do",
+    "level": "B1",
+    "verb": "start",
+    "category": "both",
+    "rule": "Use start + -ing or start + to + base verb for the beginning of an activity or change. The meaning is usually the same.",
+    "example": "I started learning Spanish.",
+    "wrong": "I started learn Spanish.",
+    "guide": "Learning Spanish is the activity I began. I started to learn Spanish would also fit here.",
+    "tip": "I started to learn Spanish works too. After am starting, prefer a to-infinitive to avoid two -ing forms in a row.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The dog started ___ at the door.",
+        "answer": "to bark",
+        "why": "Started to bark describes the first sound. Started barking would also work.",
+        "choices": [
+          "bark",
+          "to barking",
+          "to bark"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "My sister started ___ last summer. (swim)",
+        "answer": "swimming",
+        "why": "Double the m in swimming. You can also use to swim after started.",
+        "choices": [],
+        "accept": [
+          "to swim"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Kai started saving for a bike. Does Kai started to save for a bike mean the same thing?",
+        "answer": "Yes, both describe the beginning of his plan.",
+        "why": "Both forms say Kai began putting money aside. Neither says he bought the bike.",
+        "choices": [
+          "Yes, both describe the beginning of his plan.",
+          "No, the second says he bought it.",
+          "No, the first says he stopped saving."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your laptop suddenly made a strange sound. Tell a technician. It started ___ a loud noise. (make)",
+        "answer": "making",
+        "why": "Making and to make both describe the moment the noise began.",
+        "choices": [],
+        "accept": [
+          "to make"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use started instead of began. We began our search at dawn. → We ___ at dawn. (search)",
+        "answer": "started searching",
+        "why": "Started searching and started to search both give the time the search began.",
+        "choices": [],
+        "accept": [
+          "started to search"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a five-word past simple sentence. Start with The baby and use start + cry.",
+        "answer": "The baby started to cry.",
+        "why": "Started gives the past tense. To cry uses the infinitive and makes five words.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Shall I close the window?\nB: Yes, please. I'm starting ___ cold.",
+        "answer": "to feel",
+        "why": "To feel fits naturally after starting and describes a change in temperature for the speaker.",
+        "choices": [
+          "feel",
+          "to feel",
+          "to feeling"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly describes a new hobby?",
+        "answer": "They started collecting stamps.",
+        "why": "Collecting follows started directly. Started to collect would also be possible.",
+        "choices": [
+          "They started collect stamps.",
+          "They started to collecting stamps.",
+          "They started collecting stamps."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "start",
+        "answer": "Both · similar meaning",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use start + -ing or start + to + base verb for the beginning of an activity or change. The meaning is usually the same. I started learning Spanish."
+      }
+    ]
+  },
+  {
+    "id": "gerund-remember-doing",
+    "topic": "gerund",
+    "category": "meaning",
+    "verb": "remember",
+    "title": "Remember doing",
+    "level": "B1",
+    "rule": "Use remember + -ing when you look back on something you did or experienced.",
+    "example": "I remember seeing the sea for the first time.",
+    "guide": "The first sight of the sea is a scene from my past. Seeing names the experience I can still picture.",
+    "wrong": "I remember to see the sea for the first time.",
+    "tip": "Ask yourself what scene you can picture. Remember + to describes a task you keep in mind.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I still remember ___ on my grandfather's shoulders at the parade.",
+        "answer": "sitting",
+        "why": "The parade is a scene from the speaker's childhood.",
+        "choices": [
+          "to sit",
+          "sitting",
+          "sit"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "I remember ___ (hear) that song on our first date.",
+        "answer": "hearing",
+        "why": "The song brings back a past experience.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "What does ‘I remember meeting Jo’ mean?",
+        "answer": "I can recall our meeting.",
+        "why": "The meeting has already happened.",
+        "choices": [
+          "I need to arrange a meeting.",
+          "I can recall our meeting."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You can still picture your first solo flight. Use fly. I remember ___ alone for the first time.",
+        "answer": "flying",
+        "why": "You are describing a memory of the flight.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite ‘I can clearly picture the moment I signed the contract.’ Keep the verb sign. I clearly remember ___ the contract.",
+        "answer": "signing",
+        "why": "Signing is the event you recall.",
+        "choices": [],
+        "accept": [
+          "having signed"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Build a statement starting with I. Describe a memory of the day you lost your keys. Use remember and lose.",
+        "answer": "I remember losing my keys.",
+        "why": "Losing the keys happened before you recalled it.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Do you know this village?\nB: Yes, I remember ___ here as a child.",
+        "answer": "staying",
+        "why": "B recognises the village from a childhood visit.",
+        "choices": [
+          "staying",
+          "to stay",
+          "stay"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "I remember ___ the gate. I can still hear the click in my head.",
+        "answer": "locking",
+        "why": "The sound is part of a memory of the action.",
+        "choices": [
+          "to lock",
+          "locking"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "remember",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use remember + -ing when you look back on something you did or experienced. I remember seeing the sea for the first time."
+      }
+    ]
+  },
+  {
+    "id": "gerund-remember-to-do",
+    "topic": "gerund",
+    "category": "meaning",
+    "verb": "remember",
+    "title": "Remember to do",
+    "level": "B1",
+    "rule": "Use remember + to + verb to keep a task in mind and do it when needed.",
+    "example": "Please remember to bring your passport tomorrow.",
+    "guide": "Tomorrow tells you the task is still ahead. To bring gives the action to keep in mind.",
+    "wrong": "Please remember bringing your passport tomorrow.",
+    "tip": "Even in the past, remembered to means the task came to mind in time and you did it.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Before you leave tonight, remember ___ the lights.",
+        "answer": "to switch off",
+        "why": "This is a reminder about a task for tonight.",
+        "choices": [
+          "switching off",
+          "switch off",
+          "to switch off"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Please remember ___ (feed) the cat after lunch.",
+        "answer": "to feed",
+        "why": "Feeding the cat is a task for later.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "What does ‘Max remembered to pay the bill’ tell us?",
+        "answer": "Max paid the bill as planned.",
+        "why": "Max thought of the task in time and completed it.",
+        "choices": [
+          "Max paid the bill as planned.",
+          "Max still needs to pay the bill.",
+          "Max only planned to pay the bill."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Remind a friend about tomorrow's trip. Use pack. Remember ___ a raincoat tonight.",
+        "answer": "to pack",
+        "why": "Packing is the action your friend needs to do.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite ‘Make sure you call Mum.’ Start with Remember. Remember ___ Mum.",
+        "answer": "to call",
+        "why": "Both instructions ask someone to make the call.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Build a polite reminder starting with Please. Remind someone about the file. Use remember and save.",
+        "answer": "Please remember to save the file.",
+        "why": "The reminder comes before the file is saved.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: The library closes at six.\nB: Thanks! I'll remember ___ the books before then.",
+        "answer": "to return",
+        "why": "B promises to take care of a future task.",
+        "choices": [
+          "returning",
+          "to return",
+          "return"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "The gate must be secure tonight. When you leave, remember ___ it.",
+        "answer": "to lock",
+        "why": "The speaker wants the listener to act on the reminder.",
+        "choices": [
+          "locking",
+          "to lock"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "remember",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use remember + to + verb to keep a task in mind and do it when needed. Please remember to bring your passport tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "gerund-stop-doing",
+    "topic": "gerund",
+    "category": "meaning",
+    "verb": "stop",
+    "title": "Stop doing",
+    "level": "B1",
+    "rule": "Use stop + -ing to name the activity that ends.",
+    "example": "The baby stopped crying and fell asleep.",
+    "guide": "The baby was crying before falling asleep. Crying tells you what came to an end.",
+    "wrong": "The baby stopped to cry and fell asleep.",
+    "tip": "The activity can end for a moment or for good. Stop + to gives the purpose of a pause.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The audience stopped ___ when the film began. The room was silent.",
+        "answer": "talking",
+        "why": "The talking ended, so the room became quiet.",
+        "choices": [
+          "talking",
+          "to talk",
+          "talk"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The printer stopped ___ (work) halfway through the report.",
+        "answer": "working",
+        "why": "The printer was working and then it failed.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "What happened when ‘Lena stopped eating meat’?",
+        "answer": "She gave up meat.",
+        "why": "Eating meat is the habit that ended.",
+        "choices": [
+          "She took a break for a meal.",
+          "She gave up meat."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your neighbour's music is keeping you awake. Use play. Could you stop ___ music for tonight?",
+        "answer": "playing",
+        "why": "You want the music that is already playing to end.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite ‘We no longer use plastic bags.’ Use stopped and use. We stopped ___ plastic bags.",
+        "answer": "using",
+        "why": "Using plastic bags was a habit that ended.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Build a past statement starting with The children. Say their laughter ended. Use laugh.",
+        "answer": "The children stopped laughing.",
+        "why": "Laughing is what the children were doing before they fell quiet.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Why is the floor dry now?\nB: The pipe finally stopped ___ after the repair.",
+        "answer": "leaking",
+        "why": "The repair ended the leak.",
+        "choices": [
+          "to leak",
+          "leak",
+          "leaking"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "We stopped ___ photos when the camera battery died.",
+        "answer": "taking",
+        "why": "The dead battery brought the activity to an end.",
+        "choices": [
+          "to take",
+          "taking"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "stop",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use stop + -ing to name the activity that ends. The baby stopped crying and fell asleep."
+      }
+    ]
+  },
+  {
+    "id": "gerund-stop-to-do",
+    "topic": "gerund",
+    "category": "meaning",
+    "verb": "stop",
+    "title": "Stop to do",
+    "level": "B1",
+    "rule": "Use stop + to + verb to explain why you pause one activity to do something else.",
+    "example": "We were walking home when we stopped to tie our shoes.",
+    "guide": "We paused our walk. To tie our shoes answers the question “Why did we stop?”",
+    "wrong": "We were walking home when we stopped tying our shoes.",
+    "tip": "Ask why you paused. The verb after to names the new action you paused for.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Halfway up the hill, we stopped ___ our breath before climbing on.",
+        "answer": "to catch",
+        "why": "We paused the climb so we could recover.",
+        "choices": [
+          "catching",
+          "to catch",
+          "catch"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "On the drive home, I stopped ___ (buy) some milk at a shop.",
+        "answer": "to buy",
+        "why": "Buying milk was the reason for interrupting the drive.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "What does ‘The runners stopped to drink’ mean?",
+        "answer": "They paused their run for a drink.",
+        "why": "Drinking was the purpose of the pause.",
+        "choices": [
+          "They finished drinking.",
+          "They paused their run for a drink."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You pause your bike ride because a tourist needs directions. Use help. I stopped ___ a tourist.",
+        "answer": "to help",
+        "why": "You interrupted the ride so you could help.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite ‘She paused because she wanted a look at the sign.’ Use read to express purpose. She stopped ___ the sign.",
+        "answer": "to read",
+        "why": "The short infinitive still expresses purpose.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Build a past statement starting with We. Say you paused your journey because you needed the map. Use stop and check.",
+        "answer": "We stopped to check the map.",
+        "why": "Checking the map explains the pause in the journey.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Why did you pause your talk?\nB: I stopped ___ a question from the audience.",
+        "answer": "to answer",
+        "why": "B interrupted the talk so someone could get an answer.",
+        "choices": [
+          "to answer",
+          "answering",
+          "answer"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "The view was beautiful, so we stopped ___ photos before continuing our walk.",
+        "answer": "to take",
+        "why": "The walk paused so the group could take photos.",
+        "choices": [
+          "taking",
+          "to take"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "stop",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use stop + to + verb to explain why you pause one activity to do something else. We were walking home when we stopped to tie our shoes."
+      }
+    ]
+  },
+  {
+    "id": "gerund-try-doing",
+    "topic": "gerund",
+    "category": "meaning",
+    "verb": "try",
+    "title": "Try doing",
+    "level": "B1",
+    "rule": "Use try + -ing to suggest or test a method and see whether it helps.",
+    "example": "As an experiment, try adding a little salt to the soup.",
+    "guide": "As an experiment signals a possible method. Adding salt is the test, and the taste will tell you if it worked.",
+    "wrong": "As an experiment, try add a little salt to the soup.",
+    "tip": "The action itself may be easy. The question is whether it will solve the problem.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "If the room feels dark, try ___ the desk closer to the window and see if that helps.",
+        "answer": "moving",
+        "why": "A different desk position is a possible solution.",
+        "choices": [
+          "move",
+          "moving",
+          "moved"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "As a quick experiment, try ___ (change) the font and see which version looks clearer.",
+        "answer": "changing",
+        "why": "You can test the effect of a different font.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "What does ‘I tried using a timer to focus’ suggest?",
+        "answer": "I tested a method for improving my focus.",
+        "why": "The timer was a possible solution to a problem.",
+        "choices": [
+          "I found it hard to start the timer.",
+          "I tested a method for improving my focus."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Suggest an experiment for a friend who sleeps badly. Use avoid. Try ___ coffee after lunch and see if you sleep better.",
+        "answer": "avoiding",
+        "why": "The experiment tests whether less caffeine helps.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite as a suggestion for an experiment. ‘What if you take a different route?’ Use take. Try ___ a different route.",
+        "answer": "taking",
+        "why": "A new route is one option to test.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Build a suggestion starting with Try. Suggest testing whether a restart helps. Use restart and the router.",
+        "answer": "Try restarting the router.",
+        "why": "A restart is a possible fix to test.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: This sauce tastes a bit flat.\nB: Try ___ some lemon juice and see what you think.",
+        "answer": "adding",
+        "why": "B suggests a taste test with a new ingredient.",
+        "choices": [
+          "add",
+          "added",
+          "adding"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "To test a simple way to cool the room, we tried ___ the window. It opened easily, but the room stayed hot.",
+        "answer": "opening",
+        "why": "They opened the window to test its effect on the temperature.",
+        "choices": [
+          "opening",
+          "to open"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "try",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use try + -ing to suggest or test a method and see whether it helps. As an experiment, try adding a little salt to the soup."
+      }
+    ]
+  },
+  {
+    "id": "gerund-try-to-do",
+    "topic": "gerund",
+    "category": "meaning",
+    "verb": "try",
+    "title": "Try to do",
+    "level": "B1",
+    "rule": "Use try + to + verb to describe an effort to achieve a goal.",
+    "example": "I tried to lift the box, but it was too heavy.",
+    "guide": "Lifting the box was the goal. Too heavy explains why the attempt failed.",
+    "wrong": "I tried lift the box, but it was too heavy.",
+    "tip": "Trying tells us about the effort. Look at the rest of the sentence to find out if it worked.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I tried my best ___ awake, but I fell asleep before the end.",
+        "answer": "to stay",
+        "why": "Staying awake took effort and the speaker failed.",
+        "choices": [
+          "staying",
+          "stay",
+          "to stay"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "She tried hard ___ (reach) the top shelf, but she was too short.",
+        "answer": "to reach",
+        "why": "The shelf was difficult to reach despite her effort.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "What do we know from ‘Dan tried to win the race’?",
+        "answer": "Dan made an effort to win.",
+        "why": "The sentence tells us his goal but leaves the result open.",
+        "choices": [
+          "Dan definitely lost.",
+          "Dan made an effort to win.",
+          "Dan definitely won."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You ran as fast as you could but missed the bus. Use catch. I tried my best ___ the bus.",
+        "answer": "to catch",
+        "why": "Catching the bus was your goal.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite ‘It took a lot of effort for them to remain calm.’ Use stay. They tried hard ___ calm.",
+        "answer": "to stay",
+        "why": "Staying calm was difficult and required effort.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Build a past statement starting with I. Describe an effort you made with the puzzle. Use solve. Include hard immediately after tried.",
+        "answer": "I tried hard to solve the puzzle.",
+        "why": "Hard stresses the effort made to solve the puzzle.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Did you manage to move the piano?\nB: No. We tried ___ it, but it wouldn't move an inch.",
+        "answer": "to push",
+        "why": "They made an effort but could not move the piano.",
+        "choices": [
+          "push",
+          "to push",
+          "pushed"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "We tried ___ the window, but the lock was broken and we couldn't get it open.",
+        "answer": "to open",
+        "why": "Opening the window was the goal they could not achieve.",
+        "choices": [
+          "opening",
+          "to open"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "try",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use try + to + verb to describe an effort to achieve a goal. I tried to lift the box, but it was too heavy."
+      }
+    ]
+  },
+  {
+    "id": "gerund-forget-doing",
+    "topic": "gerund",
+    "category": "meaning",
+    "verb": "forget",
+    "title": "Forget doing",
+    "level": "B2",
+    "rule": "Use forget + -ing when an experience has happened and you are talking about the memory of it.",
+    "example": "I'll never forget hearing my daughter's first words.",
+    "guide": "I heard those words in the past. Never forget tells you the memory will stay with me.",
+    "wrong": "I'll never forget to hear my daughter's first words.",
+    "tip": "I'll never forget + -ing is common for vivid memories. In a positive sentence, forgot + -ing means the memory was lost.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I'll never forget ___ the northern lights for the first time.",
+        "answer": "seeing",
+        "why": "The first sight of the lights made a lasting impression.",
+        "choices": [
+          "to see",
+          "seeing",
+          "see"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "I'll never forget ___ (hold) my baby brother for the first time.",
+        "answer": "holding",
+        "why": "Holding the baby was a memorable experience.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "What does ‘I'd completely forgotten meeting Eva before’ mean?",
+        "answer": "We had met, but I had lost the memory of it.",
+        "why": "The meeting happened before the speaker forgot about it.",
+        "choices": [
+          "I missed a meeting with Eva.",
+          "We had met, but I had lost the memory of it."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your team won a final last year. Use win to describe a lasting memory. I'll never forget ___ that match.",
+        "answer": "winning",
+        "why": "You still remember the victory clearly.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite ‘I will always remember my first swim with dolphins.’ Use swim. I will never forget ___ with dolphins for the first time.",
+        "answer": "swimming",
+        "why": "Never forgetting the swim means the memory stays with you.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Build a statement starting with I will never. Describe a lasting memory of a trip to Rome. Use forget and visit.",
+        "answer": "I will never forget visiting Rome.",
+        "why": "The visit happened and the memory will last.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: You told me that story yesterday.\nB: Did I? I'd completely forgotten ___ you!",
+        "answer": "telling",
+        "why": "B told the story but no longer remembered doing so.",
+        "choices": [
+          "telling",
+          "to tell",
+          "tell"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "I had forgotten ___ the email until I found a copy in my Sent folder.",
+        "answer": "sending",
+        "why": "The copy shows that the email went out. Only the memory was missing.",
+        "choices": [
+          "to send",
+          "sending"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "forget",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use forget + -ing when an experience has happened and you are talking about the memory of it. I'll never forget hearing my daughter's first words."
+      }
+    ]
+  },
+  {
+    "id": "gerund-forget-to-do",
+    "topic": "gerund",
+    "category": "meaning",
+    "verb": "forget",
+    "title": "Forget to do",
+    "level": "B1",
+    "rule": "Use forget + to + verb when a task slips your mind and you miss it.",
+    "example": "I forgot to set my alarm, so I woke up late.",
+    "guide": "Waking up late is a clue that the alarm was never set. To set names the missed task.",
+    "wrong": "I forgot setting my alarm, so I woke up late.",
+    "tip": "Ask whether the task happened. If you forgot to do it, it was still undone at the time.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I forgot ___ my phone last night, so the battery is dead.",
+        "answer": "to charge",
+        "why": "The phone got no power because the task slipped the speaker's mind.",
+        "choices": [
+          "charging",
+          "charge",
+          "to charge"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Don't forget ___ (bring) your ticket to the concert.",
+        "answer": "to bring",
+        "why": "The speaker reminds you about a task before the concert.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "What does ‘Sara forgot to book a table’ mean?",
+        "answer": "She made no reservation because it slipped her mind.",
+        "why": "The booking was a task Sara missed.",
+        "choices": [
+          "She booked a table and lost the details.",
+          "She made no reservation because it slipped her mind."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You left your umbrella at home by mistake. Use take. I forgot ___ my umbrella with me.",
+        "answer": "to take",
+        "why": "You meant to take the umbrella but left without it.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite ‘Ben didn't water the plants because it slipped his mind.’ Use water. Ben forgot ___ the plants.",
+        "answer": "to water",
+        "why": "Ben missed the task, so the plants got no water.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Build a past statement starting with Mia. Say the letter went unposted because it slipped her mind. Use forget and post.",
+        "answer": "Mia forgot to post the letter.",
+        "why": "Posting was the intended action that Mia missed.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Where's the attachment?\nB: Sorry, I forgot ___ it. I'll send it now.",
+        "answer": "to include",
+        "why": "The attachment was missing from the first message.",
+        "choices": [
+          "including",
+          "to include",
+          "include"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "I forgot ___ the email. It's still in my Drafts folder.",
+        "answer": "to send",
+        "why": "The draft is still there because the intended action never happened.",
+        "choices": [
+          "to send",
+          "sending"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "forget",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use forget + to + verb when a task slips your mind and you miss it. I forgot to set my alarm, so I woke up late."
+      }
+    ]
+  },
+  {
+    "id": "gerund-regret-doing",
+    "topic": "gerund",
+    "title": "regret doing",
+    "level": "B1",
+    "verb": "regret",
+    "category": "meaning",
+    "rule": "Use regret + -ing when you feel sorry about something you did earlier.",
+    "example": "I regret selling my bike.",
+    "guide": "I sold my bike first. Selling names the decision I now wish I could change.",
+    "wrong": "I regret to sell my bike.",
+    "tip": "The action came first. You can also use not + -ing for a missed chance.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I regret ___ my hair so short. It will take months to grow back.",
+        "answer": "cutting",
+        "why": "The haircut is over and you wish you could change it.",
+        "choices": [
+          "to cut",
+          "cutting",
+          "cut"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use leave. We regret ___ the party early. We missed the fireworks.",
+        "answer": "leaving",
+        "why": "You left before the fireworks and now wish you had stayed.",
+        "choices": [],
+        "accept": [
+          "having left"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Dan regrets giving away his guitar. How does he feel?",
+        "answer": "He wishes he had kept it.",
+        "why": "Dan already gave the guitar away and feels sorry about it.",
+        "choices": [
+          "He fears he might lose it.",
+          "He plans to give it away.",
+          "He wishes he had kept it."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You missed a sale. Use not + buy. I regret ___ those boots when they were cheaper.",
+        "answer": "not buying",
+        "why": "Put not before buying to express regret about a missed opportunity.",
+        "choices": [],
+        "accept": [
+          "not having bought"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Keep the meaning. I wish I hadn't shouted at Jo. → I regret ___ at Jo.",
+        "answer": "shouting",
+        "why": "The shouting happened before the feeling of regret.",
+        "choices": [],
+        "accept": [
+          "having shouted"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a present simple statement with Mia / regret / delete / the photos.",
+        "answer": "Mia regrets deleting the photos.",
+        "why": "Mia takes regrets. Deleting names the earlier action.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Why did you apologise to Sam?\nB: I regret ___ that joke about him.",
+        "answer": "making",
+        "why": "The apology follows a joke that hurt Sam.",
+        "choices": [
+          "making",
+          "to make",
+          "make"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "I told everyone the result before the show ended. I regret ___ them so soon.",
+        "answer": "telling",
+        "why": "The news is already out. The speaker wishes they had waited.",
+        "choices": [
+          "to tell",
+          "telling"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "regret",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use regret + -ing when you feel sorry about something you did earlier. I regret selling my bike."
+      }
+    ]
+  },
+  {
+    "id": "gerund-regret-to-inform",
+    "topic": "gerund",
+    "title": "regret to inform",
+    "level": "B2",
+    "verb": "regret",
+    "category": "meaning",
+    "rule": "Use regret + to + verb to introduce bad news politely in a formal message.",
+    "example": "We regret to inform you that your application was unsuccessful.",
+    "guide": "The writer is giving the result in this very sentence. To inform introduces the message.",
+    "wrong": "We regret inform you that your application was unsuccessful.",
+    "tip": "Inform, announce and say are common here. The speaker is delivering the news now.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Dear guests, we regret ___ that the pool is closed today.",
+        "answer": "to announce",
+        "why": "The hotel is making a formal announcement now.",
+        "choices": [
+          "announce",
+          "to announce",
+          "announced"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use inform in a formal notice. We regret ___ you that your flight has been cancelled.",
+        "answer": "to inform",
+        "why": "The airline uses the infinitive to introduce disappointing news.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "The museum writes, “We regret to inform you that the tour is full.” What is the museum doing?",
+        "answer": "Giving bad news politely.",
+        "why": "The message tells you there are no places left.",
+        "choices": [
+          "Apologising for an earlier email.",
+          "Giving bad news politely.",
+          "Offering a different tour."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You are writing to a customer for the first time. Use say. I regret ___ that we cannot repair your watch.",
+        "answer": "to say",
+        "why": "You are breaking the news about the watch in this message.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Make this notice formal using announce. Sadly, the festival is cancelled. → We regret ___ that the festival is cancelled.",
+        "answer": "to announce",
+        "why": "The organisers introduce a cancellation with regret and an infinitive.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Write a formal notice in the present simple. Use we / regret / inform / you / that / the shop / be / closed.",
+        "answer": "We regret to inform you that the shop is closed.",
+        "why": "Use to inform before the person receiving the news and is with the shop.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Has the board reached a decision?\nB: Yes. I regret ___ you that the board has rejected your proposal.",
+        "answer": "to tell",
+        "why": "The board's decision is being shared for the first time.",
+        "choices": [
+          "telling",
+          "tell",
+          "to tell"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "This is our first update on your order. We regret ___ you that delivery will take another week.",
+        "answer": "to inform",
+        "why": "The shop is reporting a delay now. Informing would suggest it wishes it had kept quiet.",
+        "choices": [
+          "to inform",
+          "informing"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "regret",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use regret + to + verb to introduce bad news politely in a formal message. We regret to inform you that your application was unsuccessful."
+      }
+    ]
+  },
+  {
+    "id": "gerund-mean-doing",
+    "topic": "gerund",
+    "title": "mean doing",
+    "level": "B1",
+    "verb": "mean",
+    "category": "meaning",
+    "rule": "Use mean + -ing to describe what a choice involves or what its result will be.",
+    "example": "Taking this job means moving abroad.",
+    "guide": "Moving abroad is a consequence of taking the job. You can read means as involves here.",
+    "wrong": "Taking this job means to move abroad.",
+    "tip": "Try replacing means with involves. If the meaning stays the same, use -ing.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Catching the first train means ___ up at five.",
+        "answer": "getting",
+        "why": "An early start is necessary to catch that train.",
+        "choices": [
+          "getting",
+          "to get",
+          "get"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use pay. A larger flat would mean ___ more rent.",
+        "answer": "paying",
+        "why": "Higher rent is a consequence of choosing a larger flat.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Joining the team means training on Sundays. What does this tell you?",
+        "answer": "Sunday practice is part of being on the team.",
+        "why": "Training is a requirement for team members.",
+        "choices": [
+          "The team hopes to change its schedule.",
+          "Sunday practice is part of being on the team.",
+          "Sunday practice is optional."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The lift is broken. Use climb. Getting to my office means ___ six flights of stairs.",
+        "answer": "climbing",
+        "why": "The broken lift makes climbing the stairs necessary.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Keep the meaning. If we take the shortcut, we'll have to cross a river. → Taking the shortcut will mean ___ a river.",
+        "answer": "crossing",
+        "why": "Crossing the river is part of taking this route.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Explain a requirement in the present simple. Use this course / mean / read / two books a week.",
+        "answer": "This course means reading two books a week.",
+        "why": "This course takes means. Reading describes the work involved.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Why don't we drive into town?\nB: That would mean ___ for a parking space again.",
+        "answer": "looking",
+        "why": "Searching for parking would be a consequence of driving.",
+        "choices": [
+          "to look",
+          "look",
+          "looking"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "If we miss this bus, it will mean ___ an hour for the next one.",
+        "answer": "waiting",
+        "why": "The wait would be a result of missing the bus.",
+        "choices": [
+          "to wait",
+          "waiting"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "mean",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use mean + -ing to describe what a choice involves or what its result will be. Taking this job means moving abroad."
+      }
+    ]
+  },
+  {
+    "id": "gerund-mean-to-do",
+    "topic": "gerund",
+    "title": "mean to do",
+    "level": "B1",
+    "verb": "mean",
+    "category": "meaning",
+    "rule": "Use mean + to + verb to talk about what someone intends to do.",
+    "example": "I meant to call you yesterday.",
+    "guide": "To call describes my intention yesterday. You need more context to know whether I actually called.",
+    "wrong": "I meant call you yesterday.",
+    "tip": "Meant is the past form. I didn't mean to often introduces an apology for an accident.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Sorry about the noise. I didn't mean ___ you up.",
+        "answer": "to wake",
+        "why": "Waking you was an accident, so the speaker denies any intention.",
+        "choices": [
+          "waking",
+          "to wake",
+          "wake"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use bring. I meant ___ my camera, but I left it at home.",
+        "answer": "to bring",
+        "why": "The camera was part of the plan even though it stayed at home.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I meant to reply to your email. What do you know for sure?",
+        "answer": "I intended to reply.",
+        "why": "Meant to expresses an intention. It does not confirm that a reply was sent.",
+        "choices": [
+          "I intended to reply.",
+          "I sent a reply.",
+          "I refused to reply."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You stepped on a friend's foot by accident. Use hurt. I'm sorry. I didn't mean ___ you.",
+        "answer": "to hurt",
+        "why": "The apology makes clear that causing pain was never your aim.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Keep the meaning. Use book. We planned on reserving a table. → We meant ___ a table.",
+        "answer": "to book",
+        "why": "Booking a table was our plan, so meant takes an infinitive.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Describe an intention in the past simple. Use Leo / mean / invite / his neighbours.",
+        "answer": "Leo meant to invite his neighbours.",
+        "why": "Use meant for the past and to invite for Leo's plan.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Did you send that photo to the whole group on purpose?\nB: No, I meant ___ it just to you.",
+        "answer": "to send",
+        "why": "The speaker intended to send the photo to one person.",
+        "choices": [
+          "send",
+          "sending",
+          "to send"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "I meant ___ early, but my last meeting ran late.",
+        "answer": "to leave",
+        "why": "Leaving early was the speaker's plan before the meeting delayed it.",
+        "choices": [
+          "leaving",
+          "to leave"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "mean",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use mean + to + verb to talk about what someone intends to do. I meant to call you yesterday."
+      }
+    ]
+  },
+  {
+    "id": "gerund-go-on-doing",
+    "topic": "gerund",
+    "title": "go on doing",
+    "level": "B2",
+    "verb": "go on",
+    "category": "meaning",
+    "rule": "Use go on + -ing when someone continues the same activity.",
+    "example": "She went on reading despite the noise.",
+    "guide": "She was already reading when the noise began. Despite tells you the noise failed to interrupt her.",
+    "wrong": "She went on read despite the noise.",
+    "tip": "Ask what was happening before. If the activity stays the same, use -ing.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The band was playing when the lights failed. They went on ___ in the dark.",
+        "answer": "playing",
+        "why": "The music continued through the power cut.",
+        "choices": [
+          "to play",
+          "playing",
+          "play"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use rain. It was wet at dawn and it went on ___ all morning.",
+        "answer": "raining",
+        "why": "The rain continued from early morning until noon.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Ella went on typing while I spoke. What was Ella doing before I spoke?",
+        "answer": "She was already typing.",
+        "why": "Went on typing shows that the activity had started earlier.",
+        "choices": [
+          "She was waiting to start.",
+          "She was already typing.",
+          "She was reading aloud."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your friends are chatting during a film. Use talk. I can't hear the actors if you go on ___ like that.",
+        "answer": "talking",
+        "why": "You want your friends to stop a conversation already in progress.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Keep the meaning. The dog kept barking after we shut the gate. → The dog went on ___ after we shut the gate.",
+        "answer": "barking",
+        "why": "The barking continued even after the gate was shut.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Say the same activity continued in the past simple. Use the children / go on / dance / until midnight.",
+        "answer": "The children went on dancing until midnight.",
+        "why": "Went is the past of go. Dancing continued until midnight.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Did you stop running when your watch broke?\nB: No, I went on ___ at the same pace.",
+        "answer": "running",
+        "why": "The runner kept moving without a change of activity.",
+        "choices": [
+          "running",
+          "to run",
+          "run"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "The lecturer was explaining the first slide. Even after the bell rang, she went on ___ that same slide.",
+        "answer": "explaining",
+        "why": "She continued the explanation she had already started.",
+        "choices": [
+          "to explain",
+          "explaining"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "go on",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use go on + -ing when someone continues the same activity. She went on reading despite the noise."
+      }
+    ]
+  },
+  {
+    "id": "gerund-go-on-to-do",
+    "topic": "gerund",
+    "title": "go on to do",
+    "level": "B2",
+    "verb": "go on",
+    "category": "meaning",
+    "rule": "Use go on + to + verb when someone finishes one activity and starts another.",
+    "example": "After introducing herself, she went on to describe the project.",
+    "guide": "After marks the end of the introduction. To describe tells you what she did next.",
+    "wrong": "After introducing herself, she went on describe the project.",
+    "tip": "Look for a new step or a later achievement. The two events can be years apart.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "After finishing his law degree, Amir went on ___ his own firm.",
+        "answer": "to start",
+        "why": "Starting a firm was a new step after graduation.",
+        "choices": [
+          "starting",
+          "start",
+          "to start"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Use discuss. Once we had approved the budget, we went on ___ the timetable.",
+        "answer": "to discuss",
+        "why": "The timetable was the next item after the budget.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Kim worked as a nurse and went on to become a doctor. What happened?",
+        "answer": "Kim became a doctor later.",
+        "why": "The sentence describes a later stage in Kim's career.",
+        "choices": [
+          "Kim became a doctor later.",
+          "Kim trained nurses as a doctor.",
+          "Kim only planned to become a doctor."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "A chef has finished chopping the onions. Use fry for the next step. She then goes on ___ them in butter.",
+        "answer": "to fry",
+        "why": "Frying begins after the chopping is complete.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Keep the sequence. Max won a local race and later broke a national record. → Max won a local race and went on ___ a national record.",
+        "answer": "to break",
+        "why": "Breaking the record was a later achievement.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Describe two successive events in the past simple. Start with Nina. Use Nina / finish / her speech / and / go on / answer / questions.",
+        "answer": "Nina finished her speech and went on to answer questions.",
+        "why": "Finished and went place both events in the past. Answering questions came next.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: What did the guide do after welcoming everyone?\nB: He went on ___ us a map of the island.",
+        "answer": "to show",
+        "why": "Showing the map was the next part of the tour.",
+        "choices": [
+          "showing",
+          "to show",
+          "show"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Once the lecturer had finished the theory, she went on ___ a practical example.",
+        "answer": "to explain",
+        "why": "The lecturer moved from theory to a new example.",
+        "choices": [
+          "to explain",
+          "explaining"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "go on",
+        "answer": "Both · different meanings",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use go on + to + verb when someone finishes one activity and starts another. After introducing herself, she went on to describe the project."
+      }
+    ]
+  },
+  {
+    "id": "gerund-admit",
+    "topic": "gerund",
+    "title": "admit doing",
+    "level": "B2",
+    "verb": "admit",
+    "category": "doing",
+    "rule": "Use admit + -ing to say that you accept something is true, especially something you did wrong.",
+    "example": "I admitted breaking the vase.",
+    "wrong": "I admitted to break the vase.",
+    "guide": "Breaking the vase is the action I accept responsibility for. Admitted places the confession in the past.",
+    "tip": "Admit to is also possible. Here to is a preposition, so keep the -ing form after it.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The driver admitted ___ too fast.",
+        "answer": "going",
+        "why": "Going names the action the driver accepted responsibility for.",
+        "choices": [
+          "to go",
+          "going",
+          "go"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "I admit ___ your name. (forget)",
+        "answer": "forgetting",
+        "why": "Double the final t in forget before adding -ing after admit.",
+        "choices": [],
+        "accept": [
+          "to forgetting"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Nora admitted copying a paragraph. What did she say?",
+        "answer": "She said she had copied it.",
+        "why": "Admitted means Nora accepted that the claim about her was true.",
+        "choices": [
+          "She said she wrote every word herself.",
+          "She blamed a classmate.",
+          "She said she had copied it."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You took the last biscuit. Own up to it. I admit ___ the last biscuit. (take)",
+        "answer": "taking",
+        "why": "Taking is the action you accept responsibility for. Take drops its final e.",
+        "choices": [],
+        "accept": [
+          "to taking"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use admitted. “Yes, I lost the key,” said Pete. → Pete ___ the key. (lose)",
+        "answer": "admitted losing",
+        "why": "Pete accepts that he lost it. Use losing after admitted.",
+        "choices": [],
+        "accept": [
+          "admitted to losing",
+          "admitted having lost",
+          "admitted to having lost"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a four-word past simple statement. Use Kim + admit + cheat + once. Put the time word last.",
+        "answer": "Kim admitted cheating once.",
+        "why": "Double the t in admitted. Cheating names the act Kim confessed to.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Did Dan explain the dent?\nB: Yes, he admitted ___ a wall.",
+        "answer": "hitting",
+        "why": "Dan accepted the blame, so use admitted followed by hitting.",
+        "choices": [
+          "hitting",
+          "hit",
+          "to hit"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly reports a confession?",
+        "answer": "I admitted reading her diary.",
+        "why": "Reading can follow admitted directly. To read cannot.",
+        "choices": [
+          "I admitted read her diary.",
+          "I admitted reading her diary.",
+          "I admitted to read her diary."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "admit",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use admit + -ing to say that you accept something is true, especially something you did wrong. I admitted breaking the vase."
+      }
+    ]
+  },
+  {
+    "id": "gerund-mind",
+    "topic": "gerund",
+    "title": "mind doing",
+    "level": "B1",
+    "verb": "mind",
+    "category": "doing",
+    "rule": "Use mind + -ing to ask if an activity bothers someone or to say how you feel about it.",
+    "example": "Would you mind closing the door?",
+    "wrong": "Would you mind to close the door?",
+    "guide": "Closing the door is what I am asking you to do. Would you mind makes the request polite.",
+    "tip": "In reply to Would you mind ...?, No, of course not means you are happy to help.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I don't mind ___ the washing-up.",
+        "answer": "doing",
+        "why": "Doing follows mind and names a job the speaker is willing to do.",
+        "choices": [
+          "doing",
+          "do",
+          "to do"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Do you mind ___ a room? (share)",
+        "answer": "sharing",
+        "why": "Share loses its final e before the -ing ending required by mind.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "A: Would you mind waiting here?\nB: No, of course not.\nWhat does B mean?",
+        "answer": "I'm happy to wait.",
+        "why": "No means waiting is no trouble for B.",
+        "choices": [
+          "I refuse to wait.",
+          "I'm happy to wait.",
+          "I need to leave now."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You need both hands to tie your shoe. Ask for help politely. Would you mind ___ my bag? (hold)",
+        "answer": "holding",
+        "why": "Holding follows mind in this polite request.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use mind and the short form of do not. Working late is fine with me. → I ___ late. (work)",
+        "answer": "don't mind working",
+        "why": "Don't mind working means you have no objection to working late.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a polite question. Start with Would you and use mind + move + your chair.",
+        "answer": "Would you mind moving your chair?",
+        "why": "Would comes before you. Mind takes moving to describe the favour.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: The lift is broken.\nB: That's fine. I don't mind ___ the stairs.",
+        "answer": "taking",
+        "why": "Taking follows mind even when the speaker has no objection.",
+        "choices": [
+          "take",
+          "to take",
+          "taking"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which question politely asks a guest to speak more quietly?",
+        "answer": "Would you mind lowering your voice?",
+        "why": "Lowering follows mind in a polite request.",
+        "choices": [
+          "Would you mind to lower your voice?",
+          "Would you mind lowering your voice?",
+          "Would you mind lower your voice?"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "mind",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use mind + -ing to ask if an activity bothers someone or to say how you feel about it. Would you mind closing the door?"
+      }
+    ]
+  },
+  {
+    "id": "gerund-finish",
+    "topic": "gerund",
+    "title": "finish doing",
+    "level": "B1",
+    "verb": "finish",
+    "category": "doing",
+    "rule": "Use finish + -ing when you reach the end of an activity.",
+    "example": "I've finished packing my suitcase.",
+    "wrong": "I've finished to pack my suitcase.",
+    "guide": "Packing is the task. I’ve finished tells you the suitcase is ready now.",
+    "tip": "Finish means the task is complete. Stop can simply mean you took a break.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Call me when you finish ___ lunch.",
+        "answer": "eating",
+        "why": "Eating is the activity that must be complete before the call.",
+        "choices": [
+          "eat",
+          "to eat",
+          "eating"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Have you finished ___ the report? (write)",
+        "answer": "writing",
+        "why": "Finished takes the -ing form. Drop the final e in write.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Omar finished painting the fence. What do we know?",
+        "answer": "The painting job is complete.",
+        "why": "Finished tells us Omar reached the end of the job.",
+        "choices": [
+          "The painting job is complete.",
+          "Omar still has half the fence left.",
+          "Omar has only chosen the paint."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The last plate is clean. Tell your flatmate. I've finished ___ the dishes. (wash)",
+        "answer": "washing",
+        "why": "The job is complete, so use finished with washing.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with finished. We completed the repairs to the roof. → We ___ the roof. (repair)",
+        "answer": "finished repairing",
+        "why": "Finished repairing expresses that all the repairs are done.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Ask a past simple question. Start with Did and use Alex + finish + read + the book.",
+        "answer": "Did Alex finish reading the book?",
+        "why": "Did carries the past tense. Finish stays in the base form and takes reading.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Can we leave yet?\nB: Just a minute. Let me finish ___ my boots.",
+        "answer": "tying",
+        "why": "Let me takes the base form finish. Tie changes to tying after finish.",
+        "choices": [
+          "to tie",
+          "tying",
+          "tie"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly describes a completed task?",
+        "answer": "She finished editing the video.",
+        "why": "Editing names the task she completed and follows finished directly.",
+        "choices": [
+          "She finished edit the video.",
+          "She finished to edit the video.",
+          "She finished editing the video."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "finish",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use finish + -ing when you reach the end of an activity. I've finished packing my suitcase."
+      }
+    ]
+  },
+  {
+    "id": "gerund-consider",
+    "topic": "gerund",
+    "title": "consider doing",
+    "level": "B2",
+    "verb": "consider",
+    "category": "doing",
+    "rule": "Use consider + -ing to describe an action you are thinking about as a possible choice.",
+    "example": "We're considering moving abroad.",
+    "wrong": "We're considering to move abroad.",
+    "guide": "We’re considering describes our thinking now. Moving abroad is still just an option.",
+    "tip": "Considering an option leaves the decision open. Two -ing forms together are fine here.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Have you considered ___ a second opinion?",
+        "answer": "getting",
+        "why": "Getting a second opinion is an option, so use getting after considered.",
+        "choices": [
+          "to get",
+          "getting",
+          "get"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "We're considering ___ a flat. (rent)",
+        "answer": "renting",
+        "why": "Considering describes the thought process. Renting describes the possible action.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Iris is considering changing careers. Has she made a final choice?",
+        "answer": "We only know she is thinking about it.",
+        "why": "Considering tells us she is weighing up an option. It gives no final decision.",
+        "choices": [
+          "Yes, she has accepted a new job.",
+          "Yes, she has ruled it out.",
+          "We only know she is thinking about it."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "A bike is one possible way to cut travel costs. I'm considering ___ one. (buy)",
+        "answer": "buying",
+        "why": "Buying is the option you are thinking about, so it follows considering in the -ing form.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use consider in the present continuous. We are thinking about joining a club. → We are ___ a club. (join)",
+        "answer": "considering joining",
+        "why": "Considering replaces thinking about. Joining still names the possible action.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a question starting with Would you. Use consider + teach + adults.",
+        "answer": "Would you consider teaching adults?",
+        "why": "Would takes the base form consider, which takes teaching.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: This desk takes up too much space.\nB: Have you considered ___ it?",
+        "answer": "selling",
+        "why": "Selling is the option B wants A to think about.",
+        "choices": [
+          "selling",
+          "sell",
+          "to sell"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly presents a possible holiday plan?",
+        "answer": "We might consider camping.",
+        "why": "Might takes consider in its base form. Camping names the option.",
+        "choices": [
+          "We might consider camp.",
+          "We might consider camping.",
+          "We might consider to camp."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "consider",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use consider + -ing to describe an action you are thinking about as a possible choice. We're considering moving abroad."
+      }
+    ]
+  },
+  {
+    "id": "gerund-deny",
+    "topic": "gerund",
+    "title": "deny doing",
+    "level": "B2",
+    "verb": "deny",
+    "category": "doing",
+    "rule": "Use deny + -ing to say that you did not do something people think you did.",
+    "example": "He denied opening the letter.",
+    "wrong": "He denied to open the letter.",
+    "guide": "Opening the letter is the accusation. He says he did no such thing.",
+    "tip": "Deny already rejects a claim. Denying an action tells us what someone says, but the truth may still be unclear.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The player denied ___ the ball with his hand.",
+        "answer": "touching",
+        "why": "Touching names the action the player says he did not do.",
+        "choices": [
+          "touching",
+          "to touch",
+          "touch"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The company denies ___ the river. (pollute)",
+        "answer": "polluting",
+        "why": "Drop the final e in pollute to form polluting after denies.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Jess denied taking the money. What can we be sure of?",
+        "answer": "Jess said she didn't take it.",
+        "why": "A denial reports Jess's words. It cannot prove who took the money.",
+        "choices": [
+          "Jess definitely took it.",
+          "Jess said she didn't take it.",
+          "Jess proved she was innocent."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Someone says you spread a rumour. Reject the claim. I deny ___ that rumour. (spread)",
+        "answer": "spreading",
+        "why": "Deny already rejects the claim, so use spreading without adding a negative.",
+        "choices": [],
+        "accept": [
+          "having spread"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Report this with denied. “I didn't send the email,” said Lee. → Lee ___ the email. (send)",
+        "answer": "denied sending",
+        "why": "Denied carries the negative meaning of Lee's words. Sending names the action.",
+        "choices": [],
+        "accept": [
+          "denied having sent"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a past simple statement. Use Maya + deny + damage + the camera.",
+        "answer": "Maya denied damaging the camera.",
+        "why": "Deny becomes denied in the past. Damaging describes the act Maya rejects.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Did Rob admit he knew the answer?\nB: No, he denied ___ it.",
+        "answer": "knowing",
+        "why": "Rob said he did not know it. Knowing follows denied.",
+        "choices": [
+          "know",
+          "to know",
+          "knowing"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly rejects an accusation?",
+        "answer": "They denied breaking the rules.",
+        "why": "Breaking describes the behaviour they say never happened.",
+        "choices": [
+          "They denied breaking the rules.",
+          "They denied break the rules.",
+          "They denied to break the rules."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "deny",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use deny + -ing to say that you did not do something people think you did. He denied opening the letter."
+      }
+    ]
+  },
+  {
+    "id": "gerund-miss",
+    "topic": "gerund",
+    "title": "miss doing",
+    "level": "B1",
+    "verb": "miss",
+    "category": "doing",
+    "rule": "Use miss + -ing to say you feel sad because you no longer do something you enjoyed.",
+    "example": "I miss playing tennis.",
+    "wrong": "I miss to play tennis.",
+    "guide": "Playing tennis is an activity I used to enjoy. Miss tells you I would like to do it again.",
+    "tip": "Miss can also mean you lost a chance. I miss seeing my friends describes a feeling. I missed seeing the goal means I failed to see it.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Now that I live inland, I miss ___ by the sea.",
+        "answer": "walking",
+        "why": "Walking names the activity the speaker wishes they could still do.",
+        "choices": [
+          "walk",
+          "walking",
+          "to walk"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Do you miss ___ in a band? (sing)",
+        "answer": "singing",
+        "why": "Add -ing to sing after miss. Keep the whole base word.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Since I moved away, I miss having breakfast with Dad. How do I feel?",
+        "answer": "I wish we could still eat together.",
+        "why": "Since I moved away gives the reason the speaker longs for a familiar routine.",
+        "choices": [
+          "I'm glad we eat separately.",
+          "I forgot to buy breakfast.",
+          "I wish we could still eat together."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your old neighbours have moved away. You wish you could still talk to them. I miss ___ to them. (chat)",
+        "answer": "chatting",
+        "why": "Double the final t in chat before adding -ing to name the activity you miss.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use miss. I wish I could still ride my horse. → I ___ my horse. (ride)",
+        "answer": "miss riding",
+        "why": "Miss riding expresses the wish to return to a favourite activity.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a present simple statement. Use Emma + miss + live + in London.",
+        "answer": "Emma misses living in London.",
+        "why": "Emma takes misses in the present simple. Living names the experience she wants back.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: How's retirement?\nB: I love the free time, but I miss ___ my colleagues.",
+        "answer": "seeing",
+        "why": "Seeing is the regular experience the speaker wishes could continue.",
+        "choices": [
+          "seeing",
+          "to see",
+          "see"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly describes a feeling about childhood?",
+        "answer": "I miss climbing trees.",
+        "why": "Climbing names a childhood activity the speaker remembers fondly.",
+        "choices": [
+          "I miss climb trees.",
+          "I miss to climb trees.",
+          "I miss climbing trees."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "miss",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use miss + -ing to say you feel sad because you no longer do something you enjoyed. I miss playing tennis."
+      }
+    ]
+  },
+  {
+    "id": "gerund-practise",
+    "topic": "gerund",
+    "title": "practise doing",
+    "level": "B1",
+    "verb": "practise",
+    "category": "doing",
+    "rule": "Use practise + -ing when you repeat an activity to improve a skill.",
+    "example": "We practise speaking English.",
+    "wrong": "We practise to speak English.",
+    "guide": "Speaking is the skill we repeat to improve. English tells you which language we use.",
+    "tip": "British English uses practise for the verb and practice for the noun. American English uses practice for both.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The goalkeeper practises ___ penalties.",
+        "answer": "saving",
+        "why": "Saving names the skill the goalkeeper works on repeatedly.",
+        "choices": [
+          "save",
+          "to save",
+          "saving"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Let's practise ___ our names. (sign)",
+        "answer": "signing",
+        "why": "Signing follows practise. Keep the g in sign when you add -ing.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Luca practises playing scales every day. Why does he do this?",
+        "answer": "To improve his technique.",
+        "why": "Practises tells us Luca repeats the exercise to build a skill.",
+        "choices": [
+          "To improve his technique.",
+          "To avoid music lessons altogether.",
+          "To find out what a scale is for the first time."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your driving test is soon. Tell your instructor which skill needs work. I need to practise ___ in small spaces. (park)",
+        "answer": "parking",
+        "why": "Need takes to practise. Parking names the skill after practise.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use practise in the present simple. I repeat this exercise to improve my pronunciation. → I ___ these words aloud. (say)",
+        "answer": "practise saying",
+        "why": "Practise saying describes repeated speech for improvement. Practice is the US verb spelling.",
+        "choices": [],
+        "accept": [
+          "practice saying"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Use British spelling. Make a present simple statement with We + practise + ask + questions.",
+        "answer": "We practise asking questions.",
+        "why": "The British verb is practise. Asking describes the skill we repeat.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: How can I get better at interviews?\nB: Practise ___ common questions with a friend.",
+        "answer": "answering",
+        "why": "Answering follows the instruction Practise and names the skill to repeat.",
+        "choices": [
+          "to answer",
+          "answering",
+          "answer"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly describes a skill exercise?",
+        "answer": "We practise drawing faces.",
+        "why": "Drawing names the skill the artists work on.",
+        "choices": [
+          "We practise to draw faces.",
+          "We practise drawing faces.",
+          "We practise draw faces."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "practise",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use practise + -ing when you repeat an activity to improve a skill. We practise speaking English."
+      }
+    ]
+  },
+  {
+    "id": "gerund-postpone",
+    "topic": "gerund",
+    "title": "postpone doing",
+    "level": "B2",
+    "verb": "postpone",
+    "category": "doing",
+    "rule": "Use postpone + -ing to say you will do a planned activity later than you originally intended.",
+    "example": "We postponed launching the website.",
+    "wrong": "We postponed to launch the website.",
+    "guide": "Launching the website is still the plan. We changed the date.",
+    "tip": "Postpone keeps the plan alive. Use until to give the new time, or for to say how long the delay will last.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "They postponed ___ the results until Monday.",
+        "answer": "announcing",
+        "why": "Announcing names the delayed action. Until Monday gives the new time.",
+        "choices": [
+          "announcing",
+          "announce",
+          "to announce"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Can we postpone ___ the contract? (sign)",
+        "answer": "signing",
+        "why": "Can takes the base form postpone. The delayed activity follows as signing.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "We postponed visiting the museum for a week. What changed?",
+        "answer": "We plan to go a week later.",
+        "why": "For a week gives the length of the delay, not the length of the visit.",
+        "choices": [
+          "We cancelled the visit completely.",
+          "We plan to stay for a week.",
+          "We plan to go a week later."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The soil is still frozen. Tell your neighbour about the delay. We'll postpone ___ the trees until March. (plant)",
+        "answer": "planting",
+        "why": "Planting describes the job that will have to wait until March.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Replace put off with postponed. We put off our decision until Friday. → We ___ a decision until Friday. (make)",
+        "answer": "postponed making",
+        "why": "Postponed takes making, and until Friday keeps the new date clear.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a past simple statement. Use Sara + postpone + buy + a car.",
+        "answer": "Sara postponed buying a car.",
+        "why": "Postponed carries the past tense. Buying describes Sara's delayed plan.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: The main speaker is stuck in traffic.\nB: Let's postpone ___ the session for ten minutes.",
+        "answer": "starting",
+        "why": "Starting names what will happen later. For ten minutes gives the delay.",
+        "choices": [
+          "start",
+          "starting",
+          "to start"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly reports a delay at work?",
+        "answer": "They postponed hiring a manager.",
+        "why": "Hiring is the action the company decided to leave until later.",
+        "choices": [
+          "They postponed hire a manager.",
+          "They postponed to hire a manager.",
+          "They postponed hiring a manager."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "postpone",
+        "answer": "+ doing",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use postpone + -ing to say you will do a planned activity later than you originally intended. We postponed launching the website."
+      }
+    ]
+  },
+  {
+    "id": "gerund-hope",
+    "topic": "gerund",
+    "title": "hope to do",
+    "level": "B1",
+    "verb": "hope",
+    "category": "to do",
+    "rule": "Use hope + to + verb for something you want to happen but cannot be sure of.",
+    "example": "I hope to hear from you soon.",
+    "wrong": "I hope hearing from you soon.",
+    "guide": "I want to receive news soon. To hear describes the outcome I am hoping for.",
+    "tip": "When someone else will do the action, use a clause instead. Say ‘I hope you win’, not ‘I hope you to win’.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "We hope ___ a flat near the station.",
+        "answer": "to find",
+        "why": "Finding a flat is the result we want. Hope takes the infinitive with to.",
+        "choices": [
+          "finding",
+          "to find",
+          "find"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "I hope ___ the last train. (catch)",
+        "answer": "to catch",
+        "why": "The speaker wants to catch the train but may be too late.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Nina hopes to study abroad. What do we know?",
+        "answer": "She wants to study abroad.",
+        "why": "Hope expresses a wish. We know nothing about a university place yet.",
+        "choices": [
+          "She has already moved abroad.",
+          "She has a confirmed place.",
+          "She wants to study abroad."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The results come out tomorrow. Express your wish using pass. I hope ___ the exam.",
+        "answer": "to pass",
+        "why": "The result is uncertain, so hope introduces the desired outcome with to.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with hope. We would love a business of our own one day. → We ___ our own business one day. (own)",
+        "answer": "hope to own",
+        "why": "We are the people who want the business and the future owners, so use hope to own.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with I. Express a wish about a future visit to Japan. Use hope and visit.",
+        "answer": "I hope to visit Japan.",
+        "why": "The same person has the wish and would make the visit.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Will you be back for dinner?\nB: I hope ___ home by six, but traffic is heavy.",
+        "answer": "to get",
+        "why": "B wants to arrive by six but cannot promise it.",
+        "choices": [
+          "to get",
+          "getting",
+          "get"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence expresses a wish about the race correctly?",
+        "answer": "We hope to win.",
+        "why": "Win follows hope with to when we are the ones racing.",
+        "choices": [
+          "We hope winning.",
+          "We hope win.",
+          "We hope to win."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "hope",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use hope + to + verb for something you want to happen but cannot be sure of. I hope to hear from you soon."
+      }
+    ]
+  },
+  {
+    "id": "gerund-agree",
+    "topic": "gerund",
+    "title": "agree to do",
+    "level": "B1",
+    "verb": "agree",
+    "category": "to do",
+    "rule": "Use agree + to + verb when you say yes to a request or accept a plan.",
+    "example": "Sam agreed to drive us home.",
+    "wrong": "Sam agreed driving us home.",
+    "guide": "Sam accepted the request. He is also the driver, so to drive follows agreed directly.",
+    "tip": "Use agree with a person about an opinion. Use agree to do something for an action you accept.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Both teams agreed ___ the match until Friday.",
+        "answer": "to delay",
+        "why": "The teams accepted a change of date. Agreed takes to before delay.",
+        "choices": [
+          "to delay",
+          "delay",
+          "delaying"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The neighbours agreed ___ the cost of the fence. (share)",
+        "answer": "to share",
+        "why": "The neighbours accepted a plan to split the cost.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Rosa agreed to lead the tour. What did she do?",
+        "answer": "She accepted the request.",
+        "why": "Agreeing means saying yes. The tour may still be in the future.",
+        "choices": [
+          "She finished the tour.",
+          "She accepted the request.",
+          "She turned down the request."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your club asked for a volunteer and you said yes. I agreed ___ the event. (organise)",
+        "answer": "to organise",
+        "why": "You accepted the job, so agreed comes before the infinitive to organise.",
+        "choices": [],
+        "accept": [
+          "to organize"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with agreed. ‘Yes, I'll cover your shift,’ said Eli. → Eli ___ my shift. (cover)",
+        "answer": "agreed to cover",
+        "why": "Eli said yes to a request about work, so use agreed to cover.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with They. Report a past agreement about a meeting at noon. Use agree and meet. Put the time last.",
+        "answer": "They agreed to meet at noon.",
+        "why": "Agreed marks the past. Meet stays in the base form after to.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Can we keep the books for another week?\nB: Yes, the librarian agreed ___ the loan.",
+        "answer": "to extend",
+        "why": "The librarian accepted the request for more time.",
+        "choices": [
+          "extending",
+          "extend",
+          "to extend"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly reports that Ava said yes to a request?",
+        "answer": "Ava agreed to help.",
+        "why": "The action Ava accepted follows agreed with to.",
+        "choices": [
+          "Ava agreed helping.",
+          "Ava agreed to help.",
+          "Ava agreed help."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "agree",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use agree + to + verb when you say yes to a request or accept a plan. Sam agreed to drive us home."
+      }
+    ]
+  },
+  {
+    "id": "gerund-refuse",
+    "topic": "gerund",
+    "title": "refuse to do",
+    "level": "B1",
+    "verb": "refuse",
+    "category": "to do",
+    "rule": "Use refuse + to + verb when someone firmly says no or is unwilling to act.",
+    "example": "He refused to answer my question.",
+    "wrong": "He refused answering my question.",
+    "guide": "To answer names the action he rejected. Refused itself tells you he said no.",
+    "tip": "Refuse already expresses a negative choice. Adding not before the next verb changes what you are saying no to.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The customer refused ___ for the broken lamp.",
+        "answer": "to pay",
+        "why": "The customer said no to payment. Use to pay after refused.",
+        "choices": [
+          "pay",
+          "paying",
+          "to pay"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The guard refused ___ us in. (let)",
+        "answer": "to let",
+        "why": "Refused takes to let. The word in belongs after us.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Zoe refused to sing. What does this tell us?",
+        "answer": "She was unwilling to sing.",
+        "why": "Refusal tells us about her choice. It says nothing about her singing ability.",
+        "choices": [
+          "She was unwilling to sing.",
+          "She had lost her voice.",
+          "She forgot the words."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "A reporter asked for a name, but you firmly said no. I refused ___ my source. (name)",
+        "answer": "to name",
+        "why": "Naming the source was the action you would not take.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with refused. ‘No, I won't sign this form,’ said Tom. → Tom ___ the form. (sign)",
+        "answer": "refused to sign",
+        "why": "Refused carries the negative meaning of won't, so sign needs only to.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with The driver. Report a past refusal. Use refuse, open and the boot.",
+        "answer": "The driver refused to open the boot.",
+        "why": "Refused shows the driver's decision. To open names the action declined.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Did the shop give you your money back?\nB: No, they refused ___ me without a receipt.",
+        "answer": "to refund",
+        "why": "The shop said no to giving the money back, so use refused to refund.",
+        "choices": [
+          "refunding",
+          "to refund",
+          "refund"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly shows that Max would not leave?",
+        "answer": "Max refused to leave.",
+        "why": "The infinitive after refused names what Max would not do.",
+        "choices": [
+          "Max refused to leave.",
+          "Max refused leaving.",
+          "Max refused leave."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "refuse",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use refuse + to + verb when someone firmly says no or is unwilling to act. He refused to answer my question."
+      }
+    ]
+  },
+  {
+    "id": "gerund-afford",
+    "topic": "gerund",
+    "title": "afford to do",
+    "level": "B1",
+    "verb": "afford",
+    "category": "to do",
+    "rule": "Use can afford + to + verb when you have enough money or time for an action.",
+    "example": "We can't afford to rent a bigger flat.",
+    "wrong": "We can't afford renting a bigger flat.",
+    "guide": "Can’t points to a limit on our budget. To rent names the expense that is beyond it.",
+    "tip": "Can takes the base form afford. The next verb still needs to. Can't afford can also mean the risk is too great.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Now that I've saved enough, I can afford ___ a bike.",
+        "answer": "to buy",
+        "why": "Can goes with afford, and the purchase is expressed with to buy.",
+        "choices": [
+          "buying",
+          "to buy",
+          "buy"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "We couldn't afford ___ at that hotel. (stay)",
+        "answer": "to stay",
+        "why": "The hotel cost too much. Use to stay even after couldn't afford.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Our train leaves in five minutes. We can't afford to wait. Why?",
+        "answer": "Waiting could make us miss the train.",
+        "why": "Here the limit is time. A delay would be too risky.",
+        "choices": [
+          "The tickets are expensive.",
+          "The train is late.",
+          "Waiting could make us miss the train."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "The quote is higher than your budget. Use replace. I can't afford ___ the roof this year.",
+        "answer": "to replace",
+        "why": "The budget rules out the work. Afford takes to replace.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with can afford. We have enough money for a flight. → We ___ there. (fly)",
+        "answer": "can afford to fly",
+        "why": "Can afford expresses that the flight is within budget. Fly follows with to.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Make a question starting with Can we. Ask if eating out fits our budget. Use afford and eat out.",
+        "answer": "Can we afford to eat out?",
+        "why": "Put can before we and keep to before eat out.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Are you taking a week off?\nB: No, we're so busy I can't afford ___ even one day off.",
+        "answer": "to take",
+        "why": "B has too little time for a break. Use to take after afford.",
+        "choices": [
+          "to take",
+          "taking",
+          "take"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly says that moving is within our budget?",
+        "answer": "We can afford to move.",
+        "why": "Can is followed by afford, then the infinitive to move.",
+        "choices": [
+          "We can afford move.",
+          "We can afford moving.",
+          "We can afford to move."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "afford",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use can afford + to + verb when you have enough money or time for an action. We can't afford to rent a bigger flat."
+      }
+    ]
+  },
+  {
+    "id": "gerund-plan",
+    "topic": "gerund",
+    "title": "plan to do",
+    "level": "B1",
+    "verb": "plan",
+    "category": "to do",
+    "rule": "Use plan + to + verb to describe an action you intend to take.",
+    "example": "They plan to build a greenhouse.",
+    "wrong": "They plan building a greenhouse.",
+    "guide": "They have chosen a future project. To build describes what they intend to do.",
+    "tip": "Plan on doing is also possible. Only use the -ing form for this meaning if you include on.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Our school plans ___ a music club next term.",
+        "answer": "to start",
+        "why": "Plans expresses an intention. Without on, the next verb takes to.",
+        "choices": [
+          "to start",
+          "starting",
+          "start"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "We plan ___ the kitchen in May. (paint)",
+        "answer": "to paint",
+        "why": "The painting is a future intention. Put to before paint, or use on with painting.",
+        "choices": [],
+        "accept": [
+          "on painting"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Jules plans to run a marathon. What is certain?",
+        "answer": "Jules intends to run one.",
+        "why": "A plan tells us about an intention. The race may still be months away.",
+        "choices": [
+          "Jules has won a marathon.",
+          "Jules intends to run one.",
+          "Jules has already entered the race."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You've chosen cycling for your daily journey. Use cycle. I plan ___ to work from Monday.",
+        "answer": "to cycle",
+        "why": "Cycle describes the intended action and follows plan with to. Plan on cycling also works.",
+        "choices": [],
+        "accept": [
+          "on cycling"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with plan. Our intention is a month in Wales this July. → We ___ July in Wales. (spend)",
+        "answer": "plan to spend",
+        "why": "Plan to spend expresses our intention for July. Plan on spending also works.",
+        "choices": [],
+        "accept": [
+          "plan on spending"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with We. State a present intention about a future move to Leeds. Use plan and move. Put the city last.",
+        "answer": "We plan to move to Leeds.",
+        "why": "The first to introduces move. The second to marks the destination.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: What will you do after school?\nB: I plan ___ a year off before university.",
+        "answer": "to take",
+        "why": "B describes an intended gap year. Plan takes to take here.",
+        "choices": [
+          "take",
+          "taking",
+          "to take"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly states an intention for the summer?",
+        "answer": "I plan to travel.",
+        "why": "Travel needs to directly after plan. Travelling would need on first.",
+        "choices": [
+          "I plan travelling.",
+          "I plan to travel.",
+          "I plan travel."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "plan",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use plan + to + verb to describe an action you intend to take. They plan to build a greenhouse."
+      }
+    ]
+  },
+  {
+    "id": "gerund-offer",
+    "topic": "gerund",
+    "title": "offer to do",
+    "level": "B1",
+    "verb": "offer",
+    "category": "to do",
+    "rule": "Use offer + to + verb when you say you are willing to do something for someone.",
+    "example": "Jo offered to carry my bag.",
+    "wrong": "Jo offered carrying my bag.",
+    "guide": "Jo volunteered to help. She is both the person who made the offer and the person who would carry the bag.",
+    "tip": "The person making the offer will do the action. Say ‘Jo offered to help me’ and put me after help.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "When my car broke down, Leo offered ___ me a lift.",
+        "answer": "to give",
+        "why": "Leo volunteered to help with transport. Give follows offered with to.",
+        "choices": [
+          "give",
+          "giving",
+          "to give"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "My aunt offered ___ my dog for the weekend. (look after)",
+        "answer": "to look after",
+        "why": "Put to before look and keep after as part of the phrasal verb.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Pat offered to wash the dishes. What do we know?",
+        "answer": "Pat volunteered for the job.",
+        "why": "The offer shows willingness. We do not know whether anyone accepted it.",
+        "choices": [
+          "Pat volunteered for the job.",
+          "Pat asked someone else to wash them.",
+          "Pat finished washing them."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your friend was busy, so you volunteered for the cooking. I offered ___ dinner. (cook)",
+        "answer": "to cook",
+        "why": "You were willing to do the cooking yourself, so use offered to cook.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Report the offer. ‘Shall I print the tickets?’ asked Eva. → Eva ___ the tickets. (offer, print)",
+        "answer": "offered to print",
+        "why": "Eva volunteered for the task. Put offer in the past and use to print.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with My brother. Report a past offer of help with a bike. Use offer, fix and my bike.",
+        "answer": "My brother offered to fix my bike.",
+        "why": "The brother volunteered and would do the repair himself.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: How will you get to the airport?\nB: My neighbour has offered ___ me there.",
+        "answer": "to drive",
+        "why": "The neighbour is willing to be the driver, so use offered to drive.",
+        "choices": [
+          "driving",
+          "to drive",
+          "drive"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly reports a volunteer's offer?",
+        "answer": "Kim offered to translate.",
+        "why": "The task Kim volunteered for follows offered with to.",
+        "choices": [
+          "Kim offered to translate.",
+          "Kim offered translate.",
+          "Kim offered translating."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "offer",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use offer + to + verb when you say you are willing to do something for someone. Jo offered to carry my bag."
+      }
+    ]
+  },
+  {
+    "id": "gerund-learn",
+    "topic": "gerund",
+    "title": "learn to do",
+    "level": "B1",
+    "verb": "learn",
+    "category": "to do",
+    "rule": "Use learn + to + verb when you develop a skill through practice or experience.",
+    "example": "I learnt to swim at school.",
+    "wrong": "I learnt swim at school.",
+    "guide": "Learnt places the learning in the past. To swim identifies the skill I gained.",
+    "tip": "Learn how to do something also describes a skill. Both learnt and learned are correct past forms.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "My sister is learning ___ the violin.",
+        "answer": "to play",
+        "why": "Learning already has the continuous ending. Use to play for the skill.",
+        "choices": [
+          "playing",
+          "to play",
+          "play"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The children learnt ___ their names. (write)",
+        "answer": "to write",
+        "why": "Writing their names is the skill they developed. How can also come before to.",
+        "choices": [],
+        "accept": [
+          "how to write"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Omar learnt to ride a horse last summer. What changed?",
+        "answer": "He gained a new skill.",
+        "why": "Learnt to ride tells us he became able to ride.",
+        "choices": [
+          "He bought a horse.",
+          "He decided against riding.",
+          "He gained a new skill."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You're taking lessons so you can make your own clothes. I'm learning ___ at evening classes. (sew)",
+        "answer": "to sew",
+        "why": "Sewing is the skill you are developing in class.",
+        "choices": [],
+        "accept": [
+          "how to sew"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with the past of learn. I gained the skill of reading music at school. → I ___ music at school. (read)",
+        "answer": "learnt to read",
+        "why": "Learnt and learned both mark past time. The skill follows with to read.",
+        "choices": [],
+        "accept": [
+          "learned to read",
+          "learnt how to read",
+          "learned how to read"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with She is. Describe a driving skill in progress. Use learn and drive.",
+        "answer": "She is learning to drive.",
+        "why": "Is learning shows ongoing practice. To drive names the skill.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: How do you know so much about bread?\nB: I learnt ___ it in my grandfather's bakery.",
+        "answer": "to bake",
+        "why": "B developed a practical skill in the bakery. Use to bake after learnt.",
+        "choices": [
+          "to bake",
+          "bake",
+          "bakes"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "same",
+        "prompt": "Which sentence correctly describes a skill Ben gained?",
+        "answer": "Ben learnt to ski.",
+        "why": "The past form learnt takes the infinitive to ski for the new skill.",
+        "choices": [
+          "Ben learnt ski.",
+          "Ben learnt to skis.",
+          "Ben learnt to ski."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "sort",
+        "prompt": "learn",
+        "answer": "+ to do",
+        "choices": [
+          "+ doing",
+          "+ to do",
+          "Both · similar meaning",
+          "Both · different meanings"
+        ],
+        "why": "Use learn + to + verb when you develop a skill through practice or experience. I learnt to swim at school."
+      }
+    ]
+  }
+]

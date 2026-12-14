@@ -1,7 +1,7 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const vm = require("node:vm");
-const source = require("node:fs").readFileSync(require.resolve("../pattern-engine.js"), "utf8");
+const source = require("node:fs").readFileSync(require.resolve("../src/patterns/pattern-engine.js"), "utf8");
 const kinds = ["choose", "choose", "meaning", "sort", "same", "build", "transform", "builder", "situation", "dialogue"];
 const patterns = [..."abcde"].map(id => ({
   id, topic: id === "e" ? "future" : "adapt",
@@ -110,4 +110,43 @@ test("blocked reads, quota errors and malformed JSON", () => {
     assert.equal(e.history().length, 1);
   }
   assert.equal(boot({ getItem: () => "{" }).history().length, 0);
+});
+
+test("practice formats keep every variant and separate typed answers from options", () => {
+  const window = {};
+  window.window = window;
+  require("../tools/banks.cjs").load(window);
+  vm.runInNewContext(source, window);
+  const engine = window.patternEngine;
+  const seen = new Set();
+  for (const p of window.patterns) {
+    for (const mode of Object.keys(engine.formats)) {
+      for (const {q} of engine.queue([p.topic], [mode], 30, p.id)) {
+        assert.ok(!seen.has(q));
+        seen.add(q);
+        if (mode === "writeForm") assert.ok(!q.choices?.length);
+        if (mode === "selectForm") assert.ok(q.choices?.length);
+        if (["meaning","sort","builder"].includes(mode)) assert.equal(q.kind, mode);
+      }
+    }
+  }
+  assert.equal(seen.size, window.patterns.flatMap(p => p.tasks).length);
+});
+
+test("question sets respect format filters, distinct histories and known marks", () => {
+  const { boot } = setup();
+  const e = boot();
+  const picker = {kind:"smart",select:rows=>rows.slice(0,5)};
+  const select = () => e.select(patterns, ["writeForm"], picker);
+  const first = select();
+  assert.equal(first.length,5);
+  assert.ok(first.every(({q,intro})=>e.format(q)==="writeForm" && intro));
+  const {p,q}=first[0];
+  e.record(p.id,q.kind,false,false,p.tasks.indexOf(q));
+  picker.kind="errors";
+  picker.select=rows=>rows.filter(r=>r.history.at(-1)?.correct===false);
+  assert.deepEqual([...select()].map(x=>x.q.prompt),[q.prompt]);
+  assert.equal(e.select(patterns, ["builder"], picker).length,0);
+  e.mark(p.id,true);
+  assert.equal(select().length,0);
 });

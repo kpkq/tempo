@@ -1,0 +1,432 @@
+[
+  {
+    "id": "modal-should-have-done",
+    "topic": "modal",
+    "title": "Should have done",
+    "level": "B1",
+    "rule": "Use should + have + past participle to look back on a better choice that someone missed.",
+    "example": "I should have taken a map.",
+    "wrong": "I should have took a map.",
+    "guide": "I left the map behind. Looking back, I think taking it would have been wiser. Taken is the past participle of take.",
+    "tip": "Use have even after he or she. In speech, should've sounds like should of, but write have or 've.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "We missed the train. We should ___ earlier.",
+        "answer": "have left",
+        "why": "The train is gone. Have left describes the better choice in the past.",
+        "choices": [
+          "have leave",
+          "have left",
+          "had left"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "I forgot her birthday. I ___ it in my diary. (should, write, past regret)",
+        "answer": "should have written",
+        "why": "Write changes to written after have.",
+        "choices": [],
+        "accept": [
+          "should've written"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I should have saved a copy before closing the file. What do I regret?",
+        "answer": "I didn't save a copy.",
+        "why": "The speaker sees saving a copy as a good idea they missed.",
+        "choices": [
+          "I saved too many copies.",
+          "I didn't save a copy.",
+          "I kept the file open."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You went out without a coat and felt cold. Express regret using should and wear. I ___ a coat.",
+        "answer": "should have worn",
+        "why": "Worn is the past participle of wear. The cold outing is over.",
+        "choices": [],
+        "accept": [
+          "should've worn"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "It was a mistake to skip breakfast. Rewrite with should and eat. I ___ breakfast.",
+        "answer": "should have eaten",
+        "why": "Eating breakfast was the missed opportunity. Use eaten after have.",
+        "choices": [],
+        "accept": [
+          "should've eaten"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with She. Use should and tell to express regret that she kept the truth from us. Use full forms.",
+        "answer": "She should have told us the truth.",
+        "why": "Told takes the listener us before the message the truth.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Why didn't you call when you got lost?\nB: You're right. I ___ you for help.",
+        "answer": "should have asked",
+        "why": "The speaker agrees that asking for help was the better choice.",
+        "choices": [
+          "must have asked",
+          "should have asked",
+          "should have ask"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "modal-could-have-done",
+    "topic": "modal",
+    "title": "Could have done",
+    "level": "B2",
+    "rule": "Use could + have + past participle for a past opportunity that was available but went unused.",
+    "example": "We could have won the match.",
+    "wrong": "We could have win the match.",
+    "guide": "Imagine we missed a penalty and lost. Could have won describes the result that was within reach.",
+    "tip": "Could have can also suggest a possible explanation. Look for clues like but we chose another option to identify a missed opportunity.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The tickets were free. You ___ with us, but you stayed home.",
+        "answer": "could have come",
+        "why": "Free tickets made joining possible. Come is also the past participle.",
+        "choices": [
+          "could have came",
+          "could had come",
+          "could have come"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "There was room in the car. We ___ you a lift. (could, give, missed chance)",
+        "answer": "could have given",
+        "why": "The empty seat made a lift possible. Give becomes given.",
+        "choices": [],
+        "accept": [
+          "could've given"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I could have studied abroad, but I chose a local college. What happened?",
+        "answer": "I had the option and stayed local.",
+        "why": "The speaker had a real choice and decided against going abroad.",
+        "choices": [
+          "I had the option and stayed local.",
+          "I had no choice.",
+          "I went abroad to study."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You paid full price and forgot your discount code. Describe the missed chance with could and save. I ___ ten pounds.",
+        "answer": "could have saved",
+        "why": "The unused code made a saving possible at the time of purchase.",
+        "choices": [],
+        "accept": [
+          "could've saved"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "It was possible for us to walk, but we took a taxi. Rewrite with could. We ___, but we took a taxi.",
+        "answer": "could have walked",
+        "why": "The taxi ride tells us the chance to walk is in the past.",
+        "choices": [],
+        "accept": [
+          "could've walked"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with He. Use could and buy to say he had the chance to buy the flat but passed it up. Give only the missed option in full forms.",
+        "answer": "He could have bought the flat.",
+        "why": "Bought is the past participle needed for the earlier opportunity.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: I spent an hour waiting for the bus.\nB: My bike was free. You ___ it!",
+        "answer": "could have borrowed",
+        "why": "The bike was available during the wait, so borrowing was an option.",
+        "choices": [
+          "could have borrowed",
+          "must have borrowed",
+          "could have borrow"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "modal-must-have-done",
+    "topic": "modal",
+    "title": "Must have done",
+    "level": "B2",
+    "rule": "Use must + have + past participle when evidence makes you feel almost certain about a past event.",
+    "example": "He must have forgotten the code.",
+    "wrong": "He must have forgot the code.",
+    "guide": "Imagine he keeps entering the wrong digits. That evidence makes the speaker confident he forgot the code.",
+    "tip": "Must have expresses a conclusion here. Use had to for a past obligation, as in I had to show my ID.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The grass is wet and there are puddles everywhere. It ___ overnight.",
+        "answer": "must have rained",
+        "why": "The puddles provide strong evidence of earlier rain.",
+        "choices": [
+          "must have rain",
+          "must have rained",
+          "must had rained"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The gate is still locked and his car is outside. He ___ home. (must, stay, past conclusion)",
+        "answer": "must have stayed",
+        "why": "The gate and car support the conclusion that he stayed.",
+        "choices": [],
+        "accept": [
+          "must've stayed"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Rosa must have received my email. She just replied to it. What am I expressing?",
+        "answer": "A strong conclusion",
+        "why": "Her reply is evidence that the email reached her.",
+        "choices": [
+          "A past duty",
+          "A future plan",
+          "A strong conclusion"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Only Max had a key. The door is now open. Draw a strong conclusion with must and unlock. Max ___ the door.",
+        "answer": "must have unlocked",
+        "why": "Having the only key makes Max the likely person who opened the lock.",
+        "choices": [],
+        "accept": [
+          "must've unlocked"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "I'm sure they saw the sign. Rewrite with must. They ___ the sign.",
+        "answer": "must have seen",
+        "why": "Seen is the past participle of see. Must signals strong confidence.",
+        "choices": [],
+        "accept": [
+          "must've seen"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with You. Use must and run to conclude from my red face that I ran all the way. Use full forms.",
+        "answer": "You must have run all the way.",
+        "why": "The evidence points to an earlier run. The past participle is run.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: The cake is gone and the dog has cream on his nose.\nB: He ___ it!",
+        "answer": "must have eaten",
+        "why": "The cream is a strong clue that the dog ate the cake.",
+        "choices": [
+          "must have eaten",
+          "must have ate",
+          "must eat"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "modal-might-have-done",
+    "topic": "modal",
+    "title": "Might have done",
+    "level": "B2",
+    "rule": "Use might + have + past participle to suggest a possible explanation for something in the past.",
+    "example": "She might have missed the bus.",
+    "wrong": "She might has missed the bus.",
+    "guide": "She is late, and a missed bus is one possible reason. The speaker is still unsure what happened.",
+    "tip": "Might leaves room for other explanations. Use must for a conclusion you feel almost certain about.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "I can't find my gloves. I'm only guessing, but I ___ them at work.",
+        "answer": "might have left",
+        "why": "The office is one possible location. Left is the past participle of leave.",
+        "choices": [
+          "might have leave",
+          "might had left",
+          "might have left"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The parcel is late. It ___ to the wrong address. (might, go, past possibility)",
+        "answer": "might have gone",
+        "why": "Gone describes a possible earlier mistake in delivery.",
+        "choices": [],
+        "accept": [
+          "might've gone"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Tom might have misunderstood the question. How sure is the speaker?",
+        "answer": "It's one possible explanation.",
+        "why": "The speaker is suggesting a reason without claiming to know what happened.",
+        "choices": [
+          "It's one possible explanation.",
+          "The speaker is certain.",
+          "The speaker rules it out."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You hear a crash outside but can't see anything. Guess what happened using might and fall. A branch ___.",
+        "answer": "might have fallen",
+        "why": "You heard a sound but have no proof. Fall becomes fallen.",
+        "choices": [],
+        "accept": [
+          "might've fallen"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "Perhaps I sent the wrong file. Rewrite with might. I ___ the wrong file.",
+        "answer": "might have sent",
+        "why": "Might keeps the uncertainty of perhaps and sent refers to the earlier action.",
+        "choices": [],
+        "accept": [
+          "might've sent"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with We. Use might and take to suggest that perhaps we took the wrong road. Use full forms.",
+        "answer": "We might have taken the wrong road.",
+        "why": "Taken follows have because the possible wrong turn happened earlier.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Why wasn't Mia at lunch?\nB: I'm not sure. She ___ about it, or she was busy.",
+        "answer": "might have forgotten",
+        "why": "The speaker offers forgetting as one of two possible reasons.",
+        "choices": [
+          "might have forgot",
+          "might have forgotten",
+          "must have forgotten"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "modal-shouldnt-have-done",
+    "topic": "modal",
+    "title": "Shouldn't have done",
+    "level": "B1",
+    "rule": "Use shouldn't + have + past participle to say that a past action was a mistake.",
+    "example": "I shouldn't have said that.",
+    "wrong": "I shouldn't have say that.",
+    "guide": "I did say it. The negative in shouldn’t shows that I now think speaking was a mistake.",
+    "tip": "I shouldn't have called means I did call and regret it. I should have called means I regret that I did not call.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "The milk was out of date. I ___ it. Now I feel sick.",
+        "answer": "shouldn't have drunk",
+        "why": "The speaker drank the milk and regrets it. Drink becomes drunk after have.",
+        "choices": [
+          "shouldn't have drunk",
+          "shouldn't have drank",
+          "should have drunk"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "I regret sharing the secret. I ___ Sam. (should, negative, tell)",
+        "answer": "shouldn't have told",
+        "why": "The speaker told Sam and now sees that as a mistake.",
+        "choices": [],
+        "accept": [
+          "should not have told"
+        ]
+      },
+      {
+        "kind": "meaning",
+        "prompt": "We shouldn't have booked such an expensive hotel. What happened?",
+        "answer": "We booked it and regret it.",
+        "why": "The criticism refers to a booking the speakers actually made.",
+        "choices": [
+          "We decided against booking it.",
+          "We booked it and regret it.",
+          "We wish we had booked it."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You stayed up late and now you're exhausted. Express regret with should in the negative and stay. I ___ up so late.",
+        "answer": "shouldn't have stayed",
+        "why": "The late night happened and the speaker regrets it now.",
+        "choices": [],
+        "accept": [
+          "should not have stayed"
+        ]
+      },
+      {
+        "kind": "transform",
+        "prompt": "It was wrong of you to read my messages. Rewrite with negative should. You ___ my messages.",
+        "answer": "shouldn't have read",
+        "why": "The criticism is about a completed action. The participle read sounds like red.",
+        "choices": [],
+        "accept": [
+          "should not have read"
+        ]
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with I. Use contracted negative should and spend to express regret about spending all my savings.",
+        "answer": "I shouldn't have spent all my savings.",
+        "why": "Spent is the past participle. The negative shows regret about the spending.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: That joke really hurt my feelings.\nB: I'm sorry. I ___ it.",
+        "answer": "shouldn't have made",
+        "why": "The speaker admits that making the joke was a mistake.",
+        "choices": [
+          "should have made",
+          "shouldn't have make",
+          "shouldn't have made"
+        ],
+        "accept": []
+      }
+    ]
+  }
+]

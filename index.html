@@ -1,88 +1,35 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Learn · Tempo English</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="practice.css">
-  <link rel="stylesheet" href="stats.css">
-  <link rel="stylesheet" href="heatmap.css">
-  <link rel="stylesheet" href="timeline.css">
-  <link rel="stylesheet" href="learn.css">
-  <link rel="stylesheet" href="integration.css">
-  <link rel="stylesheet" href="grammar.css">
-  <link rel="stylesheet" href="chunk-trainer.css">
-  <link rel="stylesheet" href="library.css">
-  <link rel="stylesheet" href="extra-ui.css">
-  <link rel="stylesheet" href="skills.css">
-  <link rel="stylesheet" href="patterns.css">
-  <link rel="stylesheet" href="pattern-learn.css">
-  <link rel="stylesheet" href="pattern-trainer.css">
-  <link rel="stylesheet" href="catalog.css">
-  <link rel="stylesheet" href="mixed-grammar.css">
-  <link rel="stylesheet" href="backup.css">
-  <link rel="stylesheet" href="feedback.css">
-  <link rel="stylesheet" href="dictionary.css">
-  <link rel="stylesheet" href="resume.css">
-  <link rel="stylesheet" href="irregular.css">
-  <script defer src="practice.js"></script>
-  <script defer src="stats.js"></script>
-  <script defer src="theory.js"></script>
-  <script defer src="comparisons.js"></script>
-  <script defer src="timeline.js"></script>
-  <script defer src="learn.js"></script>
-  <script defer src="present.js"></script>
-  <script defer src="past.js"></script>
-  <script defer src="future.js"></script>
-  <script defer src="integration.js"></script>
-  <script defer src="heatmap.js"></script>
-  <script defer src="pair-training.js"></script>
-  <script defer src="articles.js"></script>
-  <script defer src="conditionals.js"></script>
-  <script defer src="grammar.js"></script>
-  <script defer src="chunks.js"></script>
-  <script defer src="chunk-engine.js"></script>
-  <script defer src="chunk-trainer.js"></script>
-  <script defer src="library.js"></script>
-  <script defer src="skills.js"></script>
-  <script defer src="uses-present.js"></script>
-  <script defer src="uses-perfect.js"></script>
-  <script defer src="uses-past.js"></script>
-  <script defer src="uses-future.js"></script>
-  <script defer src="corrections.js"></script>
-  <script defer src="speaking.js"></script>
-  <script defer src="visual-drills.js"></script>
-  <script defer src="transform-bank.js"></script>
-  <script defer src="tiles.js"></script>
-  <script defer src="extra-ui.js"></script>
-  <script defer src="pattern-data.js"></script>
-  <script defer src="vp-gerund.js"></script>
-  <script defer src="vp-meaning.js"></script>
-  <script defer src="vp-contrast.js"></script>
-  <script defer src="vp-more-gerund.js"></script>
-  <script defer src="vp-more-meaning.js"></script>
-  <script defer src="vp-habits.js"></script>
-  <script defer src="vp-future.js"></script>
-  <script defer src="vp-modal.js"></script>
-  <script defer src="vp-object.js"></script>
-  <script defer src="pattern-engine.js"></script>
-  <script defer src="catalog.js"></script>
-  <script defer src="mixed-grammar.js"></script>
-  <script defer src="pattern-learn.js"></script>
-  <script defer src="pattern-trainer.js"></script>
-  <script defer src="patterns.js"></script>
-  <script defer src="backup.js"></script>
-  <script defer src="backup-ui.js"></script>
-  <script defer src="alternatives-speaking.js"></script>
-  <script defer src="alternatives-corrections.js"></script>
-  <script defer src="alternatives-visual-drills.js"></script>
-  <script defer src="use-contrast.js"></script>
-  <script defer src="feedback.js"></script>
-  <script defer src="dictionary.js"></script>
-  <script defer src="resume.js"></script>
-  <script defer src="irregular.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="src/shared/style.css">
+  <link rel="stylesheet" href="src/tenses/practice.css">
+  <link rel="stylesheet" href="src/progress/stats.css">
+  <link rel="stylesheet" href="src/progress/heatmap.css">
+  <link rel="stylesheet" href="src/tenses/timeline.css">
+  <link rel="stylesheet" href="src/tenses/learn.css">
+  <link rel="stylesheet" href="src/tenses/integration.css">
+  <link rel="stylesheet" href="src/grammar/grammar.css">
+  <link rel="stylesheet" href="src/vocabulary/chunk-trainer.css">
+  <link rel="stylesheet" href="src/vocabulary/library.css">
+  <link rel="stylesheet" href="src/tenses/extra-ui.css">
+  <link rel="stylesheet" href="src/tenses/skills.css">
+  <link rel="stylesheet" href="src/patterns/patterns.css">
+  <link rel="stylesheet" href="src/patterns/pattern-learn.css">
+  <link rel="stylesheet" href="src/patterns/pattern-trainer.css">
+  <link rel="stylesheet" href="src/grammar/catalog.css">
+  <link rel="stylesheet" href="src/grammar/mixed-grammar.css">
+  <link rel="stylesheet" href="src/progress/backup.css">
+  <link rel="stylesheet" href="src/shared/feedback.css">
+  <link rel="stylesheet" href="src/vocabulary/dictionary.css">
+  <link rel="stylesheet" href="src/tenses/resume.css">
+  <link rel="stylesheet" href="src/tenses/irregular.css">
+  <link rel="stylesheet" href="src/shared/exercise.css">
+  <link rel="stylesheet" href="src/shared/selection.css">
+  <link rel="stylesheet" href="src/progress/trends.css">
+  <script defer src="src/bootstrap.js"></script>
 </head>
 <body>
   <header class="topbar">
@@ -111,7 +58,7 @@
       <div>
         <p class="eyebrow">English grammar</p>
         <h1>Find the right tense.</h1>
-        <p>Pick one or more modes. You’ll get one question from each mode in turn.</p>
+        <p>Choose question formats, a session length and what to review.</p>
       </div>
       <svg viewBox="0 0 330 190" aria-hidden="true">
         <circle cx="170" cy="96" r="91" fill="#e1dfff"/>
@@ -134,7 +81,7 @@
         <path fill="#ffb252" d="m44 19 4 11 11 4-11 4-4 11-4-11-11-4 11-4Zm252 94 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
       </svg>
     </section>
-    <h2 class="choose" id="mode-title">Choose your modes</h2>
+    <h2 class="choose" id="mode-title">Question formats</h2>
     <div class="mode-list card" role="group" aria-labelledby="mode-title"></div>
     <button class="primary start-practice" disabled>Start practice · 0 questions</button>
   </template>

@@ -1,8 +1,6 @@
 // Run with node tests/coverage.cjs
 global.window = global;
-window.usageBank = {};
-window.extraModes = [];
-require("../theory.js");
+require("../tools/banks.cjs").load(window);
 
 let failures = 0;
 function check(ok, where, reason) {
@@ -12,14 +10,6 @@ function check(ok, where, reason) {
   }
   return ok;
 }
-function load(file) {
-  try {
-    require("../" + file + ".js");
-    return true;
-  } catch (error) {
-    return check(false, file, error.message);
-  }
-}
 const filled = value => typeof value === "string" && value.trim().length > 0;
 function unique(map, value, where) {
   const key = value.toLowerCase().replace(/[’]/g, "'").replace(/\s+/g, " ").trim();
@@ -28,55 +18,34 @@ function unique(map, value, where) {
 const names = new Set(lessons.map(l => l.name));
 const expected = lessons.reduce((n, l) => n + l.uses.length, 0);
 check(expected === 37 && names.size === lessons.length, "theory", "expected 37 uses and distinct lessons");
-for (const part of ["present", "past", "future", "perfect"]) {
-  const before = new Map(Object.entries(usageBank));
-  if (!load("uses-" + part)) continue;
-  for (const [name, groups] of Object.entries(usageBank)) {
-    check(names.has(name), name, "unknown lesson");
-    check(!before.has(name) || before.get(name) === groups, name, "overwritten by " + part);
-  }
-}
-const sentences = new Map();
-const prompts = new Map();
+const sentences = new Map(), prompts = new Map(), questionIds = new Map();
 let complete = 0;
-for (const { name, uses } of lessons) {
-  const groups = usageBank[name];
-  if (!check(Array.isArray(groups), name, "missing groups")) continue;
-  check(groups.length === uses.length, name, "expected " + uses.length + " groups, got " + groups.length);
-  for (const [i, use] of uses.entries()) {
+for (const {name,uses} of lessons) {
+  for (const [i,use] of uses.entries()) {
     const label = name + " / " + use.title;
-    const rows = groups[i];
-    if (!check(Array.isArray(rows), label, "missing group")) continue;
+    const rows = combineCases.filter(q => q.skill === name && q.use === i);
     const start = failures;
-    check(rows.length === 10, label, "expected 10 rows, got " + rows.length);
-    for (const [j, row] of rows.entries()) {
-      const where = label + " #" + (j + 1);
-      if (!check(filled(row), where, "empty or invalid row")) continue;
-      const fields = row.split("|");
-      if (!check(fields.length === 3 && fields.every(filled), where, row)) continue;
-      const [sentence, verb] = fields;
-      const parts = /^([^\[\]]*)\[([^\[\]]+)\]([^\[\]]*)$/u.exec(sentence);
-      if (!check(parts && filled(parts[2]) && /[a-z]/i.test(parts[2]), where, sentence)) continue;
-      check(/^[a-z]+(?:[ -][a-z]+)*$/i.test(verb), where, "invalid verb " + verb);
-      unique(sentences, parts.slice(1).join(""), where);
-      unique(prompts, parts[1] + "___" + parts[3] + "|" + verb, where);
+    check(rows.length >= 10, label, "expected at least ten questions");
+    for (const q of rows) {
+      const where = q.id;
+      check([q.id,q.verb,q.sentence,q.form,q.why].every(filled), where, "missing metadata");
+      unique(questionIds, q.id, label);
+      check(q.sentence.split("___").length === 2, where, "expected one gap");
+      unique(sentences, q.sentence.replace(/___ \([^)]+\)/,q.form),where);
+      unique(prompts, q.sentence,where);
+      check(q.options.length === 4 && new Set(q.options).size === 4 && q.options.every(t=>names.has(t)),where,"invalid choices");
+      check(q.forms.length === 4 && new Set(q.forms).size === 4 && q.forms[q.options.indexOf(name)] === q.form,where,"misaligned forms");
+      for (const f of q.forms) if(f!==q.form) check(filled(q.errors[f]),where,"missing feedback for "+f);
     }
     if (start === failures) complete++;
   }
 }
+check(questionIds.size === combineCases.length,"combine","unknown tense or rule");
 console.log(complete + "/" + expected + " valid groups,", sentences.size, "distinct sentences");
 
 const ids = new Map();
-const sources = {
-  corrections: ["transform"],
-  speaking: ["situation", "qa"],
-  "visual-drills": ["visual"]
-};
-for (const [file, required] of Object.entries(sources)) {
-  const start = extraModes.length;
-  if (load(file)) for (const id of required) {
-    check(extraModes.slice(start).some(m => m.id === id), file, "missing mode " + id);
-  }
+for (const id of ["transform","situation","qa","visual"]) {
+  check(extraModes.some(m => m.id === id), id, "missing mode");
 }
 for (const mode of extraModes) {
   const { id, title, description, questions } = mode;

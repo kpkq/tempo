@@ -1,0 +1,578 @@
+[
+  {
+    "id": "sound",
+    "title": "A or an? Listen to the sound",
+    "summary": "Choose an article by ear, even with silent letters and abbreviations.",
+    "rule": "For one countable thing that the listener can't identify yet, use a before a consonant sound and an before a vowel sound.",
+    "example": "We waited for an hour outside a university.",
+    "why": "Hour starts with the sound in our. University starts with the y sound in you.",
+    "tip": "Say the next word aloud. If an adjective comes first, listen to that adjective.",
+    "questions": [
+      {
+        "sentence": "Do you have ___ umbrella I could borrow? Any one will do.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "why": "Umbrella begins with a vowel sound, so say an umbrella.",
+        "errors": [
+          "A needs a consonant sound. Listen to the first sound in umbrella.",
+          "",
+          "The would suggest you have a particular umbrella in mind.",
+          "Umbrella is a singular countable noun. It needs a word like an here."
+        ]
+      },
+      {
+        "sentence": "Can you suggest ___ useful app for learning verbs? I'm open to anything.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "why": "Useful starts with the y sound in you, so say a useful app.",
+        "errors": [
+          "",
+          "The letter u in useful makes a consonant sound first.",
+          "The would point to an app you both know. Any suggestion is welcome.",
+          "App is singular and countable. Useful describes it but doesn't replace the article."
+        ]
+      },
+      {
+        "sentence": "The trip takes about ___ hour, depending on traffic.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "why": "The h in hour is silent. An hour means one hour.",
+        "errors": [
+          "Hour sounds like our, so there's no consonant sound for a.",
+          "",
+          "The hour would refer to a particular hour. Here you're measuring time.",
+          "Hour is a countable unit. You need an to mean one."
+        ]
+      },
+      {
+        "sentence": "For this role we need ___ experienced teacher. Anyone with five years of teaching can apply.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "why": "Experienced comes right after the article and starts with a vowel sound.",
+        "errors": [
+          "Teacher starts with a consonant, but experienced comes first.",
+          "",
+          "The would suggest an identifiable teacher. The role is open to many people.",
+          "Teacher is singular and countable, even with an adjective before it."
+        ]
+      },
+      {
+        "sentence": "I need ___ USB cable. Any spare one will do.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "why": "Say the letters U-S-B. The first letter sounds like you, so use a.",
+        "errors": [
+          "",
+          "U is a vowel letter, but its name starts with a y sound.",
+          "The would suggest one particular cable. Any spare cable is fine.",
+          "Cable is singular and countable. USB only tells us the type."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "first-repeat",
+    "title": "Introducing something and mentioning it again",
+    "summary": "Follow a person or thing through a story.",
+    "rule": "Use a or an to introduce one new person or thing. Use the when the listener can tell you're talking about the same one again.",
+    "example": "I saw a fox. The fox ran across the road.",
+    "why": "The first sentence introduces the fox. The second follows that same animal.",
+    "tip": "Ask yourself whether a new character has just entered the story.",
+    "questions": [
+      {
+        "sentence": "A dog followed us home. We noticed that ___ dog had a blue collar.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "We already met this dog in the first sentence.",
+        "errors": [
+          "A dog could introduce a different animal with a blue collar.",
+          "Dog starts with a consonant sound, and this dog is already familiar.",
+          "",
+          "A single dog needs a determiner. The links it to the first sentence."
+        ]
+      },
+      {
+        "sentence": "Here's a story you've never heard. Once upon a time, ___ farmer found a magic key.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "why": "A farmer introduces a new character in the story.",
+        "errors": [
+          "",
+          "Farmer begins with the consonant sound f.",
+          "The farmer would suggest we already know which farmer to picture.",
+          "Farmer is a singular countable noun and needs an article here."
+        ]
+      },
+      {
+        "sentence": "I ordered a sandwich and an apple. I ate ___ apple first and saved the sandwich for later.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "The apple is the one in your order.",
+        "errors": [
+          "A doesn't fit the vowel sound in apple or point back to your order.",
+          "An apple would introduce an apple without linking it to the order.",
+          "",
+          "Here apple means one whole fruit, so it needs an article."
+        ]
+      },
+      {
+        "sentence": "On my walk I spotted ___ owl for the first time in my life. The owl was asleep.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "why": "An owl introduces the bird. The next sentence tells us more about it.",
+        "errors": [
+          "Owl starts with a vowel sound, like the start of out.",
+          "",
+          "The owl would suggest the listener already knew which owl you meant.",
+          "Owl is a singular countable noun. It needs an article here."
+        ]
+      },
+      {
+        "sentence": "We rented a small boat. After lunch we returned ___ boat to its owner.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "You returned the same boat you rented.",
+        "errors": [
+          "A boat sounds like a new boat entering the story.",
+          "Boat starts with a b sound, and the rental already identifies it.",
+          "",
+          "Boat is singular and countable. Use the to refer back to the rental."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shared",
+    "title": "When you both know which one",
+    "summary": "Use clues from the situation, even on a first mention.",
+    "rule": "Use the when the listener can identify the person or thing from the surroundings, a description or shared knowledge.",
+    "example": "Could you close the door?",
+    "why": "If there's only one door in the room, you both know which door to close.",
+    "tip": "Imagine looking around together. Can you both point to the same thing?",
+    "questions": [
+      {
+        "sentence": "It's dark in here. Could you turn on ___ only lamp in the room?",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "Only tells you there's just one possible lamp.",
+        "errors": [
+          "A suggests one of several choices, but there's only one lamp.",
+          "Only begins with a vowel sound, but it makes the lamp unique here.",
+          "",
+          "Lamp is a singular countable noun. Only doesn't replace the article."
+        ]
+      },
+      {
+        "sentence": "We're standing in a kitchen with one sink. Please put the cups in ___ sink.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "You can both see which sink to use.",
+        "errors": [
+          "A sink leaves the choice open, although there's just one sink here.",
+          "Sink begins with an s sound and refers to a known place.",
+          "",
+          "Sink is singular and countable. It needs an article in this phrase."
+        ]
+      },
+      {
+        "sentence": "Which planet in our solar system is closest to ___ sun?",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "Our solar system has one sun, so we know which star you mean.",
+        "errors": [
+          "A sun could be any star at the centre of a planetary system.",
+          "Sun starts with a consonant sound and is unique in our solar system.",
+          "",
+          "In everyday English we use the with sun when we mean our own star."
+        ]
+      },
+      {
+        "sentence": "Mia is ___ tallest player on our team. Nobody else is as tall.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "Tallest singles out one player in the team.",
+        "errors": [
+          "A would fit a tall player. Tallest gives Mia the top position.",
+          "Tallest begins with a t sound and identifies one player.",
+          "",
+          "The superlative tallest before player needs the here."
+        ]
+      },
+      {
+        "sentence": "Please enter ___ six-digit code I just sent you. I sent only one.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "I just sent you tells the listener exactly which code to enter.",
+        "errors": [
+          "A six-digit code could be any code of that length.",
+          "Six starts with an s sound, and the message identifies the code.",
+          "",
+          "Code is singular and countable. Six-digit describes its length."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "general",
+    "title": "Talking about things in general",
+    "summary": "Decide whether you mean a whole group or just part of it.",
+    "rule": "Use no article (Ø) with plural nouns and uncountable nouns in general statements. Use the for a group or amount the listener can identify.",
+    "example": "I love music. I especially love the music in this film.",
+    "why": "Music covers all kinds of music. The film gives us a specific set of songs and sounds.",
+    "tip": "Try adding in general. If it fits, a plural or uncountable noun will often take Ø.",
+    "questions": [
+      {
+        "sentence": "As a general rule, ___ cats sleep for many hours a day.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "why": "Cats means the whole species here. Leave the space empty.",
+        "errors": [
+          "A goes with one cat. Cats is plural.",
+          "An can't introduce a plural noun like cats.",
+          "The cats would mean a particular group of cats.",
+          ""
+        ]
+      },
+      {
+        "sentence": "All living things need ___ water to survive.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "why": "Water is an uncountable substance here, with no particular supply in mind.",
+        "errors": [
+          "A water can mean one serving in a café. Here we mean water as a substance.",
+          "Water begins with a w sound and we're talking about it in general.",
+          "The water would point to a known supply, such as the water in a tank.",
+          ""
+        ]
+      },
+      {
+        "sentence": "In general, ___ advice is easier to give than to follow.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "why": "Advice is uncountable in English. We're talking about advice of all kinds.",
+        "errors": [
+          "For one suggestion, say a piece of advice.",
+          "Even with its vowel sound, advice can't take an because it's uncountable.",
+          "The advice would refer to particular suggestions someone gave.",
+          ""
+        ]
+      },
+      {
+        "sentence": "I usually enjoy puzzles, but ___ puzzles in this book are all too easy for me.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "In this book identifies the exact group you're judging.",
+        "errors": [
+          "A can introduce one puzzle, while puzzles is plural.",
+          "An can't go before the plural puzzles.",
+          "",
+          "Bare puzzles works for the general preference. Here you mean all the puzzles in one book."
+        ]
+      },
+      {
+        "sentence": "I prefer tea in general, but ___ coffee you made me this morning was delicious.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "You're praising the particular coffee someone made this morning.",
+        "errors": [
+          "A coffee could introduce one serving. Here you both know the serving you mean.",
+          "Coffee begins with a k sound, and the rest of the sentence identifies it.",
+          "",
+          "Coffee alone works for a general preference. This compliment is about a specific drink."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geography",
+    "title": "Articles on the map",
+    "summary": "Learn which place names usually take the.",
+    "rule": "Most cities, countries and single mountains take Ø. Use the with rivers, seas, oceans, mountain ranges and plural country names.",
+    "example": "We flew over the Alps on our way to Italy.",
+    "why": "The Alps are a mountain range. Italy is a country with a simple singular name.",
+    "tip": "Learn each name with its article. Try saying the Nile and Lake Victoria together.",
+    "questions": [
+      {
+        "sentence": "My cousin lives in ___ Tokyo, the capital of Japan.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "why": "Tokyo is a city name. Say in Tokyo.",
+        "errors": [
+          "A Tokyo would suggest one version of the city. Here you're simply naming it.",
+          "Tokyo starts with a t sound and takes no article as a city name.",
+          "Like most city names, Tokyo stands alone without an article.",
+          ""
+        ]
+      },
+      {
+        "sentence": "We took a boat trip along ___ Nile in Egypt.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "River names usually take the, so say along the Nile.",
+        "errors": [
+          "A Nile would suggest one of several rivers with that name.",
+          "Nile begins with an n sound, and this river has a fixed name.",
+          "",
+          "English normally keeps the before the name of a river like the Nile."
+        ]
+      },
+      {
+        "sentence": "Amsterdam is in ___ Netherlands.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "The Netherlands has a plural form and keeps the in its name.",
+        "errors": [
+          "A introduces one countable item. Netherlands is a plural place name.",
+          "Netherlands begins with an n sound and has a plural form.",
+          "",
+          "Many countries take no article, but the Netherlands belongs to the plural group."
+        ]
+      },
+      {
+        "sentence": "From the plane we could see ___ Mount Fuji in Japan.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "why": "Names beginning with Mount usually stand alone. Say Mount Fuji.",
+        "errors": [
+          "A would suggest one of several peaks called Mount Fuji.",
+          "Mount begins with an m sound and is part of the name.",
+          "The is common with mountain ranges. Mount Fuji is a single peak.",
+          ""
+        ]
+      },
+      {
+        "sentence": "Our ship crossed ___ Atlantic Ocean on its way from Europe to North America.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "Ocean names take the. Say the Atlantic Ocean.",
+        "errors": [
+          "Atlantic begins with a vowel sound, and the name identifies one ocean.",
+          "Atlantic starts with a vowel sound, but this named ocean takes the.",
+          "",
+          "Keep the before an ocean name, even when you include the word Ocean."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "institutions",
+    "title": "Going to school or visiting the school?",
+    "summary": "Explore how the reason for a visit changes the article in British English.",
+    "rule": "In British English, use Ø in expressions like at school as a pupil, in hospital as a patient and in prison as a prisoner. Use the for a particular building you can identify.",
+    "example": "Jo is at school. Her dad is outside the school waiting for her.",
+    "why": "Jo is there to learn. Her dad is waiting outside a particular building.",
+    "tip": "Ask what the person is doing there. For a patient, American English usually uses in the hospital.",
+    "questions": [
+      {
+        "sentence": "In England, most children start ___ school at the age of four or five.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "why": "Start school means begin your education as a pupil.",
+        "errors": [
+          "Start a school usually means set up a new school.",
+          "School starts with an s sound, and starting your education takes no article.",
+          "The school would point to a particular school. This is about beginning education in general.",
+          ""
+        ]
+      },
+      {
+        "sentence": "My daughter's school has a red roof. I'm waiting outside ___ school by the main gate.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "You're using your daughter's school building as a meeting point.",
+        "errors": [
+          "A school could be a different building from the one with the red roof.",
+          "School starts with an s sound, and the first sentence identifies the building.",
+          "",
+          "Outside school can refer to time away from lessons. Here the gate marks a specific building."
+        ]
+      },
+      {
+        "sentence": "In British English, someone receiving overnight medical care as a patient is said to be in ___ hospital. No particular building is meant.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "why": "In hospital is the usual British expression for being there as a patient.",
+        "errors": [
+          "In a hospital describes a location in one of many possible hospitals.",
+          "Hospital starts with a pronounced h sound in standard British English.",
+          "In the hospital is common for patients in American English. The British expression here takes Ø.",
+          ""
+        ]
+      },
+      {
+        "sentence": "As a punishment for his crime, he was sent to ___ prison for two years.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "why": "Sent to prison means given a prison sentence.",
+        "errors": [
+          "A prison puts the focus on one possible place. The sentence describes the punishment.",
+          "Prison begins with a p sound, and the expression for this punishment takes Ø.",
+          "The prison would suggest a known facility. No particular prison has been identified.",
+          ""
+        ]
+      },
+      {
+        "sentence": "Our town has just one prison. A photographer took a picture of ___ prison from across the river.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "why": "The photographer is looking at the town's one prison building.",
+        "errors": [
+          "A prison would introduce a building without linking it to the town's only prison.",
+          "Prison begins with a p sound, and we already know which building it is.",
+          "",
+          "In prison describes a prisoner's situation. Here prison is a building in a photo."
+        ]
+      }
+    ]
+  }
+]

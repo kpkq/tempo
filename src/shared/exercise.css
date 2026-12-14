@@ -1,0 +1,65 @@
+.exercise-card:is(.practice,.pt-session,.ct) {
+  width:100%;
+  max-width:720px;
+  margin:auto;
+  padding:clamp(16px,4vw,36px);
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:var(--surface);
+  box-shadow:0 4px 16px #191a2c06;
+  overflow-wrap:anywhere;
+}
+.exercise-card.ct {gap:0}
+.exercise-card.ct > :is(p,form,.ct-box,.primary) {margin-top:14px}
+.exercise-card :is(.practice-bar,.pt-row,.ct-row):first-child {min-height:44px}
+.exercise-card :is(.pt-label,.eyebrow) {
+  color:var(--accent);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+}
+.exercise-card :is(.practice-exit,.mix-back,[data-action=pause]) {
+  color:var(--accent);
+  background:transparent;
+  border:none;
+  padding:10px 0;
+  margin:0;
+  font-weight:600;
+}
+.exercise-card > progress {
+  display:block;
+  appearance:none;
+  width:100%;
+  height:7px;
+  border:0;
+  border-radius:8px;
+  overflow:hidden;
+  background:#eeedff;
+  margin:0 0 18px;
+}
+.exercise-card > progress::-webkit-progress-bar {background:#eeedff}
+.exercise-card > progress::-webkit-progress-value {background:var(--accent)}
+.exercise-card > progress::-moz-progress-bar {background:var(--accent)}
+.exercise-card:is(.pt-session,.ct,.practice) .practice-prompt {
+  font-size:clamp(21px,3.5vw,30px);
+  font-weight:600;
+  line-height:1.38;
+  letter-spacing:-.025em;
+  white-space:pre-line;
+  margin:20px 0;
+}
+.exercise-card :is(.practice-field input,.pt-task input,form input:not([type=radio])) {
+  font-size:16px;
+  width:100%;
+  padding:14px;
+  border:1px solid var(--line);
+  border-radius:11px;
+}
+.exercise-card :is(.practice-choice,.pt-choice) {font-size:16px;font-weight:500;padding:14px}
+.exercise-card :is(.practice-choice:has(:checked:enabled),.pt-choice[aria-pressed=true]) {
+  background:#efeeff;
+  color:#4239b8;
+  border-color:var(--accent);
+}
+.exercise-card.ct form .primary {margin-left:auto}

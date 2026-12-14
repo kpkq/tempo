@@ -1,0 +1,4457 @@
+[
+  {
+    "id": "battle",
+    "title": "Tense Battle",
+    "description": "Practise commonly confused pairs with four choices per question.",
+    "questions": [
+      {
+        "sentence": "We ___ (meet) at a concert last Friday.",
+        "options": [
+          "Past Simple",
+          "Present Perfect"
+        ],
+        "skill": "Past Simple",
+        "clue": "last Friday",
+        "forms": [
+          "met",
+          "have met"
+        ],
+        "why": "“Last Friday” tells us exactly when the meeting happened. Use the Past Simple.",
+        "errors": {
+          "have met": "“Have met” works for an experience when we leave out the finished past time."
+        },
+        "note": [
+          "Irregular verb",
+          "Meet → met → met",
+          "The past form and the past participle are the same.",
+          "I met Sam in May."
+        ]
+      },
+      {
+        "sentence": "I ___ (know) Leo since 2018. We’re still friends.",
+        "skill": "Present Perfect",
+        "options": [
+          "Past Simple",
+          "Present Perfect"
+        ],
+        "alternatives": {
+          "Present Simple": "know",
+          "Present Perfect Continuous": "have been knowing"
+        },
+        "clue": "since 2018",
+        "forms": [
+          "knew",
+          "have known"
+        ],
+        "why": "I first met Leo in 2018 and I still know him. The Present Perfect connects then and now.",
+        "errors": {
+          "knew": "“Knew” describes a past situation. Here the friendship continues today.",
+          "know": "I know Leo describes the current state but does not cover the period since 2018.",
+          "have been knowing": "Know describes a state here. Use have known for the length of the friendship."
+        },
+        "note": [
+          "Remember",
+          "Since or for?",
+          "“Since” gives the starting point. “For” tells us how long.",
+          "I’ve known Ana since June. I’ve known Ben for years."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "combine",
+    "title": "Choose & Build",
+    "description": "Choose a tense, then write the verb form.",
+    "questions": [
+      {
+        "sentence": "Look! The dog ___ (chase) its tail right now.",
+        "options": [
+          "Present Simple",
+          "Present Continuous",
+          "Present Perfect"
+        ],
+        "topic": "animals",
+        "skill": "Present Continuous",
+        "form": "is chasing",
+        "clue": "right now",
+        "forms": [
+          "chases",
+          "is chasing",
+          "has chased"
+        ],
+        "why": "“Look!” invites us to watch an action in progress. Use the Present Continuous.",
+        "errors": {
+          "chases": "“Chases” describes what the dog usually does.",
+          "has chased": "“Has chased” reports an event that has already happened. Look invites us to watch it in progress.",
+          "is chaseing": "Drop the final e before adding -ing.",
+          "chasing": "Add “is” before “chasing” for one dog.",
+          "are chasing": "One dog takes “is”."
+        },
+        "note": [
+          "Spelling",
+          "Chase → chasing",
+          "Drop the silent e in chase before adding -ing.",
+          "The cat is chasing a leaf."
+        ]
+      },
+      {
+        "sentence": "Yesterday, I ___ (buy) a new bike.",
+        "options": [
+          "Past Simple",
+          "Present Perfect"
+        ],
+        "topic": "shopping",
+        "skill": "Past Simple",
+        "form": "bought",
+        "clue": "Yesterday",
+        "forms": [
+          "bought",
+          "have bought"
+        ],
+        "why": "Yesterday is over. Use the Past Simple for the purchase.",
+        "errors": {
+          "have bought": "“Have bought” can announce news, but “yesterday” gives a finished past time.",
+          "buyed": "Buy is irregular. Adding -ed does not work here.",
+          "brought": "“Brought” comes from “bring”. The past of “buy” is “bought”."
+        },
+        "note": [
+          "Irregular verb",
+          "Buy → bought → bought",
+          "Use bought for both the past form and the past participle.",
+          "We bought tickets last night."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meaning",
+    "title": "Meaning Difference",
+    "description": "See how a change of tense changes the meaning.",
+    "questions": [
+      {
+        "verb": "live",
+        "sentence": "Which sentence says I still live in Rome?",
+        "skill": "Past Simple vs Present Perfect",
+        "options": [
+          "I lived in Rome for six years.",
+          "I have lived in Rome for six years.",
+          "I had lived in Rome for six years before moving away.",
+          "I will live in Rome for six years starting next summer."
+        ],
+        "answer": 1,
+        "clue": "still live",
+        "forms": [
+          "lived",
+          "have lived",
+          "had lived",
+          "will live"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Present Perfect",
+          "Past Perfect",
+          "Future Simple"
+        ],
+        "why": "“Have lived” means the six years lead up to now. Rome is still my home.",
+        "errors": {
+          "lived": "“Lived” presents those six years as a finished period in my life.",
+          "had lived": "The six years ended before I moved away.",
+          "will live": "The stay begins next summer. It has not started yet."
+        },
+        "note": [
+          "Remember",
+          "A period that continues",
+          "Use the Present Perfect with for to say how long a situation has lasted so far.",
+          "We’ve lived here for ten years."
+        ]
+      },
+      {
+        "verb": "cook",
+        "sentence": "Which sentence says dinner was already cooking when I got home?",
+        "skill": "Past Simple vs Past Continuous",
+        "options": [
+          "Dad was cooking dinner when I got home.",
+          "Dad cooked dinner when I got home.",
+          "Dad had cooked dinner by the time I got home.",
+          "Dad is cooking dinner now that I’m home."
+        ],
+        "answer": 0,
+        "clue": "already cooking",
+        "forms": [
+          "was cooking",
+          "cooked",
+          "had cooked",
+          "is cooking"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Simple",
+          "Past Perfect",
+          "Present Continuous"
+        ],
+        "why": "“Was cooking” means Dad started before I arrived and was still cooking when I came in.",
+        "errors": {
+          "cooked": "“Cooked” suggests Dad started cooking when I arrived.",
+          "had cooked": "Dinner was already finished when I arrived.",
+          "is cooking": "This describes what Dad is doing now. It does not say he was cooking at the moment I arrived."
+        },
+        "note": [
+          "Rule",
+          "Two past actions",
+          "Use the Past Continuous for the action in progress and the Past Simple for the event that happens during it.",
+          "I was reading when the phone rang."
+        ]
+      },
+      {
+        "verb": "write",
+        "sentence": "Which sentence says the email was finished before the call?",
+        "skill": "Past Perfect vs Past Continuous",
+        "options": [
+          "I was writing the email when she called.",
+          "I had written the email by the time she called.",
+          "I wrote the email after she called.",
+          "I will write the email when she calls."
+        ],
+        "answer": 1,
+        "clue": "before the call",
+        "forms": [
+          "was writing",
+          "had written",
+          "wrote",
+          "will write"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Perfect",
+          "Past Simple",
+          "Future Simple"
+        ],
+        "why": "The call is a past reference point. Had written places the finished email before it.",
+        "errors": {
+          "was writing": "The work was still in progress.",
+          "wrote": "After places the writing later than the call.",
+          "will write": "The writing is still in the future."
+        },
+        "note": [
+          "Rule",
+          "Earlier event",
+          "Use had and the past participle for an earlier completed action.",
+          "We had left by the time the rain started."
+        ]
+      },
+      {
+        "verb": "run",
+        "sentence": "Which sentence puts us in the middle of a run at noon tomorrow?",
+        "skill": "Future Continuous vs Future Perfect",
+        "options": [
+          "I will have run five miles by noon tomorrow.",
+          "I ran five miles at noon yesterday.",
+          "I will start running at noon tomorrow.",
+          "I will be running at noon tomorrow."
+        ],
+        "answer": 3,
+        "clue": "in the middle",
+        "forms": [
+          "will have run",
+          "ran",
+          "will start running",
+          "will be running"
+        ],
+        "tenses": [
+          "Future Perfect",
+          "Past Simple",
+          "Future Simple",
+          "Future Continuous"
+        ],
+        "why": "Will be running shows the activity in progress at the future moment.",
+        "errors": {
+          "will have run": "The five miles are a completed total by noon.",
+          "ran": "The run happened yesterday.",
+          "will start running": "This puts the start of the run at noon."
+        },
+        "note": [
+          "Rule",
+          "Future activity",
+          "Use will be and the -ing form for an activity in progress.",
+          "At six we will be eating dinner."
+        ]
+      },
+      {
+        "verb": "inspect",
+        "sentence": "Which sentence describes Maya’s usual safety duty?",
+        "skill": "Present Simple vs Present Continuous",
+        "options": [
+          "Maya is inspecting the ropes.",
+          "Maya inspected the ropes.",
+          "Maya will inspect the ropes.",
+          "Maya inspects the ropes."
+        ],
+        "answer": 3,
+        "forms": [
+          "is inspecting",
+          "inspected",
+          "will inspect",
+          "inspects"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Past Simple",
+          "Future Simple",
+          "Present Simple"
+        ],
+        "why": "“Maya inspects the ropes” describes a routine, a fact or a regular schedule. Compare “is inspecting”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "is inspecting": "“is inspecting” puts us in the middle of an activity now or describes a current arrangement.",
+          "inspected": "“inspected” reports an event in a finished past period.",
+          "will inspect": "“will inspect” makes a prediction, offer or decision about the future."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "Maya inspects the ropes."
+        ]
+      },
+      {
+        "verb": "cycle",
+        "sentence": "Which sentence presents cycling as my normal way to get to class?",
+        "skill": "Present Simple vs Present Continuous",
+        "options": [
+          "I cycle to campus.",
+          "I am cycling to campus.",
+          "I cycled to campus.",
+          "I will cycle to campus."
+        ],
+        "answer": 0,
+        "forms": [
+          "cycle",
+          "am cycling",
+          "cycled",
+          "will cycle"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Present Continuous",
+          "Past Simple",
+          "Future Simple"
+        ],
+        "why": "“I cycle to campus” describes a routine, a fact or a regular schedule. Compare “am cycling”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "am cycling": "“am cycling” puts us in the middle of an activity now or describes a current arrangement.",
+          "cycled": "“cycled” reports an event in a finished past period.",
+          "will cycle": "“will cycle” makes a prediction, offer or decision about the future."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "I cycle to campus."
+        ]
+      },
+      {
+        "verb": "serve",
+        "sentence": "Which sentence describes a regular service on the café menu?",
+        "skill": "Present Simple vs Present Continuous",
+        "options": [
+          "The café serves breakfast.",
+          "The café is serving breakfast.",
+          "The café served breakfast.",
+          "The café will serve breakfast."
+        ],
+        "answer": 0,
+        "forms": [
+          "serves",
+          "is serving",
+          "served",
+          "will serve"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Present Continuous",
+          "Past Simple",
+          "Future Simple"
+        ],
+        "why": "“The café serves breakfast” describes a routine, a fact or a regular schedule. Compare “is serving”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "is serving": "“is serving” puts us in the middle of an activity now or describes a current arrangement.",
+          "served": "“served” reports an event in a finished past period.",
+          "will serve": "“will serve” makes a prediction, offer or decision about the future."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "The café serves breakfast."
+        ]
+      },
+      {
+        "verb": "sort",
+        "sentence": "Which statement makes sorting waste a household routine?",
+        "skill": "Present Simple vs Future Simple",
+        "options": [
+          "We will sort the recycling.",
+          "We sort the recycling.",
+          "We are sorting the recycling.",
+          "We sorted the recycling."
+        ],
+        "answer": 1,
+        "forms": [
+          "will sort",
+          "sort",
+          "are sorting",
+          "sorted"
+        ],
+        "tenses": [
+          "Future Simple",
+          "Present Simple",
+          "Present Continuous",
+          "Past Simple"
+        ],
+        "why": "“We sort the recycling” describes a routine, a fact or a regular schedule. Compare “will sort”, which makes a prediction, offer or decision about the future.",
+        "errors": {
+          "will sort": "“will sort” makes a prediction, offer or decision about the future.",
+          "are sorting": "“are sorting” puts us in the middle of an activity now or describes a current arrangement.",
+          "sorted": "“sorted” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "We sort the recycling."
+        ]
+      },
+      {
+        "verb": "coach",
+        "sentence": "Which sentence describes Eli’s regular role at the club?",
+        "skill": "Present Simple vs Past Simple",
+        "options": [
+          "Eli coached the juniors.",
+          "Eli will coach the juniors.",
+          "Eli coaches the juniors.",
+          "Eli is coaching the juniors."
+        ],
+        "answer": 2,
+        "forms": [
+          "coached",
+          "will coach",
+          "coaches",
+          "is coaching"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Future Simple",
+          "Present Simple",
+          "Present Continuous"
+        ],
+        "why": "“Eli coaches the juniors” describes a routine, a fact or a regular schedule. Compare “coached”, which reports an event in a finished past period.",
+        "errors": {
+          "coached": "“coached” reports an event in a finished past period.",
+          "will coach": "“will coach” makes a prediction, offer or decision about the future.",
+          "is coaching": "“is coaching” puts us in the middle of an activity now or describes a current arrangement."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "Eli coaches the juniors."
+        ]
+      },
+      {
+        "verb": "carry",
+        "sentence": "Which sentence states a general fact about what passengers can bring?",
+        "skill": "Present Simple vs Past Simple",
+        "options": [
+          "The ferry carried bicycles.",
+          "The ferry will carry bicycles.",
+          "The ferry carries bicycles.",
+          "The ferry is carrying bicycles."
+        ],
+        "answer": 2,
+        "forms": [
+          "carried",
+          "will carry",
+          "carries",
+          "is carrying"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Future Simple",
+          "Present Simple",
+          "Present Continuous"
+        ],
+        "why": "“The ferry carries bicycles” describes a routine, a fact or a regular schedule. Compare “carried”, which reports an event in a finished past period.",
+        "errors": {
+          "carried": "“carried” reports an event in a finished past period.",
+          "will carry": "“will carry” makes a prediction, offer or decision about the future.",
+          "is carrying": "“is carrying” puts us in the middle of an activity now or describes a current arrangement."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "The ferry carries bicycles."
+        ]
+      },
+      {
+        "verb": "collect",
+        "sentence": "Which sentence describes Nora’s hobby?",
+        "skill": "Present Simple vs Present Continuous",
+        "options": [
+          "Nora is collecting old postcards.",
+          "Nora collected old postcards.",
+          "Nora will collect old postcards.",
+          "Nora collects old postcards."
+        ],
+        "answer": 3,
+        "forms": [
+          "is collecting",
+          "collected",
+          "will collect",
+          "collects"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Past Simple",
+          "Future Simple",
+          "Present Simple"
+        ],
+        "why": "“Nora collects old postcards” describes a routine, a fact or a regular schedule. Compare “is collecting”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "is collecting": "“is collecting” puts us in the middle of an activity now or describes a current arrangement.",
+          "collected": "“collected” reports an event in a finished past period.",
+          "will collect": "“will collect” makes a prediction, offer or decision about the future."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "Nora collects old postcards."
+        ]
+      },
+      {
+        "verb": "deliver",
+        "sentence": "Which sentence advertises a regular delivery service?",
+        "skill": "Present Simple vs Present Continuous",
+        "options": [
+          "They deliver fresh bread.",
+          "They are delivering fresh bread.",
+          "They delivered fresh bread.",
+          "They will deliver fresh bread."
+        ],
+        "answer": 0,
+        "forms": [
+          "deliver",
+          "are delivering",
+          "delivered",
+          "will deliver"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Present Continuous",
+          "Past Simple",
+          "Future Simple"
+        ],
+        "why": "“They deliver fresh bread” describes a routine, a fact or a regular schedule. Compare “are delivering”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "are delivering": "“are delivering” puts us in the middle of an activity now or describes a current arrangement.",
+          "delivered": "“delivered” reports an event in a finished past period.",
+          "will deliver": "“will deliver” makes a prediction, offer or decision about the future."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "They deliver fresh bread."
+        ]
+      },
+      {
+        "verb": "stop",
+        "sentence": "Which sentence tells a visitor where the bus normally stops?",
+        "skill": "Present Simple vs Present Continuous",
+        "options": [
+          "The bus stops outside the library.",
+          "The bus is stopping outside the library.",
+          "The bus stopped outside the library.",
+          "The bus will stop outside the library."
+        ],
+        "answer": 0,
+        "forms": [
+          "stops",
+          "is stopping",
+          "stopped",
+          "will stop"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Present Continuous",
+          "Past Simple",
+          "Future Simple"
+        ],
+        "why": "“The bus stops outside the library” describes a routine, a fact or a regular schedule. Compare “is stopping”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "is stopping": "“is stopping” puts us in the middle of an activity now or describes a current arrangement.",
+          "stopped": "“stopped” reports an event in a finished past period.",
+          "will stop": "“will stop” makes a prediction, offer or decision about the future."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "The bus stops outside the library."
+        ]
+      },
+      {
+        "verb": "teach",
+        "sentence": "Which sentence describes what I do for a living?",
+        "skill": "Present Simple vs Future Simple",
+        "options": [
+          "I will teach piano.",
+          "I teach piano.",
+          "I am teaching piano.",
+          "I taught piano."
+        ],
+        "answer": 1,
+        "forms": [
+          "will teach",
+          "teach",
+          "am teaching",
+          "taught"
+        ],
+        "tenses": [
+          "Future Simple",
+          "Present Simple",
+          "Present Continuous",
+          "Past Simple"
+        ],
+        "why": "“I teach piano” describes a routine, a fact or a regular schedule. Compare “will teach”, which makes a prediction, offer or decision about the future.",
+        "errors": {
+          "will teach": "“will teach” makes a prediction, offer or decision about the future.",
+          "am teaching": "“am teaching” puts us in the middle of an activity now or describes a current arrangement.",
+          "taught": "“taught” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Present Simple",
+          "Talk about routines, facts and situations that are generally true.",
+          "I teach piano."
+        ]
+      },
+      {
+        "verb": "film",
+        "sentence": "Which report puts Eva behind the camera right now?",
+        "skill": "Present Continuous vs Past Continuous",
+        "options": [
+          "Eva was filming the parade.",
+          "Eva will be filming the parade.",
+          "Eva is filming the parade.",
+          "Eva films the parade."
+        ],
+        "answer": 2,
+        "forms": [
+          "was filming",
+          "will be filming",
+          "is filming",
+          "films"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Future Continuous",
+          "Present Continuous",
+          "Present Simple"
+        ],
+        "why": "“Eva is filming the parade” puts us in the middle of an activity now or describes a current arrangement. Compare “was filming”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was filming": "“was filming” shows what was in progress at a past moment.",
+          "will be filming": "“will be filming” shows an activity in progress at a particular future time.",
+          "films": "“films” describes a routine, a fact or a regular schedule."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "Eva is filming the parade."
+        ]
+      },
+      {
+        "verb": "repair",
+        "sentence": "Which sentence explains why the lift is unavailable at this very moment?",
+        "skill": "Present Continuous vs Past Continuous",
+        "options": [
+          "They were repairing the lift.",
+          "They will be repairing the lift.",
+          "They are repairing the lift.",
+          "They repair the lift."
+        ],
+        "answer": 2,
+        "forms": [
+          "were repairing",
+          "will be repairing",
+          "are repairing",
+          "repair"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Future Continuous",
+          "Present Continuous",
+          "Present Simple"
+        ],
+        "why": "“They are repairing the lift” puts us in the middle of an activity now or describes a current arrangement. Compare “were repairing”, which shows what was in progress at a past moment.",
+        "errors": {
+          "were repairing": "“were repairing” shows what was in progress at a past moment.",
+          "will be repairing": "“will be repairing” shows an activity in progress at a particular future time.",
+          "repair": "“repair” describes a routine, a fact or a regular schedule."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "They are repairing the lift."
+        ]
+      },
+      {
+        "verb": "stay",
+        "sentence": "Which sentence presents my current living arrangements as temporary?",
+        "skill": "Present Continuous vs Present Simple",
+        "options": [
+          "I stay with my cousin.",
+          "I was staying with my cousin.",
+          "I will be staying with my cousin.",
+          "I am staying with my cousin."
+        ],
+        "answer": 3,
+        "forms": [
+          "stay",
+          "was staying",
+          "will be staying",
+          "am staying"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Past Continuous",
+          "Future Continuous",
+          "Present Continuous"
+        ],
+        "why": "“I am staying with my cousin” puts us in the middle of an activity now or describes a current arrangement. Compare “stay”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "stay": "“stay” describes a routine, a fact or a regular schedule.",
+          "was staying": "“was staying” shows what was in progress at a past moment.",
+          "will be staying": "“will be staying” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "I am staying with my cousin."
+        ]
+      },
+      {
+        "verb": "paint",
+        "sentence": "Which statement describes the job Ben is in the middle of now?",
+        "skill": "Present Continuous vs Present Simple",
+        "options": [
+          "Ben is painting the ceiling.",
+          "Ben paints the ceiling.",
+          "Ben was painting the ceiling.",
+          "Ben will be painting the ceiling."
+        ],
+        "answer": 0,
+        "forms": [
+          "is painting",
+          "paints",
+          "was painting",
+          "will be painting"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Present Simple",
+          "Past Continuous",
+          "Future Continuous"
+        ],
+        "why": "“Ben is painting the ceiling” puts us in the middle of an activity now or describes a current arrangement. Compare “paints”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "paints": "“paints” describes a routine, a fact or a regular schedule.",
+          "was painting": "“was painting” shows what was in progress at a past moment.",
+          "will be painting": "“will be painting” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "Ben is painting the ceiling."
+        ]
+      },
+      {
+        "verb": "cross",
+        "sentence": "Which sentence sounds like a live update as we pass through border control?",
+        "skill": "Present Continuous vs Present Simple",
+        "options": [
+          "We are crossing the border.",
+          "We cross the border.",
+          "We were crossing the border.",
+          "We will be crossing the border."
+        ],
+        "answer": 0,
+        "forms": [
+          "are crossing",
+          "cross",
+          "were crossing",
+          "will be crossing"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Present Simple",
+          "Past Continuous",
+          "Future Continuous"
+        ],
+        "why": "“We are crossing the border” puts us in the middle of an activity now or describes a current arrangement. Compare “cross”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "cross": "“cross” describes a routine, a fact or a regular schedule.",
+          "were crossing": "“were crossing” shows what was in progress at a past moment.",
+          "will be crossing": "“will be crossing” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "We are crossing the border."
+        ]
+      },
+      {
+        "verb": "dig",
+        "sentence": "Which line describes the scene unfolding outside your window?",
+        "skill": "Present Continuous vs Future Continuous",
+        "options": [
+          "A fox will be digging under the fence.",
+          "A fox is digging under the fence.",
+          "A fox digs under the fence.",
+          "A fox was digging under the fence."
+        ],
+        "answer": 1,
+        "forms": [
+          "will be digging",
+          "is digging",
+          "digs",
+          "was digging"
+        ],
+        "tenses": [
+          "Future Continuous",
+          "Present Continuous",
+          "Present Simple",
+          "Past Continuous"
+        ],
+        "why": "“A fox is digging under the fence” puts us in the middle of an activity now or describes a current arrangement. Compare “will be digging”, which shows an activity in progress at a particular future time.",
+        "errors": {
+          "will be digging": "“will be digging” shows an activity in progress at a particular future time.",
+          "digs": "“digs” describes a routine, a fact or a regular schedule.",
+          "was digging": "“was digging” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "A fox is digging under the fence."
+        ]
+      },
+      {
+        "verb": "taste",
+        "sentence": "Which sentence captures the chef checking the flavour right now?",
+        "skill": "Present Continuous vs Past Continuous",
+        "options": [
+          "The chef was tasting the broth.",
+          "The chef will be tasting the broth.",
+          "The chef is tasting the broth.",
+          "The chef tastes the broth."
+        ],
+        "answer": 2,
+        "forms": [
+          "was tasting",
+          "will be tasting",
+          "is tasting",
+          "tastes"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Future Continuous",
+          "Present Continuous",
+          "Present Simple"
+        ],
+        "why": "“The chef is tasting the broth” puts us in the middle of an activity now or describes a current arrangement. Compare “was tasting”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was tasting": "“was tasting” shows what was in progress at a past moment.",
+          "will be tasting": "“will be tasting” shows an activity in progress at a particular future time.",
+          "tastes": "“tastes” describes a routine, a fact or a regular schedule."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "The chef is tasting the broth."
+        ]
+      },
+      {
+        "verb": "learn",
+        "sentence": "Which sentence emphasises a learning project currently under way?",
+        "skill": "Present Continuous vs Past Continuous",
+        "options": [
+          "I was learning sign language.",
+          "I will be learning sign language.",
+          "I am learning sign language.",
+          "I learn sign language."
+        ],
+        "answer": 2,
+        "forms": [
+          "was learning",
+          "will be learning",
+          "am learning",
+          "learn"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Future Continuous",
+          "Present Continuous",
+          "Present Simple"
+        ],
+        "why": "“I am learning sign language” puts us in the middle of an activity now or describes a current arrangement. Compare “was learning”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was learning": "“was learning” shows what was in progress at a past moment.",
+          "will be learning": "“will be learning” shows an activity in progress at a particular future time.",
+          "learn": "“learn” describes a routine, a fact or a regular schedule."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "I am learning sign language."
+        ]
+      },
+      {
+        "verb": "unload",
+        "sentence": "Which sentence puts the unloading in progress as we speak?",
+        "skill": "Present Continuous vs Present Simple",
+        "options": [
+          "They unload the van.",
+          "They were unloading the van.",
+          "They will be unloading the van.",
+          "They are unloading the van."
+        ],
+        "answer": 3,
+        "forms": [
+          "unload",
+          "were unloading",
+          "will be unloading",
+          "are unloading"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Past Continuous",
+          "Future Continuous",
+          "Present Continuous"
+        ],
+        "why": "“They are unloading the van” puts us in the middle of an activity now or describes a current arrangement. Compare “unload”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "unload": "“unload” describes a routine, a fact or a regular schedule.",
+          "were unloading": "“were unloading” shows what was in progress at a past moment.",
+          "will be unloading": "“will be unloading” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "They are unloading the van."
+        ]
+      },
+      {
+        "verb": "test",
+        "sentence": "Which line describes what you can hear Rita doing at this instant?",
+        "skill": "Present Continuous vs Present Simple",
+        "options": [
+          "Rita is testing the microphone.",
+          "Rita tests the microphone.",
+          "Rita was testing the microphone.",
+          "Rita will be testing the microphone."
+        ],
+        "answer": 0,
+        "forms": [
+          "is testing",
+          "tests",
+          "was testing",
+          "will be testing"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Present Simple",
+          "Past Continuous",
+          "Future Continuous"
+        ],
+        "why": "“Rita is testing the microphone” puts us in the middle of an activity now or describes a current arrangement. Compare “tests”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "tests": "“tests” describes a routine, a fact or a regular schedule.",
+          "was testing": "“was testing” shows what was in progress at a past moment.",
+          "will be testing": "“will be testing” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Present Continuous",
+          "Show an action in progress now or a temporary situation around now.",
+          "Rita is testing the microphone."
+        ]
+      },
+      {
+        "verb": "break",
+        "sentence": "Which sentence reports a recent accident as the reason Sam cannot see now?",
+        "skill": "Present Perfect vs Present Simple",
+        "options": [
+          "Sam has broken his glasses.",
+          "Sam breaks his glasses.",
+          "Sam had broken his glasses.",
+          "Sam will have broken his glasses."
+        ],
+        "answer": 0,
+        "forms": [
+          "has broken",
+          "breaks",
+          "had broken",
+          "will have broken"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Present Simple",
+          "Past Perfect",
+          "Future Perfect"
+        ],
+        "why": "“Sam has broken his glasses” connects a result or experience to the present. Compare “breaks”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "breaks": "“breaks” describes a routine, a fact or a regular schedule.",
+          "had broken": "“had broken” looks back at a completed event from a later past point.",
+          "will have broken": "“will have broken” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect",
+          "Connect a past experience, result or continuing state to the present.",
+          "Sam has broken his glasses."
+        ]
+      },
+      {
+        "verb": "finish",
+        "sentence": "Which statement announces a result we can use now without dating it?",
+        "skill": "Present Perfect vs Future Perfect",
+        "options": [
+          "We will have finished the survey.",
+          "We have finished the survey.",
+          "We finish the survey.",
+          "We had finished the survey."
+        ],
+        "answer": 1,
+        "forms": [
+          "will have finished",
+          "have finished",
+          "finish",
+          "had finished"
+        ],
+        "tenses": [
+          "Future Perfect",
+          "Present Perfect",
+          "Present Simple",
+          "Past Perfect"
+        ],
+        "why": "“We have finished the survey” connects a result or experience to the present. Compare “will have finished”, which looks forward to a result already achieved by a future point.",
+        "errors": {
+          "will have finished": "“will have finished” looks forward to a result already achieved by a future point.",
+          "finish": "“finish” describes a routine, a fact or a regular schedule.",
+          "had finished": "“had finished” looks back at a completed event from a later past point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect",
+          "Connect a past experience, result or continuing state to the present.",
+          "We have finished the survey."
+        ]
+      },
+      {
+        "verb": "visit",
+        "sentence": "Which sentence presents the trip as part of Ella’s experience up to now?",
+        "skill": "Present Perfect vs Past Perfect",
+        "options": [
+          "Ella had visited Iceland.",
+          "Ella will have visited Iceland.",
+          "Ella has visited Iceland.",
+          "Ella visits Iceland."
+        ],
+        "answer": 2,
+        "forms": [
+          "had visited",
+          "will have visited",
+          "has visited",
+          "visits"
+        ],
+        "tenses": [
+          "Past Perfect",
+          "Future Perfect",
+          "Present Perfect",
+          "Present Simple"
+        ],
+        "why": "“Ella has visited Iceland” connects a result or experience to the present. Compare “had visited”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had visited": "“had visited” looks back at a completed event from a later past point.",
+          "will have visited": "“will have visited” looks forward to a result already achieved by a future point.",
+          "visits": "“visits” describes a routine, a fact or a regular schedule."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect",
+          "Connect a past experience, result or continuing state to the present.",
+          "Ella has visited Iceland."
+        ]
+      },
+      {
+        "verb": "lose",
+        "sentence": "Which statement focuses on my present problem at the gate without saying when it happened?",
+        "skill": "Present Perfect vs Past Perfect",
+        "options": [
+          "I had lost my ticket.",
+          "I will have lost my ticket.",
+          "I have lost my ticket.",
+          "I lose my ticket."
+        ],
+        "answer": 2,
+        "forms": [
+          "had lost",
+          "will have lost",
+          "have lost",
+          "lose"
+        ],
+        "tenses": [
+          "Past Perfect",
+          "Future Perfect",
+          "Present Perfect",
+          "Present Simple"
+        ],
+        "why": "“I have lost my ticket” connects a result or experience to the present. Compare “had lost”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had lost": "“had lost” looks back at a completed event from a later past point.",
+          "will have lost": "“will have lost” looks forward to a result already achieved by a future point.",
+          "lose": "“lose” describes a routine, a fact or a regular schedule."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect",
+          "Connect a past experience, result or continuing state to the present.",
+          "I have lost my ticket."
+        ]
+      },
+      {
+        "verb": "approve",
+        "sentence": "Which sentence announces that approval is now in place?",
+        "skill": "Present Perfect vs Present Simple",
+        "options": [
+          "They approve the budget.",
+          "They had approved the budget.",
+          "They will have approved the budget.",
+          "They have approved the budget."
+        ],
+        "answer": 3,
+        "forms": [
+          "approve",
+          "had approved",
+          "will have approved",
+          "have approved"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Past Perfect",
+          "Future Perfect",
+          "Present Perfect"
+        ],
+        "why": "“They have approved the budget” connects a result or experience to the present. Compare “approve”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "approve": "“approve” describes a routine, a fact or a regular schedule.",
+          "had approved": "“had approved” looks back at a completed event from a later past point.",
+          "will have approved": "“will have approved” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect",
+          "Connect a past experience, result or continuing state to the present.",
+          "They have approved the budget."
+        ]
+      },
+      {
+        "verb": "win",
+        "sentence": "Which statement gives the team’s total so far in an ongoing competition?",
+        "skill": "Present Perfect vs Present Simple",
+        "options": [
+          "Our team has won three medals.",
+          "Our team wins three medals.",
+          "Our team had won three medals.",
+          "Our team will have won three medals."
+        ],
+        "answer": 0,
+        "forms": [
+          "has won",
+          "wins",
+          "had won",
+          "will have won"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Present Simple",
+          "Past Perfect",
+          "Future Perfect"
+        ],
+        "why": "“Our team has won three medals” connects a result or experience to the present. Compare “wins”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "wins": "“wins” describes a routine, a fact or a regular schedule.",
+          "had won": "“had won” looks back at a completed event from a later past point.",
+          "will have won": "“will have won” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect",
+          "Connect a past experience, result or continuing state to the present.",
+          "Our team has won three medals."
+        ]
+      },
+      {
+        "verb": "try",
+        "sentence": "Which sentence describes something I have experienced at least once in my life so far?",
+        "skill": "Present Perfect vs Present Simple",
+        "options": [
+          "I have tried scuba diving.",
+          "I try scuba diving.",
+          "I had tried scuba diving.",
+          "I will have tried scuba diving."
+        ],
+        "answer": 0,
+        "forms": [
+          "have tried",
+          "try",
+          "had tried",
+          "will have tried"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Present Simple",
+          "Past Perfect",
+          "Future Perfect"
+        ],
+        "why": "“I have tried scuba diving” connects a result or experience to the present. Compare “try”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "try": "“try” describes a routine, a fact or a regular schedule.",
+          "had tried": "“had tried” looks back at a completed event from a later past point.",
+          "will have tried": "“will have tried” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect",
+          "Connect a past experience, result or continuing state to the present.",
+          "I have tried scuba diving."
+        ]
+      },
+      {
+        "verb": "fall",
+        "sentence": "Which statement announces a fresh drop that affects buyers now?",
+        "skill": "Present Perfect vs Future Perfect",
+        "options": [
+          "The price will have fallen again.",
+          "The price has fallen again.",
+          "The price falls again.",
+          "The price had fallen again."
+        ],
+        "answer": 1,
+        "forms": [
+          "will have fallen",
+          "has fallen",
+          "falls",
+          "had fallen"
+        ],
+        "tenses": [
+          "Future Perfect",
+          "Present Perfect",
+          "Present Simple",
+          "Past Perfect"
+        ],
+        "why": "“The price has fallen again” connects a result or experience to the present. Compare “will have fallen”, which looks forward to a result already achieved by a future point.",
+        "errors": {
+          "will have fallen": "“will have fallen” looks forward to a result already achieved by a future point.",
+          "falls": "“falls” describes a routine, a fact or a regular schedule.",
+          "had fallen": "“had fallen” looks back at a completed event from a later past point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect",
+          "Connect a past experience, result or continuing state to the present.",
+          "The price has fallen again."
+        ]
+      },
+      {
+        "verb": "leave",
+        "sentence": "Which sentence draws attention to a bag that is still here now?",
+        "skill": "Present Perfect vs Past Perfect",
+        "options": [
+          "You had left your bag here.",
+          "You will have left your bag here.",
+          "You have left your bag here.",
+          "You leave your bag here."
+        ],
+        "answer": 2,
+        "forms": [
+          "had left",
+          "will have left",
+          "have left",
+          "leave"
+        ],
+        "tenses": [
+          "Past Perfect",
+          "Future Perfect",
+          "Present Perfect",
+          "Present Simple"
+        ],
+        "why": "“You have left your bag here” connects a result or experience to the present. Compare “had left”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had left": "“had left” looks back at a completed event from a later past point.",
+          "will have left": "“will have left” looks forward to a result already achieved by a future point.",
+          "leave": "“leave” describes a routine, a fact or a regular schedule."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect",
+          "Connect a past experience, result or continuing state to the present.",
+          "You have left your bag here."
+        ]
+      },
+      {
+        "verb": "bark",
+        "sentence": "Which sentence looks back from now at hours of noise?",
+        "skill": "Present Perfect Continuous vs Past Perfect Continuous",
+        "options": [
+          "The dog had been barking for hours.",
+          "The dog will have been barking for hours.",
+          "The dog has been barking for hours.",
+          "The dog is barking for hours."
+        ],
+        "answer": 2,
+        "forms": [
+          "had been barking",
+          "will have been barking",
+          "has been barking",
+          "is barking"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Future Perfect Continuous",
+          "Present Perfect Continuous",
+          "Present Continuous"
+        ],
+        "why": "“The dog has been barking for hours” looks back from now at the time spent on an activity. Compare “had been barking”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been barking": "“had been barking” looks back from a past moment at the duration of an activity.",
+          "will have been barking": "“will have been barking” measures how long an activity will have been going on by a future point.",
+          "is barking": "“is barking” puts us in the middle of an activity now or describes a current arrangement."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "The dog has been barking for hours."
+        ]
+      },
+      {
+        "verb": "work",
+        "sentence": "Which sentence measures my effort from March up to the present?",
+        "skill": "Present Perfect Continuous vs Present Continuous",
+        "options": [
+          "I am working on the mural since March.",
+          "I had been working on the mural since March.",
+          "I will have been working on the mural since March.",
+          "I have been working on the mural since March."
+        ],
+        "answer": 3,
+        "forms": [
+          "am working",
+          "had been working",
+          "will have been working",
+          "have been working"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Future Perfect Continuous",
+          "Present Perfect Continuous"
+        ],
+        "why": "“I have been working on the mural since March” looks back from now at the time spent on an activity. Compare “am working”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "am working": "“am working” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been working": "“had been working” looks back from a past moment at the duration of an activity.",
+          "will have been working": "“will have been working” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "I have been working on the mural since March."
+        ]
+      },
+      {
+        "verb": "look",
+        "sentence": "Which sentence stresses a search that began earlier this morning and continues now?",
+        "skill": "Present Perfect Continuous vs Present Continuous",
+        "options": [
+          "We have been looking for the keys all morning.",
+          "We are looking for the keys all morning.",
+          "We had been looking for the keys all morning.",
+          "We will have been looking for the keys all morning."
+        ],
+        "answer": 0,
+        "forms": [
+          "have been looking",
+          "are looking",
+          "had been looking",
+          "will have been looking"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“We have been looking for the keys all morning” looks back from now at the time spent on an activity. Compare “are looking”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "are looking": "“are looking” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been looking": "“had been looking” looks back from a past moment at the duration of an activity.",
+          "will have been looking": "“will have been looking” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "We have been looking for the keys all morning."
+        ]
+      },
+      {
+        "verb": "practise",
+        "sentence": "Which sentence links weeks of practice to Leo’s performance today?",
+        "skill": "Present Perfect Continuous vs Present Continuous",
+        "options": [
+          "Leo has been practising the violin for weeks.",
+          "Leo is practising the violin for weeks.",
+          "Leo had been practising the violin for weeks.",
+          "Leo will have been practising the violin for weeks."
+        ],
+        "answer": 0,
+        "forms": [
+          "has been practising",
+          "is practising",
+          "had been practising",
+          "will have been practising"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“Leo has been practising the violin for weeks” looks back from now at the time spent on an activity. Compare “is practising”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "is practising": "“is practising” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been practising": "“had been practising” looks back from a past moment at the duration of an activity.",
+          "will have been practising": "“will have been practising” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "Leo has been practising the violin for weeks."
+        ]
+      },
+      {
+        "verb": "argue",
+        "sentence": "Which sentence measures the argument up to the moment of speaking?",
+        "skill": "Present Perfect Continuous vs Future Perfect Continuous",
+        "options": [
+          "They will have been arguing about the bill for ages.",
+          "They have been arguing about the bill for ages.",
+          "They are arguing about the bill for ages.",
+          "They had been arguing about the bill for ages."
+        ],
+        "answer": 1,
+        "forms": [
+          "will have been arguing",
+          "have been arguing",
+          "are arguing",
+          "had been arguing"
+        ],
+        "tenses": [
+          "Future Perfect Continuous",
+          "Present Perfect Continuous",
+          "Present Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“They have been arguing about the bill for ages” looks back from now at the time spent on an activity. Compare “will have been arguing”, which measures how long an activity will have been going on by a future point.",
+        "errors": {
+          "will have been arguing": "“will have been arguing” measures how long an activity will have been going on by a future point.",
+          "are arguing": "“are arguing” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been arguing": "“had been arguing” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "They have been arguing about the bill for ages."
+        ]
+      },
+      {
+        "verb": "rain",
+        "sentence": "Which sentence explains today’s puddles by focusing on rain from dawn until now?",
+        "skill": "Present Perfect Continuous vs Past Perfect Continuous",
+        "options": [
+          "It had been raining since dawn.",
+          "It will have been raining since dawn.",
+          "It has been raining since dawn.",
+          "It is raining since dawn."
+        ],
+        "answer": 2,
+        "forms": [
+          "had been raining",
+          "will have been raining",
+          "has been raining",
+          "is raining"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Future Perfect Continuous",
+          "Present Perfect Continuous",
+          "Present Continuous"
+        ],
+        "why": "“It has been raining since dawn” looks back from now at the time spent on an activity. Compare “had been raining”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been raining": "“had been raining” looks back from a past moment at the duration of an activity.",
+          "will have been raining": "“will have been raining” measures how long an activity will have been going on by a future point.",
+          "is raining": "“is raining” puts us in the middle of an activity now or describes a current arrangement."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "It has been raining since dawn."
+        ]
+      },
+      {
+        "verb": "run",
+        "sentence": "Which statement suggests recent activity that explains why you are out of breath now?",
+        "skill": "Present Perfect Continuous vs Past Perfect Continuous",
+        "options": [
+          "You had been running uphill.",
+          "You will have been running uphill.",
+          "You have been running uphill.",
+          "You are running uphill."
+        ],
+        "answer": 2,
+        "forms": [
+          "had been running",
+          "will have been running",
+          "have been running",
+          "are running"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Future Perfect Continuous",
+          "Present Perfect Continuous",
+          "Present Continuous"
+        ],
+        "why": "“You have been running uphill” looks back from now at the time spent on an activity. Compare “had been running”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been running": "“had been running” looks back from a past moment at the duration of an activity.",
+          "will have been running": "“will have been running” measures how long an activity will have been going on by a future point.",
+          "are running": "“are running” puts us in the middle of an activity now or describes a current arrangement."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "You have been running uphill."
+        ]
+      },
+      {
+        "verb": "bake",
+        "sentence": "Which sentence focuses on my recent activity as the reason the kitchen smells good now?",
+        "skill": "Present Perfect Continuous vs Present Continuous",
+        "options": [
+          "I am baking bread.",
+          "I had been baking bread.",
+          "I will have been baking bread.",
+          "I have been baking bread."
+        ],
+        "answer": 3,
+        "forms": [
+          "am baking",
+          "had been baking",
+          "will have been baking",
+          "have been baking"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Future Perfect Continuous",
+          "Present Perfect Continuous"
+        ],
+        "why": "“I have been baking bread” looks back from now at the time spent on an activity. Compare “am baking”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "am baking": "“am baking” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been baking": "“had been baking” looks back from a past moment at the duration of an activity.",
+          "will have been baking": "“will have been baking” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "I have been baking bread."
+        ]
+      },
+      {
+        "verb": "swim",
+        "sentence": "Which sentence suggests an activity just before now that explains Jo’s wet hair?",
+        "skill": "Present Perfect Continuous vs Present Continuous",
+        "options": [
+          "Jo has been swimming in the sea.",
+          "Jo is swimming in the sea.",
+          "Jo had been swimming in the sea.",
+          "Jo will have been swimming in the sea."
+        ],
+        "answer": 0,
+        "forms": [
+          "has been swimming",
+          "is swimming",
+          "had been swimming",
+          "will have been swimming"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“Jo has been swimming in the sea” looks back from now at the time spent on an activity. Compare “is swimming”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "is swimming": "“is swimming” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been swimming": "“had been swimming” looks back from a past moment at the duration of an activity.",
+          "will have been swimming": "“will have been swimming” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "Jo has been swimming in the sea."
+        ]
+      },
+      {
+        "verb": "wait",
+        "sentence": "Which statement stresses time spent waiting up to today?",
+        "skill": "Present Perfect Continuous vs Present Continuous",
+        "options": [
+          "We have been waiting for an answer for months.",
+          "We are waiting for an answer for months.",
+          "We had been waiting for an answer for months.",
+          "We will have been waiting for an answer for months."
+        ],
+        "answer": 0,
+        "forms": [
+          "have been waiting",
+          "are waiting",
+          "had been waiting",
+          "will have been waiting"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“We have been waiting for an answer for months” looks back from now at the time spent on an activity. Compare “are waiting”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "are waiting": "“are waiting” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been waiting": "“had been waiting” looks back from a past moment at the duration of an activity.",
+          "will have been waiting": "“will have been waiting” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Present Perfect Continuous",
+          "Focus on an activity that started earlier and continues now or has just stopped.",
+          "We have been waiting for an answer for months."
+        ]
+      },
+      {
+        "verb": "send",
+        "sentence": "Which sentence reports sending as an event in a finished past period?",
+        "skill": "Past Simple vs Past Perfect",
+        "options": [
+          "I had sent the invoice.",
+          "I sent the invoice.",
+          "I have sent the invoice.",
+          "I was sending the invoice."
+        ],
+        "answer": 1,
+        "forms": [
+          "had sent",
+          "sent",
+          "have sent",
+          "was sending"
+        ],
+        "tenses": [
+          "Past Perfect",
+          "Past Simple",
+          "Present Perfect",
+          "Past Continuous"
+        ],
+        "why": "“I sent the invoice” reports an event in a finished past period. Compare “had sent”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had sent": "“had sent” looks back at a completed event from a later past point.",
+          "have sent": "“have sent” connects a result or experience to the present.",
+          "was sending": "“was sending” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "I sent the invoice."
+        ]
+      },
+      {
+        "verb": "board",
+        "sentence": "Which line gives the next completed action in a story about yesterday’s journey?",
+        "skill": "Past Simple vs Past Continuous",
+        "options": [
+          "We were boarding the train.",
+          "We had boarded the train.",
+          "We boarded the train.",
+          "We have boarded the train."
+        ],
+        "answer": 2,
+        "forms": [
+          "were boarding",
+          "had boarded",
+          "boarded",
+          "have boarded"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Perfect",
+          "Past Simple",
+          "Present Perfect"
+        ],
+        "why": "“We boarded the train” reports an event in a finished past period. Compare “were boarding”, which shows what was in progress at a past moment.",
+        "errors": {
+          "were boarding": "“were boarding” shows what was in progress at a past moment.",
+          "had boarded": "“had boarded” looks back at a completed event from a later past point.",
+          "have boarded": "“have boarded” connects a result or experience to the present."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "We boarded the train."
+        ]
+      },
+      {
+        "verb": "sell",
+        "sentence": "Which sentence simply reports the sale as a finished past event?",
+        "skill": "Past Simple vs Past Continuous",
+        "options": [
+          "Nina was selling her car.",
+          "Nina had sold her car.",
+          "Nina sold her car.",
+          "Nina has sold her car."
+        ],
+        "answer": 2,
+        "forms": [
+          "was selling",
+          "had sold",
+          "sold",
+          "has sold"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Perfect",
+          "Past Simple",
+          "Present Perfect"
+        ],
+        "why": "“Nina sold her car” reports an event in a finished past period. Compare “was selling”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was selling": "“was selling” shows what was in progress at a past moment.",
+          "had sold": "“had sold” looks back at a completed event from a later past point.",
+          "has sold": "“has sold” connects a result or experience to the present."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "Nina sold her car."
+        ]
+      },
+      {
+        "verb": "catch",
+        "sentence": "Which sentence moves a match report forward by one completed action?",
+        "skill": "Past Simple vs Present Perfect",
+        "options": [
+          "The goalkeeper has caught the ball.",
+          "The goalkeeper was catching the ball.",
+          "The goalkeeper had caught the ball.",
+          "The goalkeeper caught the ball."
+        ],
+        "answer": 3,
+        "forms": [
+          "has caught",
+          "was catching",
+          "had caught",
+          "caught"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Past Continuous",
+          "Past Perfect",
+          "Past Simple"
+        ],
+        "why": "“The goalkeeper caught the ball” reports an event in a finished past period. Compare “has caught”, which connects a result or experience to the present.",
+        "errors": {
+          "has caught": "“has caught” connects a result or experience to the present.",
+          "was catching": "“was catching” shows what was in progress at a past moment.",
+          "had caught": "“had caught” looks back at a completed event from a later past point."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "The goalkeeper caught the ball."
+        ]
+      },
+      {
+        "verb": "open",
+        "sentence": "Which statement treats the opening as a single event in last year’s calendar?",
+        "skill": "Past Simple vs Present Perfect",
+        "options": [
+          "They opened the exhibition.",
+          "They have opened the exhibition.",
+          "They were opening the exhibition.",
+          "They had opened the exhibition."
+        ],
+        "answer": 0,
+        "forms": [
+          "opened",
+          "have opened",
+          "were opening",
+          "had opened"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Present Perfect",
+          "Past Continuous",
+          "Past Perfect"
+        ],
+        "why": "“They opened the exhibition” reports an event in a finished past period. Compare “have opened”, which connects a result or experience to the present.",
+        "errors": {
+          "have opened": "“have opened” connects a result or experience to the present.",
+          "were opening": "“were opening” shows what was in progress at a past moment.",
+          "had opened": "“had opened” looks back at a completed event from a later past point."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "They opened the exhibition."
+        ]
+      },
+      {
+        "verb": "meet",
+        "sentence": "Which sentence would fit a diary entry about a specific meeting last Friday?",
+        "skill": "Past Simple vs Present Perfect",
+        "options": [
+          "I met the director.",
+          "I have met the director.",
+          "I was meeting the director.",
+          "I had met the director."
+        ],
+        "answer": 0,
+        "forms": [
+          "met",
+          "have met",
+          "was meeting",
+          "had met"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Present Perfect",
+          "Past Continuous",
+          "Past Perfect"
+        ],
+        "why": "“I met the director” reports an event in a finished past period. Compare “have met”, which connects a result or experience to the present.",
+        "errors": {
+          "have met": "“have met” connects a result or experience to the present.",
+          "was meeting": "“was meeting” shows what was in progress at a past moment.",
+          "had met": "“had met” looks back at a completed event from a later past point."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "I met the director."
+        ]
+      },
+      {
+        "verb": "drop",
+        "sentence": "Which sentence describes a single incident in a past narrative?",
+        "skill": "Past Simple vs Past Perfect",
+        "options": [
+          "He had dropped his wallet.",
+          "He dropped his wallet.",
+          "He has dropped his wallet.",
+          "He was dropping his wallet."
+        ],
+        "answer": 1,
+        "forms": [
+          "had dropped",
+          "dropped",
+          "has dropped",
+          "was dropping"
+        ],
+        "tenses": [
+          "Past Perfect",
+          "Past Simple",
+          "Present Perfect",
+          "Past Continuous"
+        ],
+        "why": "“He dropped his wallet” reports an event in a finished past period. Compare “had dropped”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had dropped": "“had dropped” looks back at a completed event from a later past point.",
+          "has dropped": "“has dropped” connects a result or experience to the present.",
+          "was dropping": "“was dropping” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "He dropped his wallet."
+        ]
+      },
+      {
+        "verb": "play",
+        "sentence": "Which line reports what happened next at last night’s concert?",
+        "skill": "Past Simple vs Past Continuous",
+        "options": [
+          "The band was playing an encore.",
+          "The band had played an encore.",
+          "The band played an encore.",
+          "The band has played an encore."
+        ],
+        "answer": 2,
+        "forms": [
+          "was playing",
+          "had played",
+          "played",
+          "has played"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Perfect",
+          "Past Simple",
+          "Present Perfect"
+        ],
+        "why": "“The band played an encore” reports an event in a finished past period. Compare “was playing”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was playing": "“was playing” shows what was in progress at a past moment.",
+          "had played": "“had played” looks back at a completed event from a later past point.",
+          "has played": "“has played” connects a result or experience to the present."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "The band played an encore."
+        ]
+      },
+      {
+        "verb": "choose",
+        "sentence": "Which sentence records a decision taken at a meeting that ended yesterday?",
+        "skill": "Past Simple vs Past Continuous",
+        "options": [
+          "We were choosing the blue design.",
+          "We had chosen the blue design.",
+          "We chose the blue design.",
+          "We have chosen the blue design."
+        ],
+        "answer": 2,
+        "forms": [
+          "were choosing",
+          "had chosen",
+          "chose",
+          "have chosen"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Perfect",
+          "Past Simple",
+          "Present Perfect"
+        ],
+        "why": "“We chose the blue design” reports an event in a finished past period. Compare “were choosing”, which shows what was in progress at a past moment.",
+        "errors": {
+          "were choosing": "“were choosing” shows what was in progress at a past moment.",
+          "had chosen": "“had chosen” looks back at a completed event from a later past point.",
+          "have chosen": "“have chosen” connects a result or experience to the present."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "We chose the blue design."
+        ]
+      },
+      {
+        "verb": "lock",
+        "sentence": "Which sentence presents locking the gate as a completed step in a story?",
+        "skill": "Past Simple vs Present Perfect",
+        "options": [
+          "Amir has locked the gate.",
+          "Amir was locking the gate.",
+          "Amir had locked the gate.",
+          "Amir locked the gate."
+        ],
+        "answer": 3,
+        "forms": [
+          "has locked",
+          "was locking",
+          "had locked",
+          "locked"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Past Continuous",
+          "Past Perfect",
+          "Past Simple"
+        ],
+        "why": "“Amir locked the gate” reports an event in a finished past period. Compare “has locked”, which connects a result or experience to the present.",
+        "errors": {
+          "has locked": "“has locked” connects a result or experience to the present.",
+          "was locking": "“was locking” shows what was in progress at a past moment.",
+          "had locked": "“had locked” looks back at a completed event from a later past point."
+        },
+        "note": [
+          "Meaning",
+          "Past Simple",
+          "Describe finished events, habits or situations in the past.",
+          "Amir locked the gate."
+        ]
+      },
+      {
+        "verb": "wash",
+        "sentence": "Which sentence puts me halfway through the washing-up when the lights went out?",
+        "skill": "Past Continuous vs Past Simple",
+        "options": [
+          "I was washing the dishes.",
+          "I washed the dishes.",
+          "I am washing the dishes.",
+          "I had been washing the dishes."
+        ],
+        "answer": 0,
+        "forms": [
+          "was washing",
+          "washed",
+          "am washing",
+          "had been washing"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Simple",
+          "Present Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“I was washing the dishes” shows what was in progress at a past moment. Compare “washed”, which reports an event in a finished past period.",
+        "errors": {
+          "washed": "“washed” reports an event in a finished past period.",
+          "am washing": "“am washing” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been washing": "“had been washing” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Past Continuous",
+          "Show what was in progress at a particular moment in the past.",
+          "I was washing the dishes."
+        ]
+      },
+      {
+        "verb": "dance",
+        "sentence": "Which line paints the background scene when the photographer arrived?",
+        "skill": "Past Continuous vs Past Simple",
+        "options": [
+          "They were dancing outside.",
+          "They danced outside.",
+          "They are dancing outside.",
+          "They had been dancing outside."
+        ],
+        "answer": 0,
+        "forms": [
+          "were dancing",
+          "danced",
+          "are dancing",
+          "had been dancing"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Simple",
+          "Present Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“They were dancing outside” shows what was in progress at a past moment. Compare “danced”, which reports an event in a finished past period.",
+        "errors": {
+          "danced": "“danced” reports an event in a finished past period.",
+          "are dancing": "“are dancing” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been dancing": "“had been dancing” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Past Continuous",
+          "Show what was in progress at a particular moment in the past.",
+          "They were dancing outside."
+        ]
+      },
+      {
+        "verb": "cheer",
+        "sentence": "Which sentence describes the sound already in progress when I opened the window?",
+        "skill": "Past Continuous vs Past Perfect Continuous",
+        "options": [
+          "The crowd had been cheering for the runners.",
+          "The crowd was cheering for the runners.",
+          "The crowd cheered for the runners.",
+          "The crowd is cheering for the runners."
+        ],
+        "answer": 1,
+        "forms": [
+          "had been cheering",
+          "was cheering",
+          "cheered",
+          "is cheering"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Past Simple",
+          "Present Continuous"
+        ],
+        "why": "“The crowd was cheering for the runners” shows what was in progress at a past moment. Compare “had been cheering”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been cheering": "“had been cheering” looks back from a past moment at the duration of an activity.",
+          "cheered": "“cheered” reports an event in a finished past period.",
+          "is cheering": "“is cheering” puts us in the middle of an activity now or describes a current arrangement."
+        },
+        "note": [
+          "Meaning",
+          "Past Continuous",
+          "Show what was in progress at a particular moment in the past.",
+          "The crowd was cheering for the runners."
+        ]
+      },
+      {
+        "verb": "eat",
+        "sentence": "Which sentence puts us in the middle of lunch at a past moment?",
+        "skill": "Past Continuous vs Present Continuous",
+        "options": [
+          "We are eating lunch.",
+          "We had been eating lunch.",
+          "We were eating lunch.",
+          "We ate lunch."
+        ],
+        "answer": 2,
+        "forms": [
+          "are eating",
+          "had been eating",
+          "were eating",
+          "ate"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Past Simple"
+        ],
+        "why": "“We were eating lunch” shows what was in progress at a past moment. Compare “are eating”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "are eating": "“are eating” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been eating": "“had been eating” looks back from a past moment at the duration of an activity.",
+          "ate": "“ate” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Past Continuous",
+          "Show what was in progress at a particular moment in the past.",
+          "We were eating lunch."
+        ]
+      },
+      {
+        "verb": "drive",
+        "sentence": "Which sentence suggests Liam was on the road when I called?",
+        "skill": "Past Continuous vs Present Continuous",
+        "options": [
+          "Liam is driving home.",
+          "Liam had been driving home.",
+          "Liam was driving home.",
+          "Liam drove home."
+        ],
+        "answer": 2,
+        "forms": [
+          "is driving",
+          "had been driving",
+          "was driving",
+          "drove"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Past Simple"
+        ],
+        "why": "“Liam was driving home” shows what was in progress at a past moment. Compare “is driving”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "is driving": "“is driving” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been driving": "“had been driving” looks back from a past moment at the duration of an activity.",
+          "drove": "“drove” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Past Continuous",
+          "Show what was in progress at a particular moment in the past.",
+          "Liam was driving home."
+        ]
+      },
+      {
+        "verb": "write",
+        "sentence": "Which sentence describes writing in progress at six yesterday without claiming the letter was finished?",
+        "skill": "Past Continuous vs Past Simple",
+        "options": [
+          "She wrote a letter.",
+          "She is writing a letter.",
+          "She had been writing a letter.",
+          "She was writing a letter."
+        ],
+        "answer": 3,
+        "forms": [
+          "wrote",
+          "is writing",
+          "had been writing",
+          "was writing"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Present Continuous",
+          "Past Perfect Continuous",
+          "Past Continuous"
+        ],
+        "why": "“She was writing a letter” shows what was in progress at a past moment. Compare “wrote”, which reports an event in a finished past period.",
+        "errors": {
+          "wrote": "“wrote” reports an event in a finished past period.",
+          "is writing": "“is writing” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been writing": "“had been writing” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Past Continuous",
+          "Show what was in progress at a particular moment in the past.",
+          "She was writing a letter."
+        ]
+      },
+      {
+        "verb": "draw",
+        "sentence": "Which line describes what was happening when the teacher walked in?",
+        "skill": "Past Continuous vs Past Simple",
+        "options": [
+          "A child was drawing on the wall.",
+          "A child drew on the wall.",
+          "A child is drawing on the wall.",
+          "A child had been drawing on the wall."
+        ],
+        "answer": 0,
+        "forms": [
+          "was drawing",
+          "drew",
+          "is drawing",
+          "had been drawing"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Simple",
+          "Present Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“A child was drawing on the wall” shows what was in progress at a past moment. Compare “drew”, which reports an event in a finished past period.",
+        "errors": {
+          "drew": "“drew” reports an event in a finished past period.",
+          "is drawing": "“is drawing” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been drawing": "“had been drawing” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Past Continuous",
+          "Show what was in progress at a particular moment in the past.",
+          "A child was drawing on the wall."
+        ]
+      },
+      {
+        "verb": "carry",
+        "sentence": "Which sentence sets the scene just as I slipped on the stairs?",
+        "skill": "Past Continuous vs Past Simple",
+        "options": [
+          "I was carrying a tray.",
+          "I carried a tray.",
+          "I am carrying a tray.",
+          "I had been carrying a tray."
+        ],
+        "answer": 0,
+        "forms": [
+          "was carrying",
+          "carried",
+          "am carrying",
+          "had been carrying"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Past Simple",
+          "Present Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“I was carrying a tray” shows what was in progress at a past moment. Compare “carried”, which reports an event in a finished past period.",
+        "errors": {
+          "carried": "“carried” reports an event in a finished past period.",
+          "am carrying": "“am carrying” puts us in the middle of an activity now or describes a current arrangement.",
+          "had been carrying": "“had been carrying” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Past Continuous",
+          "Show what was in progress at a particular moment in the past.",
+          "I was carrying a tray."
+        ]
+      },
+      {
+        "verb": "load",
+        "sentence": "Which sentence describes work in progress when the storm hit?",
+        "skill": "Past Continuous vs Past Perfect Continuous",
+        "options": [
+          "The crew had been loading the ship.",
+          "The crew was loading the ship.",
+          "The crew loaded the ship.",
+          "The crew is loading the ship."
+        ],
+        "answer": 1,
+        "forms": [
+          "had been loading",
+          "was loading",
+          "loaded",
+          "is loading"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Past Simple",
+          "Present Continuous"
+        ],
+        "why": "“The crew was loading the ship” shows what was in progress at a past moment. Compare “had been loading”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been loading": "“had been loading” looks back from a past moment at the duration of an activity.",
+          "loaded": "“loaded” reports an event in a finished past period.",
+          "is loading": "“is loading” puts us in the middle of an activity now or describes a current arrangement."
+        },
+        "note": [
+          "Meaning",
+          "Past Continuous",
+          "Show what was in progress at a particular moment in the past.",
+          "The crew was loading the ship."
+        ]
+      },
+      {
+        "verb": "land",
+        "sentence": "Which sentence puts the landing before a second event in the past?",
+        "skill": "Past Perfect vs Present Perfect",
+        "options": [
+          "The plane has landed safely.",
+          "The plane will have landed safely.",
+          "The plane had landed safely.",
+          "The plane landed safely."
+        ],
+        "answer": 2,
+        "forms": [
+          "has landed",
+          "will have landed",
+          "had landed",
+          "landed"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Future Perfect",
+          "Past Perfect",
+          "Past Simple"
+        ],
+        "why": "“The plane had landed safely” looks back at a completed event from a later past point. Compare “has landed”, which connects a result or experience to the present.",
+        "errors": {
+          "has landed": "“has landed” connects a result or experience to the present.",
+          "will have landed": "“will have landed” looks forward to a result already achieved by a future point.",
+          "landed": "“landed” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect",
+          "Look back from a past moment to something that happened earlier.",
+          "The plane had landed safely."
+        ]
+      },
+      {
+        "verb": "book",
+        "sentence": "Which statement looks back from our arrival at a booking already made?",
+        "skill": "Past Perfect vs Present Perfect",
+        "options": [
+          "Mia has booked a room.",
+          "Mia will have booked a room.",
+          "Mia had booked a room.",
+          "Mia booked a room."
+        ],
+        "answer": 2,
+        "forms": [
+          "has booked",
+          "will have booked",
+          "had booked",
+          "booked"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Future Perfect",
+          "Past Perfect",
+          "Past Simple"
+        ],
+        "why": "“Mia had booked a room” looks back at a completed event from a later past point. Compare “has booked”, which connects a result or experience to the present.",
+        "errors": {
+          "has booked": "“has booked” connects a result or experience to the present.",
+          "will have booked": "“will have booked” looks forward to a result already achieved by a future point.",
+          "booked": "“booked” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect",
+          "Look back from a past moment to something that happened earlier.",
+          "Mia had booked a room."
+        ]
+      },
+      {
+        "verb": "miss",
+        "sentence": "Which sentence explains a past taxi ride by looking further back?",
+        "skill": "Past Perfect vs Past Simple",
+        "options": [
+          "We missed the last bus.",
+          "We have missed the last bus.",
+          "We will have missed the last bus.",
+          "We had missed the last bus."
+        ],
+        "answer": 3,
+        "forms": [
+          "missed",
+          "have missed",
+          "will have missed",
+          "had missed"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Present Perfect",
+          "Future Perfect",
+          "Past Perfect"
+        ],
+        "why": "“We had missed the last bus” looks back at a completed event from a later past point. Compare “missed”, which reports an event in a finished past period.",
+        "errors": {
+          "missed": "“missed” reports an event in a finished past period.",
+          "have missed": "“have missed” connects a result or experience to the present.",
+          "will have missed": "“will have missed” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect",
+          "Look back from a past moment to something that happened earlier.",
+          "We had missed the last bus."
+        ]
+      },
+      {
+        "verb": "read",
+        "sentence": "Which statement says the reading was complete before yesterday’s meeting?",
+        "skill": "Past Perfect vs Past Simple",
+        "options": [
+          "He had read the report.",
+          "He read the report.",
+          "He has read the report.",
+          "He will have read the report."
+        ],
+        "answer": 0,
+        "forms": [
+          "had read",
+          "read",
+          "has read",
+          "will have read"
+        ],
+        "tenses": [
+          "Past Perfect",
+          "Past Simple",
+          "Present Perfect",
+          "Future Perfect"
+        ],
+        "why": "“He had read the report” looks back at a completed event from a later past point. Compare “read”, which reports an event in a finished past period.",
+        "errors": {
+          "read": "“read” reports an event in a finished past period.",
+          "has read": "“has read” connects a result or experience to the present.",
+          "will have read": "“will have read” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect",
+          "Look back from a past moment to something that happened earlier.",
+          "He had read the report."
+        ]
+      },
+      {
+        "verb": "close",
+        "sentence": "Which sentence looks back from a failed payment at an earlier closure?",
+        "skill": "Past Perfect vs Past Simple",
+        "options": [
+          "They had closed the account.",
+          "They closed the account.",
+          "They have closed the account.",
+          "They will have closed the account."
+        ],
+        "answer": 0,
+        "forms": [
+          "had closed",
+          "closed",
+          "have closed",
+          "will have closed"
+        ],
+        "tenses": [
+          "Past Perfect",
+          "Past Simple",
+          "Present Perfect",
+          "Future Perfect"
+        ],
+        "why": "“They had closed the account” looks back at a completed event from a later past point. Compare “closed”, which reports an event in a finished past period.",
+        "errors": {
+          "closed": "“closed” reports an event in a finished past period.",
+          "have closed": "“have closed” connects a result or experience to the present.",
+          "will have closed": "“will have closed” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect",
+          "Look back from a past moment to something that happened earlier.",
+          "They had closed the account."
+        ]
+      },
+      {
+        "verb": "melt",
+        "sentence": "Which statement says the snow was gone by the time the children woke up?",
+        "skill": "Past Perfect vs Future Perfect",
+        "options": [
+          "The snow will have melted completely.",
+          "The snow had melted completely.",
+          "The snow melted completely.",
+          "The snow has melted completely."
+        ],
+        "answer": 1,
+        "forms": [
+          "will have melted",
+          "had melted",
+          "melted",
+          "has melted"
+        ],
+        "tenses": [
+          "Future Perfect",
+          "Past Perfect",
+          "Past Simple",
+          "Present Perfect"
+        ],
+        "why": "“The snow had melted completely” looks back at a completed event from a later past point. Compare “will have melted”, which looks forward to a result already achieved by a future point.",
+        "errors": {
+          "will have melted": "“will have melted” looks forward to a result already achieved by a future point.",
+          "melted": "“melted” reports an event in a finished past period.",
+          "has melted": "“has melted” connects a result or experience to the present."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect",
+          "Look back from a past moment to something that happened earlier.",
+          "The snow had melted completely."
+        ]
+      },
+      {
+        "verb": "see",
+        "sentence": "Which sentence counts visits up to an earlier point in my life?",
+        "skill": "Past Perfect vs Present Perfect",
+        "options": [
+          "I have seen the play twice.",
+          "I will have seen the play twice.",
+          "I had seen the play twice.",
+          "I saw the play twice."
+        ],
+        "answer": 2,
+        "forms": [
+          "have seen",
+          "will have seen",
+          "had seen",
+          "saw"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Future Perfect",
+          "Past Perfect",
+          "Past Simple"
+        ],
+        "why": "“I had seen the play twice” looks back at a completed event from a later past point. Compare “have seen”, which connects a result or experience to the present.",
+        "errors": {
+          "have seen": "“have seen” connects a result or experience to the present.",
+          "will have seen": "“will have seen” looks forward to a result already achieved by a future point.",
+          "saw": "“saw” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect",
+          "Look back from a past moment to something that happened earlier.",
+          "I had seen the play twice."
+        ]
+      },
+      {
+        "verb": "change",
+        "sentence": "Which statement explains why the old password failed when I tried it yesterday?",
+        "skill": "Past Perfect vs Present Perfect",
+        "options": [
+          "Ava has changed the password.",
+          "Ava will have changed the password.",
+          "Ava had changed the password.",
+          "Ava changed the password."
+        ],
+        "answer": 2,
+        "forms": [
+          "has changed",
+          "will have changed",
+          "had changed",
+          "changed"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Future Perfect",
+          "Past Perfect",
+          "Past Simple"
+        ],
+        "why": "“Ava had changed the password” looks back at a completed event from a later past point. Compare “has changed”, which connects a result or experience to the present.",
+        "errors": {
+          "has changed": "“has changed” connects a result or experience to the present.",
+          "will have changed": "“will have changed” looks forward to a result already achieved by a future point.",
+          "changed": "“changed” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect",
+          "Look back from a past moment to something that happened earlier.",
+          "Ava had changed the password."
+        ]
+      },
+      {
+        "verb": "pack",
+        "sentence": "Which sentence places the packing before a knock at the door in a past story?",
+        "skill": "Past Perfect vs Past Simple",
+        "options": [
+          "We packed our bags.",
+          "We have packed our bags.",
+          "We will have packed our bags.",
+          "We had packed our bags."
+        ],
+        "answer": 3,
+        "forms": [
+          "packed",
+          "have packed",
+          "will have packed",
+          "had packed"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Present Perfect",
+          "Future Perfect",
+          "Past Perfect"
+        ],
+        "why": "“We had packed our bags” looks back at a completed event from a later past point. Compare “packed”, which reports an event in a finished past period.",
+        "errors": {
+          "packed": "“packed” reports an event in a finished past period.",
+          "have packed": "“have packed” connects a result or experience to the present.",
+          "will have packed": "“will have packed” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect",
+          "Look back from a past moment to something that happened earlier.",
+          "We had packed our bags."
+        ]
+      },
+      {
+        "verb": "study",
+        "sentence": "Which statement measures study time up to a break I took yesterday?",
+        "skill": "Past Perfect Continuous vs Past Continuous",
+        "options": [
+          "I had been studying for three hours.",
+          "I was studying for three hours.",
+          "I have been studying for three hours.",
+          "I will have been studying for three hours."
+        ],
+        "answer": 0,
+        "forms": [
+          "had been studying",
+          "was studying",
+          "have been studying",
+          "will have been studying"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Present Perfect Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“I had been studying for three hours” looks back from a past moment at the duration of an activity. Compare “was studying”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was studying": "“was studying” shows what was in progress at a past moment.",
+          "have been studying": "“have been studying” looks back from now at the time spent on an activity.",
+          "will have been studying": "“will have been studying” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "I had been studying for three hours."
+        ]
+      },
+      {
+        "verb": "travel",
+        "sentence": "Which sentence looks back on a night of travel to explain yesterday’s exhaustion?",
+        "skill": "Past Perfect Continuous vs Past Continuous",
+        "options": [
+          "They had been travelling all night.",
+          "They were travelling all night.",
+          "They have been travelling all night.",
+          "They will have been travelling all night."
+        ],
+        "answer": 0,
+        "forms": [
+          "had been travelling",
+          "were travelling",
+          "have been travelling",
+          "will have been travelling"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Present Perfect Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“They had been travelling all night” looks back from a past moment at the duration of an activity. Compare “were travelling”, which shows what was in progress at a past moment.",
+        "errors": {
+          "were travelling": "“were travelling” shows what was in progress at a past moment.",
+          "have been travelling": "“have been travelling” looks back from now at the time spent on an activity.",
+          "will have been travelling": "“will have been travelling” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "They had been travelling all night."
+        ]
+      },
+      {
+        "verb": "train",
+        "sentence": "Which statement stresses the long preparation leading up to last year’s race?",
+        "skill": "Past Perfect Continuous vs Future Perfect Continuous",
+        "options": [
+          "Max will have been training for months.",
+          "Max had been training for months.",
+          "Max was training for months.",
+          "Max has been training for months."
+        ],
+        "answer": 1,
+        "forms": [
+          "will have been training",
+          "had been training",
+          "was training",
+          "has been training"
+        ],
+        "tenses": [
+          "Future Perfect Continuous",
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Present Perfect Continuous"
+        ],
+        "why": "“Max had been training for months” looks back from a past moment at the duration of an activity. Compare “will have been training”, which measures how long an activity will have been going on by a future point.",
+        "errors": {
+          "will have been training": "“will have been training” measures how long an activity will have been going on by a future point.",
+          "was training": "“was training” shows what was in progress at a past moment.",
+          "has been training": "“has been training” looks back from now at the time spent on an activity."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "Max had been training for months."
+        ]
+      },
+      {
+        "verb": "climb",
+        "sentence": "Which sentence gives the duration of a climb before a storm forced us back?",
+        "skill": "Past Perfect Continuous vs Present Perfect Continuous",
+        "options": [
+          "We have been climbing for two hours.",
+          "We will have been climbing for two hours.",
+          "We had been climbing for two hours.",
+          "We were climbing for two hours."
+        ],
+        "answer": 2,
+        "forms": [
+          "have been climbing",
+          "will have been climbing",
+          "had been climbing",
+          "were climbing"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Future Perfect Continuous",
+          "Past Perfect Continuous",
+          "Past Continuous"
+        ],
+        "why": "“We had been climbing for two hours” looks back from a past moment at the duration of an activity. Compare “have been climbing”, which looks back from now at the time spent on an activity.",
+        "errors": {
+          "have been climbing": "“have been climbing” looks back from now at the time spent on an activity.",
+          "will have been climbing": "“will have been climbing” measures how long an activity will have been going on by a future point.",
+          "were climbing": "“were climbing” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "We had been climbing for two hours."
+        ]
+      },
+      {
+        "verb": "run",
+        "sentence": "Which statement measures running time before the engine failed?",
+        "skill": "Past Perfect Continuous vs Present Perfect Continuous",
+        "options": [
+          "The engine has been running for a week.",
+          "The engine will have been running for a week.",
+          "The engine had been running for a week.",
+          "The engine was running for a week."
+        ],
+        "answer": 2,
+        "forms": [
+          "has been running",
+          "will have been running",
+          "had been running",
+          "was running"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Future Perfect Continuous",
+          "Past Perfect Continuous",
+          "Past Continuous"
+        ],
+        "why": "“The engine had been running for a week” looks back from a past moment at the duration of an activity. Compare “has been running”, which looks back from now at the time spent on an activity.",
+        "errors": {
+          "has been running": "“has been running” looks back from now at the time spent on an activity.",
+          "will have been running": "“will have been running” measures how long an activity will have been going on by a future point.",
+          "was running": "“was running” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "The engine had been running for a week."
+        ]
+      },
+      {
+        "verb": "cry",
+        "sentence": "Which sentence suggests a recent activity that explained Sara’s red eyes when she arrived?",
+        "skill": "Past Perfect Continuous vs Past Continuous",
+        "options": [
+          "Sara was crying in the car.",
+          "Sara has been crying in the car.",
+          "Sara will have been crying in the car.",
+          "Sara had been crying in the car."
+        ],
+        "answer": 3,
+        "forms": [
+          "was crying",
+          "has been crying",
+          "will have been crying",
+          "had been crying"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Present Perfect Continuous",
+          "Future Perfect Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“Sara had been crying in the car” looks back from a past moment at the duration of an activity. Compare “was crying”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was crying": "“was crying” shows what was in progress at a past moment.",
+          "has been crying": "“has been crying” looks back from now at the time spent on an activity.",
+          "will have been crying": "“will have been crying” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "Sara had been crying in the car."
+        ]
+      },
+      {
+        "verb": "work",
+        "sentence": "Which sentence looks back from noon yesterday to the start of the shift?",
+        "skill": "Past Perfect Continuous vs Past Continuous",
+        "options": [
+          "The builders had been working since sunrise.",
+          "The builders were working since sunrise.",
+          "The builders have been working since sunrise.",
+          "The builders will have been working since sunrise."
+        ],
+        "answer": 0,
+        "forms": [
+          "had been working",
+          "were working",
+          "have been working",
+          "will have been working"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Present Perfect Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“The builders had been working since sunrise” looks back from a past moment at the duration of an activity. Compare “were working”, which shows what was in progress at a past moment.",
+        "errors": {
+          "were working": "“were working” shows what was in progress at a past moment.",
+          "have been working": "“have been working” looks back from now at the time spent on an activity.",
+          "will have been working": "“will have been working” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "The builders had been working since sunrise."
+        ]
+      },
+      {
+        "verb": "wait",
+        "sentence": "Which sentence measures a wait that led up to my decision to walk home last night?",
+        "skill": "Past Perfect Continuous vs Past Continuous",
+        "options": [
+          "I had been waiting for a taxi for an hour.",
+          "I was waiting for a taxi for an hour.",
+          "I have been waiting for a taxi for an hour.",
+          "I will have been waiting for a taxi for an hour."
+        ],
+        "answer": 0,
+        "forms": [
+          "had been waiting",
+          "was waiting",
+          "have been waiting",
+          "will have been waiting"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Present Perfect Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“I had been waiting for a taxi for an hour” looks back from a past moment at the duration of an activity. Compare “was waiting”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was waiting": "“was waiting” shows what was in progress at a past moment.",
+          "have been waiting": "“have been waiting” looks back from now at the time spent on an activity.",
+          "will have been waiting": "“will have been waiting” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "I had been waiting for a taxi for an hour."
+        ]
+      },
+      {
+        "verb": "cook",
+        "sentence": "Which sentence explains why Tom was tired by dinner yesterday?",
+        "skill": "Past Perfect Continuous vs Future Perfect Continuous",
+        "options": [
+          "Tom will have been cooking all afternoon.",
+          "Tom had been cooking all afternoon.",
+          "Tom was cooking all afternoon.",
+          "Tom has been cooking all afternoon."
+        ],
+        "answer": 1,
+        "forms": [
+          "will have been cooking",
+          "had been cooking",
+          "was cooking",
+          "has been cooking"
+        ],
+        "tenses": [
+          "Future Perfect Continuous",
+          "Past Perfect Continuous",
+          "Past Continuous",
+          "Present Perfect Continuous"
+        ],
+        "why": "“Tom had been cooking all afternoon” looks back from a past moment at the duration of an activity. Compare “will have been cooking”, which measures how long an activity will have been going on by a future point.",
+        "errors": {
+          "will have been cooking": "“will have been cooking” measures how long an activity will have been going on by a future point.",
+          "was cooking": "“was cooking” shows what was in progress at a past moment.",
+          "has been cooking": "“has been cooking” looks back from now at the time spent on an activity."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "Tom had been cooking all afternoon."
+        ]
+      },
+      {
+        "verb": "search",
+        "sentence": "Which sentence measures the search leading up to last week’s rescue?",
+        "skill": "Past Perfect Continuous vs Present Perfect Continuous",
+        "options": [
+          "They have been searching for survivors for days.",
+          "They will have been searching for survivors for days.",
+          "They had been searching for survivors for days.",
+          "They were searching for survivors for days."
+        ],
+        "answer": 2,
+        "forms": [
+          "have been searching",
+          "will have been searching",
+          "had been searching",
+          "were searching"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Future Perfect Continuous",
+          "Past Perfect Continuous",
+          "Past Continuous"
+        ],
+        "why": "“They had been searching for survivors for days” looks back from a past moment at the duration of an activity. Compare “have been searching”, which looks back from now at the time spent on an activity.",
+        "errors": {
+          "have been searching": "“have been searching” looks back from now at the time spent on an activity.",
+          "will have been searching": "“will have been searching” measures how long an activity will have been going on by a future point.",
+          "were searching": "“were searching” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Past Perfect Continuous",
+          "Describe an activity that continued for some time before a past moment.",
+          "They had been searching for survivors for days."
+        ]
+      },
+      {
+        "verb": "help",
+        "sentence": "Which line offers help at the moment you see someone struggling?",
+        "skill": "Future Simple vs Present Simple",
+        "options": [
+          "I help with the boxes.",
+          "I will have helped with the boxes.",
+          "I will help with the boxes.",
+          "I helped with the boxes."
+        ],
+        "answer": 2,
+        "forms": [
+          "help",
+          "will have helped",
+          "will help",
+          "helped"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Future Perfect",
+          "Future Simple",
+          "Past Simple"
+        ],
+        "why": "“I will help with the boxes” makes a prediction, offer or decision about the future. Compare “help”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "help": "“help” describes a routine, a fact or a regular schedule.",
+          "will have helped": "“will have helped” looks forward to a result already achieved by a future point.",
+          "helped": "“helped” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "I will help with the boxes."
+        ]
+      },
+      {
+        "verb": "call",
+        "sentence": "Which sentence announces a decision made just now after missing the bus?",
+        "skill": "Future Simple vs Past Simple",
+        "options": [
+          "We called a taxi.",
+          "We call a taxi.",
+          "We will have called a taxi.",
+          "We will call a taxi."
+        ],
+        "answer": 3,
+        "forms": [
+          "called",
+          "call",
+          "will have called",
+          "will call"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Present Simple",
+          "Future Perfect",
+          "Future Simple"
+        ],
+        "why": "“We will call a taxi” makes a prediction, offer or decision about the future. Compare “called”, which reports an event in a finished past period.",
+        "errors": {
+          "called": "“called” reports an event in a finished past period.",
+          "call": "“call” describes a routine, a fact or a regular schedule.",
+          "will have called": "“will have called” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "We will call a taxi."
+        ]
+      },
+      {
+        "verb": "reach",
+        "sentence": "Which line makes a simple prediction about the team’s chances?",
+        "skill": "Future Simple vs Past Simple",
+        "options": [
+          "The team will reach the final.",
+          "The team reached the final.",
+          "The team reaches the final.",
+          "The team will have reached the final."
+        ],
+        "answer": 0,
+        "forms": [
+          "will reach",
+          "reached",
+          "reaches",
+          "will have reached"
+        ],
+        "tenses": [
+          "Future Simple",
+          "Past Simple",
+          "Present Simple",
+          "Future Perfect"
+        ],
+        "why": "“The team will reach the final” makes a prediction, offer or decision about the future. Compare “reached”, which reports an event in a finished past period.",
+        "errors": {
+          "reached": "“reached” reports an event in a finished past period.",
+          "reaches": "“reaches” describes a routine, a fact or a regular schedule.",
+          "will have reached": "“will have reached” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "The team will reach the final."
+        ]
+      },
+      {
+        "verb": "pay",
+        "sentence": "Which line offers to cover the bill as it arrives?",
+        "skill": "Future Simple vs Past Simple",
+        "options": [
+          "I will pay for lunch.",
+          "I paid for lunch.",
+          "I pay for lunch.",
+          "I will have paid for lunch."
+        ],
+        "answer": 0,
+        "forms": [
+          "will pay",
+          "paid",
+          "pay",
+          "will have paid"
+        ],
+        "tenses": [
+          "Future Simple",
+          "Past Simple",
+          "Present Simple",
+          "Future Perfect"
+        ],
+        "why": "“I will pay for lunch” makes a prediction, offer or decision about the future. Compare “paid”, which reports an event in a finished past period.",
+        "errors": {
+          "paid": "“paid” reports an event in a finished past period.",
+          "pay": "“pay” describes a routine, a fact or a regular schedule.",
+          "will have paid": "“will have paid” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "I will pay for lunch."
+        ]
+      },
+      {
+        "verb": "snow",
+        "sentence": "Which sentence gives a simple forecast for tomorrow?",
+        "skill": "Future Simple vs Future Perfect",
+        "options": [
+          "It will have snowed in the hills.",
+          "It will snow in the hills.",
+          "It snowed in the hills.",
+          "It snows in the hills."
+        ],
+        "answer": 1,
+        "forms": [
+          "will have snowed",
+          "will snow",
+          "snowed",
+          "snows"
+        ],
+        "tenses": [
+          "Future Perfect",
+          "Future Simple",
+          "Past Simple",
+          "Present Simple"
+        ],
+        "why": "“It will snow in the hills” makes a prediction, offer or decision about the future. Compare “will have snowed”, which looks forward to a result already achieved by a future point.",
+        "errors": {
+          "will have snowed": "“will have snowed” looks forward to a result already achieved by a future point.",
+          "snowed": "“snowed” reports an event in a finished past period.",
+          "snows": "“snows” describes a routine, a fact or a regular schedule."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "It will snow in the hills."
+        ]
+      },
+      {
+        "verb": "win",
+        "sentence": "Which line predicts the election result without setting a deadline?",
+        "skill": "Future Simple vs Present Simple",
+        "options": [
+          "She wins the election.",
+          "She will have won the election.",
+          "She will win the election.",
+          "She won the election."
+        ],
+        "answer": 2,
+        "forms": [
+          "wins",
+          "will have won",
+          "will win",
+          "won"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Future Perfect",
+          "Future Simple",
+          "Past Simple"
+        ],
+        "why": "“She will win the election” makes a prediction, offer or decision about the future. Compare “wins”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "wins": "“wins” describes a routine, a fact or a regular schedule.",
+          "will have won": "“will have won” looks forward to a result already achieved by a future point.",
+          "won": "“won” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "She will win the election."
+        ]
+      },
+      {
+        "verb": "keep",
+        "sentence": "Which sentence makes a promise about what I am going to do?",
+        "skill": "Future Simple vs Present Simple",
+        "options": [
+          "I keep your secret.",
+          "I will have kept your secret.",
+          "I will keep your secret.",
+          "I kept your secret."
+        ],
+        "answer": 2,
+        "forms": [
+          "keep",
+          "will have kept",
+          "will keep",
+          "kept"
+        ],
+        "tenses": [
+          "Present Simple",
+          "Future Perfect",
+          "Future Simple",
+          "Past Simple"
+        ],
+        "why": "“I will keep your secret” makes a prediction, offer or decision about the future. Compare “keep”, which describes a routine, a fact or a regular schedule.",
+        "errors": {
+          "keep": "“keep” describes a routine, a fact or a regular schedule.",
+          "will have kept": "“will have kept” looks forward to a result already achieved by a future point.",
+          "kept": "“kept” reports an event in a finished past period."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "I will keep your secret."
+        ]
+      },
+      {
+        "verb": "like",
+        "sentence": "Which sentence predicts their reaction when they see the gift?",
+        "skill": "Future Simple vs Past Simple",
+        "options": [
+          "They liked the surprise.",
+          "They like the surprise.",
+          "They will have liked the surprise.",
+          "They will like the surprise."
+        ],
+        "answer": 3,
+        "forms": [
+          "liked",
+          "like",
+          "will have liked",
+          "will like"
+        ],
+        "tenses": [
+          "Past Simple",
+          "Present Simple",
+          "Future Perfect",
+          "Future Simple"
+        ],
+        "why": "“They will like the surprise” makes a prediction, offer or decision about the future. Compare “liked”, which reports an event in a finished past period.",
+        "errors": {
+          "liked": "“liked” reports an event in a finished past period.",
+          "like": "“like” describes a routine, a fact or a regular schedule.",
+          "will have liked": "“will have liked” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "They will like the surprise."
+        ]
+      },
+      {
+        "verb": "answer",
+        "sentence": "Which line announces a spontaneous response to the doorbell?",
+        "skill": "Future Simple vs Past Simple",
+        "options": [
+          "I will answer the door.",
+          "I answered the door.",
+          "I answer the door.",
+          "I will have answered the door."
+        ],
+        "answer": 0,
+        "forms": [
+          "will answer",
+          "answered",
+          "answer",
+          "will have answered"
+        ],
+        "tenses": [
+          "Future Simple",
+          "Past Simple",
+          "Present Simple",
+          "Future Perfect"
+        ],
+        "why": "“I will answer the door” makes a prediction, offer or decision about the future. Compare “answered”, which reports an event in a finished past period.",
+        "errors": {
+          "answered": "“answered” reports an event in a finished past period.",
+          "answer": "“answer” describes a routine, a fact or a regular schedule.",
+          "will have answered": "“will have answered” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "I will answer the door."
+        ]
+      },
+      {
+        "verb": "rise",
+        "sentence": "Which sentence makes a straightforward prediction about the next quarter?",
+        "skill": "Future Simple vs Past Simple",
+        "options": [
+          "Sales will rise again.",
+          "Sales rose again.",
+          "Sales rise again.",
+          "Sales will have risen again."
+        ],
+        "answer": 0,
+        "forms": [
+          "will rise",
+          "rose",
+          "rise",
+          "will have risen"
+        ],
+        "tenses": [
+          "Future Simple",
+          "Past Simple",
+          "Present Simple",
+          "Future Perfect"
+        ],
+        "why": "“Sales will rise again” makes a prediction, offer or decision about the future. Compare “rose”, which reports an event in a finished past period.",
+        "errors": {
+          "rose": "“rose” reports an event in a finished past period.",
+          "rise": "“rise” describes a routine, a fact or a regular schedule.",
+          "will have risen": "“will have risen” looks forward to a result already achieved by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Future Simple",
+          "Use will for predictions, promises and decisions made as you speak.",
+          "Sales will rise again."
+        ]
+      },
+      {
+        "verb": "fly",
+        "sentence": "Which sentence pictures us in mid-flight at a future moment?",
+        "skill": "Future Continuous vs Future Perfect Continuous",
+        "options": [
+          "We will have been flying over Spain.",
+          "We will be flying over Spain.",
+          "We were flying over Spain.",
+          "We are flying over Spain."
+        ],
+        "answer": 1,
+        "forms": [
+          "will have been flying",
+          "will be flying",
+          "were flying",
+          "are flying"
+        ],
+        "tenses": [
+          "Future Perfect Continuous",
+          "Future Continuous",
+          "Past Continuous",
+          "Present Continuous"
+        ],
+        "why": "“We will be flying over Spain” shows an activity in progress at a particular future time. Compare “will have been flying”, which measures how long an activity will have been going on by a future point.",
+        "errors": {
+          "will have been flying": "“will have been flying” measures how long an activity will have been going on by a future point.",
+          "were flying": "“were flying” shows what was in progress at a past moment.",
+          "are flying": "“are flying” puts us in the middle of an activity now or describes a current arrangement."
+        },
+        "note": [
+          "Meaning",
+          "Future Continuous",
+          "Picture an activity in progress at a particular future time.",
+          "We will be flying over Spain."
+        ]
+      },
+      {
+        "verb": "sleep",
+        "sentence": "Which statement describes what I expect to be doing at midnight tonight?",
+        "skill": "Future Continuous vs Present Continuous",
+        "options": [
+          "I am sleeping in the tent.",
+          "I will have been sleeping in the tent.",
+          "I will be sleeping in the tent.",
+          "I was sleeping in the tent."
+        ],
+        "answer": 2,
+        "forms": [
+          "am sleeping",
+          "will have been sleeping",
+          "will be sleeping",
+          "was sleeping"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Future Perfect Continuous",
+          "Future Continuous",
+          "Past Continuous"
+        ],
+        "why": "“I will be sleeping in the tent” shows an activity in progress at a particular future time. Compare “am sleeping”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "am sleeping": "“am sleeping” puts us in the middle of an activity now or describes a current arrangement.",
+          "will have been sleeping": "“will have been sleeping” measures how long an activity will have been going on by a future point.",
+          "was sleeping": "“was sleeping” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Future Continuous",
+          "Picture an activity in progress at a particular future time.",
+          "I will be sleeping in the tent."
+        ]
+      },
+      {
+        "verb": "rehearse",
+        "sentence": "Which sentence puts the rehearsal in progress at six tomorrow?",
+        "skill": "Future Continuous vs Present Continuous",
+        "options": [
+          "The orchestra is rehearsing on stage.",
+          "The orchestra will have been rehearsing on stage.",
+          "The orchestra will be rehearsing on stage.",
+          "The orchestra was rehearsing on stage."
+        ],
+        "answer": 2,
+        "forms": [
+          "is rehearsing",
+          "will have been rehearsing",
+          "will be rehearsing",
+          "was rehearsing"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Future Perfect Continuous",
+          "Future Continuous",
+          "Past Continuous"
+        ],
+        "why": "“The orchestra will be rehearsing on stage” shows an activity in progress at a particular future time. Compare “is rehearsing”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "is rehearsing": "“is rehearsing” puts us in the middle of an activity now or describes a current arrangement.",
+          "will have been rehearsing": "“will have been rehearsing” measures how long an activity will have been going on by a future point.",
+          "was rehearsing": "“was rehearsing” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Future Continuous",
+          "Picture an activity in progress at a particular future time.",
+          "The orchestra will be rehearsing on stage."
+        ]
+      },
+      {
+        "verb": "interview",
+        "sentence": "Which sentence explains why she expects to be busy when you call tomorrow?",
+        "skill": "Future Continuous vs Past Continuous",
+        "options": [
+          "She was interviewing a candidate.",
+          "She is interviewing a candidate.",
+          "She will have been interviewing a candidate.",
+          "She will be interviewing a candidate."
+        ],
+        "answer": 3,
+        "forms": [
+          "was interviewing",
+          "is interviewing",
+          "will have been interviewing",
+          "will be interviewing"
+        ],
+        "tenses": [
+          "Past Continuous",
+          "Present Continuous",
+          "Future Perfect Continuous",
+          "Future Continuous"
+        ],
+        "why": "“She will be interviewing a candidate” shows an activity in progress at a particular future time. Compare “was interviewing”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was interviewing": "“was interviewing” shows what was in progress at a past moment.",
+          "is interviewing": "“is interviewing” puts us in the middle of an activity now or describes a current arrangement.",
+          "will have been interviewing": "“will have been interviewing” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Future Continuous",
+          "Picture an activity in progress at a particular future time.",
+          "She will be interviewing a candidate."
+        ]
+      },
+      {
+        "verb": "sail",
+        "sentence": "Which statement catches the boat halfway across at a future time?",
+        "skill": "Future Continuous vs Past Continuous",
+        "options": [
+          "They will be sailing across the bay.",
+          "They were sailing across the bay.",
+          "They are sailing across the bay.",
+          "They will have been sailing across the bay."
+        ],
+        "answer": 0,
+        "forms": [
+          "will be sailing",
+          "were sailing",
+          "are sailing",
+          "will have been sailing"
+        ],
+        "tenses": [
+          "Future Continuous",
+          "Past Continuous",
+          "Present Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“They will be sailing across the bay” shows an activity in progress at a particular future time. Compare “were sailing”, which shows what was in progress at a past moment.",
+        "errors": {
+          "were sailing": "“were sailing” shows what was in progress at a past moment.",
+          "are sailing": "“are sailing” puts us in the middle of an activity now or describes a current arrangement.",
+          "will have been sailing": "“will have been sailing” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Future Continuous",
+          "Picture an activity in progress at a particular future time.",
+          "They will be sailing across the bay."
+        ]
+      },
+      {
+        "verb": "work",
+        "sentence": "Which sentence pictures Noah on duty when we arrive tomorrow?",
+        "skill": "Future Continuous vs Past Continuous",
+        "options": [
+          "Noah will be working at the front desk.",
+          "Noah was working at the front desk.",
+          "Noah is working at the front desk.",
+          "Noah will have been working at the front desk."
+        ],
+        "answer": 0,
+        "forms": [
+          "will be working",
+          "was working",
+          "is working",
+          "will have been working"
+        ],
+        "tenses": [
+          "Future Continuous",
+          "Past Continuous",
+          "Present Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“Noah will be working at the front desk” shows an activity in progress at a particular future time. Compare “was working”, which shows what was in progress at a past moment.",
+        "errors": {
+          "was working": "“was working” shows what was in progress at a past moment.",
+          "is working": "“is working” puts us in the middle of an activity now or describes a current arrangement.",
+          "will have been working": "“will have been working” measures how long an activity will have been going on by a future point."
+        },
+        "note": [
+          "Meaning",
+          "Future Continuous",
+          "Picture an activity in progress at a particular future time.",
+          "Noah will be working at the front desk."
+        ]
+      },
+      {
+        "verb": "give",
+        "sentence": "Which sentence puts me in the middle of a talk at ten next Monday?",
+        "skill": "Future Continuous vs Future Perfect Continuous",
+        "options": [
+          "I will have been giving a lecture.",
+          "I will be giving a lecture.",
+          "I was giving a lecture.",
+          "I am giving a lecture."
+        ],
+        "answer": 1,
+        "forms": [
+          "will have been giving",
+          "will be giving",
+          "was giving",
+          "am giving"
+        ],
+        "tenses": [
+          "Future Perfect Continuous",
+          "Future Continuous",
+          "Past Continuous",
+          "Present Continuous"
+        ],
+        "why": "“I will be giving a lecture” shows an activity in progress at a particular future time. Compare “will have been giving”, which measures how long an activity will have been going on by a future point.",
+        "errors": {
+          "will have been giving": "“will have been giving” measures how long an activity will have been going on by a future point.",
+          "was giving": "“was giving” shows what was in progress at a past moment.",
+          "am giving": "“am giving” puts us in the middle of an activity now or describes a current arrangement."
+        },
+        "note": [
+          "Meaning",
+          "Future Continuous",
+          "Picture an activity in progress at a particular future time.",
+          "I will be giving a lecture."
+        ]
+      },
+      {
+        "verb": "drive",
+        "sentence": "Which line describes the journey in progress at this time tomorrow?",
+        "skill": "Future Continuous vs Present Continuous",
+        "options": [
+          "We are driving through the Alps.",
+          "We will have been driving through the Alps.",
+          "We will be driving through the Alps.",
+          "We were driving through the Alps."
+        ],
+        "answer": 2,
+        "forms": [
+          "are driving",
+          "will have been driving",
+          "will be driving",
+          "were driving"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Future Perfect Continuous",
+          "Future Continuous",
+          "Past Continuous"
+        ],
+        "why": "“We will be driving through the Alps” shows an activity in progress at a particular future time. Compare “are driving”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "are driving": "“are driving” puts us in the middle of an activity now or describes a current arrangement.",
+          "will have been driving": "“will have been driving” measures how long an activity will have been going on by a future point.",
+          "were driving": "“were driving” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Future Continuous",
+          "Picture an activity in progress at a particular future time.",
+          "We will be driving through the Alps."
+        ]
+      },
+      {
+        "verb": "watch",
+        "sentence": "Which sentence places the screening in progress when the inspector visits next week?",
+        "skill": "Future Continuous vs Present Continuous",
+        "options": [
+          "The class is watching a documentary.",
+          "The class will have been watching a documentary.",
+          "The class will be watching a documentary.",
+          "The class was watching a documentary."
+        ],
+        "answer": 2,
+        "forms": [
+          "is watching",
+          "will have been watching",
+          "will be watching",
+          "was watching"
+        ],
+        "tenses": [
+          "Present Continuous",
+          "Future Perfect Continuous",
+          "Future Continuous",
+          "Past Continuous"
+        ],
+        "why": "“The class will be watching a documentary” shows an activity in progress at a particular future time. Compare “is watching”, which puts us in the middle of an activity now or describes a current arrangement.",
+        "errors": {
+          "is watching": "“is watching” puts us in the middle of an activity now or describes a current arrangement.",
+          "will have been watching": "“will have been watching” measures how long an activity will have been going on by a future point.",
+          "was watching": "“was watching” shows what was in progress at a past moment."
+        },
+        "note": [
+          "Meaning",
+          "Future Continuous",
+          "Picture an activity in progress at a particular future time.",
+          "The class will be watching a documentary."
+        ]
+      },
+      {
+        "verb": "finish",
+        "sentence": "Which statement looks back from tomorrow’s deadline at a completed print job?",
+        "skill": "Future Perfect vs Past Perfect",
+        "options": [
+          "The printer had finished the run.",
+          "The printer has finished the run.",
+          "The printer will be finishing the run.",
+          "The printer will have finished the run."
+        ],
+        "answer": 3,
+        "forms": [
+          "had finished",
+          "has finished",
+          "will be finishing",
+          "will have finished"
+        ],
+        "tenses": [
+          "Past Perfect",
+          "Present Perfect",
+          "Future Continuous",
+          "Future Perfect"
+        ],
+        "why": "“The printer will have finished the run” looks forward to a result already achieved by a future point. Compare “had finished”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had finished": "“had finished” looks back at a completed event from a later past point.",
+          "has finished": "“has finished” connects a result or experience to the present.",
+          "will be finishing": "“will be finishing” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "The printer will have finished the run."
+        ]
+      },
+      {
+        "verb": "save",
+        "sentence": "Which sentence predicts that the savings target will already be met by June?",
+        "skill": "Future Perfect vs Past Perfect",
+        "options": [
+          "We will have saved enough money.",
+          "We had saved enough money.",
+          "We have saved enough money.",
+          "We will be saving enough money."
+        ],
+        "answer": 0,
+        "forms": [
+          "will have saved",
+          "had saved",
+          "have saved",
+          "will be saving"
+        ],
+        "tenses": [
+          "Future Perfect",
+          "Past Perfect",
+          "Present Perfect",
+          "Future Continuous"
+        ],
+        "why": "“We will have saved enough money” looks forward to a result already achieved by a future point. Compare “had saved”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had saved": "“had saved” looks back at a completed event from a later past point.",
+          "have saved": "“have saved” connects a result or experience to the present.",
+          "will be saving": "“will be saving” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "We will have saved enough money."
+        ]
+      },
+      {
+        "verb": "write",
+        "sentence": "Which statement gives a completed total by a future date?",
+        "skill": "Future Perfect vs Past Perfect",
+        "options": [
+          "I will have written ten chapters.",
+          "I had written ten chapters.",
+          "I have written ten chapters.",
+          "I will be writing ten chapters."
+        ],
+        "answer": 0,
+        "forms": [
+          "will have written",
+          "had written",
+          "have written",
+          "will be writing"
+        ],
+        "tenses": [
+          "Future Perfect",
+          "Past Perfect",
+          "Present Perfect",
+          "Future Continuous"
+        ],
+        "why": "“I will have written ten chapters” looks forward to a result already achieved by a future point. Compare “had written”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had written": "“had written” looks back at a completed event from a later past point.",
+          "have written": "“have written” connects a result or experience to the present.",
+          "will be writing": "“will be writing” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "I will have written ten chapters."
+        ]
+      },
+      {
+        "verb": "build",
+        "sentence": "Which sentence pictures the bridge as already complete by next summer?",
+        "skill": "Future Perfect vs Future Continuous",
+        "options": [
+          "They will be building the bridge.",
+          "They will have built the bridge.",
+          "They had built the bridge.",
+          "They have built the bridge."
+        ],
+        "answer": 1,
+        "forms": [
+          "will be building",
+          "will have built",
+          "had built",
+          "have built"
+        ],
+        "tenses": [
+          "Future Continuous",
+          "Future Perfect",
+          "Past Perfect",
+          "Present Perfect"
+        ],
+        "why": "“They will have built the bridge” looks forward to a result already achieved by a future point. Compare “will be building”, which shows an activity in progress at a particular future time.",
+        "errors": {
+          "will be building": "“will be building” shows an activity in progress at a particular future time.",
+          "had built": "“had built” looks back at a completed event from a later past point.",
+          "have built": "“have built” connects a result or experience to the present."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "They will have built the bridge."
+        ]
+      },
+      {
+        "verb": "submit",
+        "sentence": "Which line looks back from Friday at an application already sent?",
+        "skill": "Future Perfect vs Present Perfect",
+        "options": [
+          "Mila has submitted her application.",
+          "Mila will be submitting her application.",
+          "Mila will have submitted her application.",
+          "Mila had submitted her application."
+        ],
+        "answer": 2,
+        "forms": [
+          "has submitted",
+          "will be submitting",
+          "will have submitted",
+          "had submitted"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Future Continuous",
+          "Future Perfect",
+          "Past Perfect"
+        ],
+        "why": "“Mila will have submitted her application” looks forward to a result already achieved by a future point. Compare “has submitted”, which connects a result or experience to the present.",
+        "errors": {
+          "has submitted": "“has submitted” connects a result or experience to the present.",
+          "will be submitting": "“will be submitting” shows an activity in progress at a particular future time.",
+          "had submitted": "“had submitted” looks back at a completed event from a later past point."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "Mila will have submitted her application."
+        ]
+      },
+      {
+        "verb": "leave",
+        "sentence": "Which statement says everyone will already be gone when the cleaners arrive?",
+        "skill": "Future Perfect vs Present Perfect",
+        "options": [
+          "The guests have left the hotel.",
+          "The guests will be leaving the hotel.",
+          "The guests will have left the hotel.",
+          "The guests had left the hotel."
+        ],
+        "answer": 2,
+        "forms": [
+          "have left",
+          "will be leaving",
+          "will have left",
+          "had left"
+        ],
+        "tenses": [
+          "Present Perfect",
+          "Future Continuous",
+          "Future Perfect",
+          "Past Perfect"
+        ],
+        "why": "“The guests will have left the hotel” looks forward to a result already achieved by a future point. Compare “have left”, which connects a result or experience to the present.",
+        "errors": {
+          "have left": "“have left” connects a result or experience to the present.",
+          "will be leaving": "“will be leaving” shows an activity in progress at a particular future time.",
+          "had left": "“had left” looks back at a completed event from a later past point."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "The guests will have left the hotel."
+        ]
+      },
+      {
+        "verb": "pay",
+        "sentence": "Which line places the last payment before a future appointment?",
+        "skill": "Future Perfect vs Past Perfect",
+        "options": [
+          "He had paid the final instalment.",
+          "He has paid the final instalment.",
+          "He will be paying the final instalment.",
+          "He will have paid the final instalment."
+        ],
+        "answer": 3,
+        "forms": [
+          "had paid",
+          "has paid",
+          "will be paying",
+          "will have paid"
+        ],
+        "tenses": [
+          "Past Perfect",
+          "Present Perfect",
+          "Future Continuous",
+          "Future Perfect"
+        ],
+        "why": "“He will have paid the final instalment” looks forward to a result already achieved by a future point. Compare “had paid”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had paid": "“had paid” looks back at a completed event from a later past point.",
+          "has paid": "“has paid” connects a result or experience to the present.",
+          "will be paying": "“will be paying” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "He will have paid the final instalment."
+        ]
+      },
+      {
+        "verb": "plant",
+        "sentence": "Which statement counts trees that will already be in the ground by next winter?",
+        "skill": "Future Perfect vs Past Perfect",
+        "options": [
+          "We will have planted a hundred trees.",
+          "We had planted a hundred trees.",
+          "We have planted a hundred trees.",
+          "We will be planting a hundred trees."
+        ],
+        "answer": 0,
+        "forms": [
+          "will have planted",
+          "had planted",
+          "have planted",
+          "will be planting"
+        ],
+        "tenses": [
+          "Future Perfect",
+          "Past Perfect",
+          "Present Perfect",
+          "Future Continuous"
+        ],
+        "why": "“We will have planted a hundred trees” looks forward to a result already achieved by a future point. Compare “had planted”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had planted": "“had planted” looks back at a completed event from a later past point.",
+          "have planted": "“have planted” connects a result or experience to the present.",
+          "will be planting": "“will be planting” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "We will have planted a hundred trees."
+        ]
+      },
+      {
+        "verb": "complete",
+        "sentence": "Which sentence looks ahead to graduation and treats the course as finished by then?",
+        "skill": "Future Perfect vs Past Perfect",
+        "options": [
+          "I will have completed the course.",
+          "I had completed the course.",
+          "I have completed the course.",
+          "I will be completing the course."
+        ],
+        "answer": 0,
+        "forms": [
+          "will have completed",
+          "had completed",
+          "have completed",
+          "will be completing"
+        ],
+        "tenses": [
+          "Future Perfect",
+          "Past Perfect",
+          "Present Perfect",
+          "Future Continuous"
+        ],
+        "why": "“I will have completed the course” looks forward to a result already achieved by a future point. Compare “had completed”, which looks back at a completed event from a later past point.",
+        "errors": {
+          "had completed": "“had completed” looks back at a completed event from a later past point.",
+          "have completed": "“have completed” connects a result or experience to the present.",
+          "will be completing": "“will be completing” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "I will have completed the course."
+        ]
+      },
+      {
+        "verb": "cover",
+        "sentence": "Which statement predicts the path will already be underwater by the time we return?",
+        "skill": "Future Perfect vs Future Continuous",
+        "options": [
+          "The tide will be covering the path.",
+          "The tide will have covered the path.",
+          "The tide had covered the path.",
+          "The tide has covered the path."
+        ],
+        "answer": 1,
+        "forms": [
+          "will be covering",
+          "will have covered",
+          "had covered",
+          "has covered"
+        ],
+        "tenses": [
+          "Future Continuous",
+          "Future Perfect",
+          "Past Perfect",
+          "Present Perfect"
+        ],
+        "why": "“The tide will have covered the path” looks forward to a result already achieved by a future point. Compare “will be covering”, which shows an activity in progress at a particular future time.",
+        "errors": {
+          "will be covering": "“will be covering” shows an activity in progress at a particular future time.",
+          "had covered": "“had covered” looks back at a completed event from a later past point.",
+          "has covered": "“has covered” connects a result or experience to the present."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect",
+          "Look ahead to a future point and describe what will be complete by then.",
+          "The tide will have covered the path."
+        ]
+      },
+      {
+        "verb": "walk",
+        "sentence": "Which sentence measures walking time up to a rest stop we expect to reach tonight?",
+        "skill": "Future Perfect Continuous vs Present Perfect Continuous",
+        "options": [
+          "We have been walking for six hours.",
+          "We will be walking for six hours.",
+          "We will have been walking for six hours.",
+          "We had been walking for six hours."
+        ],
+        "answer": 2,
+        "forms": [
+          "have been walking",
+          "will be walking",
+          "will have been walking",
+          "had been walking"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Future Continuous",
+          "Future Perfect Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“We will have been walking for six hours” measures how long an activity will have been going on by a future point. Compare “have been walking”, which looks back from now at the time spent on an activity.",
+        "errors": {
+          "have been walking": "“have been walking” looks back from now at the time spent on an activity.",
+          "will be walking": "“will be walking” shows an activity in progress at a particular future time.",
+          "had been walking": "“had been walking” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "We will have been walking for six hours."
+        ]
+      },
+      {
+        "verb": "teach",
+        "sentence": "Which line measures my teaching career up to next September?",
+        "skill": "Future Perfect Continuous vs Present Perfect Continuous",
+        "options": [
+          "I have been teaching here for a decade.",
+          "I will be teaching here for a decade.",
+          "I will have been teaching here for a decade.",
+          "I had been teaching here for a decade."
+        ],
+        "answer": 2,
+        "forms": [
+          "have been teaching",
+          "will be teaching",
+          "will have been teaching",
+          "had been teaching"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Future Continuous",
+          "Future Perfect Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“I will have been teaching here for a decade” measures how long an activity will have been going on by a future point. Compare “have been teaching”, which looks back from now at the time spent on an activity.",
+        "errors": {
+          "have been teaching": "“have been teaching” looks back from now at the time spent on an activity.",
+          "will be teaching": "“will be teaching” shows an activity in progress at a particular future time.",
+          "had been teaching": "“had been teaching” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "I will have been teaching here for a decade."
+        ]
+      },
+      {
+        "verb": "sleep",
+        "sentence": "Which statement looks forward to noon and measures the nap up to then?",
+        "skill": "Future Perfect Continuous vs Past Perfect Continuous",
+        "options": [
+          "The baby had been sleeping for two hours.",
+          "The baby has been sleeping for two hours.",
+          "The baby will be sleeping for two hours.",
+          "The baby will have been sleeping for two hours."
+        ],
+        "answer": 3,
+        "forms": [
+          "had been sleeping",
+          "has been sleeping",
+          "will be sleeping",
+          "will have been sleeping"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Present Perfect Continuous",
+          "Future Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“The baby will have been sleeping for two hours” measures how long an activity will have been going on by a future point. Compare “had been sleeping”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been sleeping": "“had been sleeping” looks back from a past moment at the duration of an activity.",
+          "has been sleeping": "“has been sleeping” looks back from now at the time spent on an activity.",
+          "will be sleeping": "“will be sleeping” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "The baby will have been sleeping for two hours."
+        ]
+      },
+      {
+        "verb": "dig",
+        "sentence": "Which sentence highlights time spent digging by the end of next week?",
+        "skill": "Future Perfect Continuous vs Past Perfect Continuous",
+        "options": [
+          "They will have been digging for a month.",
+          "They had been digging for a month.",
+          "They have been digging for a month.",
+          "They will be digging for a month."
+        ],
+        "answer": 0,
+        "forms": [
+          "will have been digging",
+          "had been digging",
+          "have been digging",
+          "will be digging"
+        ],
+        "tenses": [
+          "Future Perfect Continuous",
+          "Past Perfect Continuous",
+          "Present Perfect Continuous",
+          "Future Continuous"
+        ],
+        "why": "“They will have been digging for a month” measures how long an activity will have been going on by a future point. Compare “had been digging”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been digging": "“had been digging” looks back from a past moment at the duration of an activity.",
+          "have been digging": "“have been digging” looks back from now at the time spent on an activity.",
+          "will be digging": "“will be digging” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "They will have been digging for a month."
+        ]
+      },
+      {
+        "verb": "train",
+        "sentence": "Which line measures Anna’s training up to her first race next spring?",
+        "skill": "Future Perfect Continuous vs Past Perfect Continuous",
+        "options": [
+          "Anna will have been training for a year.",
+          "Anna had been training for a year.",
+          "Anna has been training for a year.",
+          "Anna will be training for a year."
+        ],
+        "answer": 0,
+        "forms": [
+          "will have been training",
+          "had been training",
+          "has been training",
+          "will be training"
+        ],
+        "tenses": [
+          "Future Perfect Continuous",
+          "Past Perfect Continuous",
+          "Present Perfect Continuous",
+          "Future Continuous"
+        ],
+        "why": "“Anna will have been training for a year” measures how long an activity will have been going on by a future point. Compare “had been training”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been training": "“had been training” looks back from a past moment at the duration of an activity.",
+          "has been training": "“has been training” looks back from now at the time spent on an activity.",
+          "will be training": "“will be training” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "Anna will have been training for a year."
+        ]
+      },
+      {
+        "verb": "run",
+        "sentence": "Which statement predicts the running time accumulated by tomorrow morning?",
+        "skill": "Future Perfect Continuous vs Future Continuous",
+        "options": [
+          "The machine will be running for 48 hours.",
+          "The machine will have been running for 48 hours.",
+          "The machine had been running for 48 hours.",
+          "The machine has been running for 48 hours."
+        ],
+        "answer": 1,
+        "forms": [
+          "will be running",
+          "will have been running",
+          "had been running",
+          "has been running"
+        ],
+        "tenses": [
+          "Future Continuous",
+          "Future Perfect Continuous",
+          "Past Perfect Continuous",
+          "Present Perfect Continuous"
+        ],
+        "why": "“The machine will have been running for 48 hours” measures how long an activity will have been going on by a future point. Compare “will be running”, which shows an activity in progress at a particular future time.",
+        "errors": {
+          "will be running": "“will be running” shows an activity in progress at a particular future time.",
+          "had been running": "“had been running” looks back from a past moment at the duration of an activity.",
+          "has been running": "“has been running” looks back from now at the time spent on an activity."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "The machine will have been running for 48 hours."
+        ]
+      },
+      {
+        "verb": "drive",
+        "sentence": "Which sentence explains why we expect to be tired when we arrive tonight?",
+        "skill": "Future Perfect Continuous vs Present Perfect Continuous",
+        "options": [
+          "We have been driving since dawn.",
+          "We will be driving since dawn.",
+          "We will have been driving since dawn.",
+          "We had been driving since dawn."
+        ],
+        "answer": 2,
+        "forms": [
+          "have been driving",
+          "will be driving",
+          "will have been driving",
+          "had been driving"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Future Continuous",
+          "Future Perfect Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“We will have been driving since dawn” measures how long an activity will have been going on by a future point. Compare “have been driving”, which looks back from now at the time spent on an activity.",
+        "errors": {
+          "have been driving": "“have been driving” looks back from now at the time spent on an activity.",
+          "will be driving": "“will be driving” shows an activity in progress at a particular future time.",
+          "had been driving": "“had been driving” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "We will have been driving since dawn."
+        ]
+      },
+      {
+        "verb": "practise",
+        "sentence": "Which statement focuses on the preparation leading up to next month’s show?",
+        "skill": "Future Perfect Continuous vs Present Perfect Continuous",
+        "options": [
+          "The musicians have been practising for weeks.",
+          "The musicians will be practising for weeks.",
+          "The musicians will have been practising for weeks.",
+          "The musicians had been practising for weeks."
+        ],
+        "answer": 2,
+        "forms": [
+          "have been practising",
+          "will be practising",
+          "will have been practising",
+          "had been practising"
+        ],
+        "tenses": [
+          "Present Perfect Continuous",
+          "Future Continuous",
+          "Future Perfect Continuous",
+          "Past Perfect Continuous"
+        ],
+        "why": "“The musicians will have been practising for weeks” measures how long an activity will have been going on by a future point. Compare “have been practising”, which looks back from now at the time spent on an activity.",
+        "errors": {
+          "have been practising": "“have been practising” looks back from now at the time spent on an activity.",
+          "will be practising": "“will be practising” shows an activity in progress at a particular future time.",
+          "had been practising": "“had been practising” looks back from a past moment at the duration of an activity."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "The musicians will have been practising for weeks."
+        ]
+      },
+      {
+        "verb": "stand",
+        "sentence": "Which sentence looks ahead to the end of my shift and measures time on my feet?",
+        "skill": "Future Perfect Continuous vs Past Perfect Continuous",
+        "options": [
+          "I had been standing for four hours.",
+          "I have been standing for four hours.",
+          "I will be standing for four hours.",
+          "I will have been standing for four hours."
+        ],
+        "answer": 3,
+        "forms": [
+          "had been standing",
+          "have been standing",
+          "will be standing",
+          "will have been standing"
+        ],
+        "tenses": [
+          "Past Perfect Continuous",
+          "Present Perfect Continuous",
+          "Future Continuous",
+          "Future Perfect Continuous"
+        ],
+        "why": "“I will have been standing for four hours” measures how long an activity will have been going on by a future point. Compare “had been standing”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been standing": "“had been standing” looks back from a past moment at the duration of an activity.",
+          "have been standing": "“have been standing” looks back from now at the time spent on an activity.",
+          "will be standing": "“will be standing” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "I will have been standing for four hours."
+        ]
+      },
+      {
+        "verb": "collect",
+        "sentence": "Which line measures the sampling work up to a future review?",
+        "skill": "Future Perfect Continuous vs Past Perfect Continuous",
+        "options": [
+          "The research team will have been collecting samples for a year.",
+          "The research team had been collecting samples for a year.",
+          "The research team has been collecting samples for a year.",
+          "The research team will be collecting samples for a year."
+        ],
+        "answer": 0,
+        "forms": [
+          "will have been collecting",
+          "had been collecting",
+          "has been collecting",
+          "will be collecting"
+        ],
+        "tenses": [
+          "Future Perfect Continuous",
+          "Past Perfect Continuous",
+          "Present Perfect Continuous",
+          "Future Continuous"
+        ],
+        "why": "“The research team will have been collecting samples for a year” measures how long an activity will have been going on by a future point. Compare “had been collecting”, which looks back from a past moment at the duration of an activity.",
+        "errors": {
+          "had been collecting": "“had been collecting” looks back from a past moment at the duration of an activity.",
+          "has been collecting": "“has been collecting” looks back from now at the time spent on an activity.",
+          "will be collecting": "“will be collecting” shows an activity in progress at a particular future time."
+        },
+        "note": [
+          "Meaning",
+          "Future Perfect Continuous",
+          "Look ahead and say how long an activity will have been in progress by then.",
+          "The research team will have been collecting samples for a year."
+        ]
+      }
+    ]
+  }
+]

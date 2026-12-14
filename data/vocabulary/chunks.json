@@ -1,0 +1,866 @@
+[
+  {
+    "id": "fit-in",
+    "topic": "Making plans",
+    "phrase": "fit in",
+    "meaning": "Find time for something in a busy day.",
+    "pattern": "fit in + activity",
+    "note": "An activity can go on either side of 'in' ('fit in a swim' or 'fit a swim in'). A pronoun goes in the middle ('fit it in').",
+    "examples": [
+      {
+        "text": "Can we ___ a quick lunch before your flight?",
+        "answer": "fit in"
+      },
+      {
+        "text": "I can usually ___ a swim before work.",
+        "answer": "fit in"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "make time for",
+        "meaning": "Choose to give part of your day to something important."
+      }
+    ]
+  },
+  {
+    "id": "put-off",
+    "topic": "Making plans",
+    "phrase": "put off",
+    "meaning": "Delay something until later.",
+    "pattern": "put off + noun or -ing",
+    "note": "Name the event you delay ('put off the trip') or describe the action with -ing ('put off packing').",
+    "examples": [
+      {
+        "text": "We had to ___ the trip until June.",
+        "answer": "put off"
+      },
+      {
+        "text": "I always ___ cleaning the oven until it starts to smoke.",
+        "answer": "put off"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "push back",
+        "meaning": "Move a planned event or deadline to a later time."
+      }
+    ]
+  },
+  {
+    "id": "stick-to",
+    "topic": "Making plans",
+    "phrase": "stick to",
+    "meaning": "Continue to follow a plan or rule.",
+    "pattern": "stick to + plan or rule",
+    "note": "Here 'to' is a preposition. Follow it with a noun or an -ing form, as in 'stick to cooking at home'.",
+    "examples": [
+      {
+        "text": "Let's ___ the original plan and meet at six.",
+        "answer": "stick to"
+      },
+      {
+        "text": "It's easier to ___ a routine when I work from home.",
+        "answer": "stick to"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "keep to",
+        "meaning": "Follow an agreed schedule or limit."
+      }
+    ]
+  },
+  {
+    "id": "up-for",
+    "topic": "Making plans",
+    "phrase": "up for",
+    "meaning": "Willing or excited to do something.",
+    "pattern": "be up for + noun or -ing",
+    "note": "In a casual invitation, 'for' introduces the activity. You can ask 'Are you up for a swim?' or 'Are you up for swimming?'",
+    "examples": [
+      {
+        "text": "Are you ___ a walk after dinner?",
+        "answer": "up for"
+      },
+      {
+        "text": "I'm ___ trying that new Thai place tonight.",
+        "answer": "up for"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "in the mood for",
+        "meaning": "Feel like having or doing something right now."
+      }
+    ]
+  },
+  {
+    "id": "play-by-ear",
+    "topic": "Making plans",
+    "phrase": "play it by ear",
+    "meaning": "Decide what to do as the situation develops.",
+    "pattern": "subject + play it by ear",
+    "note": "The whole expression means you will decide later. Keep 'it' in the middle and change 'play' for the tense ('we played it by ear').",
+    "examples": [
+      {
+        "text": "The weather keeps changing, so let's ___.",
+        "answer": "play it by ear"
+      },
+      {
+        "text": "We can ___ and book a room if we get tired.",
+        "answer": "play it by ear"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "see how it goes",
+        "meaning": "Wait to see what happens before deciding what to do next."
+      }
+    ]
+  },
+  {
+    "id": "works-for-me",
+    "topic": "Making plans",
+    "phrase": "works for me",
+    "meaning": "Fits my schedule or suits my needs.",
+    "pattern": "time or suggestion + works for me",
+    "note": "Match the verb to the proposed time or option. Compare 'Monday works for me' with 'Both days work for me'.",
+    "examples": [
+      {
+        "text": "Thursday afternoon ___ if you're free.",
+        "answer": "works for me"
+      },
+      {
+        "text": "Either café ___ as long as there's Wi-Fi.",
+        "answer": "works for me"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "suits me",
+        "meaning": "Is convenient or right for me."
+      }
+    ]
+  },
+  {
+    "id": "as-far-as",
+    "topic": "Everyday conversations",
+    "phrase": "as far as I know",
+    "meaning": "Based on the information I have, though I might be wrong.",
+    "pattern": "statement + as far as I know",
+    "note": "This phrase signals that your information may be incomplete. Set it off with a comma at the start or end of the statement.",
+    "examples": [
+      {
+        "text": "The shop is still open on Sundays, ___.",
+        "answer": "as far as I know"
+      },
+      {
+        "text": "Nobody has claimed the lost keys, ___.",
+        "answer": "as far as I know"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "as far as I can tell",
+        "meaning": "Based on what I can see or work out."
+      }
+    ]
+  },
+  {
+    "id": "get-at",
+    "topic": "Everyday conversations",
+    "phrase": "get at",
+    "meaning": "Try to express an idea, sometimes indirectly.",
+    "pattern": "what + person + be trying to get at",
+    "note": "Use 'what' to ask about the intended meaning. 'I'm not sure what you're getting at' sounds softer than 'What are you getting at?'",
+    "examples": [
+      {
+        "text": "Is that what you're trying to ___?",
+        "answer": "get at"
+      },
+      {
+        "text": "I'm not sure what you're trying to ___ here.",
+        "answer": "get at"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "get across",
+        "meaning": "Make an idea clear to another person."
+      }
+    ]
+  },
+  {
+    "id": "have-a-point",
+    "topic": "Everyday conversations",
+    "phrase": "have a point",
+    "meaning": "Give a good reason that someone should consider.",
+    "pattern": "have a point about + noun or -ing",
+    "note": "Use 'about' to name the part you agree with. Adding 'may' or 'might' lets you acknowledge a good argument while keeping some doubts.",
+    "examples": [
+      {
+        "text": "You ___ about the noise from the road.",
+        "answer": "have a point"
+      },
+      {
+        "text": "They might ___ about needing more time.",
+        "answer": "have a point"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "be onto something",
+        "meaning": "Have an idea that could lead to a useful answer."
+      }
+    ]
+  },
+  {
+    "id": "to-be-honest",
+    "topic": "Everyday conversations",
+    "phrase": "to be honest",
+    "meaning": "Introduce what you really think or feel.",
+    "pattern": "to be honest + opinion",
+    "note": "Use this phrase before a frank opinion or add it afterwards as a personal aside. A comma marks the pause.",
+    "examples": [
+      {
+        "text": "Well, ___, I preferred the first design.",
+        "answer": "to be honest"
+      },
+      {
+        "text": "I was a bit relieved when they cancelled, ___.",
+        "answer": "to be honest"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "if I'm honest",
+        "meaning": "Admit something you might usually keep to yourself."
+      }
+    ]
+  },
+  {
+    "id": "by-the-way",
+    "topic": "Everyday conversations",
+    "phrase": "by the way",
+    "meaning": "Introduce a new topic or an extra thought.",
+    "pattern": "by the way + comment or question",
+    "note": "Use this phrase to change topics. At the end of a sentence it makes the comment sound like an afterthought.",
+    "examples": [
+      {
+        "text": "Oh, ___, did you find your glasses?",
+        "answer": "by the way"
+      },
+      {
+        "text": "I loved your speech, ___.",
+        "answer": "by the way"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "before I forget",
+        "meaning": "Introduce something you want to mention while you remember it."
+      }
+    ]
+  },
+  {
+    "id": "make-sure",
+    "topic": "Everyday conversations",
+    "phrase": "make sure",
+    "meaning": "Check that something is true or has happened.",
+    "pattern": "make sure + subject + verb",
+    "note": "Follow 'make sure' with what you want to check. A full clause can start with 'that' or directly with its subject ('make sure the door is locked').",
+    "examples": [
+      {
+        "text": "Could you ___ the back door is locked?",
+        "answer": "make sure"
+      },
+      {
+        "text": "I just want to ___ I heard your name correctly.",
+        "answer": "make sure"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "double-check",
+        "meaning": "Check again to avoid a mistake."
+      }
+    ]
+  },
+  {
+    "id": "catch-up-on",
+    "topic": "Work and study",
+    "phrase": "catch up on",
+    "meaning": "Do work that you missed or left unfinished.",
+    "pattern": "catch up on + unfinished work",
+    "note": "Use 'on' for work that has piled up ('catch up on emails'). Use 'with' for a person you want to talk to after time apart.",
+    "examples": [
+      {
+        "text": "I need to ___ my reading before Friday's class.",
+        "answer": "catch up on"
+      },
+      {
+        "text": "I'll use the train ride to ___ emails.",
+        "answer": "catch up on"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "get up to date with",
+        "meaning": "Finish outstanding work or learn the latest information."
+      }
+    ]
+  },
+  {
+    "id": "look-into",
+    "topic": "Work and study",
+    "phrase": "look into",
+    "meaning": "Try to find out more about a problem or possibility.",
+    "pattern": "look into + noun or indirect question",
+    "note": "The issue follows 'into', even when it is a pronoun ('look into it'). For an indirect question, use statement order ('look into why it stopped').",
+    "examples": [
+      {
+        "text": "Could you ___ why the printer keeps stopping?",
+        "answer": "look into"
+      },
+      {
+        "text": "We're going to ___ cheaper ways to ship orders.",
+        "answer": "look into"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "check out",
+        "meaning": "Take a look at something to see if it is useful or suitable."
+      }
+    ]
+  },
+  {
+    "id": "get-the-hang",
+    "topic": "Work and study",
+    "phrase": "get the hang of",
+    "meaning": "Learn how to do something through practice.",
+    "pattern": "get the hang of + noun or -ing",
+    "note": "After 'of', name the tool or describe the skill with -ing. 'Getting the hang of driving' means practice is starting to pay off.",
+    "examples": [
+      {
+        "text": "It took me a week to ___ the new software.",
+        "answer": "get the hang of"
+      },
+      {
+        "text": "You'll soon ___ reading these charts.",
+        "answer": "get the hang of"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "get used to",
+        "meaning": "Become comfortable with something that felt unfamiliar."
+      }
+    ]
+  },
+  {
+    "id": "hand-in",
+    "topic": "Work and study",
+    "phrase": "hand in",
+    "meaning": "Give completed work to the person who will check it.",
+    "pattern": "hand in + assignment",
+    "note": "You can 'hand in an essay' or 'hand an essay in'. When you refer to it again, the pronoun goes in the middle ('hand it in').",
+    "examples": [
+      {
+        "text": "Can I ___ my essay on Monday?",
+        "answer": "hand in"
+      },
+      {
+        "text": "Please ___ your answer sheets before you leave.",
+        "answer": "hand in"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "turn in",
+        "meaning": "Submit completed work, especially in American English."
+      }
+    ]
+  },
+  {
+    "id": "on-track",
+    "topic": "Work and study",
+    "phrase": "on track",
+    "meaning": "Making enough progress to reach a goal.",
+    "pattern": "be on track to + verb",
+    "note": "Use 'to' and a base verb to describe the goal ('on track to finish'). After a delay, 'back on track' means you have caught up.",
+    "examples": [
+      {
+        "text": "We're ___ to finish the report by noon.",
+        "answer": "on track"
+      },
+      {
+        "text": "Are you still ___ to graduate in June?",
+        "answer": "on track"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "on schedule",
+        "meaning": "Making progress at the planned speed."
+      }
+    ]
+  },
+  {
+    "id": "come-up-with",
+    "topic": "Work and study",
+    "phrase": "come up with",
+    "meaning": "Think of a new idea, name or solution.",
+    "pattern": "come up with + idea",
+    "note": "Keep the three words together. The idea follows 'with', even if you refer to it by a pronoun ('Who came up with it?').",
+    "examples": [
+      {
+        "text": "Can you ___ a shorter title?",
+        "answer": "come up with"
+      },
+      {
+        "text": "We need to ___ a way to reduce waste.",
+        "answer": "come up with"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "think up",
+        "meaning": "Invent something using your imagination."
+      }
+    ]
+  },
+  {
+    "id": "on-the-way",
+    "topic": "Getting around",
+    "phrase": "on the way",
+    "meaning": "During a journey to a place.",
+    "pattern": "on the way to + place",
+    "note": "Use 'to' to introduce a place name. Words like 'home' and 'there' already express direction, as in 'on the way there'.",
+    "examples": [
+      {
+        "text": "I stopped for coffee ___ to the station.",
+        "answer": "on the way"
+      },
+      {
+        "text": "Can we pick up some milk ___ home?",
+        "answer": "on the way"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "along the way",
+        "meaning": "At some point during a journey or process."
+      }
+    ]
+  },
+  {
+    "id": "get-off",
+    "topic": "Getting around",
+    "phrase": "get off",
+    "meaning": "Leave a bus, train or other form of public transport.",
+    "pattern": "get off + vehicle / get off at + stop",
+    "note": "Name the vehicle directly ('get off the bus') or use 'at' to identify the stop ('get off at the station').",
+    "examples": [
+      {
+        "text": "We need to ___ at the next stop.",
+        "answer": "get off"
+      },
+      {
+        "text": "Wait for people to ___ the train before you board.",
+        "answer": "get off"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "step off",
+        "meaning": "Move from a vehicle onto the ground or platform."
+      }
+    ]
+  },
+  {
+    "id": "pick-up",
+    "topic": "Getting around",
+    "phrase": "pick up",
+    "meaning": "Collect someone and take them somewhere in a vehicle.",
+    "pattern": "pick up + person + from + place",
+    "note": "The person's name can go before or after 'up'. A pronoun goes in the middle ('pick me up'), and 'from' introduces the meeting place.",
+    "examples": [
+      {
+        "text": "Can you ___ Dad from the airport?",
+        "answer": "pick up"
+      },
+      {
+        "text": "I'll ___ the kids after football practice.",
+        "answer": "pick up"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "give someone a lift",
+        "meaning": "Take someone somewhere in your car."
+      }
+    ]
+  },
+  {
+    "id": "run-late",
+    "topic": "Getting around",
+    "phrase": "running late",
+    "meaning": "Behind schedule and likely to arrive late.",
+    "pattern": "be running (number of minutes) late",
+    "note": "Use a form of 'be' for the person or vehicle that is behind schedule. Put the length of the delay before 'late' ('running ten minutes late').",
+    "examples": [
+      {
+        "text": "Sorry, I'm ___ because the bus broke down.",
+        "answer": "running late"
+      },
+      {
+        "text": "The last train is ___ again.",
+        "answer": "running late"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "behind schedule",
+        "meaning": "Later than planned at this stage of a trip or task."
+      }
+    ]
+  },
+  {
+    "id": "get-around",
+    "topic": "Getting around",
+    "phrase": "get around",
+    "meaning": "Travel from place to place within an area.",
+    "pattern": "get around + place + by + transport",
+    "note": "Name the area after 'around'. For the means of travel, use 'by' with a vehicle ('by bike') or 'on foot' for walking.",
+    "examples": [
+      {
+        "text": "Is it easy to ___ the city by bike?",
+        "answer": "get around"
+      },
+      {
+        "text": "How do you ___ without a car?",
+        "answer": "get around"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "get about",
+        "meaning": "Travel locally, especially in British English."
+      }
+    ]
+  },
+  {
+    "id": "make-it",
+    "topic": "Getting around",
+    "phrase": "make it to",
+    "meaning": "Manage to reach a place or event.",
+    "pattern": "make it to + destination",
+    "note": "Keep 'it' to express success in reaching the destination. Use 'to' before a place ('make it to the gate'). 'Home' already shows direction ('make it home').",
+    "examples": [
+      {
+        "text": "Can we ___ the gate before boarding ends?",
+        "answer": "make it to"
+      },
+      {
+        "text": "I doubt we'll ___ the wedding in time for the photos.",
+        "answer": "make it to"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "get to",
+        "meaning": "Reach a destination."
+      }
+    ]
+  },
+  {
+    "id": "afford-to",
+    "topic": "Shopping and money",
+    "phrase": "afford to",
+    "meaning": "Have enough money to do something.",
+    "pattern": "can or can't afford to + verb",
+    "note": "Look at what comes next. Use a noun for the item ('afford a car') or an infinitive for the action ('afford to buy a car').",
+    "examples": [
+      {
+        "text": "I can't ___ replace my laptop this month.",
+        "answer": "afford to"
+      },
+      {
+        "text": "Can we ___ stay another night?",
+        "answer": "afford to"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "have the money to",
+        "meaning": "Have the funds needed for a particular action."
+      }
+    ]
+  },
+  {
+    "id": "cut-back",
+    "topic": "Shopping and money",
+    "phrase": "cut back on",
+    "meaning": "Reduce how much you spend, use or do.",
+    "pattern": "cut back on + noun or -ing",
+    "note": "After 'on', name what you use less of ('coffee') or use -ing for a habit you do less often ('buying coffee').",
+    "examples": [
+      {
+        "text": "We're trying to ___ takeaways.",
+        "answer": "cut back on"
+      },
+      {
+        "text": "I need to ___ buying coffee at work.",
+        "answer": "cut back on"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "cut down on",
+        "meaning": "Use or consume less of something."
+      }
+    ]
+  },
+  {
+    "id": "worth-it",
+    "topic": "Shopping and money",
+    "phrase": "worth it",
+    "meaning": "Good enough to justify the cost or effort.",
+    "pattern": "be worth it / be worth + -ing",
+    "note": "Use 'it' when the cost or effort is already clear. To name the action directly, use an -ing form ('The book is worth reading').",
+    "examples": [
+      {
+        "text": "The direct flight costs more, but it's ___.",
+        "answer": "worth it"
+      },
+      {
+        "text": "Was the extra luggage fee ___?",
+        "answer": "worth it"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "worth the money",
+        "meaning": "Good enough for the price you paid."
+      }
+    ]
+  },
+  {
+    "id": "save-up",
+    "topic": "Shopping and money",
+    "phrase": "save up for",
+    "meaning": "Keep money over time to buy something specific.",
+    "pattern": "save up for + goal",
+    "note": "'Up' suggests that the amount grows over time. Use 'for' with a goal ('save up for a trip') or 'to' with an action ('save up to travel').",
+    "examples": [
+      {
+        "text": "I'm trying to ___ a second-hand bike.",
+        "answer": "save up for"
+      },
+      {
+        "text": "It took us a year to ___ that holiday.",
+        "answer": "save up for"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "put money aside for",
+        "meaning": "Keep part of your money for a future purpose."
+      }
+    ]
+  },
+  {
+    "id": "try-on",
+    "topic": "Shopping and money",
+    "phrase": "try on",
+    "meaning": "Put on clothes or shoes to check the fit or style.",
+    "pattern": "try on + item",
+    "note": "An item can go before or after 'on' ('try the coat on' or 'try on the coat'). A pronoun goes in the middle ('try it on').",
+    "examples": [
+      {
+        "text": "Could I ___ the blue jacket in the window?",
+        "answer": "try on"
+      },
+      {
+        "text": "I always ___ both shoes before I buy a pair.",
+        "answer": "try on"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "see how it fits",
+        "meaning": "Check whether an item is the right size when you wear it."
+      }
+    ]
+  },
+  {
+    "id": "out-of-stock",
+    "topic": "Shopping and money",
+    "phrase": "out of stock",
+    "meaning": "Currently unavailable because the shop has none left.",
+    "pattern": "product + be out of stock",
+    "note": "Match 'be' to the product or size ('one size is', 'both sizes are'). When the shop has more, the product is 'back in stock'.",
+    "examples": [
+      {
+        "text": "The black model is ___ until March.",
+        "answer": "out of stock"
+      },
+      {
+        "text": "Both sizes are ___ online.",
+        "answer": "out of stock"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "sold out",
+        "meaning": "Unavailable because every item or ticket has been bought."
+      }
+    ]
+  },
+  {
+    "id": "get-along",
+    "topic": "Friends and family",
+    "phrase": "get along with",
+    "meaning": "Have a friendly relationship with someone.",
+    "pattern": "get along with + person",
+    "note": "Use 'with' to introduce the person. Describe the relationship before 'with', as in 'get along really well with my sister'.",
+    "examples": [
+      {
+        "text": "Do you ___ your new flatmates?",
+        "answer": "get along with"
+      },
+      {
+        "text": "I usually ___ my brother, except when we share a room.",
+        "answer": "get along with"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "get on with",
+        "meaning": "Have a good relationship with someone, especially in British English."
+      }
+    ]
+  },
+  {
+    "id": "keep-in-touch",
+    "topic": "Friends and family",
+    "phrase": "keep in touch",
+    "meaning": "Continue to communicate when you are apart.",
+    "pattern": "keep in touch with + person",
+    "note": "Use 'with' to name the other person. When both people are part of the subject, 'Let's keep in touch' is complete on its own.",
+    "examples": [
+      {
+        "text": "Let's ___ after the course ends.",
+        "answer": "keep in touch"
+      },
+      {
+        "text": "Do you still ___ with anyone from school?",
+        "answer": "keep in touch"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "stay in touch",
+        "meaning": "Remain in contact over time."
+      }
+    ]
+  },
+  {
+    "id": "count-on",
+    "topic": "Friends and family",
+    "phrase": "count on",
+    "meaning": "Trust someone to help or do what they promised.",
+    "pattern": "count on + person + to + verb",
+    "note": "Name the person you trust after 'on'. Add 'to' and a base verb to say what you expect that person to do ('count on her to call').",
+    "examples": [
+      {
+        "text": "You can ___ me to feed the cat while you're away.",
+        "answer": "count on"
+      },
+      {
+        "text": "I know I can ___ my sister in an emergency.",
+        "answer": "count on"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "rely on",
+        "meaning": "Depend on someone or something for support."
+      }
+    ]
+  },
+  {
+    "id": "give-a-hand",
+    "topic": "Friends and family",
+    "phrase": "give me a hand",
+    "meaning": "Help me with a task.",
+    "pattern": "give + person + a hand with + task",
+    "note": "The person receiving help comes after 'give'. Introduce the task with 'with' ('with the boxes') or describe it with -ing ('moving the boxes').",
+    "examples": [
+      {
+        "text": "Could you ___ with these boxes?",
+        "answer": "give me a hand"
+      },
+      {
+        "text": "Can you ___ setting up the tent?",
+        "answer": "give me a hand"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "help me out",
+        "meaning": "Help me deal with a problem or a difficult situation."
+      }
+    ]
+  },
+  {
+    "id": "run-into",
+    "topic": "Friends and family",
+    "phrase": "run into",
+    "meaning": "Meet someone by chance.",
+    "pattern": "run into + person",
+    "note": "For an unexpected meeting, keep 'into' before the person, even with a pronoun. Only 'run' changes in the past ('I ran into her').",
+    "examples": [
+      {
+        "text": "I often ___ old classmates at the market.",
+        "answer": "run into"
+      },
+      {
+        "text": "I didn't expect to ___ my neighbour in Lisbon.",
+        "answer": "run into"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "bump into",
+        "meaning": "Meet someone unexpectedly in an everyday situation."
+      }
+    ]
+  },
+  {
+    "id": "let-down",
+    "topic": "Friends and family",
+    "phrase": "let someone down",
+    "meaning": "Disappoint someone who was depending on you.",
+    "pattern": "let + person + down",
+    "note": "Put the person who feels disappointed between 'let' and 'down'. The past form is also 'let', as in 'I let her down yesterday'.",
+    "examples": [
+      {
+        "text": "I hate having to ___ at the last minute.",
+        "answer": "let someone down"
+      },
+      {
+        "text": "It's hard to say no when you might ___.",
+        "answer": "let someone down"
+      }
+    ],
+    "variants": [
+      {
+        "phrase": "disappoint someone",
+        "meaning": "Fail to meet someone's hopes or expectations."
+      }
+    ]
+  }
+]

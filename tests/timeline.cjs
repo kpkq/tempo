@@ -7,7 +7,8 @@ const element = tag => ({
 });
 global.document = {createElement: element, createElementNS: (_, tag) => element(tag)};
 global.window = {extraModes: []};
-for (const name of ["theory", "visual-drills", "alternatives-visual-drills", "timeline"]) require("../" + name);
+require("../tools/banks.cjs").load(window);
+require("../src/tenses/timeline.js");
 
 test("Timeline Challenge has twelve distinct diagrams with axis labels only", () => {
   const {questions} = window.extraModes.find(mode => mode.id === "visual");

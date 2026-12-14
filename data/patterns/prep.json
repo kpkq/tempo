@@ -1,0 +1,310 @@
+[
+  {
+    "id": "prep-look-forward",
+    "topic": "prep",
+    "title": "Look forward to doing",
+    "level": "B1",
+    "rule": "Use look forward to + -ing when you feel happy about something that will happen later.",
+    "example": "I'm looking forward to seeing you.",
+    "wrong": "I'm looking forward to see you.",
+    "guide": "Think of the phrase look forward to as a unit. Seeing you names the event I am excited about.",
+    "tip": "To is a preposition here. You can follow it with a noun like the trip or an -ing form like travelling.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "We look forward to ___ from you.",
+        "answer": "hearing",
+        "why": "In this polite email ending, the action after to takes the -ing form hearing.",
+        "choices": [
+          "hear",
+          "hearing",
+          "heard"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "I'm looking forward ___ my own room. (have, include the preposition)",
+        "answer": "to having",
+        "why": "Look forward takes to. Drop the final e of have before adding -ing.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I'm looking forward to starting college. How do I feel?",
+        "answer": "I'm excited about it.",
+        "why": "Looking forward expresses pleasure at the thought of a future event.",
+        "choices": [
+          "I'm excited about it.",
+          "I wish I could avoid it.",
+          "I miss my college days."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Your holiday starts tomorrow and you're excited. Use look forward / swim. I'm ___ in the sea.",
+        "answer": "looking forward to swimming",
+        "why": "I'm needs looking here. After forward to, double the m in swimming.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use look forward and meet. We're excited about meeting the team. → We're ___ the team.",
+        "answer": "looking forward to meeting",
+        "why": "Looking forward takes the preposition to, so meeting keeps its -ing ending.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with I am. Use look forward, then visit / the museum.",
+        "answer": "I am looking forward to visiting the museum.",
+        "why": "Am takes looking. The preposition to introduces visiting the museum.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: What are you most excited about this weekend?\nB: I'm looking forward ___ in.",
+        "answer": "to sleeping",
+        "why": "Sleeping in means waking up late. Use to plus sleeping after looking forward.",
+        "choices": [
+          "to sleep",
+          "for sleeping",
+          "to sleeping"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "prep-succeed",
+    "topic": "prep",
+    "title": "Succeed in doing",
+    "level": "B2",
+    "rule": "Use succeed in + -ing to say that someone achieved a goal, often after some difficulty.",
+    "example": "We succeeded in finding a flat.",
+    "wrong": "We succeeded to find a flat.",
+    "guide": "We found a flat. In connects succeeded to finding, the goal we achieved.",
+    "tip": "Manage takes to + verb. When you switch to succeed, change both the preposition and the verb form.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "After three attempts, I succeeded ___ the safe.",
+        "answer": "in opening",
+        "why": "The third attempt worked. Succeeded takes in followed by opening.",
+        "choices": [
+          "to open",
+          "in open",
+          "in opening"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "The charity succeeded ___ enough money. (raise, include the preposition)",
+        "answer": "in raising",
+        "why": "Use in for the goal achieved and drop the final e in raising.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Did the plan work? We succeeded in cutting costs. What happened?",
+        "answer": "Costs went down.",
+        "why": "Succeeded shows that the team achieved the goal of reducing costs.",
+        "choices": [
+          "Costs went down.",
+          "Costs stayed the same.",
+          "The team gave up."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Yesterday your team finally got the old engine running. Use succeed / start. We ___ the engine.",
+        "answer": "succeeded in starting",
+        "why": "Yesterday puts succeed in the past. In starting describes what the team achieved.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with succeeded. Kim managed to book the last seat. → Kim ___ the last seat.",
+        "answer": "succeeded in booking",
+        "why": "Change managed to book to succeeded in booking to keep the same successful result.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with The scientists. Use succeed in the past simple, then solve / the puzzle.",
+        "answer": "The scientists succeeded in solving the puzzle.",
+        "why": "Succeeded reports the result. In introduces the action solving the puzzle.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Did you get your photos back?\nB: Yes, I succeeded ___ them from a backup.",
+        "answer": "in restoring",
+        "why": "The speaker got the photos back, so use succeeded with in and restoring.",
+        "choices": [
+          "in restoring",
+          "on restoring",
+          "to restore"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "prep-interested",
+    "topic": "prep",
+    "title": "Be interested in doing",
+    "level": "B1",
+    "rule": "Use be interested in + -ing to say that an activity appeals to you or that you would like to try it.",
+    "example": "She's interested in learning Italian.",
+    "wrong": "She's interested on learning Italian.",
+    "guide": "She’s means she is here. In introduces the activity that appeals to her, learning Italian.",
+    "tip": "Interested describes how a person feels. Interesting describes the thing that attracts their attention.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Are you interested ___ our reading group?",
+        "answer": "in joining",
+        "why": "The group is inviting someone to take part. Interested takes in plus joining.",
+        "choices": [
+          "for joining",
+          "in joining",
+          "in join"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "My cousins are interested ___ a small business. (run, include the preposition)",
+        "answer": "in running",
+        "why": "Use in after interested and double the n when forming running.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "Raj is interested in renting our flat. What can we say for sure?",
+        "answer": "He likes the idea of renting it.",
+        "why": "Interest tells us how Raj feels. He may still be deciding.",
+        "choices": [
+          "He has signed a contract.",
+          "He owns the flat.",
+          "He likes the idea of renting it."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "You like the idea of helping at an animal shelter. Use interested / volunteer. I'm ___ at the shelter.",
+        "answer": "interested in volunteering",
+        "why": "Interested describes your feelings. In volunteering names the activity you want to try.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Use interested and take. Would you like to take a cooking class? → Would you be ___ a cooking class?",
+        "answer": "interested in taking",
+        "why": "After would you be, use the adjective interested and follow it with in taking.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with My sister. Use be in the present simple, then interested / design / clothes.",
+        "answer": "My sister is interested in designing clothes.",
+        "why": "My sister takes is. Designing follows the preposition in.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Would you like a tour of the studio?\nB: Yes, I'm interested ___ how you make pottery.",
+        "answer": "in seeing",
+        "why": "The visitor wants to observe the process. Seeing follows in after interested.",
+        "choices": [
+          "in see",
+          "on seeing",
+          "in seeing"
+        ],
+        "accept": []
+      }
+    ]
+  },
+  {
+    "id": "prep-insist",
+    "topic": "prep",
+    "title": "Insist on doing",
+    "level": "B2",
+    "rule": "Use insist on + -ing when someone is determined to do something even if others disagree.",
+    "example": "He insisted on paying the bill.",
+    "wrong": "He insisted to pay the bill.",
+    "guide": "He was determined to pay himself. On links insisted to the action paying the bill.",
+    "tip": "In He insisted on paying, he is the one who pays. To name a different person, you can say He insisted that I pay.",
+    "tasks": [
+      {
+        "kind": "choose",
+        "prompt": "Despite the rain, they insisted ___ outside.",
+        "answer": "on eating",
+        "why": "They refused to change their plan. Insisted takes on plus eating.",
+        "choices": [
+          "on eating",
+          "to eat",
+          "in eating"
+        ],
+        "accept": []
+      },
+      {
+        "kind": "build",
+        "prompt": "Lena insists ___ her own bags. (carry, include the preposition)",
+        "answer": "on carrying",
+        "why": "Use on after insists. Keep the y when adding -ing to carry.",
+        "accept": []
+      },
+      {
+        "kind": "meaning",
+        "prompt": "I offered to help, but Dan insisted on cooking alone. What did Dan want?",
+        "answer": "To cook without help.",
+        "why": "Dan was determined to do the cooking himself, even after the offer.",
+        "choices": [
+          "To share the work.",
+          "To cook without help.",
+          "To order dinner."
+        ],
+        "accept": []
+      },
+      {
+        "kind": "situation",
+        "prompt": "Yesterday your friend refused a lift and was determined to go home on foot. Use insist / walk. She ___ home.",
+        "answer": "insisted on walking",
+        "why": "The decision was in the past, so use insisted. On walking shows what she chose to do.",
+        "accept": []
+      },
+      {
+        "kind": "transform",
+        "prompt": "Rewrite with insisted and speak. The customer demanded to speak to the manager. → The customer ___ to the manager.",
+        "answer": "insisted on speaking",
+        "why": "Demanded takes an infinitive here. With insisted, use on speaking and keep to before the manager.",
+        "accept": []
+      },
+      {
+        "kind": "builder",
+        "prompt": "Start with Our director. Use insist in the present simple, then read / every report.",
+        "answer": "Our director insists on reading every report.",
+        "why": "The singular director takes insists. The action after on is reading.",
+        "accept": []
+      },
+      {
+        "kind": "dialogue",
+        "prompt": "A: Why did you miss the train?\nB: Max insisted ___ for coffee, even though we were late.",
+        "answer": "on stopping",
+        "why": "Max was determined to stop despite the delay. Use on and double the p in stopping.",
+        "choices": [
+          "to stop",
+          "on stopping",
+          "on stop"
+        ],
+        "accept": []
+      }
+    ]
+  }
+]
