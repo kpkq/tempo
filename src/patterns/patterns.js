@@ -93,7 +93,7 @@
     const {moduleId,items,label,suffix,groups}=view;
     const base="#practice/"+moduleId;
     const selection=(!view.difficult && preferences.get(moduleId+suffix)) || {
-      selected:new Set(view.initialKeys),modes:new Set(modes),length:focus?5:10,kind:view.difficult?"difficult":"smart"
+      selected:new Set(view.initialKeys),length:focus?5:10,kind:view.difficult?"difficult":"smart"
     };
     preferences.set(moduleId+suffix,selection);
     root.innerHTML = `<section class="vp-config">
@@ -115,20 +115,15 @@
     const start=get(".start-practice");
     if(!focus)get(".vp-links").remove();
     if(!focus)groupPicker(get(".vp-groups"),groups,selection.selected,update);
+    const formats=window.taskPicker.formatsFor(moduleId);
     const modeBoxes = modes.map(k=>{
       const label=text("label",get(".vp-modes .mode-list"),"","mode-row");
       const box=text("input",label,"");
-      box.type="checkbox";
-      box.value=k;
-      box.checked=selection.modes.has(k);
+      formats.bind(box,k,update);
       const copy=text("span",label,"");
       label.append(box);
       text("strong",copy,engine.formats[k]);
       text("small",copy,descriptions[k]);
-      box.onchange=()=>{
-        if(box.checked)selection.modes.add(k);else selection.modes.delete(k);
-        update();
-      };
       return box;
     });
     if (focus) {
@@ -158,7 +153,7 @@
       selection.length=picker.length;
       entries=engine.select(available,active,picker);
       start.disabled=!entries.length;
-      start.textContent=!pool.length?"Choose a lesson":!available.length?"All selected patterns are marked as known.":!active.length?"Choose a mode.":
+      start.textContent=!pool.length?"Choose a lesson":!available.length?"All selected patterns are marked as known.":!active.length?"Choose a format":
         !entries.length?"No questions match this selection.":"Start practice · "+entries.length+" question"+(entries.length===1?"":"s");
     }
     start.onclick=()=>runPatterns(root,entries,()=>{

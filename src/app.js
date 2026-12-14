@@ -23,7 +23,6 @@
       button.onclick = back;
     }, back);
   }
-  const selected = new Set(window.practiceModes.map(mode => mode.id));
   const preferences = {length:10, kind:"smart"};
 
 
@@ -39,10 +38,9 @@
     const candidates = window.taskPicker.tenseRows({...filter, all:true});
     const available = new Set(candidates.map(r=>r.mode.id));
     const formats = window.practiceModes.filter(m=>available.has(m.id));
-    const checked = lesson ? new Set(available) : selected;
+    const checked = window.taskPicker.formatsFor("tenses");
     const chosenModes = () => formats.filter(mode => checked.has(mode.id));
     const difficult = route === "tenses/difficult";
-    if (difficult) window.practiceModes.forEach(mode => selected.add(mode.id));
     root.append(document.getElementById("home").content.cloneNode(true));
     if (lesson) {
       root.querySelector(".hero h1").textContent = lesson.name;
@@ -69,7 +67,7 @@
     function updateStart() {
       const count = picker.select(window.taskPicker.tenseRows({modes:chosenModes(), ...filter})).length;
       start.disabled = count === 0;
-      start.textContent = `Start practice · ${count} question${count === 1 ? "" : "s"}`;
+      start.textContent = !chosenModes().length ? "Choose a format" : `Start practice · ${count} question${count === 1 ? "" : "s"}`;
     }
     start.onclick = () => {
       const ids = chosenModes().map(mode => encodeURIComponent(mode.id)).join(",");
@@ -82,12 +80,7 @@
       row.querySelector("strong").textContent = mode.title;
       row.querySelector("small").textContent = mode.description;
       const box = row.querySelector("input");
-      box.checked = checked.has(mode.id);
-      box.onchange = () => {
-        if (box.checked) checked.add(mode.id);
-        else checked.delete(mode.id);
-        updateStart();
-      };
+      checked.bind(box, mode.id, updateStart);
       list.append(row);
     });
     const settings = window.irregularSettings(root,()=>{

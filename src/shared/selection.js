@@ -166,5 +166,34 @@
     return rows;
   }
 
-  window.taskPicker = {mount, state, tenseRows, pick:(rows,kind,length) => select(groups(rows),kind,length)};
+  const formatsByTopic = new Map();
+  function formatsFor(topic) {
+    if (formatsByTopic.has(topic)) return formatsByTopic.get(topic);
+    const key = "tempo.practice.formats.v1." + topic;
+    const selected = new Set();
+    try {
+      const saved = JSON.parse(localStorage.getItem(key));
+      if (Array.isArray(saved)) for (const id of saved) {
+        if (typeof id === "string") selected.add(id);
+      }
+    } catch { /* Storage may be unavailable. Keep choices in memory. */ }
+    const formats = {
+      has: id => selected.has(id),
+      bind(box, id, update) {
+        box.type = "checkbox";
+        box.value = id;
+        box.checked = selected.has(id);
+        box.onchange = () => {
+          if (box.checked) selected.add(id);
+          else selected.delete(id);
+          try { localStorage.setItem(key, JSON.stringify([...selected])); } catch {}
+          update();
+        };
+      }
+    };
+    formatsByTopic.set(topic, formats);
+    return formats;
+  }
+
+  window.taskPicker = {formatsFor, mount, state, tenseRows, pick:(rows,kind,length) => select(groups(rows),kind,length)};
 })();

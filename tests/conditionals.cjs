@@ -38,6 +38,15 @@ test("all six conditional types have five distinct choices with aligned feedback
   }
 });
 
+function selectFormat(root, index) {
+  const panel = root.children[0].children.at(-1);
+  const input = panel.children.find(node=>node.className==='gr-formats').children[1].children[index].children.at(-1);
+  assert.equal(input.type, "checkbox");
+  assert.equal(input.checked, false);
+  input.checked = true;
+  input.onchange();
+}
+
 test("lesson links, mixed answers and weak-question links use the same question history",()=>{
   const {app,root}=setup();
   vm.runInNewContext(fs.readFileSync(require("./helpers/source.cjs")("selection"),"utf8"),app);
@@ -55,6 +64,7 @@ test("lesson links, mixed answers and weak-question links use the same question 
     const question=lesson.questions[0].sentence;
     app.recordGrammar(topic,lesson.id,false,{question,mixed:true});
     app.renderGrammar(root,topic,"practice",lesson.id);
+    selectFormat(root,0);
     const focused=groups.at(-1);
     assert.ok(focused.rows.every(row=>row.s===lesson));
     assert.equal(focused.selected.length,Math.min(5,lesson.questions.length));
@@ -92,6 +102,11 @@ test("Smart starts with a question for multiple lessons, without a rule screen",
   for(const topic of ["conditionals","articles"]){
     app.renderGrammar(root,topic,"practice");
     const start=root.children[0].children.at(-1).children.at(-1);
+    assert.equal(start.disabled,true);
+    assert.equal(start.textContent,"Choose a format");
+    selectFormat(root,0);
+    selectFormat(root,1);
+    assert.equal(start.disabled,false);
     assert.match(start.textContent,/Start practice/);
     start.onclick();
     assert.match(root.text,/Question 1 of 10/);

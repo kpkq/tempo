@@ -90,7 +90,7 @@
       const key = topic + "/" + (id || "");
       const pref = (id !== "difficult" && preferences.get(key)) || {
         selected:new Set(section ? [section.id] : sections.map(s => s.id)),
-        length:section ? 5 : 10, kind:id === "difficult" ? "difficult" : "smart", format:"both"
+        length:section ? 5 : 10, kind:id === "difficult" ? "difficult" : "smart"
       };
       preferences.set(key,pref);
       const {selected} = pref;
@@ -98,18 +98,17 @@
       const chosen = () => sections.filter(s => selected.has(s.id));
       const options = el("div", "mode-list card");
       const formats = el("fieldset", "gr-formats", el("legend", "", "Question formats"), options);
-      for (const [value,name] of [["both","Choices, then typing"],["choose","Choose an answer"],["type","Type an answer"]]) {
+      const selectedFormats = window.taskPicker.formatsFor(topic);
+      const answerFormat = () => selectedFormats.has("choose") ? (selectedFormats.has("type") ? "both" : "choose") : selectedFormats.has("type") ? "type" : null;
+      for (const [value,name] of [["choose","Choose an answer"],["type","Type an answer"]]) {
         const input = el("input", "");
-        input.type = "radio";
-        input.name = "format";
-        input.checked = value === pref.format;
-        input.onchange = () => { pref.format = value; };
+        selectedFormats.bind(input, value, update);
         options.append(el("label", "mode-row", el("strong", "", name), input));
       }
       const controls = el("div", "");
       const selection = window.taskPicker.mount(controls, {length:pref.length, kind:pref.kind, onChange:update});
       let queue;
-      const start = button("", () => practice(queue, pref.format, pref.kind === "smart"), "primary start-practice");
+      const start = button("", () => practice(queue, answerFormat(), pref.kind === "smart"), "primary start-practice");
       const toggle = button("", () => {
         const check = selected.size !== sections.length;
         for (const box of list.querySelectorAll("input")) box.checked = check;
@@ -121,10 +120,10 @@
         pref.kind = selection.kind;
         pref.length = selection.length;
         toggle.textContent = selected.size === sections.length ? "Clear all" : "Select all";
-        queue = plan(chosen(), window.grammarHistory(topic), selection);
+        queue = plan(answerFormat() ? chosen() : [], window.grammarHistory(topic), selection);
         const count = queue.length;
         start.disabled = !count;
-        start.textContent = !selected.size ? "Choose a lesson" : !count ? "No questions match this selection" :
+        start.textContent = !selected.size ? "Choose a lesson" : !answerFormat() ? "Choose a format" : !count ? "No questions match this selection" :
           "Start practice · " + count + (count === 1 ? " question" : " questions");
       }
       for (const s of sections) {

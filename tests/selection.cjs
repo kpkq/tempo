@@ -112,3 +112,26 @@ test("Grammar opens practice by default even after visiting a lesson", () => {
   ctx.rememberTopic("obsolete", "#learn/obsolete");
   assert.equal(ctx.defaultPractice(topics), "#practice");
 });
+
+test("practice formats start empty and remember selections and clearing per topic", () => {
+  const data = new Map();
+  function reload() {
+    const ctx = {localStorage:{getItem:key=>data.get(key),setItem:(key,value)=>data.set(key,value)}};
+    ctx.window=ctx;
+    vm.runInNewContext(fs.readFileSync(require("./helpers/source.cjs")("selection"), "utf8"),ctx);
+    return ctx.taskPicker.formatsFor;
+  }
+  const formats=reload();
+  const box={};
+  formats("tenses").bind(box,"combine",()=>{});
+  assert.equal(box.checked,false);
+  box.checked=true;
+  box.onchange();
+  assert.equal(formats("tenses").has("combine"),true);
+  assert.equal(formats("gerunds").has("combine"),false);
+  reload()("tenses").bind(box,"combine",()=>{});
+  assert.equal(box.checked,true);
+  box.checked=false;
+  box.onchange();
+  assert.equal(reload()("tenses").has("combine"),false);
+});
