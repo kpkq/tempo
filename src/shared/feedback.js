@@ -63,18 +63,9 @@
     add("strong","fb-answer",answer);
     if (tense && tense!==answer) add("span","fb-tense",tense);
     add("h3","fb-label","Why it works");
-    const panel = box.closest(".practice");
     if (q.clue) {
       const line = add("div","fb-cues","Context clue");
       add("mark","",q.clue,line);
-    } else if (tense && panel) {
-      const cues = [...panel.querySelectorAll(".practice-prompt,.extra-context,.mix-prompt")].flatMap(mark);
-      const clue = panel.querySelector(".practice-prompt mark")?.textContent;
-      const labels = [...new Set([clue,...cues].filter(Boolean))];
-      if (labels.length) {
-        const line = add("div","fb-cues","Context clue"+(labels.length>1?"s":""));
-        for (const label of labels) add("mark","",label,line);
-      } else add("p","fb-context","Use the situation here. No single time word decides the tense.");
     }
     add("p","fb-why",q.why);
     if (detail) add("p","fb-why",detail);

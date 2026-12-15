@@ -68,7 +68,7 @@
         "contrasts": {
           "Liam doesn't have his keys.": "This says Liam has no keys with him. He may have found them and left them at home."
         },
-        "clue": "has found",
+        "clue": null,
         "incorrect": []
       },
       {
@@ -198,7 +198,7 @@
         "contrasts": {
           "She hasn't been working there for a full year when the office closed.": "Hasn't been working measures time up to now. The office closed in the past, so measure back from that day with hadn't been working."
         },
-        "clue": "when the office closed",
+        "clue": null,
         "incorrect": [
           "She hasn't been working there for a full year when the office closed."
         ]
@@ -265,7 +265,7 @@
           "The last ferry will leave at 9:15 every night.": "This can announce a new schedule. The tourist wants the one already in force.",
           "The last ferry left at 9:15 every night.": "This describes an earlier schedule. It might have changed."
         },
-        "clue": "ferry timetable"
+        "clue": "timetable"
       },
       {
         "skill": "Present Continuous",
@@ -319,7 +319,7 @@
           "I'd lost my keys.": "This would explain why you couldn't open the door at a past moment.",
           "I've been losing my keys.": "This suggests several incidents. You're explaining one missing set of keys."
         },
-        "clue": "with empty pockets"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
@@ -346,7 +346,7 @@
           "I had cycled through the park when you rang.": "This puts the whole ride through the park before the call.",
           "I had been cycling through the park before you rang.": "This tells us about the ride leading up to the call. It leaves open whether you were still riding."
         },
-        "clue": "halfway through the park"
+        "clue": "halfway through"
       },
       {
         "skill": "Future Simple",
@@ -400,7 +400,7 @@
           "The film was just starting when I sat down.": "This puts you in your seat during the opening moments. You missed ten minutes.",
           "The film has already started.": "This tells someone the film is on now. You're looking back from the moment you sat down."
         },
-        "clue": "film started at 7:00. You sat down at 7:10"
+        "clue": "at 7:10"
       },
       {
         "skill": "Present Perfect Continuous",
@@ -427,7 +427,7 @@
           "I've baked three loaves this morning.": "This counts finished loaves. The focus here is the time spent baking.",
           "I'm baking bread all morning.": "This could describe your plan for the morning, even if you've just started."
         },
-        "clue": "time you've spent on this activity"
+        "clue": null
       },
       {
         "skill": "Future Continuous",
@@ -454,7 +454,7 @@
           "I'm taking my driving test at 10:30.": "This sounds like the booked start time. The appointment is at ten.",
           "I'll take my driving test at 10:30.": "This sounds like a decision to start at half past ten. You'll already be driving."
         },
-        "clue": "halfway through it"
+        "clue": "halfway through"
       },
       {
         "skill": "Past Simple",
@@ -481,7 +481,7 @@
           "We've walked to school together every day.": "This counts walks up to now. Your school years are over.",
           "We'd walked to school together every day.": "This would look back from another past event, such as a move to a new town. Here the walks themselves are the story."
         },
-        "clue": "throughout your school years"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -508,7 +508,7 @@
           "We'd known each other since 2018.": "This measures the friendship up to another past moment. The question asks about today.",
           "By December we'll have known each other for eight years.": "This counts forward to a future milestone. The question asks how long you've been friends as of now."
         },
-        "clue": "in 2018 and are still friends"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -535,7 +535,7 @@
           "I'll finish the report by two.": "This can promise to meet the deadline. I'll have finished gives the requested view back from two.",
           "I'm finishing the report at two.": "This gives two as the planned finishing time. That's when the meeting starts."
         },
-        "clue": "will already be complete"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -562,7 +562,7 @@
           "I was waiting when the bus came.": "This shows what you were doing at six. It leaves out the hour you spent there.",
           "I waited for an hour.": "This gives the total as one finished event. Had been waiting puts us at the moment the bus arrived and looks back over that hour."
         },
-        "clue": "whole stretch of time leading up to its arrival"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -589,7 +589,7 @@
           "I checked the fire exits.": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Checking the exits is part of opening the theatre each day.",
           "I will check the fire exits.": "This could announce what to expect on a future occasion. Checking the exits is part of opening the theatre each day."
         },
-        "clue": "normal opening routine"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -616,7 +616,7 @@
           "Nadia is running the book club.": "This could describe a temporary change to the usual pattern. Running the book club is Nadia’s regular library duty.",
           "Nadia ran the book club.": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Running the book club is Nadia’s regular library duty."
         },
-        "clue": "regular responsibility"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -643,7 +643,7 @@
           "We will reuse the packaging.": "This could announce what to expect on a future occasion. Reusing boxes is standard shop policy.",
           "We are reusing the packaging.": "This could describe a temporary change to the usual pattern. Reusing boxes is standard shop policy."
         },
-        "clue": "standard policy"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -670,7 +670,7 @@
           "The printer will produce colour labels.": "This could announce what to expect on a future occasion. Colour printing is a built-in feature of this machine.",
           "The printer is producing colour labels.": "This could describe a temporary change to the usual pattern. Colour printing is a built-in feature of this machine."
         },
-        "clue": "permanent feature"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -697,7 +697,7 @@
           "This key opened the side door.": "This leaves open whether the fact still holds today. Opening the side door is the key’s permanent function.",
           "This key will open the side door.": "This could announce what to expect on a future occasion. Opening the side door is the key’s permanent function."
         },
-        "clue": "what the spare key is for"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -724,7 +724,7 @@
           "The clinic offered free tests.": "This leaves open whether the fact still holds today. Free tests are part of the clinic’s regular service.",
           "The clinic will offer free tests.": "This could announce what to expect on a future occasion. Free tests are part of the clinic’s regular service."
         },
-        "clue": "ongoing service"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -751,7 +751,7 @@
           "The tour began at reception.": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. The programme gives reception as the starting point for tours.",
           "The tour had begun at reception.": "This places the event before a second point in the past. We would need a reason to look back from that point. The programme gives reception as the starting point for tours."
         },
-        "clue": "from the programme"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -778,7 +778,7 @@
           "The shuttle is leaving at half past six.": "This could describe a temporary change to the usual pattern. Half past six is the shuttle’s scheduled departure.",
           "The shuttle left at half past six.": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Half past six is the shuttle’s scheduled departure."
         },
-        "clue": "from the timetable"
+        "clue": "timetable"
       },
       {
         "skill": "Present Simple",
@@ -805,7 +805,7 @@
           "The library had closed at noon on Saturdays.": "This places the event before a second point in the past. We would need a reason to look back from that point. Noon is the library’s regular Saturday closing time.",
           "The library is closing at noon on Saturdays.": "This could describe a temporary change to the usual pattern. Noon is the library’s regular Saturday closing time."
         },
-        "clue": "permanent weekend hours"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
@@ -886,7 +886,7 @@
           "The nurse was changing the dressing.": "This puts us in the middle of the action at a past moment. We catch the nurse partway through the dressing change.",
           "The nurse will be changing the dressing.": "This puts us in the middle of the activity at a future moment. We catch the nurse partway through the dressing change."
         },
-        "clue": "can see through the open hospital door"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
@@ -913,7 +913,7 @@
           "We were renting a small studio.": "This puts us in the middle of the action at a past moment. The studio is temporary accommodation during the repairs.",
           "We will be renting a small studio.": "This puts us in the middle of the activity at a future moment. The studio is temporary accommodation during the repairs."
         },
-        "clue": "temporary housing this month"
+        "clue": "this month"
       },
       {
         "skill": "Present Continuous",
@@ -967,7 +967,7 @@
           "I will be using a borrowed phone.": "This puts us in the middle of the activity at a future moment. The borrowed phone is a temporary solution during the repair.",
           "I use a borrowed phone.": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. The borrowed phone is a temporary solution during the repair."
         },
-        "clue": "usual phone is at the repair shop"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
@@ -994,7 +994,7 @@
           "We had met the architect at ten.": "This places the event before a second point in the past. We would need a reason to look back from that point. Ten is an appointment already agreed with the architect.",
           "We meet the architect at ten.": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. Ten is an appointment already agreed with the architect."
         },
-        "clue": "confirmed appointment for tomorrow"
+        "clue": "tomorrow"
       },
       {
         "skill": "Present Continuous",
@@ -1021,7 +1021,7 @@
           "Liv was flying to Oslo on Friday.": "This puts us in the middle of the action at a past moment. Liv’s reserved seat makes Friday’s flight a firm arrangement.",
           "Liv had flown to Oslo on Friday.": "This places the event before a second point in the past. We would need a reason to look back from that point. Liv’s reserved seat makes Friday’s flight a firm arrangement."
         },
-        "clue": "confirmed seat for this coming Friday"
+        "clue": "confirmed"
       },
       {
         "skill": "Present Continuous",
@@ -1030,7 +1030,7 @@
         "context": "Two guests have agreed to provide the final course this evening.",
         "prompt": "What have our friends arranged to bring?",
         "answer": "They are bringing dessert tonight.",
-        "why": "The guests have already agreed who is bringing dessert tonight.",
+        "why": "The guests have agreed on a plan for this evening. The Present Continuous shows that the arrangement is already in place.",
         "options": [
           "They are bringing dessert tonight.",
           "They bring dessert tonight.",
@@ -1048,7 +1048,7 @@
           "They were bringing dessert tonight.": "This puts us in the middle of the action at a past moment. The guests have already agreed who is bringing dessert tonight.",
           "They had brought dessert tonight.": "This places the event before a second point in the past. We would need a reason to look back from that point. The guests have already agreed who is bringing dessert tonight."
         },
-        "clue": "have agreed to provide the final course this evening"
+        "clue": "this evening"
       },
       {
         "skill": "Present Perfect",
@@ -1075,7 +1075,7 @@
           "I had climbed a volcano.": "This would count only what had happened by an earlier point in time. The volcano climb is one of my experiences to date.",
           "I will have climbed a volcano.": "This looks ahead to a deadline and treats the result as already achieved by then. The volcano climb is one of my experiences to date."
         },
-        "clue": "your life so far"
+        "clue": "so far"
       },
       {
         "skill": "Present Perfect",
@@ -1102,7 +1102,7 @@
           "We visit four continents.": "This presents the action as a regular pattern or a general fact. Four is our running total of continents visited so far.",
           "We had visited four continents.": "This would count only what had happened by an earlier point in time. Four is our running total of continents visited so far."
         },
-        "clue": "lifetime travel total up to today"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -1129,7 +1129,7 @@
           "The plumber will have fixed the leak.": "This looks ahead to a deadline and treats the result as already achieved by then. The repair is complete, so it is safe to turn the water back on.",
           "The plumber fixed the leak.": "This treats the event as a past fact. The listener has to infer how it matters now. The repair is complete, so it is safe to turn the water back on."
         },
-        "clue": "safe to turn the water back on now"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -1156,7 +1156,7 @@
           "I will have forgotten the access code.": "This looks ahead to a deadline and treats the result as already achieved by then. The missing code still keeps me out of the office.",
           "I forgot the access code.": "This treats the event as a past fact. The listener has to infer how it matters now. The missing code still keeps me out of the office."
         },
-        "clue": "present problem"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -1183,7 +1183,7 @@
           "She had written five reviews this week.": "This would count only what had happened by an earlier point in time. Five is Wednesday’s running total and the week is still open.",
           "She will have written five reviews this week.": "This looks ahead to a deadline and treats the result as already achieved by then. Five is Wednesday’s running total and the week is still open."
         },
-        "clue": "completed so far"
+        "clue": "so far"
       },
       {
         "skill": "Present Perfect",
@@ -1210,7 +1210,7 @@
           "The council had announced a new route.": "This would count only what had happened by an earlier point in time. The new route is news to listeners now.",
           "The council will have announced a new route.": "This looks ahead to a deadline and treats the result as already achieved by then. The new route is news to listeners now."
         },
-        "clue": "breaking news"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -1237,7 +1237,7 @@
           "They had cancelled twice this month.": "This would count only what had happened by an earlier point in time. Two is the cancellation count so far and the month continues.",
           "They will have cancelled twice this month.": "This looks ahead to a deadline and treats the result as already achieved by then. Two is the cancellation count so far and the month continues."
         },
-        "clue": "month is still in progress"
+        "clue": "in progress"
       },
       {
         "skill": "Present Perfect",
@@ -1264,7 +1264,7 @@
           "Our school wins a national prize.": "This presents the action as a regular pattern or a general fact. Winning the prize is fresh news for the school assembly.",
           "Our school had won a national prize.": "This would count only what had happened by an earlier point in time. Winning the prize is fresh news for the school assembly."
         },
-        "clue": "new achievement"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -1291,7 +1291,7 @@
           "I will have been practising my scales since breakfast.": "This measures the activity up to a point still in the future. The practice stretches from breakfast to noon and I am still playing.",
           "I am practising my scales since breakfast.": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. The practice stretches from breakfast to noon and I am still playing."
         },
-        "clue": "still at the piano",
+        "clue": null,
         "incorrect": [
           "I am practising my scales since breakfast."
         ]
@@ -1321,7 +1321,7 @@
           "He will have been restoring the motorbike for months.": "This measures the activity up to a point still in the future. Months of effort have gone into the bike and it is still in pieces.",
           "He is restoring the motorbike for months.": "This shows the activity around now but leaves out the time leading up to now. Months of effort have gone into the bike and it is still in pieces."
         },
-        "clue": "effort up to now"
+        "clue": "up to now"
       },
       {
         "skill": "Present Perfect Continuous",
@@ -1348,7 +1348,7 @@
           "They had been monitoring the river since Monday.": "This traces the activity leading up to a past moment. Monday marks the beginning of monitoring that continues today.",
           "They will have been monitoring the river since Monday.": "This measures the activity up to a point still in the future. Monday marks the beginning of monitoring that continues today."
         },
-        "clue": "began on Monday and continues today",
+        "clue": null,
         "incorrect": [
           "They are monitoring the river since Monday."
         ]
@@ -1378,7 +1378,7 @@
           "We had been preparing for the audit all week.": "This traces the activity leading up to a past moment. The audit preparations have kept us busy all week and continue today.",
           "We will have been preparing for the audit all week.": "This measures the activity up to a point still in the future. The audit preparations have kept us busy all week and continue today."
         },
-        "clue": "preparation continues"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -1405,7 +1405,7 @@
           "I had been sanding the floor.": "This traces the activity leading up to a past moment. Recent sanding explains the dust still on my clothes.",
           "I will have been sanding the floor.": "This measures the activity up to a point still in the future. Recent sanding explains the dust still on my clothes."
         },
-        "clue": "dust on your clothes"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -1432,7 +1432,7 @@
           "She is peeling onions.": "This shows the activity around now but leaves out the time leading up to now. Peeling onions explains why her eyes are watering now.",
           "She had been peeling onions.": "This traces the activity leading up to a past moment. Peeling onions explains why her eyes are watering now."
         },
-        "clue": "eyes are watering now"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -1459,7 +1459,7 @@
           "The children will have been jumping in puddles.": "This measures the activity up to a point still in the future. The children’s wet shoes are evidence of recent puddle jumping.",
           "The children are jumping in puddles.": "This shows the activity around now but leaves out the time leading up to now. The children’s wet shoes are evidence of recent puddle jumping."
         },
-        "clue": "shoes are wet now"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -1486,7 +1486,7 @@
           "You will have been lifting weights.": "This measures the activity up to a point still in the future. The gloves and flushed face point to a recent weightlifting session.",
           "You are lifting weights.": "This shows the activity around now but leaves out the time leading up to now. The gloves and flushed face point to a recent weightlifting session."
         },
-        "clue": "looks flushed"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -1513,7 +1513,7 @@
           "We had been picking blackberries.": "This traces the activity leading up to a past moment. Blackberry picking explains the stains still on our fingers.",
           "We will have been picking blackberries.": "This measures the activity up to a point still in the future. Blackberry picking explains the stains still on our fingers."
         },
-        "clue": "fingers are stained now"
+        "clue": null
       },
       {
         "skill": "Past Simple",
@@ -1540,7 +1540,7 @@
           "I was returning the camera yesterday.": "This would show the action partway through and leave its outcome open. Yesterday puts the camera return on a finished day.",
           "I had returned the camera yesterday.": "This would take the story back a step. What later past event would we be looking back from? Yesterday puts the camera return on a finished day."
         },
-        "clue": "exact finished day",
+        "clue": null,
         "incorrect": [
           "I have returned the camera yesterday."
         ]
@@ -1570,7 +1570,7 @@
           "The mayor was opening the park in 2012.": "This would show the action partway through and leave its outcome open. The park opening belongs to a specific year in local history.",
           "The mayor had opened the park in 2012.": "This would take the story back a step. What later past event would we be looking back from? The park opening belongs to a specific year in local history."
         },
-        "clue": "specific point in local history",
+        "clue": null,
         "incorrect": [
           "The mayor has opened the park in 2012."
         ]
@@ -1600,7 +1600,7 @@
           "We have found the dog last night.": "The time in this sentence is already past. To use this form you would need to change the time reference as well. Finding the dog was the outcome of last night’s search.",
           "We were finding the dog last night.": "This would show the action partway through and leave its outcome open. Finding the dog was the outcome of last night’s search."
         },
-        "clue": "yesterday’s search",
+        "clue": null,
         "incorrect": [
           "We have found the dog last night."
         ]
@@ -1630,7 +1630,7 @@
           "He had pressed the red button.": "This would take the story back a step. What later past event would we be looking back from? Pressing the button comes next after reading the instructions.",
           "He has pressed the red button.": "This takes stock of the result or experience as of today. Pressing the button comes next after reading the instructions."
         },
-        "clue": "next completed action"
+        "clue": null
       },
       {
         "skill": "Past Simple",
@@ -1657,7 +1657,7 @@
           "She had torn the envelope open.": "This would take the story back a step. What later past event would we be looking back from? Opening the envelope advances yesterday’s story from the letter’s arrival.",
           "She has torn the envelope open.": "This takes stock of the result or experience as of today. Opening the envelope advances yesterday’s story from the letter’s arrival."
         },
-        "clue": "next event after the letter arrived"
+        "clue": null
       },
       {
         "skill": "Past Simple",
@@ -1684,7 +1684,7 @@
           "They were lowering the flag.": "This would show the action partway through and leave its outcome open. Lowering the flag was the last step of last night’s ceremony.",
           "They had lowered the flag.": "This would take the story back a step. What later past event would we be looking back from? Lowering the flag was the last step of last night’s ceremony."
         },
-        "clue": "final step of last night’s ceremony"
+        "clue": "last night"
       },
       {
         "skill": "Past Simple",
@@ -1711,7 +1711,7 @@
           "I was walking to school every day.": "This suggests a temporary pattern during that period. The daily walk belonged to my childhood in that village.",
           "I had walked to school every day.": "This would place the habit before a later point in the story. The daily walk belonged to my childhood in that village."
         },
-        "clue": "childhood routine"
+        "clue": null
       },
       {
         "skill": "Past Simple",
@@ -1765,7 +1765,7 @@
           "We have shared a desk.": "This takes stock of the result or experience as of today. Sharing a desk belonged to our school years, which are over.",
           "We were sharing a desk.": "This suggests a temporary pattern during that period. Sharing a desk belonged to our school years, which are over."
         },
-        "clue": "ended years ago"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
@@ -1792,7 +1792,7 @@
           "I had been ironing a shirt.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Seven yesterday caught me halfway through ironing the shirt.",
           "I ironed a shirt.": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. Seven yesterday caught me halfway through ironing the shirt."
         },
-        "clue": "halfway through at seven yesterday"
+        "clue": "at seven yesterday"
       },
       {
         "skill": "Past Continuous",
@@ -1819,7 +1819,7 @@
           "Kira had been cycling along the canal.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Noon yesterday fell during Kira’s ride along the canal.",
           "Kira cycled along the canal.": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. Noon yesterday fell during Kira’s ride along the canal."
         },
-        "clue": "ongoing activity at noon yesterday"
+        "clue": "at noon yesterday"
       },
       {
         "skill": "Past Continuous",
@@ -1846,7 +1846,7 @@
           "They are recording a podcast.": "This invites us to picture the activity under way now or as a current arrangement. I passed the studio in the middle of the recording.",
           "They had been recording a podcast.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. I passed the studio in the middle of the recording."
         },
-        "clue": "in progress in the studio"
+        "clue": "in progress"
       },
       {
         "skill": "Past Continuous",
@@ -1873,7 +1873,7 @@
           "We are watching the final.": "This invites us to picture the activity under way now or as a current arrangement. The power cut interrupted our viewing of the final.",
           "We had been watching the final.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The power cut interrupted our viewing of the final."
         },
-        "clue": "at the instant the power failed"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
@@ -1900,7 +1900,7 @@
           "He is carrying a ladder.": "This invites us to picture the activity under way now or as a current arrangement. He already had the ladder in his hands when he tripped.",
           "He had been carrying a ladder.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. He already had the ladder in his hands when he tripped."
         },
-        "clue": "at the moment he tripped"
+        "clue": "at the moment"
       },
       {
         "skill": "Past Continuous",
@@ -1927,7 +1927,7 @@
           "I counted the change.": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The customer interrupted me in the middle of counting the change.",
           "I am counting the change.": "This invites us to picture the activity under way now or as a current arrangement. The customer interrupted me in the middle of counting the change."
         },
-        "clue": "customer interrupted yesterday"
+        "clue": "yesterday"
       },
       {
         "skill": "Past Continuous",
@@ -1954,7 +1954,7 @@
           "She had been mixing the paint.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Mixing the paint was going on alongside the other activity.",
           "She mixed the paint.": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. Mixing the paint was going on alongside the other activity."
         },
-        "clue": "in progress together yesterday"
+        "clue": "yesterday"
       },
       {
         "skill": "Past Continuous",
@@ -1981,7 +1981,7 @@
           "The children had been building a den.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Building the den and cooking occupied the same stretch of time.",
           "The children built a den.": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. Building the den and cooking occupied the same stretch of time."
         },
-        "clue": "while the adults were cooking"
+        "clue": "while"
       },
       {
         "skill": "Past Continuous",
@@ -2008,7 +2008,7 @@
           "We are packing the orders.": "This invites us to picture the activity under way now or as a current arrangement. Packing the orders overlapped with the driver’s inspection.",
           "We had been packing the orders.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Packing the orders overlapped with the driver’s inspection."
         },
-        "clue": "while the driver was checking the van"
+        "clue": "while"
       },
       {
         "skill": "Past Perfect",
@@ -2035,7 +2035,7 @@
           "I have charged the battery.": "This would give an update on the battery charge as of now. The point we are looking back from is last night’s blackout. The battery was already charged at the past moment in question.",
           "I will have charged the battery.": "This would fit a forecast about the battery charge with a deadline still ahead. Our reference point is last night’s blackout, which is already in the past."
         },
-        "clue": "charging was already complete"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -2062,7 +2062,7 @@
           "The chef has prepared the sauce.": "This would give an update on the sauce as of now. The point we are looking back from is the first guests arriving yesterday. The sauce was ready before the first guests arrived.",
           "The chef will have prepared the sauce.": "This would fit a forecast about the sauce with a deadline still ahead. Our reference point is the first guests arriving yesterday, which is already in the past."
         },
-        "clue": "ready when the first guests arrived"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -2089,7 +2089,7 @@
           "They signed the lease.": "They signed the lease leaves the timing to the question. Had signed makes clear that the agreement was final before we even saw the building.",
           "They have signed the lease.": "This would give an update on the lease as of now. The point we are looking back from is last week’s tour. The lease was already binding when we toured the building."
         },
-        "clue": "already final when we toured the building"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -2116,7 +2116,7 @@
           "We will have left the map at home.": "This would fit a forecast about the missing map with a deadline still ahead. Our reference point is the moment we got lost yesterday, which is already in the past.",
           "We left the map at home.": "We left the map at home is a natural explanation. Had left marks a step back from getting lost to the earlier mistake that caused it."
         },
-        "clue": "earlier oversight"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -2143,7 +2143,7 @@
           "He will have missed the briefing.": "This would fit a forecast about the missed briefing with a deadline still ahead. Our reference point is yesterday’s meeting, which is already in the past.",
           "He missed the briefing.": "He missed the briefing is a natural answer to why he was confused. Had missed explicitly puts the briefing before the meeting."
         },
-        "clue": "using an earlier event"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -2170,7 +2170,7 @@
           "I have locked my keys inside.": "This would give an update on the keys as of now. The point we are looking back from is my return to the car yesterday. Locking my keys inside created the problem I faced afterwards.",
           "I will have locked my keys inside.": "This would fit a forecast about the keys with a deadline still ahead. Our reference point is my return to the car yesterday, which is already in the past."
         },
-        "clue": "cause of my problem"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -2197,7 +2197,7 @@
           "She has directed three films.": "This would give an update on her film total as of now. The point we are looking back from is her first award in 2015. Three counts only films directed before her first award.",
           "She will have directed three films.": "This would fit a forecast about her film total with a deadline still ahead. Our reference point is her first award in 2015, which is already in the past."
         },
-        "clue": "before she received her first award"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -2224,7 +2224,7 @@
           "He has completed the safety course.": "This would give an update on the safety course as of now. The point we are looking back from is his first shift last week. The safety training was already complete at that point in his past.",
           "He will have completed the safety course.": "This would fit a forecast about the safety course with a deadline still ahead. Our reference point is his first shift last week, which is already in the past."
         },
-        "clue": "training already finished"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -2251,7 +2251,7 @@
           "We worked in two countries.": "This is grammatical. “We worked in two countries” gives a past fact. The listener can infer the order from “before the move”. “We had worked” explicitly counts the countries we had already worked in when we moved to Spain in 2018.",
           "We have worked in two countries.": "This counts our experience up to today. If we started working in Spain after the move, Spain could enter that count. The question stops the count in 2018, just before we moved."
         },
-        "clue": "up to the point when we moved"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -2278,7 +2278,7 @@
           "I will have been queuing for forty minutes.": "This measures the activity up to a point still in the future. Forty minutes measures the wait in the queue up to that moment.",
           "I was queuing for forty minutes.": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Forty minutes measures the wait in the queue up to that moment."
         },
-        "clue": "wait leading up to that moment"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -2305,7 +2305,7 @@
           "They will have been rowing for an hour.": "This measures the activity up to a point still in the future. The storm ended a stretch of rowing that had lasted an hour.",
           "They were rowing for an hour.": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. The storm ended a stretch of rowing that had lasted an hour."
         },
-        "clue": "Yesterday a storm forced them ashore"
+        "clue": "Yesterday"
       },
       {
         "skill": "Past Perfect Continuous",
@@ -2332,7 +2332,7 @@
           "Sam has been rehearsing since dawn.": "This follows the activity up to now and can explain evidence we see today. Dawn marks the start of Sam’s rehearsal and we measure his effort up to that past point.",
           "Sam will have been rehearsing since dawn.": "This measures the activity up to a point still in the future. Dawn marks the start of Sam’s rehearsal and we measure his effort up to that past point."
         },
-        "clue": "effort up to then",
+        "clue": "up to then",
         "incorrect": [
           "Sam was rehearsing since dawn."
         ]
@@ -2362,7 +2362,7 @@
           "We have been driving for five hours.": "This follows the activity up to now and can explain evidence we see today. Five hours measures our driving time up to the stop.",
           "We will have been driving for five hours.": "This measures the activity up to a point still in the future. Five hours measures our driving time up to the stop."
         },
-        "clue": "journey up to that stop"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -2389,7 +2389,7 @@
           "He has been digging in the garden.": "This follows the activity up to now and can explain evidence we see today. The digging explains the mud on his hands when we saw them.",
           "He will have been digging in the garden.": "This measures the activity up to a point still in the future. The digging explains the mud on his hands when we saw them."
         },
-        "clue": "hands were muddy"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -2416,7 +2416,7 @@
           "I was chopping chillies.": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Chopping chillies earlier explains why my fingers were burning then.",
           "I have been chopping chillies.": "This follows the activity up to now and can explain evidence we see today. Chopping chillies earlier explains why my fingers were burning then."
         },
-        "clue": "fingers were burning"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -2443,7 +2443,7 @@
           "The team will have been training in the rain.": "This measures the activity up to a point still in the future. Training in the rain explains why the kit was soaked at the time.",
           "The team was training in the rain.": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Training in the rain explains why the kit was soaked at the time."
         },
-        "clue": "kit was soaked"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -2470,7 +2470,7 @@
           "She will have been running up the stairs.": "This measures the activity up to a point still in the future. The run upstairs explains why she was breathless on arrival.",
           "She was running up the stairs.": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. The run upstairs explains why she was breathless on arrival."
         },
-        "clue": "breathless when she arrived"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -2497,7 +2497,7 @@
           "They have been burning leaves.": "This follows the activity up to now and can explain evidence we see today. Burning leaves earlier explains the smoke we smelled at the farm.",
           "They will have been burning leaves.": "This measures the activity up to a point still in the future. Burning leaves earlier explains the smoke we smelled at the farm."
         },
-        "clue": "smoke we could smell"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -2524,7 +2524,7 @@
           "I carry your suitcase.": "This presents the action as a regular pattern or a general fact. Seeing the struggle prompts me to offer to carry the suitcase.",
           "I will have carried your suitcase.": "This suggests a future checkpoint at which we can look back on a completed result. Seeing the struggle prompts me to offer to carry the suitcase."
         },
-        "clue": "Offer help immediately"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -2551,7 +2551,7 @@
           "I take the vegetarian option.": "This presents the action as a regular pattern or a general fact. I choose the vegetarian dish on hearing that the fish is gone.",
           "I will have taken the vegetarian option.": "This suggests a future checkpoint at which we can look back on a completed result. I choose the vegetarian dish on hearing that the fish is gone."
         },
-        "clue": "decision on the spot"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -2578,7 +2578,7 @@
           "I got a blanket.": "This reports what happened in the past as a fact in its own right. I offer a blanket in response to my guest feeling cold.",
           "I get a blanket.": "This presents the action as a regular pattern or a general fact. I offer a blanket in response to my guest feeling cold."
         },
-        "clue": "Offer a solution now"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -2632,7 +2632,7 @@
           "I have sent a photo.": "This takes stock of the result or experience as of today. I am promising my friend a photo of the flat.",
           "I sent a photo.": "This reports what happened in the past as a fact in its own right. I am promising my friend a photo of the flat."
         },
-        "clue": "Promise to show"
+        "clue": "Promise"
       },
       {
         "skill": "Future Simple",
@@ -2659,7 +2659,7 @@
           "I feed the cat.": "This presents the action as a regular pattern or a general fact. I am making a commitment to care for the cat during the trip.",
           "I have fed the cat.": "This takes stock of the result or experience as of today. I am making a commitment to care for the cat during the trip."
         },
-        "clue": "making a promise"
+        "clue": "promise"
       },
       {
         "skill": "Future Simple",
@@ -2686,7 +2686,7 @@
           "The storm passes by evening.": "This presents the action as a regular pattern or a general fact. Evening is when I expect the storm to have passed.",
           "The storm will have passed by evening.": "This suggests a future checkpoint at which we can look back on a completed result. Evening is when I expect the storm to have passed."
         },
-        "clue": "prediction based on your opinion"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -2713,7 +2713,7 @@
           "They reach the playoffs.": "This presents the action as a regular pattern or a general fact. Reaching the playoffs is my prediction for this season.",
           "They will have reached the playoffs.": "This suggests a future checkpoint at which we can look back on a completed result. Reaching the playoffs is my prediction for this season."
         },
-        "clue": "Predict the team’s chances"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -2740,7 +2740,7 @@
           "The price doubled next year.": "This reports what happened in the past as a fact in its own right. A twofold increase is my forecast for next year’s ticket prices.",
           "The price doubles next year.": "This presents the action as a regular pattern or a general fact. A twofold increase is my forecast for next year’s ticket prices."
         },
-        "clue": "prediction about future ticket prices"
+        "clue": null
       },
       {
         "skill": "Future Continuous",
@@ -2767,7 +2767,7 @@
           "I will have been taking an exam.": "This measures the activity up to a point still in the future. Ten tomorrow falls in the middle of my exam.",
           "I was taking an exam.": "This puts us in the middle of the action at a past moment. Ten tomorrow falls in the middle of my exam."
         },
-        "clue": "busy at ten tomorrow"
+        "clue": "at ten tomorrow"
       },
       {
         "skill": "Future Continuous",
@@ -2794,7 +2794,7 @@
           "They will have been crossing the desert.": "This measures the activity up to a point still in the future. Next Tuesday finds them midway across the desert.",
           "They were crossing the desert.": "This puts us in the middle of the action at a past moment. Next Tuesday finds them midway across the desert."
         },
-        "clue": "halfway through the crossing next Tuesday"
+        "clue": "halfway through"
       },
       {
         "skill": "Future Continuous",
@@ -2821,7 +2821,7 @@
           "We are having dinner.": "Here have expresses a property or possession. Use a simple form for this state. The time in question falls during our dinner.",
           "We will have been having dinner.": "Here have expresses a property or possession. Use a simple form for this state. The time in question falls during our dinner."
         },
-        "clue": "activity in progress then",
+        "clue": "in progress",
         "incorrect": [
           "We were having dinner.",
           "We are having dinner.",
@@ -2853,7 +2853,7 @@
           "She is presenting the awards.": "This presents an arrangement and leaves its stage at that future moment implicit. Tomorrow’s ceremony will already be under way and she will be handing out awards.",
           "She will have been presenting the awards.": "This measures the activity up to a point still in the future. Tomorrow’s ceremony will already be under way and she will be handing out awards."
         },
-        "clue": "halfway through tomorrow’s ceremony"
+        "clue": "halfway through"
       },
       {
         "skill": "Future Continuous",
@@ -2880,7 +2880,7 @@
           "The engineers are testing the brakes.": "This presents an arrangement and leaves its stage at that future moment implicit. The visitors will arrive during the brake tests.",
           "The engineers will have been testing the brakes.": "This measures the activity up to a point still in the future. The visitors will arrive during the brake tests."
         },
-        "clue": "in progress when visitors arrive"
+        "clue": "in progress"
       },
       {
         "skill": "Future Continuous",
@@ -2907,7 +2907,7 @@
           "I was working from the train.": "This puts us in the middle of the action at a past moment. The conference call will start while I am already working on the train.",
           "I am working from the train.": "This presents an arrangement and leaves its stage at that future moment implicit. The conference call will start while I am already working on the train."
         },
-        "clue": "at the moment the conference call starts"
+        "clue": "at the moment"
       },
       {
         "skill": "Future Continuous",
@@ -2934,7 +2934,7 @@
           "The band will have been performing on the main stage.": "This measures the activity up to a point still in the future. Nine is halfway through the band’s set from eight to ten.",
           "The band was performing on the main stage.": "This puts us in the middle of the action at a past moment. Nine is halfway through the band’s set from eight to ten."
         },
-        "clue": "from eight to ten tomorrow. Picture nine o’clock"
+        "clue": "tomorrow"
       },
       {
         "skill": "Future Continuous",
@@ -2988,7 +2988,7 @@
           "The crew is installing the lights.": "This presents an arrangement and leaves its stage at that future moment implicit. Eight falls between the start at six and the finish at ten.",
           "The crew will have been installing the lights.": "This measures the activity up to a point still in the future. Eight falls between the start at six and the finish at ten."
         },
-        "clue": "from six until ten. Describe the scene at eight"
+        "clue": "at eight"
       },
       {
         "skill": "Future Perfect",
@@ -3015,7 +3015,7 @@
           "They have finished the roof.": "This takes stock of the result or experience as of today. On Friday we expect to see a finished roof.",
           "They will be finishing the roof.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. On Friday we expect to see a finished roof."
         },
-        "clue": "already complete"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -3042,7 +3042,7 @@
           "The train has departed.": "This takes stock of the result or experience as of today. At noon the train will already be ten minutes into its journey.",
           "The train will be departing.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. At noon the train will already be ten minutes into its journey."
         },
-        "clue": "ten minutes after departure"
+        "clue": "at noon tomorrow"
       },
       {
         "skill": "Future Perfect",
@@ -3069,7 +3069,7 @@
           "I had submitted the report.": "This places the event before a second point in the past. We would need a reason to look back from that point. I promise the report will be in before the meeting starts.",
           "I have submitted the report.": "This takes stock of the result or experience as of today. I promise the report will be in before the meeting starts."
         },
-        "clue": "completed result before the next meeting"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -3096,7 +3096,7 @@
           "We will be removing the scaffolding.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Visitors on opening day will see the building free of scaffolding.",
           "We had removed the scaffolding.": "This places the event before a second point in the past. We would need a reason to look back from that point. Visitors on opening day will see the building free of scaffolding."
         },
-        "clue": "completed change"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -3123,7 +3123,7 @@
           "She will be running ten marathons.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Next month’s race will bring her completed marathon count to ten.",
           "She had run ten marathons.": "This places the event before a second point in the past. We would need a reason to look back from that point. Next month’s race will bring her completed marathon count to ten."
         },
-        "clue": "completed total"
+        "clue": "by then"
       },
       {
         "skill": "Future Perfect",
@@ -3150,7 +3150,7 @@
           "I have read all six books.": "This takes stock of the result or experience as of today. All six books will be behind me when term starts.",
           "I will be reading all six books.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. All six books will be behind me when term starts."
         },
-        "clue": "finish before next term"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -3177,7 +3177,7 @@
           "We have delivered a thousand parcels.": "This takes stock of the result or experience as of today. Tomorrow’s final delivery count will reach a thousand parcels.",
           "We will be delivering a thousand parcels.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Tomorrow’s final delivery count will reach a thousand parcels."
         },
-        "clue": "by the end of tomorrow"
+        "clue": "tomorrow"
       },
       {
         "skill": "Future Perfect",
@@ -3204,7 +3204,7 @@
           "The bakery has sold five hundred rolls.": "This takes stock of the result or experience as of today. Five hundred is the sales total expected at closing time tomorrow.",
           "The bakery will be selling five hundred rolls.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Five hundred is the sales total expected at closing time tomorrow."
         },
-        "clue": "total by closing time tomorrow"
+        "clue": "by then"
       },
       {
         "skill": "Future Perfect",
@@ -3231,7 +3231,7 @@
           "He had saved enough for a bike.": "This places the event before a second point in the past. We would need a reason to look back from that point. On his birthday the savings will already cover the bike.",
           "He has saved enough for a bike.": "This takes stock of the result or experience as of today. On his birthday the savings will already cover the bike."
         },
-        "clue": "savings goal as achieved"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -3258,7 +3258,7 @@
           "I will be studying here for three years.": "This pictures the activity at that moment without measuring the time leading up to it. Next June marks three years of studying here.",
           "I had been studying here for three years.": "This traces the activity leading up to a past moment. Next June marks three years of studying here."
         },
-        "clue": "length of your studies up to next June"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -3285,7 +3285,7 @@
           "We will be sailing for ten days.": "This pictures the activity at that moment without measuring the time leading up to it. Ten days measures our time at sea on reaching the next port.",
           "We had been sailing for ten days.": "This traces the activity leading up to a past moment. Ten days measures our time at sea on reaching the next port."
         },
-        "clue": "measure time at sea"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -3312,7 +3312,7 @@
           "Nora has been teaching for twenty years.": "This follows the activity up to now and can explain evidence we see today. Next spring marks twenty years of teaching for Nora.",
           "Nora will be teaching for twenty years.": "This pictures the activity at that moment without measuring the time leading up to it. Next spring marks twenty years of teaching for Nora."
         },
-        "clue": "teaching career up to next spring"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -3339,7 +3339,7 @@
           "The crew has been working since midnight.": "This follows the activity up to now and can explain evidence we see today. Working from midnight until dawn explains the exhaustion we expect then.",
           "The crew will be working since midnight.": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. Working from midnight until dawn explains the exhaustion we expect then."
         },
-        "clue": "exhausted when dawn comes",
+        "clue": null,
         "incorrect": [
           "The crew will be working since midnight."
         ]
@@ -3369,7 +3369,7 @@
           "He has been driving for eight hours.": "This follows the activity up to now and can explain evidence we see today. Eight hours at the wheel will explain his need for rest at the border.",
           "He will be driving for eight hours.": "This pictures the activity at that moment without measuring the time leading up to it. Eight hours at the wheel will explain his need for rest at the border."
         },
-        "clue": "need rest when he reaches the border"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -3396,7 +3396,7 @@
           "They had been camping for a fortnight.": "This traces the activity leading up to a past moment. The final morning will mark two weeks spent camping.",
           "They have been camping for a fortnight.": "This follows the activity up to now and can explain evidence we see today. The final morning will mark two weeks spent camping."
         },
-        "clue": "time spent outdoors"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -3423,7 +3423,7 @@
           "I will be standing all day.": "This pictures the activity at that moment without measuring the time leading up to it. A whole day on my feet explains the pain I expect after the fair.",
           "I had been standing all day.": "This traces the activity leading up to a past moment. A whole day on my feet explains the pain I expect after the fair."
         },
-        "clue": "feet will hurt by the end"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -3450,7 +3450,7 @@
           "The children will be practising for six months.": "This pictures the activity at that moment without measuring the time leading up to it. Six months of practice will lead up to next year’s recital.",
           "The children had been practising for six months.": "This traces the activity leading up to a past moment. Six months of practice will lead up to next year’s recital."
         },
-        "clue": "leading up to next year’s recital"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -3477,7 +3477,7 @@
           "We have been walking since breakfast.": "This follows the activity up to now and can explain evidence we see today. Walking from breakfast until dinner explains the hunger we expect then.",
           "We will be walking since breakfast.": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. Walking from breakfast until dinner explains the hunger we expect then."
         },
-        "clue": "everyone will be hungry",
+        "clue": null,
         "incorrect": [
           "We will be walking since breakfast."
         ]
@@ -3507,7 +3507,7 @@
           "She has been managing the shop for a year.": "This follows the activity up to now and can explain evidence we see today. Next Monday marks a full year of managing the shop.",
           "She will be managing the shop for a year.": "This pictures the activity at that moment without measuring the time leading up to it. Next Monday marks a full year of managing the shop."
         },
-        "clue": "length of her work as manager up to next Monday"
+        "clue": null
       }
     ]
   },
@@ -3534,7 +3534,7 @@
           "Have you just been": "Just asks about a very recent trip. You want to include visits made years ago.",
           "Did you ever go": "You might ask this about a finished period, such as the years your friend lived in Portugal. Have you ever been makes the whole period up to today clear."
         },
-        "clue": "whole life up to today"
+        "clue": null
       },
       {
         "skill": "Past Simple",
@@ -3608,7 +3608,7 @@
           "had you been doing": "This looks back at the activity leading up to midnight. You want a picture of that exact moment.",
           "had you done": "This asks what was already complete by midnight. Your friend still had a suitcase to finish packing."
         },
-        "clue": "in progress at the stroke of midnight"
+        "clue": "in progress"
       },
       {
         "skill": "Present Perfect Continuous",
@@ -3643,7 +3643,7 @@
           "have left": "I've left my wallet at home fits a discovery you make now. Here you're recalling what you realised at lunch.",
           "was leaving": "This would put you in the middle of leaving the wallet behind. At lunch the wallet was already at home."
         },
-        "clue": "which event happened first"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -3680,7 +3680,7 @@
           "Are you going to use": "This asks about an intention. Will you be using focuses on whether the car will be in use at ten.",
           "Will you have used": "This asks whether a use of the car will be over by ten. You need to know if the other person will be using it at ten itself."
         },
-        "clue": "Ask politely"
+        "clue": "tomorrow morning"
       },
       {
         "skill": "Past Perfect",
@@ -3696,7 +3696,7 @@
         "contrasts": {
           "haven't": "No, I haven't would deny any flight experience up to now. The trip to Rome was your first flight."
         },
-        "clue": "before that trip to Rome"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
@@ -3731,7 +3731,7 @@
         "contrasts": {
           "will have ran": "Ran is the simple past, as in I ran yesterday. After will have, use the participle run."
         },
-        "clue": "by the end of the season",
+        "clue": "By then",
         "incorrect": [
           "will have ran"
         ]
@@ -3761,7 +3761,7 @@
           "watered": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Every day makes watering the herbs part of my morning routine.",
           "will water": "This could announce what to expect on a future occasion. Every day makes watering the herbs part of my morning routine."
         },
-        "clue": "start your morning"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -3860,7 +3860,7 @@
           "left": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Midnight is the tram’s published Sunday departure.",
           "had left": "This places the event before a second point in the past. We would need a reason to look back from that point. Midnight is the tram’s published Sunday departure."
         },
-        "clue": "timetable"
+        "clue": "at midnight"
       },
       {
         "skill": "Present Simple",
@@ -3902,7 +3902,7 @@
           "is lowering": "This could describe a temporary change to the usual pattern. Lowering the freezing point is a general property of salt.",
           "lowered": "This leaves open whether the fact still holds today. Lowering the freezing point is a general property of salt."
         },
-        "clue": "salt on icy roads"
+        "clue": null
       },
       {
         "skill": "Present Simple",
@@ -3929,7 +3929,7 @@
           "will carry": "This could announce what to expect on a future occasion. Carrying pollen is how bees normally help plants reproduce.",
           "are carrying": "This could describe a temporary change to the usual pattern. Carrying pollen is how bees normally help plants reproduce."
         },
-        "clue": "bees help plants reproduce"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
@@ -3971,7 +3971,7 @@
           "was washing": "This puts us in the middle of the action at a past moment. The hose is a clue that Yusuf is washing the car as we speak.",
           "will be washing": "This puts us in the middle of the activity at a future moment. The hose is a clue that Yusuf is washing the car as we speak."
         },
-        "clue": "I can hear the hose"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
@@ -3986,7 +3986,7 @@
           "were testing": "This puts us in the middle of the action at a past moment. The alarm test is the noise we can hear right now.",
           "will be testing": "This puts us in the middle of the activity at a future moment. The alarm test is the noise we can hear right now."
         },
-        "clue": "that noise"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
@@ -4013,7 +4013,7 @@
           "was drawing": "This puts us in the middle of the action at a past moment. The pencil is in Zoe’s hand as she draws the map.",
           "will be drawing": "This puts us in the middle of the activity at a future moment. The pencil is in Zoe’s hand as she draws the map."
         },
-        "clue": "What is Zoe doing"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
@@ -4028,7 +4028,7 @@
           "share": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. Sharing a flat is a temporary solution during construction.",
           "was sharing": "This puts us in the middle of the action at a past moment. Sharing a flat is a temporary solution during construction."
         },
-        "clue": "while your house is being built"
+        "clue": "while"
       },
       {
         "skill": "Present Continuous",
@@ -4055,7 +4055,7 @@
           "will be working": "This puts us in the middle of the activity at a future moment. The library is our temporary workplace during the office closure.",
           "work": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. The library is our temporary workplace during the office closure."
         },
-        "clue": "while the office is closed"
+        "clue": "while"
       },
       {
         "skill": "Present Continuous",
@@ -4070,7 +4070,7 @@
           "had met": "This places the event before a second point in the past. We would need a reason to look back from that point. The tutor and I already have a confirmed time for tomorrow.",
           "meet": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. The tutor and I already have a confirmed time for tomorrow."
         },
-        "clue": "arranged for tomorrow morning"
+        "clue": "arranged"
       },
       {
         "skill": "Present Continuous",
@@ -4139,7 +4139,7 @@
           "had tried": "This would count only what had happened by an earlier point in time. Experience of both routes lets us compare them now.",
           "will have tried": "This looks ahead to a deadline and treats the result as already achieved by then. Experience of both routes lets us compare them now."
         },
-        "clue": "pros and cons of each route"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -4154,7 +4154,7 @@
           "lost": "This treats the event as a past fact. The listener has to infer how it matters now. The passport is still missing, which explains Finn’s visit to the embassy.",
           "had lost": "This would count only what had happened by an earlier point in time. The passport is still missing, which explains Finn’s visit to the embassy."
         },
-        "clue": "still at the embassy"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -4181,7 +4181,7 @@
           "will have repaired": "This looks ahead to a deadline and treats the result as already achieved by then. The repair is complete and trains can use the line again.",
           "repaired": "This treats the event as a past fact. The listener has to infer how it matters now. The repair is complete and trains can use the line again."
         },
-        "clue": "use the line again"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -4223,7 +4223,7 @@
           "had broken": "This would count only what had happened by an earlier point in time. The time on the screen announces a new record.",
           "will have broken": "This looks ahead to a deadline and treats the result as already achieved by then. The time on the screen announces a new record."
         },
-        "clue": "big news"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -4265,7 +4265,7 @@
           "had won": "This would count only what had happened by an earlier point in time. The scholarship is an achievement in the current year.",
           "will have won": "This looks ahead to a deadline and treats the result as already achieved by then. The scholarship is an achievement in the current year."
         },
-        "clue": "achieved this year"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -4280,7 +4280,7 @@
           "visit": "This presents the action as a regular pattern or a general fact. The project has reached its goal and every park is on my list.",
           "had visited": "This would count only what had happened by an earlier point in time. The project has reached its goal and every park is on my list."
         },
-        "clue": "How far"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -4325,7 +4325,7 @@
           "will have been working": "This measures the activity up to a point still in the future. The hours of effort extend to now and the puzzle is unfinished.",
           "am working": "This shows the activity around now but leaves out the time leading up to now. The hours of effort extend to now and the puzzle is unfinished."
         },
-        "clue": "still at the table"
+        "clue": "for hours"
       },
       {
         "skill": "Present Perfect Continuous",
@@ -4370,7 +4370,7 @@
           "had been building": "This traces the activity leading up to a past moment. The tree house project has occupied the children all afternoon.",
           "will have been building": "This measures the activity up to a point still in the future. The tree house project has occupied the children all afternoon."
         },
-        "clue": "still out in the garden"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -4397,7 +4397,7 @@
           "had been training": "This traces the activity leading up to a past moment. Six months of training explain Luis’s fitness today.",
           "will have been training": "This measures the activity up to a point still in the future. Six months of training explain Luis’s fitness today."
         },
-        "clue": "look so fit these days"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -4412,7 +4412,7 @@
           "am painting": "This shows the activity around now but leaves out the time leading up to now. The morning’s work on the fence explains the green paint still on my hands.",
           "had been painting": "This traces the activity leading up to a past moment. The morning’s work on the fence explains the green paint still on my hands."
         },
-        "clue": "green paint on your hands"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -4439,7 +4439,7 @@
           "will have been baking": "This measures the activity up to a point still in the future. The smell comes from recent baking, even though the last biscuits are cooling.",
           "are baking": "This shows the activity around now but leaves out the time leading up to now. The smell comes from recent baking, even though the last biscuits are cooling."
         },
-        "clue": "smells so good"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -4454,7 +4454,7 @@
           "will have been working": "You could use this to predict how long she will have worked with clay by closing time. The mud is already visible, so we are explaining evidence we have now.",
           "is working": "This suggests she is still in the studio. The mud tells us what she has been doing recently, even if she has already stopped."
         },
-        "clue": "mud on her apron"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -4481,7 +4481,7 @@
           "had been running": "This traces the activity leading up to a past moment. Half an hour of running in the rain explains the players’ wet clothes.",
           "will have been running": "This measures the activity up to a point still in the future. Half an hour of running in the rain explains the players’ wet clothes."
         },
-        "clue": "dripping wet"
+        "clue": null
       },
       {
         "skill": "Past Simple",
@@ -4496,7 +4496,7 @@
           "was buying": "This would show the action partway through and leave its outcome open. Last Saturday puts the lamp purchase on a finished day.",
           "had bought": "This would take the story back a step. What later past event would we be looking back from? Last Saturday puts the lamp purchase on a finished day."
         },
-        "clue": "Where did you get",
+        "clue": null,
         "incorrect": [
           "have bought"
         ]
@@ -4541,7 +4541,7 @@
           "has called": "Use the past simple for a finished date or time. The present perfect would require leaving that time out. An hour ago fixes the hotel call at a specific past time.",
           "was calling": "This would show the action partway through and leave its outcome open. An hour ago fixes the hotel call at a specific past time."
         },
-        "clue": "When did Bea",
+        "clue": null,
         "incorrect": [
           "has called"
         ]
@@ -4589,7 +4589,7 @@
           "had opened": "This would take the story back a step. What later past event would we be looking back from? Opening the safe comes between checking my ID and handing me the envelope.",
           "has opened": "This takes stock of the result or experience as of today. Opening the safe comes between checking my ID and handing me the envelope."
         },
-        "clue": "after checking your ID"
+        "clue": null
       },
       {
         "skill": "Past Simple",
@@ -4616,7 +4616,7 @@
           "was writing": "This would show the action partway through and leave its outcome open. Writing the note comes next in the story, before slipping it under the door.",
           "had written": "This would take the story back a step. What later past event would we be looking back from? Writing the note comes next in the story, before slipping it under the door."
         },
-        "clue": "after you rang the bell"
+        "clue": null
       },
       {
         "skill": "Past Simple",
@@ -4673,7 +4673,7 @@
           "have sold": "This takes stock of the result or experience as of today. Selling fruit was my parents’ occupation before retirement.",
           "were selling": "This suggests a temporary pattern during that period. Selling fruit was my parents’ occupation before retirement."
         },
-        "clue": "before they retired"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
@@ -4700,7 +4700,7 @@
           "had been reading": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The crash interrupted my reading of the menu.",
           "read": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The crash interrupted my reading of the menu."
         },
-        "clue": "when the waiter dropped the tray"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
@@ -4715,7 +4715,7 @@
           "had been travelling": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. This time last year fell during our trip through Italy.",
           "travelled": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. This time last year fell during our trip through Italy."
         },
-        "clue": "at this time last year"
+        "clue": "last year"
       },
       {
         "skill": "Past Continuous",
@@ -4742,7 +4742,7 @@
           "is talking": "This invites us to picture the activity under way now or as a current arrangement. Your call came in the middle of Rosa’s conversation.",
           "had been talking": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Your call came in the middle of Rosa’s conversation."
         },
-        "clue": "when I rang"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
@@ -4799,7 +4799,7 @@
           "made": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. Making tea and setting the table were going on together.",
           "am making": "This invites us to picture the activity under way now or as a current arrangement. Making tea and setting the table were going on together."
         },
-        "clue": "while Dan was laying the table"
+        "clue": "while"
       },
       {
         "skill": "Past Continuous",
@@ -4826,7 +4826,7 @@
           "had been sleeping": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The dogs’ sleep overlapped with the snowfall.",
           "slept": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The dogs’ sleep overlapped with the snowfall."
         },
-        "clue": "while it was snowing"
+        "clue": "while"
       },
       {
         "skill": "Past Continuous",
@@ -4841,7 +4841,7 @@
           "had been listening": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The radio cut out in the middle of the news.",
           "listened": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The radio cut out in the middle of the news."
         },
-        "clue": "power cut interrupt"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
@@ -4883,7 +4883,7 @@
           "have eaten": "This would give an update on the missing pizza as of now. The point we are looking back from is my return. The pizza was gone before I returned, which explains the empty box.",
           "will have eaten": "This would fit a forecast about the missing pizza with a deadline still ahead. Our reference point is my return, which is already in the past."
         },
-        "clue": "empty when you came home yesterday",
+        "clue": "yesterday",
         "incorrect": [
           "have eaten",
           "will have eaten"
@@ -4914,7 +4914,7 @@
           "have finished": "This would give an update on the homework as of now. The point we are looking back from is her arrival. The homework was already out of the way when she arrived.",
           "will have finished": "This would fit a forecast about the homework with a deadline still ahead. Our reference point is her arrival, which is already in the past."
         },
-        "clue": "when your friend arrived last night",
+        "clue": "last night",
         "incorrect": [
           "have finished",
           "will have finished"
@@ -4933,7 +4933,7 @@
           "left": "“He left before the officers arrived” is natural because before gives the order. Had left draws attention to his absence when the police looked inside.",
           "has left": "This would give an update on his departure as of now. The point we are looking back from is the officers’ arrival. His departure came first, so the officers found the building without him."
         },
-        "clue": "couldn’t the police find him",
+        "clue": null,
         "incorrect": [
           "will have left",
           "has left"
@@ -4964,7 +4964,7 @@
           "will have booked": "This would fit a forecast about our reservation with a deadline still ahead. Our reference point is yesterday’s restaurant visit, which is already in the past.",
           "booked": "The previous evening already dates the booking, so booked is possible. Had booked looks back from the restaurant visit to explain why the staff expected us."
         },
-        "clue": "expecting you yesterday",
+        "clue": "yesterday",
         "incorrect": [
           "have booked",
           "will have booked"
@@ -4983,7 +4983,7 @@
           "will have begun": "This would fit a forecast about the start of the film with a deadline still ahead. Our reference point is the moment we sat down, which is already in the past.",
           "began": "The film began when we sat down would put both events together. Had begun tells us we arrived too late for the start."
         },
-        "clue": "opening scene last night",
+        "clue": "last night",
         "incorrect": [
           "has begun",
           "will have begun"
@@ -5014,7 +5014,7 @@
           "has read": "This would give an update on Lena’s reading as of now. The point we are looking back from is the screening. Lena’s two readings of the novel came before the screening.",
           "will have read": "This would fit a forecast about Lena’s reading with a deadline still ahead. Our reference point is the screening, which is already in the past."
         },
-        "clue": "before the film started",
+        "clue": null,
         "incorrect": [
           "has read",
           "will have read"
@@ -5033,7 +5033,7 @@
           "have met": "This would give an update on my earlier meeting with the guide as of now. The point we are looking back from is last month’s tour. One earlier meeting explains why I recognised the guide on the tour.",
           "will have met": "This would fit a forecast about my earlier meeting with the guide with a deadline still ahead. Our reference point is last month’s tour, which is already in the past."
         },
-        "clue": "last month’s tour"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -5060,7 +5060,7 @@
           "have sold": "This would give an update on the ticket sales as of now. The point we are looking back from is the customers’ arrival. All the tickets were gone before those people arrived.",
           "will have sold": "This would fit a forecast about the ticket sales with a deadline still ahead. Our reference point is the customers’ arrival, which is already in the past."
         },
-        "clue": "turn people away at the concert",
+        "clue": null,
         "incorrect": [
           "have sold",
           "will have sold"
@@ -5079,7 +5079,7 @@
           "was cycling": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Two hours of uphill cycling explain my exhaustion on reaching the village.",
           "have been cycling": "This follows the activity up to now and can explain evidence we see today. Two hours of uphill cycling explain my exhaustion on reaching the village."
         },
-        "clue": "so tired when you reached the village"
+        "clue": "for two hours"
       },
       {
         "skill": "Past Perfect Continuous",
@@ -5106,7 +5106,7 @@
           "will have been studying": "This measures the activity up to a point still in the future. Breakfast marks the start of Mia’s study session and the power failure is our endpoint.",
           "was studying": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. Breakfast marks the start of Mia’s study session and the power failure is our endpoint."
         },
-        "clue": "before the lights failed",
+        "clue": "since breakfast",
         "incorrect": [
           "was studying"
         ]
@@ -5124,7 +5124,7 @@
           "will have been playing": "This measures the activity up to a point still in the future. Hours of playing in snow explain the wet gloves on coming inside.",
           "were playing": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Hours of playing in snow explain the wet gloves on coming inside."
         },
-        "clue": "gloves wet when they came inside"
+        "clue": "for hours"
       },
       {
         "skill": "Past Perfect Continuous",
@@ -5151,7 +5151,7 @@
           "have been waiting": "This follows the activity up to now and can explain evidence we see today. The cancellation came after three hours of waiting at the gate.",
           "will have been waiting": "This measures the activity up to a point still in the future. The cancellation came after three hours of waiting at the gate."
         },
-        "clue": "when the flight was cancelled"
+        "clue": "for three hours"
       },
       {
         "skill": "Past Perfect Continuous",
@@ -5166,7 +5166,7 @@
           "have been repairing": "This follows the activity up to now and can explain evidence we see today. The bike repair explains the oil still on my fingers at dinner.",
           "will have been repairing": "This measures the activity up to a point still in the future. The bike repair explains the oil still on my fingers at dinner."
         },
-        "clue": "fingers oily at dinner yesterday"
+        "clue": "yesterday"
       },
       {
         "skill": "Past Perfect Continuous",
@@ -5193,7 +5193,7 @@
           "have been rehearsing": "This follows the activity up to now and can explain evidence we see today. Six that morning marks the start of rehearsals leading up to the director’s arrival.",
           "will have been rehearsing": "This measures the activity up to a point still in the future. Six that morning marks the start of rehearsals leading up to the director’s arrival."
         },
-        "clue": "when the director arrived",
+        "clue": null,
         "incorrect": [
           "were rehearsing"
         ]
@@ -5211,7 +5211,7 @@
           "was digging": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. A morning of digging explains the soil on him when we met.",
           "has been digging": "This follows the activity up to now and can explain evidence we see today. A morning of digging explains the soil on him when we met."
         },
-        "clue": "covered in soil"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -5238,7 +5238,7 @@
           "will have been driving": "This measures the activity up to a point still in the future. Miles of driving in fog explain the tension we felt at the hotel.",
           "were driving": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Miles of driving in fog explain the tension we felt at the hotel."
         },
-        "clue": "so tense when you reached the hotel"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -5253,7 +5253,7 @@
           "will have been raining": "This measures the activity up to a point still in the future. Hours of rain explain the mud already on the pitch at kick-off.",
           "was raining": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Hours of rain explain the mud already on the pitch at kick-off."
         },
-        "clue": "pitch muddy"
+        "clue": "for hours"
       },
       {
         "skill": "Past Perfect Continuous",
@@ -5280,7 +5280,7 @@
           "have been teaching": "This follows the activity up to now and can explain evidence we see today. The school closure marked twelve years of teaching there.",
           "will have been teaching": "This measures the activity up to a point still in the future. The school closure marked twelve years of teaching there."
         },
-        "clue": "when the school closed"
+        "clue": "by then"
       },
       {
         "skill": "Future Simple",
@@ -5295,7 +5295,7 @@
           "open": "This presents the action as a regular pattern or a general fact. I offer to open the window as soon as I hear the complaint.",
           "will have opened": "This suggests a future checkpoint at which we can look back on a completed result. I offer to open the window as soon as I hear the complaint."
         },
-        "clue": "Can someone help"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -5322,7 +5322,7 @@
           "lend": "This presents the action as a regular pattern or a general fact. I offer my pen on hearing that you forgot yours.",
           "will have lent": "This suggests a future checkpoint at which we can look back on a completed result. I offer my pen on hearing that you forgot yours."
         },
-        "clue": "I forgot my pen"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -5364,7 +5364,7 @@
           "have told": "This takes stock of the result or experience as of today. I commit to passing on the result as soon as I hear it.",
           "told": "This reports what happened in the past as a fact in its own right. I commit to passing on the result as soon as I hear it."
         },
-        "clue": "as soon as the scores are out"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -5379,7 +5379,7 @@
           "will have brought": "This suggests a future checkpoint at which we can look back on a completed result. I volunteer to fetch chairs in response to the shortage.",
           "brought": "This reports what happened in the past as a fact in its own right. I volunteer to fetch chairs in response to the shortage."
         },
-        "clue": "Who can help"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -5406,7 +5406,7 @@
           "enjoys": "This presents the action as a regular pattern or a general fact. I am predicting Ella’s reaction to the concert.",
           "will have enjoyed": "This suggests a future checkpoint at which we can look back on a completed result. I am predicting Ella’s reaction to the concert."
         },
-        "clue": "What do you think"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -5421,7 +5421,7 @@
           "win": "This presents the action as a regular pattern or a general fact. Winning the cup is my prediction for next season.",
           "will have won": "This suggests a future checkpoint at which we can look back on a completed result. Winning the cup is my prediction for next season."
         },
-        "clue": "prediction for next season"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -5463,7 +5463,7 @@
           "took": "This reports what happened in the past as a fact in its own right. I decide on the stairs when I learn the lift is broken.",
           "take": "This presents the action as a regular pattern or a general fact. I decide on the stairs when I learn the lift is broken."
         },
-        "clue": "The lift is broken"
+        "clue": null
       },
       {
         "skill": "Future Continuous",
@@ -5579,7 +5579,7 @@
           "am sitting": "This presents an arrangement and leaves its stage at that future moment implicit. Look in the front row during the show because that is where I expect to be sitting.",
           "will have been sitting": "This measures the activity up to a point still in the future. Look in the front row during the show because that is where I expect to be sitting."
         },
-        "clue": "during tomorrow’s show"
+        "clue": "tomorrow"
       },
       {
         "skill": "Future Continuous",
@@ -5594,7 +5594,7 @@
           "was training": "This puts us in the middle of the action at a past moment. Your arrival will come during the team’s training session.",
           "is training": "This presents an arrangement and leaves its stage at that future moment implicit. Your arrival will come during the team’s training session."
         },
-        "clue": "when we arrive tomorrow"
+        "clue": null
       },
       {
         "skill": "Future Continuous",
@@ -5678,7 +5678,7 @@
           "have finished": "This takes stock of the result or experience as of today. The draft will be ready by lunch, so you can read it in the afternoon.",
           "will be finishing": "This puts us in the middle of the action and leaves open whether the target will be reached in time. The draft will be ready by lunch, so you can read it in the afternoon."
         },
-        "clue": "whole draft tomorrow afternoon"
+        "clue": "tomorrow afternoon"
       },
       {
         "skill": "Future Perfect",
@@ -5720,7 +5720,7 @@
           "had completed": "This places the event before a second point in the past. We would need a reason to look back from that point. When we visit in May the course will already be over.",
           "has completed": "This takes stock of the result or experience as of today. When we visit in May the course will already be over."
         },
-        "clue": "when we visit next May"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -5747,7 +5747,7 @@
           "will be writing": "This puts us in the middle of the action and leaves open whether the target will be reached in time. The new release will bring his book total to three.",
           "had written": "This places the event before a second point in the past. We would need a reason to look back from that point. The new release will bring his book total to three."
         },
-        "clue": "total be when the new book comes out"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -5762,7 +5762,7 @@
           "will be planting": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Two hundred is the number of roses expected in the ground at closing time.",
           "had planted": "This places the event before a second point in the past. We would need a reason to look back from that point. Two hundred is the number of roses expected in the ground at closing time."
         },
-        "clue": "final count"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -5789,7 +5789,7 @@
           "have visited": "This takes stock of the result or experience as of today. The return home is when my country count will reach ten.",
           "will be visiting": "This puts us in the middle of the action and leaves open whether the target will be reached in time. The return home is when my country count will reach ten."
         },
-        "clue": "tenth country"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -5804,7 +5804,7 @@
           "has sold": "This takes stock of the result or experience as of today. Tomorrow evening is the deadline for the thousandth sale.",
           "will be selling": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Tomorrow evening is the deadline for the thousandth sale."
         },
-        "clue": "milestone"
+        "clue": "tomorrow evening"
       },
       {
         "skill": "Future Perfect",
@@ -5846,7 +5846,7 @@
           "had saved": "This places the event before a second point in the past. We would need a reason to look back from that point. The savings will already cover tuition when term begins.",
           "has saved": "This takes stock of the result or experience as of today. The savings will already cover tuition when term begins."
         },
-        "clue": "when term starts next year"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -5888,7 +5888,7 @@
           "will be walking": "This pictures the activity at that moment without measuring the time leading up to it. Five hours of walking will explain our need for rest at the river.",
           "had been walking": "This traces the activity leading up to a past moment. Five hours of walking will explain our need for rest at the river."
         },
-        "clue": "ready for a rest when we reach the river"
+        "clue": "for five hours"
       },
       {
         "skill": "Future Perfect Continuous",
@@ -5957,7 +5957,7 @@
           "have been driving": "This follows the activity up to now and can explain evidence we see today. Twelve hours on the road will explain their exhaustion tonight.",
           "will be driving": "This pictures the activity at that moment without measuring the time leading up to it. Twelve hours on the road will explain their exhaustion tonight."
         },
-        "clue": "exhausted when they get here tonight"
+        "clue": "tonight"
       },
       {
         "skill": "Future Perfect Continuous",
@@ -5972,7 +5972,7 @@
           "had been sailing": "This traces the activity leading up to a past moment. The next port marks a week of sailing north.",
           "have been sailing": "This follows the activity up to now and can explain evidence we see today. The next port marks a week of sailing north."
         },
-        "clue": "when we reach the next port"
+        "clue": "by then"
       },
       {
         "skill": "Future Perfect Continuous",
@@ -5999,7 +5999,7 @@
           "will be practising": "This pictures the activity at that moment without measuring the time leading up to it. Hours of speech practice will explain why my voice needs a rest before dinner.",
           "had been practising": "This traces the activity leading up to a past moment. Hours of speech practice will explain why my voice needs a rest before dinner."
         },
-        "clue": "need a rest before tonight’s dinner"
+        "clue": "tonight"
       },
       {
         "skill": "Future Perfect Continuous",
@@ -6056,7 +6056,7 @@
           "have been travelling": "This follows the activity up to now and can explain evidence we see today. Nine hours on the train will explain my need to stretch on arrival.",
           "will be travelling": "This pictures the activity at that moment without measuring the time leading up to it. Nine hours on the train will explain my need to stretch on arrival."
         },
-        "clue": "stretch your legs when you arrive tomorrow"
+        "clue": "for nine hours"
       }
     ]
   },
@@ -6083,7 +6083,7 @@
           "Past Simple": "An isolated past event would sit entirely to the left of Now. This pattern continues into the future.",
           "Present Perfect": "A link back from Now would highlight a result or experience up to the present. The repeated dots extend beyond Now."
         },
-        "clue": "dots repeat on both sides of Now"
+        "clue": null
       },
       {
         "skill": "Past Simple",
@@ -6103,7 +6103,7 @@
           "Present Perfect": "A dashed curve to Now would link the past event to a present result.",
           "Past Perfect": "That would need another point in the past from which to look back at the event."
         },
-        "clue": "One dot to the left of Now"
+        "clue": null
       },
       {
         "skill": "Future Simple",
@@ -6123,7 +6123,7 @@
           "Future Perfect": "That would place the dot before a second future point and link the two.",
           "Present Simple": "The routine diagram has repeated dots on both sides of Now. Here there is just one future event."
         },
-        "clue": "One dot to the right of Now"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
@@ -6143,7 +6143,7 @@
           "Present Perfect Continuous": "A duration measured up to Now would have a dashed curve ending there.",
           "Past Continuous": "A past snapshot would put the whole bar and its reference point to the left of Now."
         },
-        "clue": "bar crosses Now"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
@@ -6163,7 +6163,7 @@
           "Past Perfect Continuous": "A dashed curve and a bar leading up to the past marker would emphasise duration before that moment.",
           "Present Continuous": "A present snapshot would place Now inside the bar. This activity lies entirely in the past."
         },
-        "clue": "bar crosses a marked point in the past"
+        "clue": null
       },
       {
         "skill": "Future Continuous",
@@ -6183,7 +6183,7 @@
           "Present Continuous": "A snapshot of what is happening now would put the bar across Now. Here the bar starts later.",
           "Future Perfect Continuous": "That diagram measures duration up to a future point. Here the marker falls in the middle of the activity."
         },
-        "clue": "future marker sits inside the bar"
+        "clue": null
       },
       {
         "skill": "Present Perfect",
@@ -6203,7 +6203,7 @@
           "Present Continuous": "A bar crossing Now would mean the action is happening as we speak.",
           "Present Perfect Continuous": "A bar would show time spent on an activity leading up to Now. The dot shows a result."
         },
-        "clue": "dashed curve links an earlier event to Now"
+        "clue": null
       },
       {
         "skill": "Past Perfect",
@@ -6223,7 +6223,7 @@
           "Present Perfect": "The curve would end at Now. This one ends earlier.",
           "Past Perfect Continuous": "A bar would emphasise how long an activity lasted before the past marker. Here the earlier event is a dot."
         },
-        "clue": "both before Now"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
@@ -6243,7 +6243,7 @@
           "Future Continuous": "A bar crossing the future marker would show an activity still in progress at that time.",
           "Future Perfect Continuous": "A bar leading to the marker would measure time spent on an activity. The dot highlights completion."
         },
-        "clue": "Both points are after Now"
+        "clue": null
       },
       {
         "skill": "Present Perfect Continuous",
@@ -6263,7 +6263,7 @@
           "Present Perfect": "A dot linked to Now would highlight a result. The bar focuses on time spent on an activity.",
           "Past Perfect Continuous": "A duration measured up to a past point would end to the left of Now."
         },
-        "clue": "bar leading up to Now"
+        "clue": null
       },
       {
         "skill": "Past Perfect Continuous",
@@ -6283,7 +6283,7 @@
           "Past Perfect": "A dot linked to a past marker would highlight a completed result. The bar highlights an ongoing activity.",
           "Present Perfect Continuous": "The curve would reach Now. Here its endpoint is in the past."
         },
-        "clue": "bar leading up to a past marker"
+        "clue": null
       },
       {
         "skill": "Future Perfect Continuous",
@@ -6303,7 +6303,7 @@
           "Future Perfect": "A dot linked to a future marker would emphasise a completed result. The bar shows time spent on the activity.",
           "Present Perfect Continuous": "That duration would reach Now. Here the entire interval lies to the right of Now."
         },
-        "clue": "bar leading up to a future marker"
+        "clue": null
       }
     ]
   }

@@ -22,7 +22,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "than turn on the fan"
+        "clue": null
       },
       {
         "kind": "build",
@@ -121,7 +121,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "last bus leaves in five minutes"
+        "clue": null
       },
       {
         "kind": "build",
@@ -144,7 +144,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "in case the shoes don't fit"
+        "clue": null
       },
       {
         "kind": "situation",
@@ -189,7 +189,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "or you'll get a fine"
+        "clue": null
       }
     ],
     "rules": [
@@ -365,7 +365,7 @@
         "why": "Called follows the second subject you. Tomorrow makes the future meaning clear.",
         "accept": [],
         "rule": 0,
-        "clue": "you as the second subject"
+        "clue": null
       },
       {
         "kind": "dialogue",

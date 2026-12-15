@@ -2,7 +2,7 @@
   "Future Simple": [
     [
       "That bag looks heavy. Here, I ___ (carry) it for you.",
-      "Here,",
+      null,
       "will carry",
       "Future Continuous",
       "will be carrying",
@@ -46,7 +46,7 @@
     ],
     [
       "No milk left? I had no idea. OK, I ___ (buy) some on my way home.",
-      "OK,",
+      null,
       "will buy",
       "Present Continuous",
       "am buying",
@@ -92,7 +92,7 @@
     ],
     [
       "Let's decide on a backup now. If the printer breaks again tomorrow, we ___ (use) the one upstairs.",
-      "If the printer breaks again tomorrow",
+      "tomorrow",
       "will use",
       "Future Continuous",
       "will be using",
@@ -114,7 +114,7 @@
     ],
     [
       "Which soup would you like? Let me think... OK, I ___ (take) the tomato soup, please.",
-      "Which soup would you like?",
+      null,
       "will take",
       "Future Continuous",
       "will be taking",
@@ -136,7 +136,7 @@
     ],
     [
       "I think the new bridge ___ (reduce) travel times once it opens next year.",
-      "once it opens next year",
+      null,
       "will reduce",
       "Present Simple",
       "reduces",
@@ -158,7 +158,7 @@
     ],
     [
       "Oh, the doorbell! Stay where you are. I ___ (get) it.",
-      "Oh, the doorbell!",
+      null,
       "will get",
       "Present Simple",
       "get",
@@ -248,7 +248,7 @@
     ],
     [
       "At this time next week, we ___ (explore) the old town, halfway through our walking tour of its streets.",
-      "halfway through our walking tour",
+      "halfway through",
       "will be exploring",
       "Future Perfect",
       "will have explored",
@@ -270,7 +270,7 @@
     ],
     [
       "Look for me in the crowd at the gate tomorrow. I ___ (wear) a bright orange hat when you arrive, so you can spot me straight away.",
-      "when you arrive",
+      null,
       "will be wearing",
       "Future Simple",
       "will wear",
@@ -292,7 +292,7 @@
     ],
     [
       "Please avoid the studio at three tomorrow. We ___ (record) the show then, with another hour to go.",
-      "with another hour to go",
+      "at three tomorrow",
       "will be recording",
       "Future Perfect",
       "will have recorded",
@@ -336,7 +336,7 @@
     ],
     [
       "The bridge repairs start next Monday and end on Friday. On Wednesday morning the crew ___ (repair) the bridge, with two days of work left.",
-      "two days of work left",
+      null,
       "will be repairing",
       "Future Perfect",
       "will have repaired",
@@ -424,7 +424,7 @@
     ],
     [
       "When you arrive tomorrow, look for me in the lobby. I ___ (wait) by the big clock.",
-      "When you arrive tomorrow",
+      null,
       "will be waiting",
       "Future Perfect",
       "will have waited",
@@ -448,7 +448,7 @@
   "Future Perfect": [
     [
       "The opening scene lasts two minutes and you are due ten minutes late. By the time you get to the cinema tomorrow, the film ___ (begin) and you will miss the opening scene.",
-      "you will miss the opening scene",
+      null,
       "will have begun",
       "Future Continuous",
       "will be beginning",
@@ -470,7 +470,7 @@
     ],
     [
       "Our club already has 480 trees in the ground and only 20 left to plant. By the end of next month, our club ___ (plant) a total of 500 trees.",
-      "a total of 500 trees",
+      null,
       "will have planted",
       "Future Perfect Continuous",
       "will have been planting",
@@ -516,7 +516,7 @@
     ],
     [
       "The last bus leaves at nine tonight. By the time our meeting ends at ten, it ___ (leave) the station.",
-      "our meeting ends at ten",
+      "at ten",
       "will have left",
       "Future Continuous",
       "will be leaving",
@@ -538,7 +538,7 @@
     ],
     [
       "By my next birthday, I ___ (read) all twelve books in the series, including the last page of the final book.",
-      "all twelve books",
+      null,
       "will have read",
       "Future Perfect Continuous",
       "will have been reading",
@@ -560,7 +560,7 @@
     ],
     [
       "The host gets the result an hour in advance. By the start of the award ceremony tomorrow, the judges ___ (choose) the winner.",
-      "By the start of the award ceremony tomorrow",
+      "tomorrow",
       "will have chosen",
       "Future Continuous",
       "will be choosing",
@@ -582,7 +582,7 @@
     ],
     [
       "By the time you wake up tomorrow, the bakery ___ (open) for the day. You'll be able to go straight in.",
-      "By the time you wake up tomorrow",
+      "By the time",
       "will have opened",
       "Future Continuous",
       "will be opening",
@@ -604,7 +604,7 @@
     ],
     [
       "By the end of next week, we ___ (deliver) a total of 500 meals, including the 450 already delivered.",
-      "a total of 500 meals",
+      null,
       "will have delivered",
       "Future Continuous",
       "will be delivering",
@@ -650,7 +650,7 @@
     ],
     [
       "One more chapter tomorrow and by bedtime I ___ (write) ten chapters in all.",
-      "ten chapters in all",
+      null,
       "will have written",
       "Future Continuous",
       "will be writing",
@@ -696,7 +696,7 @@
     ],
     [
       "Give Mia some water after tomorrow's speech. By then she ___ (speak) for ninety minutes without a break.",
-      "for ninety minutes without a break",
+      "for ninety minutes",
       "will have been speaking",
       "Future Continuous",
       "will be speaking",
@@ -831,7 +831,7 @@
     ],
     [
       "By the next break, the pianist ___ (rehearse) the same passage for ninety minutes without stopping.",
-      "for ninety minutes without stopping",
+      "for ninety minutes",
       "will have been rehearsing",
       "Future Continuous",
       "will be rehearsing",
@@ -853,7 +853,7 @@
     ],
     [
       "Expect my voice to sound tired after tomorrow's concert. By then I ___ (sing) almost nonstop for three hours.",
-      "my voice to sound tired",
+      "By then",
       "will have been singing",
       "Future Continuous",
       "will be singing",

@@ -195,7 +195,7 @@
         else form.append(...(topic === "conditionals" ? window.optionOrder(choices) : choices));
         const help = button("Show hint", () => {
           hinted = true;
-          help.replaceWith(el("p", "gr-help", "Look at “" + q.clue + "”. " + section.rules[q.rule]));
+          help.replaceWith(el("p", "gr-help", (q.clue ? "Look at “" + q.clue + "”. " : "") + section.rules[q.rule]));
         }, "gr-hint");
         form.append(help);
         form.append(feedback, check);

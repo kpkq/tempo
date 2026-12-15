@@ -58,7 +58,7 @@
           "'re going to paint"
         ],
         "rule": 0,
-        "clue": "bought paint and chosen a colour"
+        "clue": null
       },
       {
         "kind": "transform",

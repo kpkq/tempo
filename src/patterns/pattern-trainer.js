@@ -130,7 +130,7 @@
         const feedback = add(panel, "div", ok ? "pt-good" : "pt-fix");
         if (!ok) add(feedback, "p", "", "Your answer · " + answer);
         add(feedback, "strong", "", (ok ? "✓ " : "Correct answer · ") + q.answer);
-        add(feedback, "p", "", "Context clue · “" + q.clue + "”");
+        if (q.clue) add(feedback, "p", "", "Context clue · “" + q.clue + "”");
         add(feedback, "p", "", q.why);
         rule(p, q);
         button(add(panel, "div", "pt-end"), queue.length ? "Next" : "See results", next, "pt-main").focus({preventScroll:true});
@@ -191,7 +191,7 @@
       const hint = button(panel, "Show hint", () => {
         hinted = true;
         hint.hidden = true;
-        add(task, "p", "pt-note", "Look at “" + q.clue + "”. " + p.rules[q.rule]).setAttribute("role", "status");
+        add(task, "p", "pt-note", (q.clue ? "Look at “" + q.clue + "”. " : "") + p.rules[q.rule]).setAttribute("role", "status");
       }, "pt-link");
       check = actions(p, "Check answer", submit);
       check.disabled = true;

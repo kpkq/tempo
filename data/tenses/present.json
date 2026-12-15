@@ -68,7 +68,7 @@
     ],
     [
       "Who owns this blue scarf? It ___ (belong) to my grandmother. Please give it back to her.",
-      "give it back to her",
+      null,
       "belongs",
       "Past Simple",
       "belonged",
@@ -92,7 +92,7 @@
     ],
     [
       "In this card game, each player ___ (draw) two cards at the start of every round.",
-      "at the start of every round",
+      "every round",
       "draws",
       "Present Continuous",
       "is drawing",
@@ -182,7 +182,7 @@
     ],
     [
       "According to the year-round museum timetable, the last tour ___ (begin) at four every afternoon.",
-      "year-round museum timetable",
+      "at four",
       "begins",
       "Present Continuous",
       "is beginning",
@@ -228,7 +228,7 @@
   "Present Continuous": [
     [
       "Look through the window! A fox ___ (dig) under the fence.",
-      "Look through the window!",
+      null,
       "is digging",
       "Present Simple",
       "digs",
@@ -250,7 +250,7 @@
     ],
     [
       "Our kitchen is closed for repairs, so we ___ (cook) in the garden just for this week.",
-      "just for this week",
+      "for this week",
       "are cooking",
       "Present Simple",
       "cook",
@@ -272,7 +272,7 @@
     ],
     [
       "Here's my plan for tomorrow evening. The tickets are booked. I ___ (fly) to Lisbon with my sister.",
-      "The tickets are booked.",
+      "booked",
       "am flying",
       "Future Simple",
       "will fly",
@@ -316,7 +316,7 @@
     ],
     [
       "Please keep your hands still. I ___ (measure) your finger for the ring.",
-      "Please keep your hands still.",
+      null,
       "am measuring",
       "Present Simple",
       "measure",
@@ -338,7 +338,7 @@
     ],
     [
       "Our coach usually wears a black uniform, but today she ___ (wear) pink for charity.",
-      "but today",
+      null,
       "is wearing",
       "Present Simple",
       "wears",
@@ -382,7 +382,7 @@
     ],
     [
       "My flat is being painted, so I ___ (stay) with Jo until the paint dries.",
-      "until the paint dries",
+      null,
       "am staying",
       "Present Simple",
       "stay",
@@ -472,7 +472,7 @@
     ],
     [
       "This is the third time I ___ (forget) my password this week.",
-      "This is the third time",
+      "the third time",
       "have forgotten",
       "Past Simple",
       "forgot",
@@ -520,7 +520,7 @@
     ],
     [
       "The printer ___ (run) out of ink. The display says 'Empty' and we need a new cartridge now.",
-      "we need a new cartridge now",
+      null,
       "has run",
       "Present Continuous",
       "is running",
@@ -542,7 +542,7 @@
     ],
     [
       "In all my life up to now, I ___ (ride) a camel only once.",
-      "In all my life up to now",
+      "up to now",
       "have ridden",
       "Past Simple",
       "rode",
@@ -564,7 +564,7 @@
     ],
     [
       "All twelve guests ___ (confirm) their places, so the guest list is complete now.",
-      "the guest list is complete now",
+      null,
       "have confirmed",
       "Present Continuous",
       "are confirming",
@@ -656,7 +656,7 @@
     ],
     [
       "I can't open the front door. The key ___ (break) in the lock and half of it is still inside.",
-      "half of it is still inside",
+      null,
       "has broken",
       "Past Perfect",
       "had broken",
@@ -702,7 +702,7 @@
     ],
     [
       "Your eyes are red and your cheeks are wet, though the tears have stopped. You ___ (cry).",
-      "your cheeks are wet",
+      null,
       "have been crying",
       "Present Continuous",
       "are crying",
@@ -724,7 +724,7 @@
     ],
     [
       "Since the new bridge opened, more and more people ___ (cycle) into town each week.",
-      "Since the new bridge opened",
+      null,
       "have been cycling",
       "Present Continuous",
       "are cycling",
@@ -750,7 +750,7 @@
     ],
     [
       "For the past three weeks, Maya ___ (practise) the same piano piece every evening. She still needs more time.",
-      "For the past three weeks",
+      "the past three weeks",
       "has been practising",
       "Present Continuous",
       "is practising",
@@ -820,7 +820,7 @@
     ],
     [
       "Your hands are purple! You ___ (pick) blackberries, haven't you?",
-      "Your hands are purple",
+      null,
       "have been picking",
       "Present Continuous",
       "are picking",
@@ -864,7 +864,7 @@
     ],
     [
       "The phone ___ (ring) for a full minute now and nobody is answering it.",
-      "for a full minute now",
+      null,
       "has been ringing",
       "Present Continuous",
       "is ringing",
@@ -886,7 +886,7 @@
     ],
     [
       "Why is there flour in your hair? I ___ (make) pasta. I've just put the dough in the fridge.",
-      "flour in your hair",
+      null,
       "have been making",
       "Past Perfect Continuous",
       "had been making",

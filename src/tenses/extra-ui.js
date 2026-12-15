@@ -40,7 +40,7 @@
       ];
     }
     const fallback = lesson ? [
-      "Find the time reference. Is it in the past, present or future?",
+      q.clue ? "Is the time reference in the past, present or future?" : lesson.rules[q.rule]?.title || lesson.summary,
       lesson.summary,
       q.options ? "Compare this example with the situation above. " + lesson.example
         : /\?\s*$/.test(q.prompt) ? lesson.question : /\bnot\b|n[\x27\u2019]t\b/i.test(q.answer) ? lesson.negative : lesson.positive

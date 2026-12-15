@@ -132,7 +132,7 @@
       "will keep": "This could announce what to expect on a future occasion. The same habit applies to every trip abroad."
     },
     "why": "The same habit applies to every trip abroad.",
-    "clue": "whenever I go abroad"
+    "clue": null
   },
   {
     "id": "Present Simple-0-5",
@@ -159,7 +159,7 @@
       "Will Leo walk": "This could announce what to expect on a future occasion. The two options describe possible routines for Leo."
     },
     "why": "The two options describe possible routines for Leo.",
-    "clue": "every morning or only at weekends"
+    "clue": "every morning"
   },
   {
     "id": "Present Simple-0-6",
@@ -294,7 +294,7 @@
       "will have": "This could announce what to expect on a future occasion. The number of sides is part of the definition."
     },
     "why": "The number of sides is part of the definition.",
-    "clue": "whatever its size",
+    "clue": null,
     "incorrect": [
       "is having"
     ]
@@ -324,7 +324,7 @@
       "will boil": "This could announce what to expect on a future occasion. The temperature describes a physical property under stated conditions."
     },
     "why": "The temperature describes a physical property under stated conditions.",
-    "clue": "At sea level"
+    "clue": null
   },
   {
     "id": "Present Simple-1-2",
@@ -351,7 +351,7 @@
       "have birds needed": "This takes stock of the result or experience as of today. The question concerns a general function of feathers."
     },
     "why": "The question concerns a general function of feathers.",
-    "clue": "feathers to keep warm"
+    "clue": null
   },
   {
     "id": "Present Simple-1-3",
@@ -378,7 +378,7 @@
       "will take": "This could announce what to expect on a future occasion. The length of Earth's orbit is an established fact."
     },
     "why": "The length of Earth's orbit is an established fact.",
-    "clue": "to travel around the Sun"
+    "clue": null
   },
   {
     "id": "Present Simple-1-4",
@@ -405,7 +405,7 @@
       "will not fly": "This could announce what to expect on a future occasion. This limitation applies to penguins as a group."
     },
     "why": "This limitation applies to penguins as a group.",
-    "clue": "although they have wings"
+    "clue": null
   },
   {
     "id": "Present Simple-1-5",
@@ -432,7 +432,7 @@
       "will point": "This could announce what to expect on a future occasion. The sentence describes how a compass works in general."
     },
     "why": "The sentence describes how a compass works in general.",
-    "clue": "in normal conditions"
+    "clue": null
   },
   {
     "id": "Present Simple-1-6",
@@ -459,7 +459,7 @@
       "Will sound travel": "This could announce what to expect on a future occasion. The question compares a property of sound in two materials."
     },
     "why": "The question compares a property of sound in two materials.",
-    "clue": "faster in air or in water"
+    "clue": null
   },
   {
     "id": "Present Simple-1-7",
@@ -516,7 +516,7 @@
       "will not mix": "This could announce what to expect on a future occasion. The statement describes the usual behaviour of two liquids."
     },
     "why": "The statement describes the usual behaviour of two liquids.",
-    "clue": "easily with water"
+    "clue": null
   },
   {
     "id": "Present Simple-1-9",
@@ -543,7 +543,7 @@
       "will provide": "This could announce what to expect on a future occasion. This is a general benefit of large trees."
     },
     "why": "This is a general benefit of large trees.",
-    "clue": "on sunny days"
+    "clue": null
   },
   {
     "id": "Present Simple-2-0",
@@ -570,7 +570,7 @@
       "will leave": "This could announce what to expect on a future occasion. The port timetable sets the departure time."
     },
     "why": "The port timetable sets the departure time.",
-    "clue": "According to the timetable"
+    "clue": "at noon"
   },
   {
     "id": "Present Simple-2-1",
@@ -597,7 +597,7 @@
       "will the film start": "This could announce what to expect on a future occasion. The website lists a fixed screening time."
     },
     "why": "The website lists a fixed screening time.",
-    "clue": "according to the cinema website"
+    "clue": "tonight"
   },
   {
     "id": "Present Simple-2-2",
@@ -624,7 +624,7 @@
       "will close": "This could announce what to expect on a future occasion. The museum follows published winter hours."
     },
     "why": "The museum follows published winter hours.",
-    "clue": "under its winter opening hours"
+    "clue": "at four tomorrow"
   },
   {
     "id": "Present Simple-2-3",
@@ -651,7 +651,7 @@
       "will not stop": "This could announce what to expect on a future occasion. The Sunday service follows a fixed route."
     },
     "why": "The Sunday service follows a fixed route.",
-    "clue": "Check the timetable"
+    "clue": "timetable"
   },
   {
     "id": "Present Simple-2-4",
@@ -678,7 +678,7 @@
       "will begin": "This could announce what to expect on a future occasion. The organisers have published the start time."
     },
     "why": "The organisers have published the start time.",
-    "clue": "The printed programme says"
+    "clue": "at seven sharp"
   },
   {
     "id": "Present Simple-2-5",
@@ -705,7 +705,7 @@
       "Will the gates open": "This could announce what to expect on a future occasion. The ticket gives the official entry time."
     },
     "why": "The ticket gives the official entry time.",
-    "clue": "according to your ticket"
+    "clue": "at six or seven"
   },
   {
     "id": "Present Simple-2-6",
@@ -732,7 +732,7 @@
       "will end": "This could announce what to expect on a future occasion. The school calendar sets the final date."
     },
     "why": "The school calendar sets the final date.",
-    "clue": "Our school calendar says"
+    "clue": "on 28 March"
   },
   {
     "id": "Present Simple-2-7",
@@ -759,7 +759,7 @@
       "will arrive": "This could announce what to expect on a future occasion. The airport lists the same arrival time for both flights."
     },
     "why": "The airport lists the same arrival time for both flights.",
-    "clue": "According to the airport website"
+    "clue": "at nine tomorrow morning"
   },
   {
     "id": "Present Simple-2-8",
@@ -785,8 +785,8 @@
       "aired": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. The guide gives the channel's broadcast time.",
       "will air": "This could announce what to expect on a future occasion. The guide gives the channel's broadcast time."
     },
-    "why": "The guide gives the channel's broadcast time.",
-    "clue": "The TV guide says"
+    "why": "The TV guide lists a fixed broadcast time. We use the Present Simple for scheduled events, even when they happen later tonight.",
+    "clue": "at ten tonight"
   },
   {
     "id": "Present Simple-2-9",
@@ -813,7 +813,7 @@
       "will the marathon finish": "This could announce what to expect on a future occasion. The question asks for the published finish time."
     },
     "why": "The question asks for the published finish time.",
-    "clue": "official race schedule"
+    "clue": "on Sunday"
   },
   {
     "id": "Present Continuous-0-0",
@@ -867,7 +867,7 @@
       "will be trying": "This puts us in the middle of the activity at a future moment. The speaker needs support during the attempt."
     },
     "why": "The speaker needs support during the attempt.",
-    "clue": "Please hold the ladder"
+    "clue": null
   },
   {
     "id": "Present Continuous-0-2",
@@ -894,7 +894,7 @@
       "will you be whispering": "This puts us in the middle of the activity at a future moment. The speaker can hear the other person's quiet voice right now."
     },
     "why": "The speaker can hear the other person's quiet voice right now.",
-    "clue": "Nobody else is in the room"
+    "clue": null
   },
   {
     "id": "Present Continuous-0-3",
@@ -975,7 +975,7 @@
       "Will Sam be talking": "This puts us in the middle of the activity at a future moment. The speaker is asking about a scene in view."
     },
     "why": "The speaker is asking about a scene in view.",
-    "clue": "I can see a microphone"
+    "clue": null
   },
   {
     "id": "Present Continuous-0-6",
@@ -1083,7 +1083,7 @@
       "will be building": "This puts us in the middle of the activity at a future moment. The speaker is watching the tower take shape."
     },
     "why": "The speaker is watching the tower take shape.",
-    "clue": "Look at the twins"
+    "clue": null
   },
   {
     "id": "Present Continuous-1-0",
@@ -1137,7 +1137,7 @@
       "will be helping": "This puts us in the middle of the activity at a future moment. The finance assignment lasts one month."
     },
     "why": "The finance assignment lasts one month.",
-    "clue": "but this month"
+    "clue": "this month"
   },
   {
     "id": "Present Continuous-1-2",
@@ -1164,7 +1164,7 @@
       "will be eating": "This puts us in the middle of the activity at a future moment. The repairs have briefly changed the family's meals."
     },
     "why": "The repairs have briefly changed the family's meals.",
-    "clue": "until the repairs are done"
+    "clue": null
   },
   {
     "id": "Present Continuous-1-3",
@@ -1191,7 +1191,7 @@
       "Will you be using": "This puts us in the middle of the activity at a future moment. The loan would last only for the repair period."
     },
     "why": "The loan would last only for the repair period.",
-    "clue": "while yours is in the garage"
+    "clue": "while"
   },
   {
     "id": "Present Continuous-1-4",
@@ -1245,7 +1245,7 @@
       "will be taking": "This puts us in the middle of the activity at a future moment. Roadworks have changed the usual journey for a limited time."
     },
     "why": "Roadworks have changed the usual journey for a limited time.",
-    "clue": "this month because of the roadworks"
+    "clue": "this month"
   },
   {
     "id": "Present Continuous-1-6",
@@ -1272,7 +1272,7 @@
       "will be covering": "This puts us in the middle of the activity at a future moment. The extra duties last only during her holiday."
     },
     "why": "The extra duties last only during her holiday.",
-    "clue": "while she is on holiday this week"
+    "clue": "while"
   },
   {
     "id": "Present Continuous-1-7",
@@ -1326,7 +1326,7 @@
       "will be wearing": "This puts us in the middle of the activity at a future moment. The glasses are a short-term solution."
     },
     "why": "The glasses are a short-term solution.",
-    "clue": "this week while he waits for a new pair"
+    "clue": "this week"
   },
   {
     "id": "Present Continuous-1-9",
@@ -1353,7 +1353,7 @@
       "will not be renting": "This puts us in the middle of the activity at a future moment. The change to the usual arrangement lasts one term."
     },
     "why": "The change to the usual arrangement lasts one term.",
-    "clue": "this term because our niece needs it"
+    "clue": "this term"
   },
   {
     "id": "Present Continuous-2-0",
@@ -1434,7 +1434,7 @@
       "Will you be meeting": "This puts us in the middle of the activity at a future moment. The question checks an existing agreement with Anna."
     },
     "why": "The question checks an existing agreement with Anna.",
-    "clue": "as you two agreed"
+    "clue": null
   },
   {
     "id": "Present Continuous-2-3",
@@ -1461,7 +1461,7 @@
       "will be flying": "This puts us in the middle of the activity at a future moment. The ticket confirms Tom's travel plans."
     },
     "why": "The ticket confirms Tom's travel plans.",
-    "clue": "has bought his ticket"
+    "clue": null
   },
   {
     "id": "Present Continuous-2-4",
@@ -1515,7 +1515,7 @@
       "will we be picking": "This puts us in the middle of the activity at a future moment. The agent has already sent the collection time."
     },
     "why": "The agent has already sent the collection time.",
-    "clue": "the message from the agent"
+    "clue": null
   },
   {
     "id": "Present Continuous-2-6",
@@ -1542,7 +1542,7 @@
       "will be recording": "This puts us in the middle of the activity at a future moment. The studio booking fixes the date of the session."
     },
     "why": "The studio booking fixes the date of the session.",
-    "clue": "has booked a studio"
+    "clue": "booked"
   },
   {
     "id": "Present Continuous-2-7",
@@ -1569,7 +1569,7 @@
       "will be learning": "This puts us in the middle of the activity at a future moment. The twins already have places in tomorrow's class."
     },
     "why": "The twins already have places in tomorrow's class.",
-    "clue": "have signed up for a class"
+    "clue": "tomorrow evening"
   },
   {
     "id": "Present Continuous-2-8",
@@ -1596,7 +1596,7 @@
       "will be driving": "This puts us in the middle of the activity at a future moment. Joe has agreed to give the speaker a lift."
     },
     "why": "Joe has agreed to give the speaker a lift.",
-    "clue": "arranged a lift"
+    "clue": "arranged"
   },
   {
     "id": "Present Continuous-2-9",
@@ -1623,7 +1623,7 @@
       "will be showing": "This puts us in the middle of the activity at a future moment. Both sides have agreed on Thursday's visit."
     },
     "why": "Both sides have agreed on Thursday's visit.",
-    "clue": "has accepted the invitation"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-0-0",
@@ -1650,7 +1650,7 @@
       "will have been looking": "This measures the activity up to a point still in the future. The search began half an hour ago and continues now."
     },
     "why": "The search began half an hour ago and continues now.",
-    "clue": "for half an hour and I still can't find them"
+    "clue": "for half an hour"
   },
   {
     "id": "Present Perfect Continuous-0-1",
@@ -1677,7 +1677,7 @@
       "will you have been waiting": "This measures the activity up to a point still in the future. The question asks how much time has passed in the queue so far."
     },
     "why": "The question asks how much time has passed in the queue so far.",
-    "clue": "You're still miles from the front"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-0-2",
@@ -1704,7 +1704,7 @@
       "will have been writing": "This measures the activity up to a point still in the future. The report is still in progress after several hours."
     },
     "why": "The report is still in progress after several hours.",
-    "clue": "since breakfast and she's only halfway through",
+    "clue": "since breakfast",
     "incorrect": [
       "is writing"
     ]
@@ -1734,7 +1734,7 @@
       "will have been climbing": "This measures the activity up to a point still in the future. The two hours measure an unfinished climb."
     },
     "why": "The two hours measure an unfinished climb.",
-    "clue": "for two hours and the summit is still far away"
+    "clue": "for two hours"
   },
   {
     "id": "Present Perfect Continuous-0-4",
@@ -1761,7 +1761,7 @@
       "will Omar have been practising": "This measures the activity up to a point still in the future. The question asks about the length of an ongoing practice session."
     },
     "why": "The question asks about the length of an ongoing practice session.",
-    "clue": "I can still hear him"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-0-5",
@@ -1788,7 +1788,7 @@
       "will have been digging": "This measures the activity up to a point still in the future. The activity started at noon and is still in progress."
     },
     "why": "The activity started at noon and is still in progress.",
-    "clue": "since noon. They're still hard at work",
+    "clue": "since noon",
     "incorrect": [
       "are digging"
     ]
@@ -1818,7 +1818,7 @@
       "will have been raining": "This measures the activity up to a point still in the future. The weather has continued without interruption up to now."
     },
     "why": "The weather has continued without interruption up to now.",
-    "clue": "for three days without a break"
+    "clue": "for three days"
   },
   {
     "id": "Present Perfect Continuous-0-7",
@@ -1845,7 +1845,7 @@
       "will have been staring": "This measures the activity up to a point still in the future. The speaker stresses the time spent in front of the screen so far."
     },
     "why": "The speaker stresses the time spent in front of the screen so far.",
-    "clue": "all morning and I'm still on page two"
+    "clue": "all morning"
   },
   {
     "id": "Present Perfect Continuous-0-8",
@@ -1872,7 +1872,7 @@
       "will have been working": "This measures the activity up to a point still in the future. The repair began at eight and remains unfinished."
     },
     "why": "The repair began at eight and remains unfinished.",
-    "clue": "since eight and still needs another hour",
+    "clue": "since eight",
     "incorrect": [
       "is working"
     ]
@@ -1902,7 +1902,7 @@
       "will they have been arguing": "This measures the activity up to a point still in the future. The discussion is still audible and its duration is the focus."
     },
     "why": "The discussion is still audible and its duration is the focus.",
-    "clue": "I can hear them from here"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-1-0",
@@ -1956,7 +1956,7 @@
       "will have been swimming": "This measures the activity up to a point still in the future. The wet hair and chlorine smell are fresh signs of time in the pool."
     },
     "why": "The wet hair and chlorine smell are fresh signs of time in the pool.",
-    "clue": "wet and I smell of chlorine"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-1-2",
@@ -1983,7 +1983,7 @@
       "will have been painting": "This measures the activity up to a point still in the future. The fresh marks link Dan's shirt to the fence job."
     },
     "why": "The fresh marks link Dan's shirt to the fence job.",
-    "clue": "green marks on Dan's shirt"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-1-3",
@@ -2037,7 +2037,7 @@
       "Will you have been crying": "This measures the activity up to a point still in the future. The visible tears prompt a question about recent activity."
     },
     "why": "The visible tears prompt a question about recent activity.",
-    "clue": "eyes are red and your cheeks are wet"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-1-5",
@@ -2064,7 +2064,7 @@
       "will have been sitting": "This measures the activity up to a point still in the future. The smell on our clothes is a trace of time by the fire."
     },
     "why": "The smell on our clothes is a trace of time by the fire.",
-    "clue": "smell of wood smoke"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-1-6",
@@ -2091,7 +2091,7 @@
       "Will the dog have been digging": "This measures the activity up to a point still in the future. The soil indoors suggests a recent activity outside."
     },
     "why": "The soil indoors suggests a recent activity outside.",
-    "clue": "soil all over the carpet"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-1-7",
@@ -2118,7 +2118,7 @@
       "will have been picking": "This measures the activity up to a point still in the future. The berry stains are still visible on the speaker's hands."
     },
     "why": "The berry stains are still visible on the speaker's hands.",
-    "clue": "fingers are purple"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-1-8",
@@ -2145,7 +2145,7 @@
       "will have been cheering": "This measures the activity up to a point still in the future. Her weak voice is a consequence of recent loud support."
     },
     "why": "Her weak voice is a consequence of recent loud support.",
-    "clue": "voice is almost gone"
+    "clue": null
   },
   {
     "id": "Present Perfect Continuous-1-9",
@@ -2172,7 +2172,7 @@
       "will you have been cooking": "This measures the activity up to a point still in the future. The lingering smell prompts a question about recent work in the kitchen."
     },
     "why": "The lingering smell prompts a question about recent work in the kitchen.",
-    "clue": "smells of garlic"
+    "clue": null
   },
   {
     "id": "Present Perfect-0-0",
@@ -2388,7 +2388,7 @@
       "will ever have slept": "This looks ahead to a deadline and treats the result as already achieved by then. Both people lack camping experience so far."
     },
     "why": "Both people lack camping experience so far.",
-    "clue": "before"
+    "clue": null
   },
   {
     "id": "Present Perfect-0-8",
@@ -2469,7 +2469,7 @@
       "will have lost": "This looks ahead to a deadline and treats the result as already achieved by then. The glasses are still missing."
     },
     "why": "The glasses are still missing.",
-    "clue": "I can't read the menu"
+    "clue": null
   },
   {
     "id": "Present Perfect-1-1",
@@ -2496,7 +2496,7 @@
       "will have moved": "This looks ahead to a deadline and treats the result as already achieved by then. The sofa's new position blocks the door."
     },
     "why": "The sofa's new position blocks the door.",
-    "clue": "Now the door won't open fully"
+    "clue": null
   },
   {
     "id": "Present Perfect-1-2",
@@ -2523,7 +2523,7 @@
       "will have run": "This looks ahead to a deadline and treats the result as already achieved by then. There is no milk left now."
     },
     "why": "There is no milk left now.",
-    "clue": "Can you buy some"
+    "clue": null
   },
   {
     "id": "Present Perfect-1-3",
@@ -2550,7 +2550,7 @@
       "will have broken": "This looks ahead to a deadline and treats the result as already achieved by then. The injury limits what Nina can do today."
     },
     "why": "The injury limits what Nina can do today.",
-    "clue": "she can't play tennis today"
+    "clue": null
   },
   {
     "id": "Present Perfect-1-4",
@@ -2577,7 +2577,7 @@
       "will have eaten": "This looks ahead to a deadline and treats the result as already achieved by then. The empty tin shows the result."
     },
     "why": "The empty tin shows the result.",
-    "clue": "The tin is empty"
+    "clue": null
   },
   {
     "id": "Present Perfect-1-5",
@@ -2604,7 +2604,7 @@
       "will have forgotten": "This looks ahead to a deadline and treats the result as already achieved by then. The speaker still cannot remember the password."
     },
     "why": "The speaker still cannot remember the password.",
-    "clue": "I'm locked out of my account"
+    "clue": null
   },
   {
     "id": "Present Perfect-1-6",
@@ -2631,7 +2631,7 @@
       "will have risen": "This looks ahead to a deadline and treats the result as already achieved by then. The current water level makes crossing impossible."
     },
     "why": "The current water level makes crossing impossible.",
-    "clue": "We can't cross now"
+    "clue": null
   },
   {
     "id": "Present Perfect-1-7",
@@ -2658,7 +2658,7 @@
       "will have left": "This looks ahead to a deadline and treats the result as already achieved by then. The phone is still in the car."
     },
     "why": "The phone is still in the car.",
-    "clue": "I can hear it ringing"
+    "clue": null
   },
   {
     "id": "Present Perfect-1-8",
@@ -2685,7 +2685,7 @@
       "will have damaged": "This looks ahead to a deadline and treats the result as already achieved by then. The roof now lets water through."
     },
     "why": "The roof now lets water through.",
-    "clue": "rain is coming into the kitchen"
+    "clue": null
   },
   {
     "id": "Present Perfect-1-9",
@@ -2712,7 +2712,7 @@
       "will have fixed": "This looks ahead to a deadline and treats the result as already achieved by then. The repair makes the bike usable now."
     },
     "why": "The repair makes the bike usable now.",
-    "clue": "safe to ride again"
+    "clue": null
   },
   {
     "id": "Present Perfect-2-0",
@@ -2847,7 +2847,7 @@
       "will have loved": "This looks ahead to a deadline and treats the result as already achieved by then. Her interest began at the concert and remains strong."
     },
     "why": "Her interest began at the concert and remains strong.",
-    "clue": "ever since her first concert"
+    "clue": "ever since"
   },
   {
     "id": "Present Perfect-2-5",
@@ -2955,7 +2955,7 @@
       "will have trusted": "This looks ahead to a deadline and treats the result as already achieved by then. Their confidence in us continues today."
     },
     "why": "Their confidence in us continues today.",
-    "clue": "for years and still call us"
+    "clue": "for years"
   },
   {
     "id": "Present Perfect-2-9",
@@ -3144,7 +3144,7 @@
       "will have scored": "This looks ahead to a deadline and treats the result as already achieved by then. The match still has a second half."
     },
     "why": "The match still has a second half.",
-    "clue": "so far in this match"
+    "clue": "so far"
   },
   {
     "id": "Present Perfect-3-6",
@@ -3198,7 +3198,7 @@
       "will have spent": "This looks ahead to a deadline and treats the result as already achieved by then. The amount covers the trip up to now."
     },
     "why": "The amount covers the trip up to now.",
-    "clue": "two weeks of our trip left"
+    "clue": null
   },
   {
     "id": "Present Perfect-3-8",
@@ -3252,7 +3252,7 @@
       "will you have learnt": "This looks ahead to a deadline and treats the result as already achieved by then. The question covers the course up to this point."
     },
     "why": "The question covers the course up to this point.",
-    "clue": "halfway through the course"
+    "clue": "halfway through"
   },
   {
     "id": "Present Perfect-4-0",
@@ -3576,7 +3576,7 @@
       "will have escaped": "This looks ahead to a deadline and treats the result as already achieved by then. Two separate escapes fall between the move and today."
     },
     "why": "Two separate escapes fall between the move and today.",
-    "clue": "twice since we moved here"
+    "clue": "since we moved here"
   },
   {
     "id": "Present Perfect-5-2",
@@ -3657,7 +3657,7 @@
       "will have gone": "This looks ahead to a deadline and treats the result as already achieved by then. The count covers repeated sounds in the hour leading up to now."
     },
     "why": "The count covers repeated sounds in the hour leading up to now.",
-    "clue": "five times in the last hour"
+    "clue": "in the last hour"
   },
   {
     "id": "Present Perfect-5-5",
@@ -3684,7 +3684,7 @@
       "will have invited": "This looks ahead to a deadline and treats the result as already achieved by then. The invitations came on different occasions after my arrival."
     },
     "why": "The invitations came on different occasions after my arrival.",
-    "clue": "several times since I arrived"
+    "clue": "since I arrived"
   },
   {
     "id": "Present Perfect-5-6",
@@ -3711,7 +3711,7 @@
       "will have stopped": "This looks ahead to a deadline and treats the result as already achieved by then. The current problem brings today's total to three."
     },
     "why": "The current problem brings today's total to three.",
-    "clue": "This is the third time"
+    "clue": "the third time"
   },
   {
     "id": "Present Perfect-5-7",
@@ -3765,7 +3765,7 @@
       "will have asked": "This looks ahead to a deadline and treats the result as already achieved by then. The same question keeps coming up."
     },
     "why": "The same question keeps coming up.",
-    "clue": "at least six times since breakfast"
+    "clue": "since breakfast"
   },
   {
     "id": "Present Perfect-5-9",
@@ -3792,7 +3792,7 @@
       "will have made": "This looks ahead to a deadline and treats the result as already achieved by then. The speaker counts separate attempts over a period reaching the present."
     },
     "why": "The speaker counts separate attempts over a period reaching the present.",
-    "clue": "dozens of times over the years"
+    "clue": "over the years"
   },
   {
     "id": "Present Perfect-6-0",
@@ -3819,7 +3819,7 @@
       "drive": "This presents the action as a regular pattern or a general fact. The driver has no earlier experience on this side of the road."
     },
     "why": "The driver has no earlier experience on this side of the road.",
-    "clue": "This is the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-6-1",
@@ -3846,7 +3846,7 @@
       "wear": "This presents the action as a regular pattern or a general fact. The question checks whether today's experience is new to you."
     },
     "why": "The question checks whether today's experience is new to you.",
-    "clue": "Is this the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-6-2",
@@ -3873,7 +3873,7 @@
       "takes": "This presents the action as a regular pattern or a general fact. The family is witnessing a new milestone."
     },
     "why": "The family is witnessing a new milestone.",
-    "clue": "It's the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-6-3",
@@ -3900,7 +3900,7 @@
       "stay": "This presents the action as a regular pattern or a general fact. The guests are experiencing life on a boat for the first time."
     },
     "why": "The guests are experiencing life on a boat for the first time.",
-    "clue": "This is the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-6-4",
@@ -3927,7 +3927,7 @@
       "cooks": "This presents the action as a regular pattern or a general fact. Omar has only prepared smaller meals before."
     },
     "why": "Omar has only prepared smaller meals before.",
-    "clue": "It's the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-6-5",
@@ -3954,7 +3954,7 @@
       "see": "This presents the action as a regular pattern or a general fact. The view is completely new to them."
     },
     "why": "The view is completely new to them.",
-    "clue": "This is the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-6-6",
@@ -3981,7 +3981,7 @@
       "gives": "This presents the action as a regular pattern or a general fact. The question asks whether Mia has any earlier experience speaking publicly in English."
     },
     "why": "The question asks whether Mia has any earlier experience speaking publicly in English.",
-    "clue": "Is this the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-6-7",
@@ -4008,7 +4008,7 @@
       "hold": "This presents the action as a regular pattern or a general fact. The speaker is new to carrying such a young baby."
     },
     "why": "The speaker is new to carrying such a young baby.",
-    "clue": "It's the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-6-8",
@@ -4035,7 +4035,7 @@
       "performs": "This presents the action as a regular pattern or a general fact. All earlier shows were indoors."
     },
     "why": "All earlier shows were indoors.",
-    "clue": "This is the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-6-9",
@@ -4062,7 +4062,7 @@
       "beat": "This presents the action as a regular pattern or a general fact. Today's win is your first against this opponent."
     },
     "why": "Today's win is your first against this opponent.",
-    "clue": "It's the first time"
+    "clue": "the first time"
   },
   {
     "id": "Present Perfect-7-0",
@@ -4089,7 +4089,7 @@
       "will have won": "This looks ahead to a deadline and treats the result as already achieved by then. The titles are part of Rosa's record to date."
     },
     "why": "The titles are part of Rosa's record to date.",
-    "clue": "three national titles so far"
+    "clue": "so far"
   },
   {
     "id": "Present Perfect-7-1",
@@ -4116,7 +4116,7 @@
       "will have raised": "This looks ahead to a deadline and treats the result as already achieved by then. The campaign now has the full amount it needs."
     },
     "why": "The campaign now has the full amount it needs.",
-    "clue": "We've reached our target"
+    "clue": null
   },
   {
     "id": "Present Perfect-7-2",
@@ -4143,7 +4143,7 @@
       "will finally have passed": "This looks ahead to a deadline and treats the result as already achieved by then. The speaker is celebrating a goal reached after months of effort."
     },
     "why": "The speaker is celebrating a goal reached after months of effort.",
-    "clue": "I can drive alone now"
+    "clue": null
   },
   {
     "id": "Present Perfect-7-3",
@@ -4170,7 +4170,7 @@
       "will have reduced": "This looks ahead to a deadline and treats the result as already achieved by then. The figure measures the team's progress to date."
     },
     "why": "The figure measures the team's progress to date.",
-    "clue": "by 30% since the project began"
+    "clue": "since the project began"
   },
   {
     "id": "Present Perfect-7-4",
@@ -4197,7 +4197,7 @@
       "will you have achieved": "This looks ahead to a deadline and treats the result as already achieved by then. The question asks about successes during your time as captain up to now."
     },
     "why": "The question asks about successes during your time as captain up to now.",
-    "clue": "so far as team captain"
+    "clue": "so far"
   },
   {
     "id": "Present Perfect-7-5",
@@ -4224,7 +4224,7 @@
       "will have found": "This looks ahead to a deadline and treats the result as already achieved by then. The total shows the centre's success over its lifetime so far."
     },
     "why": "The total shows the centre's success over its lifetime so far.",
-    "clue": "over 500 dogs since it opened"
+    "clue": "since it opened"
   },
   {
     "id": "Present Perfect-7-6",
@@ -4251,7 +4251,7 @@
       "will finally have qualified": "This looks ahead to a deadline and treats the result as already achieved by then. Dan now meets a goal he worked towards for years."
     },
     "why": "Dan now meets a goal he worked towards for years.",
-    "clue": "His name is on the list"
+    "clue": null
   },
   {
     "id": "Present Perfect-7-7",
@@ -4278,7 +4278,7 @@
       "will have completed": "This looks ahead to a deadline and treats the result as already achieved by then. The certificate marks the successful end of the course."
     },
     "why": "The certificate marks the successful end of the course.",
-    "clue": "My certificate is ready"
+    "clue": null
   },
   {
     "id": "Present Perfect-7-8",
@@ -4305,7 +4305,7 @@
       "will have reached": "This looks ahead to a deadline and treats the result as already achieved by then. The planting target is now a confirmed success."
     },
     "why": "The planting target is now a confirmed success.",
-    "clue": "its goal of planting 10,000 trees"
+    "clue": null
   },
   {
     "id": "Present Perfect-7-9",
@@ -4332,7 +4332,7 @@
       "will have climbed": "This looks ahead to a deadline and treats the result as already achieved by then. The full set of peaks is a career achievement they can claim today."
     },
     "why": "The full set of peaks is a career achievement they can claim today.",
-    "clue": "So far in their careers"
+    "clue": "So far"
   },
   {
     "id": "Past Simple-0-0",
@@ -4665,7 +4665,7 @@
       "will push": "This sounds like a prediction or a decision about what happens next. Opening the gate came between unlocking it and waving."
     },
     "why": "Opening the gate came between unlocking it and waving.",
-    "clue": "unlocked the gate"
+    "clue": null
   },
   {
     "id": "Past Simple-1-1",
@@ -4692,7 +4692,7 @@
       "will write": "This sounds like a prediction or a decision about what happens next. The message came after the choice and before posting."
     },
     "why": "The message came after the choice and before posting.",
-    "clue": "and posted it"
+    "clue": null
   },
   {
     "id": "Past Simple-1-2",
@@ -4719,7 +4719,7 @@
       "will find": "This sounds like a prediction or a decision about what happens next. Locating the seats was the next step after boarding."
     },
     "why": "Locating the seats was the next step after boarding.",
-    "clue": "and sat down"
+    "clue": null
   },
   {
     "id": "Past Simple-1-3",
@@ -4746,7 +4746,7 @@
       "will switch": "This sounds like a prediction or a decision about what happens next. The engine went off between stopping and getting out."
     },
     "why": "The engine went off between stopping and getting out.",
-    "clue": "and got out"
+    "clue": null
   },
   {
     "id": "Past Simple-1-4",
@@ -4773,7 +4773,7 @@
       "will run": "This sounds like a prediction or a decision about what happens next. The chase followed the sighting."
     },
     "why": "The chase followed the sighting.",
-    "clue": "and disappeared"
+    "clue": null
   },
   {
     "id": "Past Simple-1-5",
@@ -4800,7 +4800,7 @@
       "will announce": "This sounds like a prediction or a decision about what happens next. The announcement followed the count."
     },
     "why": "The announcement followed the count.",
-    "clue": "and closed the meeting"
+    "clue": null
   },
   {
     "id": "Past Simple-1-6",
@@ -4827,7 +4827,7 @@
       "will add": "This sounds like a prediction or a decision about what happens next. The salt went in just before stirring."
     },
     "why": "The salt went in just before stirring.",
-    "clue": "and stirred the soup"
+    "clue": null
   },
   {
     "id": "Past Simple-1-7",
@@ -4854,7 +4854,7 @@
       "will say": "This sounds like a prediction or a decision about what happens next. The greeting came between answering and listening."
     },
     "why": "The greeting came between answering and listening.",
-    "clue": "and listened"
+    "clue": null
   },
   {
     "id": "Past Simple-1-8",
@@ -4881,7 +4881,7 @@
       "will sign": "This sounds like a prediction or a decision about what happens next. The signature was the middle step."
     },
     "why": "The signature was the middle step.",
-    "clue": "and handed it in"
+    "clue": null
   },
   {
     "id": "Past Simple-1-9",
@@ -4908,7 +4908,7 @@
       "will fall": "This sounds like a prediction or a decision about what happens next. Silence followed darkness and preceded the film."
     },
     "why": "Silence followed darkness and preceded the film.",
-    "clue": "and the film began"
+    "clue": null
   },
   {
     "id": "Past Simple-2-0",
@@ -4962,7 +4962,7 @@
       "are eating": "This invites us to picture the activity under way now or as a current arrangement. Friday meals were a weekly habit during that year."
     },
     "why": "Friday meals were a weekly habit during that year.",
-    "clue": "During their year in Rome"
+    "clue": null
   },
   {
     "id": "Past Simple-2-2",
@@ -4989,7 +4989,7 @@
       "is washing": "This invites us to picture the activity under way now or as a current arrangement. The weekend job was part of his student routine."
     },
     "why": "The weekend job was part of his student routine.",
-    "clue": "When Dad was a student"
+    "clue": null
   },
   {
     "id": "Past Simple-2-3",
@@ -5016,7 +5016,7 @@
       "are feeding": "This invites us to picture the activity under way now or as a current arrangement. The winter routine belonged to the old flat."
     },
     "why": "The winter routine belonged to the old flat.",
-    "clue": "At our old flat"
+    "clue": null
   },
   {
     "id": "Past Simple-2-4",
@@ -5043,7 +5043,7 @@
       "Are you playing": "The time in this sentence is already past. To use this form you would need to change the time reference as well. The question asks about a repeated camp activity."
     },
     "why": "The question asks about a repeated camp activity.",
-    "clue": "every evening at summer camp last year",
+    "clue": "last year",
     "incorrect": [
       "Do you play",
       "Will you play",
@@ -5129,7 +5129,7 @@
       "is telling": "This invites us to picture the activity under way now or as a current arrangement. Bedtime stories were a childhood habit."
     },
     "why": "Bedtime stories were a childhood habit.",
-    "clue": "When we were little"
+    "clue": null
   },
   {
     "id": "Past Simple-2-8",
@@ -5241,7 +5241,7 @@
       "will be rehearsing": "The time in this sentence is already past. To use this form you would need to change the time reference as well. The rehearsal was underway at eight."
     },
     "why": "The rehearsal was underway at eight.",
-    "clue": "We still had ten minutes left",
+    "clue": "At eight last night",
     "incorrect": [
       "are rehearsing",
       "will be rehearsing"
@@ -5272,7 +5272,7 @@
       "will you be doing": "The time in this sentence is already past. To use this form you would need to change the time reference as well. The question asks about an activity underway at that instant."
     },
     "why": "The question asks about an activity underway at that instant.",
-    "clue": "at the exact moment of the eclipse yesterday",
+    "clue": "yesterday",
     "incorrect": [
       "are you doing",
       "will you be doing"
@@ -5388,7 +5388,7 @@
       "will be heading": "The time in this sentence is already past. To use this form you would need to change the time reference as well. The return journey was underway at dawn."
     },
     "why": "The return journey was underway at dawn.",
-    "clue": "They were still miles away",
+    "clue": "At dawn yesterday",
     "incorrect": [
       "are heading",
       "will be heading"
@@ -5504,7 +5504,7 @@
       "will be chopping": "This puts us in the middle of the activity at a future moment. The bell interrupted the kitchen task."
     },
     "why": "The bell interrupted the kitchen task.",
-    "clue": "when the doorbell rang halfway through"
+    "clue": null
   },
   {
     "id": "Past Continuous-1-1",
@@ -5531,7 +5531,7 @@
       "will be crossing": "This puts us in the middle of the activity at a future moment. The gust came during the crossing."
     },
     "why": "The gust came during the crossing.",
-    "clue": "when a gust blew my hat away"
+    "clue": null
   },
   {
     "id": "Past Continuous-1-2",
@@ -5558,7 +5558,7 @@
       "will be giving": "This puts us in the middle of the activity at a future moment. The failure interrupted her talk."
     },
     "why": "The failure interrupted her talk.",
-    "clue": "when the microphone suddenly failed"
+    "clue": null
   },
   {
     "id": "Past Continuous-1-3",
@@ -5585,7 +5585,7 @@
       "will be building": "This puts us in the middle of the activity at a future moment. The wave destroyed their work in progress."
     },
     "why": "The wave destroyed their work in progress.",
-    "clue": "when a wave washed it away"
+    "clue": null
   },
   {
     "id": "Past Continuous-1-4",
@@ -5612,7 +5612,7 @@
       "will be shaving": "This puts us in the middle of the activity at a future moment. The blackout interrupted his morning routine."
     },
     "why": "The blackout interrupted his morning routine.",
-    "clue": "when the lights went out"
+    "clue": null
   },
   {
     "id": "Past Continuous-1-5",
@@ -5639,7 +5639,7 @@
       "will be explaining": "This puts us in the middle of the activity at a future moment. The alarm interrupted the explanation."
     },
     "why": "The alarm interrupted the explanation.",
-    "clue": "when the fire alarm cut you off"
+    "clue": null
   },
   {
     "id": "Past Continuous-1-6",
@@ -5666,7 +5666,7 @@
       "will be falling": "This puts us in the middle of the activity at a future moment. The snowfall sets the scene for the arrival."
     },
     "why": "The snowfall sets the scene for the arrival.",
-    "clue": "when the rescue team arrived"
+    "clue": null
   },
   {
     "id": "Past Continuous-1-7",
@@ -5693,7 +5693,7 @@
       "will be driving": "This puts us in the middle of the activity at a future moment. The call ended during the trip through the tunnel."
     },
     "why": "The call ended during the trip through the tunnel.",
-    "clue": "when the call dropped"
+    "clue": null
   },
   {
     "id": "Past Continuous-1-8",
@@ -5720,7 +5720,7 @@
       "will be trying": "This puts us in the middle of the activity at a future moment. The knock came during the fitting."
     },
     "why": "The knock came during the fitting.",
-    "clue": "when the shop assistant knocked"
+    "clue": null
   },
   {
     "id": "Past Continuous-1-9",
@@ -5747,7 +5747,7 @@
       "will be singing": "This puts us in the middle of the activity at a future moment. The bird appeared midway through the song."
     },
     "why": "The bird appeared midway through the song.",
-    "clue": "when a bird flew into the hall"
+    "clue": null
   },
   {
     "id": "Past Continuous-2-0",
@@ -5774,7 +5774,7 @@
       "will be slicing": "This puts us in the middle of the activity at a future moment. Both kitchen tasks were underway together."
     },
     "why": "Both kitchen tasks were underway together.",
-    "clue": "While I was peeling potatoes"
+    "clue": "While"
   },
   {
     "id": "Past Continuous-2-1",
@@ -5801,7 +5801,7 @@
       "will be drawing": "This puts us in the middle of the activity at a future moment. The drawings took shape during the reading."
     },
     "why": "The drawings took shape during the reading.",
-    "clue": "while their mother was reading aloud"
+    "clue": "while"
   },
   {
     "id": "Past Continuous-2-2",
@@ -5828,7 +5828,7 @@
       "will be collecting": "This puts us in the middle of the activity at a future moment. Both campsite jobs took place in parallel."
     },
     "why": "Both campsite jobs took place in parallel.",
-    "clue": "While we were setting up the tent"
+    "clue": "While"
   },
   {
     "id": "Past Continuous-2-3",
@@ -5855,7 +5855,7 @@
       "will be checking": "This puts us in the middle of the activity at a future moment. The two entrance duties overlapped."
     },
     "why": "The two entrance duties overlapped.",
-    "clue": "while Leo was showing guests to their seats"
+    "clue": "while"
   },
   {
     "id": "Past Continuous-2-4",
@@ -5882,7 +5882,7 @@
       "will be dancing": "This puts us in the middle of the activity at a future moment. The dancing continued alongside the music."
     },
     "why": "The dancing continued alongside the music.",
-    "clue": "As the band was playing"
+    "clue": null
   },
   {
     "id": "Past Continuous-2-5",
@@ -5909,7 +5909,7 @@
       "will be wrapping": "This puts us in the middle of the activity at a future moment. Both packing tasks were in progress together."
     },
     "why": "Both packing tasks were in progress together.",
-    "clue": "While Sara was packing boxes"
+    "clue": "While"
   },
   {
     "id": "Past Continuous-2-6",
@@ -5936,7 +5936,7 @@
       "will be watering": "This puts us in the middle of the activity at a future moment. The two garden jobs overlapped."
     },
     "why": "The two garden jobs overlapped.",
-    "clue": "while I was cutting the grass"
+    "clue": "while"
   },
   {
     "id": "Past Continuous-2-7",
@@ -5963,7 +5963,7 @@
       "will be interviewing": "This puts us in the middle of the activity at a future moment. The interview and warm-up were happening together."
     },
     "why": "The interview and warm-up were happening together.",
-    "clue": "While the athletes were warming up"
+    "clue": "While"
   },
   {
     "id": "Past Continuous-2-8",
@@ -5990,7 +5990,7 @@
       "will be taking": "This puts us in the middle of the activity at a future moment. The notes followed the discussion as it unfolded."
     },
     "why": "The notes followed the discussion as it unfolded.",
-    "clue": "while we were discussing the budget"
+    "clue": "while"
   },
   {
     "id": "Past Continuous-2-9",
@@ -6017,7 +6017,7 @@
       "will be sketching": "This puts us in the middle of the activity at a future moment. Both riverside activities were underway together."
     },
     "why": "Both riverside activities were underway together.",
-    "clue": "While you were fishing"
+    "clue": "While"
   },
   {
     "id": "Past Perfect-0-0",
@@ -6044,7 +6044,7 @@
       "will already have gone": "This would work if the point we were counting up to were still ahead of us. The last loaf was gone before our arrival."
     },
     "why": "The last loaf was gone before our arrival.",
-    "clue": "By the time we reached the bakery"
+    "clue": "By the time"
   },
   {
     "id": "Past Perfect-0-1",
@@ -6071,7 +6071,7 @@
       "will have escaped": "This would work if the point we were counting up to were still ahead of us. The escape came before the discovery."
     },
     "why": "The escape came before the discovery.",
-    "clue": "When I opened the cage, I discovered"
+    "clue": null
   },
   {
     "id": "Past Perfect-0-2",
@@ -6098,7 +6098,7 @@
       "will have finished": "This would work if the point we were counting up to were still ahead of us. The warm-up was complete before the referee arrived."
     },
     "why": "The warm-up was complete before the referee arrived.",
-    "clue": "By the time the referee arrived"
+    "clue": "By the time"
   },
   {
     "id": "Past Perfect-0-3",
@@ -6152,7 +6152,7 @@
       "will already have sent": "This would work if the point we were counting up to were still ahead of us. The invitation went out before my check."
     },
     "why": "The invitation went out before my check.",
-    "clue": "By the time I checked my inbox"
+    "clue": "By the time"
   },
   {
     "id": "Past Perfect-0-5",
@@ -6179,7 +6179,7 @@
       "will have covered": "This would work if the point we were counting up to were still ahead of us. The path was already underwater on our return."
     },
     "why": "The path was already underwater on our return.",
-    "clue": "by the time we got back"
+    "clue": "by the time"
   },
   {
     "id": "Past Perfect-0-6",
@@ -6206,7 +6206,7 @@
       "Will the show have begun": "This would work if the point we were counting up to were still ahead of us. The question looks back from the moment you sat down."
     },
     "why": "The question looks back from the moment you sat down.",
-    "clue": "by the time you found your seat"
+    "clue": "by the time"
   },
   {
     "id": "Past Perfect-0-7",
@@ -6260,7 +6260,7 @@
       "will have moved": "This would work if the point we were counting up to were still ahead of us. The chairs were upstairs before we noticed."
     },
     "why": "The chairs were upstairs before we noticed.",
-    "clue": "When the guests arrived, we found"
+    "clue": null
   },
   {
     "id": "Past Perfect-0-9",
@@ -6287,7 +6287,7 @@
       "will have taken": "This would work if the point we were counting up to were still ahead of us. The others chose the stairs before the lift arrived."
     },
     "why": "The others chose the stairs before the lift arrived.",
-    "clue": "By the time the lift reached our floor"
+    "clue": "By the time"
   },
   {
     "id": "Past Perfect-1-0",
@@ -6314,7 +6314,7 @@
       "will have left": "This would work if the point we were counting up to were still ahead of us. The earlier mistake explains why the bike stayed locked."
     },
     "why": "The earlier mistake explains why the bike stayed locked.",
-    "clue": "couldn't unlock the bike because"
+    "clue": null
   },
   {
     "id": "Past Perfect-1-1",
@@ -6341,7 +6341,7 @@
       "will have grown": "This would work if the point we were counting up to were still ahead of us. The earlier change explains the poor fit."
     },
     "why": "The earlier change explains the poor fit.",
-    "clue": "shoes felt tight because"
+    "clue": null
   },
   {
     "id": "Past Perfect-1-2",
@@ -6368,7 +6368,7 @@
       "will have blown": "This would work if the point we were counting up to were still ahead of us. The missing sign explains our later confusion."
     },
     "why": "The missing sign explains our later confusion.",
-    "clue": "got lost because"
+    "clue": null
   },
   {
     "id": "Past Perfect-1-3",
@@ -6395,7 +6395,7 @@
       "will have deleted": "This would work if the point we were counting up to were still ahead of us. The earlier deletion made the video unavailable."
     },
     "why": "The earlier deletion made the video unavailable.",
-    "clue": "couldn't show us the video because"
+    "clue": null
   },
   {
     "id": "Past Perfect-1-4",
@@ -6422,7 +6422,7 @@
       "will have skipped": "This would work if the point we were counting up to were still ahead of us. The missed meal explains their hunger."
     },
     "why": "The missed meal explains their hunger.",
-    "clue": "were hungry at ten because"
+    "clue": null
   },
   {
     "id": "Past Perfect-1-5",
@@ -6476,7 +6476,7 @@
       "will have taught": "This would work if the point we were counting up to were still ahead of us. The childhood lesson explains my later recognition."
     },
     "why": "The childhood lesson explains my later recognition.",
-    "clue": "recognised the tune because"
+    "clue": null
   },
   {
     "id": "Past Perfect-1-7",
@@ -6503,7 +6503,7 @@
       "will have missed": "This would work if the point we were counting up to were still ahead of us. The deadline passed before the attempt to enter."
     },
     "why": "The deadline passed before the attempt to enter.",
-    "clue": "couldn't enter the race because"
+    "clue": null
   },
   {
     "id": "Past Perfect-1-8",
@@ -6530,7 +6530,7 @@
       "will have used": "This would work if the point we were counting up to were still ahead of us. An earlier choice of ingredient explains the taste."
     },
     "why": "An earlier choice of ingredient explains the taste.",
-    "clue": "tasted odd because"
+    "clue": null
   },
   {
     "id": "Past Perfect-1-9",
@@ -6557,7 +6557,7 @@
       "will have reserved": "This would work if the point we were counting up to were still ahead of us. The earlier bookings explain the lack of seats."
     },
     "why": "The earlier bookings explain the lack of seats.",
-    "clue": "had nowhere to sit because"
+    "clue": null
   },
   {
     "id": "Past Perfect-2-0",
@@ -6584,7 +6584,7 @@
       "never sees": "This presents the action as a regular pattern or a general fact. The trip marks the limit of her previous experience."
     },
     "why": "The trip marks the limit of her previous experience.",
-    "clue": "Before her trip to Peru"
+    "clue": null
   },
   {
     "id": "Past Perfect-2-1",
@@ -6611,7 +6611,7 @@
       "perform": "This presents the action as a regular pattern or a general fact. The count covers my life up to age twelve."
     },
     "why": "The count covers my life up to age twelve.",
-    "clue": "By the age of twelve"
+    "clue": null
   },
   {
     "id": "Past Perfect-2-2",
@@ -6638,7 +6638,7 @@
       "hear": "This presents the action as a regular pattern or a general fact. The concert was a new experience for us then."
     },
     "why": "The concert was a new experience for us then.",
-    "clue": "That was the first time"
+    "clue": "the first time"
   },
   {
     "id": "Past Perfect-2-3",
@@ -6692,7 +6692,7 @@
       "never sleeps": "This presents the action as a regular pattern or a general fact. His first day at sea ends the period in question."
     },
     "why": "His first day at sea ends the period in question.",
-    "clue": "Until his first day at sea"
+    "clue": null
   },
   {
     "id": "Past Perfect-2-5",
@@ -6746,7 +6746,7 @@
       "ever eat": "This presents the action as a regular pattern or a general fact. The comparison includes all their meals up to then."
     },
     "why": "The comparison includes all their meals up to then.",
-    "clue": "It was the best meal"
+    "clue": null
   },
   {
     "id": "Past Perfect-2-7",
@@ -6800,7 +6800,7 @@
       "speak": "This presents the action as a regular pattern or a general fact. The count includes that speech and two earlier ones."
     },
     "why": "The count includes that speech and two earlier ones.",
-    "clue": "That was the third time"
+    "clue": "the third time"
   },
   {
     "id": "Past Perfect-2-9",
@@ -6854,7 +6854,7 @@
       "will have been hiking": "This measures the activity up to a point still in the future. Three hours measures the hike up to the stop."
     },
     "why": "Three hours measures the hike up to the stop.",
-    "clue": "for three hours when the fog forced us to stop"
+    "clue": "for three hours"
   },
   {
     "id": "Past Perfect Continuous-0-1",
@@ -6881,7 +6881,7 @@
       "will have been waiting": "This measures the activity up to a point still in the future. The wait stretches from seven to the arrival."
     },
     "why": "The wait stretches from seven to the arrival.",
-    "clue": "since seven when the bus finally came",
+    "clue": "since seven",
     "incorrect": [
       "was waiting"
     ]
@@ -6911,7 +6911,7 @@
       "will you have been studying": "This measures the activity up to a point still in the future. The question measures study time up to the move."
     },
     "why": "The question measures study time up to the move.",
-    "clue": "when you moved to Milan"
+    "clue": null
   },
   {
     "id": "Past Perfect Continuous-0-3",
@@ -6965,7 +6965,7 @@
       "will have been practising": "This measures the activity up to a point still in the future. The hour measures practice up to the break."
     },
     "why": "The hour measures practice up to the break.",
-    "clue": "for an hour when a string broke"
+    "clue": "for an hour"
   },
   {
     "id": "Past Perfect Continuous-0-5",
@@ -6992,7 +6992,7 @@
       "will have been searching": "This measures the activity up to a point still in the future. The search continued from dawn to the sighting."
     },
     "why": "The search continued from dawn to the sighting.",
-    "clue": "since dawn when they finally spotted the dog",
+    "clue": "since dawn",
     "incorrect": [
       "were searching"
     ]
@@ -7022,7 +7022,7 @@
       "will have been repairing": "This measures the activity up to a point still in the future. The short interval leads up to the hailstorm."
     },
     "why": "The short interval leads up to the hailstorm.",
-    "clue": "for barely ten minutes when it started to hail"
+    "clue": "for barely ten minutes"
   },
   {
     "id": "Past Perfect Continuous-0-7",
@@ -7049,7 +7049,7 @@
       "will have been holding": "This measures the activity up to a point still in the future. The twenty minutes end with the arrival of help."
     },
     "why": "The twenty minutes end with the arrival of help.",
-    "clue": "By the time help arrived"
+    "clue": "By the time"
   },
   {
     "id": "Past Perfect Continuous-0-8",
@@ -7076,7 +7076,7 @@
       "will have been begging": "This measures the activity up to a point still in the future. Months of repeated requests led up to the decision."
     },
     "why": "Months of repeated requests led up to the decision.",
-    "clue": "for months when their parents finally agreed"
+    "clue": "for months"
   },
   {
     "id": "Past Perfect Continuous-0-9",
@@ -7103,7 +7103,7 @@
       "will have been travelling": "This measures the activity up to a point still in the future. The duration covers the journey up to the border."
     },
     "why": "The duration covers the journey up to the border.",
-    "clue": "for two days straight when they reached the border"
+    "clue": "for two days"
   },
   {
     "id": "Past Perfect Continuous-1-0",
@@ -7130,7 +7130,7 @@
       "will have been crying": "This measures the activity up to a point still in the future. The tears were fresh signs of earlier distress."
     },
     "why": "The tears were fresh signs of earlier distress.",
-    "clue": "eyes were red and her cheeks were wet"
+    "clue": null
   },
   {
     "id": "Past Perfect Continuous-1-1",
@@ -7157,7 +7157,7 @@
       "will have been baking": "This measures the activity up to a point still in the future. The smell lingered after hours in the kitchen."
     },
     "why": "The smell lingered after hours in the kitchen.",
-    "clue": "could smell fresh bread"
+    "clue": null
   },
   {
     "id": "Past Perfect Continuous-1-2",
@@ -7184,7 +7184,7 @@
       "will have been gardening": "This measures the activity up to a point still in the future. The mud and weeds reveal the recent outdoor work."
     },
     "why": "The mud and weeds reveal the recent outdoor work.",
-    "clue": "knees were muddy"
+    "clue": null
   },
   {
     "id": "Past Perfect Continuous-1-3",
@@ -7211,7 +7211,7 @@
       "Will you have been running": "This measures the activity up to a point still in the future. Your breathing and shoes suggested recent exercise."
     },
     "why": "Your breathing and shoes suggested recent exercise.",
-    "clue": "were out of breath"
+    "clue": null
   },
   {
     "id": "Past Perfect Continuous-1-4",
@@ -7238,7 +7238,7 @@
       "will have been picking": "This measures the activity up to a point still in the future. The stains were traces of the afternoon's work."
     },
     "why": "The stains were traces of the afternoon's work.",
-    "clue": "fingers were stained blue"
+    "clue": null
   },
   {
     "id": "Past Perfect Continuous-1-5",
@@ -7265,7 +7265,7 @@
       "will have been boiling": "This measures the activity up to a point still in the future. The steam showed the effect of prolonged heating."
     },
     "why": "The steam showed the effect of prolonged heating.",
-    "clue": "were covered in steam"
+    "clue": "for ages"
   },
   {
     "id": "Past Perfect Continuous-1-6",
@@ -7292,7 +7292,7 @@
       "will have been sanding": "This measures the activity up to a point still in the future. The dust came from the recent work on the wood."
     },
     "why": "The dust came from the recent work on the wood.",
-    "clue": "sawdust in my hair"
+    "clue": null
   },
   {
     "id": "Past Perfect Continuous-1-7",
@@ -7319,7 +7319,7 @@
       "will have been cheering": "This measures the activity up to a point still in the future. Our weak voices showed the strain of hours in the crowd."
     },
     "why": "Our weak voices showed the strain of hours in the crowd.",
-    "clue": "voices were nearly gone"
+    "clue": "for hours"
   },
   {
     "id": "Past Perfect Continuous-1-8",
@@ -7346,7 +7346,7 @@
       "will have been painting": "This measures the activity up to a point still in the future. The wet paint revealed her recent activity."
     },
     "why": "The wet paint revealed her recent activity.",
-    "clue": "paint was still dripping"
+    "clue": null
   },
   {
     "id": "Past Perfect Continuous-1-9",
@@ -7373,7 +7373,7 @@
       "will have been cutting": "This measures the activity up to a point still in the future. The scraps showed what had kept the children busy."
     },
     "why": "The scraps showed what had kept the children busy.",
-    "clue": "was covered in tiny scraps of paper"
+    "clue": null
   },
   {
     "id": "Future Simple-0-0",
@@ -7670,7 +7670,7 @@
       "took": "This reports what happened in the past as a fact in its own right. The customer chooses a different dish on the spot."
     },
     "why": "The customer chooses a different dish on the spot.",
-    "clue": "Oh, the soup is sold out"
+    "clue": null
   },
   {
     "id": "Future Simple-1-1",
@@ -7697,7 +7697,7 @@
       "saw": "This reports what happened in the past as a fact in its own right. The speaker decides what to do on hearing a visitor."
     },
     "why": "The speaker decides what to do on hearing a visitor.",
-    "clue": "Someone's at the gate"
+    "clue": null
   },
   {
     "id": "Future Simple-1-2",
@@ -7724,7 +7724,7 @@
       "have read": "This takes stock of the result or experience as of today. The speaker offers help as soon as the problem comes up."
     },
     "why": "The speaker offers help as soon as the problem comes up.",
-    "clue": "You forgot your glasses"
+    "clue": null
   },
   {
     "id": "Future Simple-1-3",
@@ -7751,7 +7751,7 @@
       "caught": "This reports what happened in the past as a fact in its own right. The travellers choose a train after seeing the fare."
     },
     "why": "The travellers choose a train after seeing the fare.",
-    "clue": "Oh, there's a cheaper train"
+    "clue": null
   },
   {
     "id": "Future Simple-1-4",
@@ -7778,7 +7778,7 @@
       "came": "This reports what happened in the past as a fact in its own right. Seeing the queue leads to an immediate change of plan."
     },
     "why": "Seeing the queue leads to an immediate change of plan.",
-    "clue": "Look at the queue"
+    "clue": null
   },
   {
     "id": "Future Simple-1-5",
@@ -7832,7 +7832,7 @@
       "fetched": "This reports what happened in the past as a fact in its own right. The speaker spots a problem and immediately offers a solution."
     },
     "why": "The speaker spots a problem and immediately offers a solution.",
-    "clue": "Oh, we're one chair short"
+    "clue": null
   },
   {
     "id": "Future Simple-1-7",
@@ -7859,7 +7859,7 @@
       "bought": "This reports what happened in the past as a fact in its own right. The shopper makes a choice after hearing the price."
     },
     "why": "The shopper makes a choice after hearing the price.",
-    "clue": "All right"
+    "clue": null
   },
   {
     "id": "Future Simple-1-8",
@@ -7913,7 +7913,7 @@
       "sent": "This reports what happened in the past as a fact in its own right. The speaker decides how to fix a mistake just noticed."
     },
     "why": "The speaker decides how to fix a mistake just noticed.",
-    "clue": "Oops, I sent the wrong map"
+    "clue": null
   },
   {
     "id": "Future Simple-2-0",
@@ -7994,7 +7994,7 @@
       "covered": "This reports what happened in the past as a fact in its own right. The speakers commit to paying the bill."
     },
     "why": "The speakers commit to paying the bill.",
-    "clue": "We give you our word"
+    "clue": null
   },
   {
     "id": "Future Simple-2-3",
@@ -8156,7 +8156,7 @@
       "replaced": "This reports what happened in the past as a fact in its own right. The builders guarantee the customer a free repair."
     },
     "why": "The builders guarantee the customer a free repair.",
-    "clue": "You have our word"
+    "clue": null
   },
   {
     "id": "Future Simple-2-9",
@@ -8210,7 +8210,7 @@
       "were running": "This puts us in the middle of the action at a past moment. Ten falls in the middle of the race."
     },
     "why": "Ten falls in the middle of the race.",
-    "clue": "from nine to eleven tomorrow. At ten"
+    "clue": "At ten"
   },
   {
     "id": "Future Continuous-0-1",
@@ -8237,7 +8237,7 @@
       "was serving": "This puts us in the middle of the action at a past moment. Eight is partway through the evening shift."
     },
     "why": "Eight is partway through the evening shift.",
-    "clue": "ends at midnight. At eight tonight"
+    "clue": "At eight tonight"
   },
   {
     "id": "Future Continuous-0-2",
@@ -8291,7 +8291,7 @@
       "was taking": "This puts us in the middle of the action at a past moment. The call would interrupt the exam."
     },
     "why": "The call would interrupt the exam.",
-    "clue": "from eleven to one"
+    "clue": "at noon tomorrow"
   },
   {
     "id": "Future Continuous-0-4",
@@ -8318,7 +8318,7 @@
       "was waiting": "This puts us in the middle of the action at a past moment. The wait starts before the train arrives and continues up to that moment."
     },
     "why": "The wait starts before the train arrives and continues up to that moment.",
-    "clue": "When you arrive at the station tomorrow"
+    "clue": "tomorrow"
   },
   {
     "id": "Future Continuous-0-5",
@@ -8345,7 +8345,7 @@
       "was playing": "This puts us in the middle of the action at a past moment. The performance continues past half past nine."
     },
     "why": "The performance continues past half past nine.",
-    "clue": "until ten. At half past nine"
+    "clue": "At half past nine"
   },
   {
     "id": "Future Continuous-0-6",
@@ -8372,7 +8372,7 @@
       "were sailing": "This puts us in the middle of the action at a past moment. We picture a moment in the middle of the boat trip."
     },
     "why": "We picture a moment in the middle of the boat trip.",
-    "clue": "At this time next Saturday"
+    "clue": "this time next Saturday"
   },
   {
     "id": "Future Continuous-0-7",
@@ -8399,7 +8399,7 @@
       "were practising": "This puts us in the middle of the action at a past moment. The practice is in progress fifteen minutes into class."
     },
     "why": "The practice is in progress fifteen minutes into class.",
-    "clue": "at two tomorrow. At a quarter past two"
+    "clue": "a quarter past two"
   },
   {
     "id": "Future Continuous-0-8",
@@ -8426,7 +8426,7 @@
       "were replacing": "This puts us in the middle of the action at a past moment. Wednesday falls within the repair work."
     },
     "why": "Wednesday falls within the repair work.",
-    "clue": "from Monday to Friday. On Wednesday"
+    "clue": "On Wednesday"
   },
   {
     "id": "Future Continuous-0-9",
@@ -8480,7 +8480,7 @@
       "Were you using": "This puts us in the middle of the action at a past moment. The speaker checks your plans before asking for the laptop."
     },
     "why": "The speaker checks your plans before asking for the laptop.",
-    "clue": "I'd like to borrow your laptop"
+    "clue": null
   },
   {
     "id": "Future Continuous-1-1",
@@ -8507,7 +8507,7 @@
       "Were you passing": "This puts us in the middle of the action at a past moment. The speaker politely checks your usual route before asking for a lift."
     },
     "why": "The speaker politely checks your usual route before asking for a lift.",
-    "clue": "I'm arranging a lift home"
+    "clue": null
   },
   {
     "id": "Future Continuous-1-2",
@@ -8534,7 +8534,7 @@
       "Was anyone working": "This puts us in the middle of the action at a past moment. The question checks whether the studio is already in use tomorrow."
     },
     "why": "The question checks whether the studio is already in use tomorrow.",
-    "clue": "We need a quiet place to record"
+    "clue": "tomorrow morning"
   },
   {
     "id": "Future Continuous-1-3",
@@ -8561,7 +8561,7 @@
       "Were you joining": "This puts us in the middle of the action at a past moment. The host politely checks whether to include you in the count."
     },
     "why": "The host politely checks whether to include you in the count.",
-    "clue": "I'm counting chairs for Friday"
+    "clue": null
   },
   {
     "id": "Future Continuous-1-4",
@@ -8588,7 +8588,7 @@
       "Were you going": "This puts us in the middle of the action at a past moment. The speaker checks for an existing trip before asking a favour."
     },
     "why": "The speaker checks for an existing trip before asking a favour.",
-    "clue": "by any chance"
+    "clue": null
   },
   {
     "id": "Future Continuous-1-5",
@@ -8615,7 +8615,7 @@
       "Were your parents coming": "This puts us in the middle of the action at a past moment. The organiser politely asks about the family's plans."
     },
     "why": "The organiser politely asks about the family's plans.",
-    "clue": "I'm planning the seating"
+    "clue": null
   },
   {
     "id": "Future Continuous-1-6",
@@ -8642,7 +8642,7 @@
       "Were you staying": "This puts us in the middle of the action at a past moment. The speaker checks how long you plan to stay before offering a desk."
     },
     "why": "The speaker checks how long you plan to stay before offering a desk.",
-    "clue": "We have a spare desk upstairs"
+    "clue": null
   },
   {
     "id": "Future Continuous-1-7",
@@ -8669,7 +8669,7 @@
       "Was your team training": "This puts us in the middle of the action at a past moment. The speaker checks the team's plans to avoid a clash."
     },
     "why": "The speaker checks the team's plans to avoid a clash.",
-    "clue": "I'd like to book the court"
+    "clue": null
   },
   {
     "id": "Future Continuous-1-8",
@@ -8696,7 +8696,7 @@
       "Were you bringing": "This puts us in the middle of the action at a past moment. The organiser checks your travel plans before issuing a permit."
     },
     "why": "The organiser checks your travel plans before issuing a permit.",
-    "clue": "I'm sorting out the parking permits"
+    "clue": null
   },
   {
     "id": "Future Continuous-1-9",
@@ -8723,7 +8723,7 @@
       "Were you seeing": "This puts us in the middle of the action at a past moment. The speaker checks for a planned meeting before asking you to pass on a note."
     },
     "why": "The speaker checks for a planned meeting before asking you to pass on a note.",
-    "clue": "I have a note for Rosa"
+    "clue": null
   },
   {
     "id": "Future Perfect-0-0",
@@ -8750,7 +8750,7 @@
       "had left": "This places the event before a second point in the past. We would need a reason to look back from that point. The departure comes before our arrival at the port."
     },
     "why": "The departure comes before our arrival at the port.",
-    "clue": "By the time we reach the port at seven"
+    "clue": "By the time"
   },
   {
     "id": "Future Perfect-0-1",
@@ -8777,7 +8777,7 @@
       "had dried": "This places the event before a second point in the past. We would need a reason to look back from that point. The walls should be dry before the guests arrive."
     },
     "why": "The walls should be dry before the guests arrive.",
-    "clue": "By the time the guests arrive in four hours"
+    "clue": "By the time"
   },
   {
     "id": "Future Perfect-0-2",
@@ -8831,7 +8831,7 @@
       "had closed": "This places the event before a second point in the past. We would need a reason to look back from that point. The shop should already be shut when you arrive."
     },
     "why": "The shop should already be shut when you arrive.",
-    "clue": "By the time you get there at six"
+    "clue": "By the time"
   },
   {
     "id": "Future Perfect-0-4",
@@ -8885,7 +8885,7 @@
       "had printed": "This places the event before a second point in the past. We would need a reason to look back from that point. The full set of posters should be ready before lunch ends."
     },
     "why": "The full set of posters should be ready before lunch ends.",
-    "clue": "By the time lunch ends in ninety minutes"
+    "clue": "By the time"
   },
   {
     "id": "Future Perfect-0-6",
@@ -8993,7 +8993,7 @@
       "had read": "This places the event before a second point in the past. We would need a reason to look back from that point. The focus is on completing the book before the meeting."
     },
     "why": "The focus is on completing the book before the meeting.",
-    "clue": "By the time book club starts next week"
+    "clue": "By the time"
   },
   {
     "id": "Future Perfect-1-0",
@@ -9020,7 +9020,7 @@
       "had planted": "This places the event before a second point in the past. We would need a reason to look back from that point. The last ten bring the overall count to a hundred."
     },
     "why": "The last ten bring the overall count to a hundred.",
-    "clue": "After tomorrow's final ten"
+    "clue": "tomorrow"
   },
   {
     "id": "Future Perfect-1-1",
@@ -9047,7 +9047,7 @@
       "had written": "This places the event before a second point in the past. We would need a reason to look back from that point. The new novel brings her lifetime total to five."
     },
     "why": "The new novel brings her lifetime total to five.",
-    "clue": "By the time she finishes her next one"
+    "clue": "By the time"
   },
   {
     "id": "Future Perfect-1-2",
@@ -9074,7 +9074,7 @@
       "had saved": "This places the event before a second point in the past. We would need a reason to look back from that point. The next deposit brings the savings to a thousand pounds."
     },
     "why": "The next deposit brings the savings to a thousand pounds.",
-    "clue": "With next month's £200 deposit"
+    "clue": null
   },
   {
     "id": "Future Perfect-1-3",
@@ -9101,7 +9101,7 @@
       "had completed": "This places the event before a second point in the past. We would need a reason to look back from that point. Tomorrow's class adds one to the number of finished lessons."
     },
     "why": "Tomorrow's class adds one to the number of finished lessons.",
-    "clue": "By the end of tomorrow's class"
+    "clue": "tomorrow"
   },
   {
     "id": "Future Perfect-1-4",
@@ -9128,7 +9128,7 @@
       "had raised": "This places the event before a second point in the past. We would need a reason to look back from that point. The donation takes the total to five thousand pounds."
     },
     "why": "The donation takes the total to five thousand pounds.",
-    "clue": "Once the promised £500 arrives"
+    "clue": null
   },
   {
     "id": "Future Perfect-1-5",
@@ -9155,7 +9155,7 @@
       "had visited": "This places the event before a second point in the past. We would need a reason to look back from that point. Japan adds one country to Ben's travel record."
     },
     "why": "Japan adds one country to Ben's travel record.",
-    "clue": "When he arrives in Japan for the first time next month"
+    "clue": "the first time"
   },
   {
     "id": "Future Perfect-1-6",
@@ -9182,7 +9182,7 @@
       "had won": "This places the event before a second point in the past. We would need a reason to look back from that point. A victory on Saturday brings the season's total to twenty."
     },
     "why": "A victory on Saturday brings the season's total to twenty.",
-    "clue": "If we win on Saturday"
+    "clue": null
   },
   {
     "id": "Future Perfect-1-7",
@@ -9209,7 +9209,7 @@
       "had walked": "This places the event before a second point in the past. We would need a reason to look back from that point. The distance includes both parts of today's walk."
     },
     "why": "The distance includes both parts of today's walk.",
-    "clue": "By the end of the next four"
+    "clue": null
   },
   {
     "id": "Future Perfect-1-8",
@@ -9236,7 +9236,7 @@
       "had sold": "This places the event before a second point in the past. We would need a reason to look back from that point. The focus is the combined number of tickets sold by that point."
     },
     "why": "The focus is the combined number of tickets sold by that point.",
-    "clue": "After the next ten sales"
+    "clue": null
   },
   {
     "id": "Future Perfect-1-9",
@@ -9263,7 +9263,7 @@
       "had seen": "This places the event before a second point in the past. We would need a reason to look back from that point. Tonight's show counts towards the week's total."
     },
     "why": "Tonight's show counts towards the week's total.",
-    "clue": "By the end of tonight's show"
+    "clue": "tonight"
   },
   {
     "id": "Future Perfect-2-0",
@@ -9290,7 +9290,7 @@
       "know": "This presents the action as a regular pattern or a general fact. The friendship lasts from age eighteen to age thirty."
     },
     "why": "The friendship lasts from age eighteen to age thirty.",
-    "clue": "When I turn thirty"
+    "clue": null
   },
   {
     "id": "Future Perfect-2-1",
@@ -9317,7 +9317,7 @@
       "own": "This presents the action as a regular pattern or a general fact. The birthday marks two years of ownership."
     },
     "why": "The birthday marks two years of ownership.",
-    "clue": "When I turn twenty-two"
+    "clue": null
   },
   {
     "id": "Future Perfect-2-2",
@@ -9371,7 +9371,7 @@
       "had had": "This places the event before a second point in the past. We would need a reason to look back from that point. The watch has been his since he was ten."
     },
     "why": "The watch has been his since he was ten.",
-    "clue": "When he turns sixteen",
+    "clue": null,
     "incorrect": [
       "will have been having"
     ]
@@ -9563,7 +9563,7 @@
       "had been hiking": "This traces the activity leading up to a past moment. We measure the ongoing walk from five to nine."
     },
     "why": "We measure the ongoing walk from five to nine.",
-    "clue": "for four hours, with most of the trail still ahead"
+    "clue": "for four hours"
   },
   {
     "id": "Future Perfect Continuous-0-1",
@@ -9590,7 +9590,7 @@
       "had been packing": "This traces the activity leading up to a past moment. The focus is the time spent on orders before the break."
     },
     "why": "The focus is the time spent on orders before the break.",
-    "clue": "By my first break at eleven"
+    "clue": "at eleven"
   },
   {
     "id": "Future Perfect Continuous-0-2",
@@ -9617,7 +9617,7 @@
       "had been performing": "This traces the activity leading up to a past moment. We count the time on stage up to half past eight."
     },
     "why": "We count the time on stage up to half past eight.",
-    "clue": "for ninety minutes and still have another set to play"
+    "clue": "for ninety minutes"
   },
   {
     "id": "Future Perfect Continuous-0-3",
@@ -9671,7 +9671,7 @@
       "had been running": "This traces the activity leading up to a past moment. The machine stays in operation from midnight to six."
     },
     "why": "The machine stays in operation from midnight to six.",
-    "clue": "for six hours without a stop"
+    "clue": "for six hours"
   },
   {
     "id": "Future Perfect Continuous-0-5",
@@ -9698,7 +9698,7 @@
       "had been swimming": "This traces the activity leading up to a past moment. The focus is elapsed time during the swim."
     },
     "why": "The focus is elapsed time during the swim.",
-    "clue": "for 45 minutes, with 15 minutes left"
+    "clue": "for 45 minutes"
   },
   {
     "id": "Future Perfect Continuous-0-6",
@@ -9752,7 +9752,7 @@
       "had been raining": "This traces the activity leading up to a past moment. The rain continues from midday through midnight."
     },
     "why": "The rain continues from midday through midnight.",
-    "clue": "forecast to continue overnight"
+    "clue": "By midnight"
   },
   {
     "id": "Future Perfect Continuous-0-8",
@@ -9779,7 +9779,7 @@
       "had been waiting": "This traces the activity leading up to a past moment. The time in the queue runs from two until the doors open."
     },
     "why": "The time in the queue runs from two until the doors open.",
-    "clue": "for three hours by then"
+    "clue": "for three hours"
   },
   {
     "id": "Future Perfect Continuous-0-9",
@@ -9806,7 +9806,7 @@
       "had been driving": "This traces the activity leading up to a past moment. Two in the morning marks four hours behind the wheel."
     },
     "why": "Two in the morning marks four hours behind the wheel.",
-    "clue": "By two in the morning"
+    "clue": "for four hours"
   },
   {
     "id": "Future Perfect Continuous-1-0",
@@ -9833,7 +9833,7 @@
       "had been climbing": "This traces the activity leading up to a past moment. Hours of effort explain the expected pain at the top."
     },
     "why": "Hours of effort explain the expected pain at the top.",
-    "clue": "will ache at the summit because"
+    "clue": "for six hours"
   },
   {
     "id": "Future Perfect Continuous-1-1",
@@ -9860,7 +9860,7 @@
       "had been singing": "This traces the activity leading up to a past moment. The long performance explains why their throats might feel dry."
     },
     "why": "The long performance explains why their throats might feel dry.",
-    "clue": "for two hours without a break"
+    "clue": "for two hours"
   },
   {
     "id": "Future Perfect Continuous-1-2",
@@ -9887,7 +9887,7 @@
       "had been standing": "This traces the activity leading up to a past moment. The time outside explains the need to warm up."
     },
     "why": "The time outside explains the need to warm up.",
-    "clue": "in the snow for an hour by then"
+    "clue": "for an hour"
   },
   {
     "id": "Future Perfect Continuous-1-3",
@@ -9914,7 +9914,7 @@
       "had been baking": "This traces the activity leading up to a past moment. The morning's activity explains the smell at arrival."
     },
     "why": "The morning's activity explains the smell at arrival.",
-    "clue": "will smell wonderful when you arrive because"
+    "clue": null
   },
   {
     "id": "Future Perfect Continuous-1-4",
@@ -9941,7 +9941,7 @@
       "had been cheering": "This traces the activity leading up to a past moment. Hours of excitement explain why we might still feel wide awake."
     },
     "why": "Hours of excitement explain why we might still feel wide awake.",
-    "clue": "hard to sleep after the match"
+    "clue": null
   },
   {
     "id": "Future Perfect Continuous-1-5",
@@ -9968,7 +9968,7 @@
       "had been making": "This traces the activity leading up to a past moment. A morning of pottery explains the clay on her hands."
     },
     "why": "A morning of pottery explains the clay on her hands.",
-    "clue": "will be covered in clay by lunchtime"
+    "clue": "since breakfast"
   },
   {
     "id": "Future Perfect Continuous-1-6",
@@ -9995,7 +9995,7 @@
       "had been playing": "This traces the activity leading up to a past moment. The long game explains their likely need for a break."
     },
     "why": "The long game explains their likely need for a break.",
-    "clue": "will be ready for a rest when we pick them up"
+    "clue": "for three hours"
   },
   {
     "id": "Future Perfect Continuous-1-7",
@@ -10022,7 +10022,7 @@
       "had been staring": "This traces the activity leading up to a past moment. A long stretch of screen time explains the expected eye strain."
     },
     "why": "A long stretch of screen time explains the expected eye strain.",
-    "clue": "will need a rest by five because"
+    "clue": "since eight"
   },
   {
     "id": "Future Perfect Continuous-1-8",
@@ -10049,7 +10049,7 @@
       "had been splashing": "This traces the activity leading up to a past moment. An hour of water spilling out explains the wet floor."
     },
     "why": "An hour of water spilling out explains the wet floor.",
-    "clue": "will be wet when class ends"
+    "clue": "for an hour"
   },
   {
     "id": "Future Perfect Continuous-1-9",
@@ -10076,6 +10076,6 @@
       "had been touring": "This traces the activity leading up to a past moment. A month on the road explains the high fuel cost."
     },
     "why": "A month on the road explains the high fuel cost.",
-    "clue": "Expect a big petrol bill when we get back"
+    "clue": "for a month"
   }
 ]

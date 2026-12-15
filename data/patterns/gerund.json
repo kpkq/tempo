@@ -24,7 +24,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "Mia enjoys"
+        "clue": "enjoys"
       },
       {
         "kind": "build",
@@ -65,7 +65,7 @@
         "why": "Use enjoy cooking to express the pleasure you get from cooking.",
         "accept": [],
         "rule": 0,
-        "clue": "Cooking for friends is fun"
+        "clue": null
       },
       {
         "kind": "builder",
@@ -116,7 +116,7 @@
         ],
         "why": "Use enjoy + -ing to say that an activity gives you pleasure. I enjoy baking bread.",
         "rule": 0,
-        "clue": "enjoy"
+        "clue": null
       }
     ],
     "rules": [
@@ -148,7 +148,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "Please avoid"
+        "clue": "avoid"
       },
       {
         "kind": "build",
@@ -240,7 +240,7 @@
         ],
         "why": "Use avoid + -ing when you take care to keep an action from happening. I avoid driving at night.",
         "rule": 0,
-        "clue": "avoid"
+        "clue": null
       }
     ],
     "rules": [
@@ -272,7 +272,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "Our guide suggested"
+        "clue": "suggested"
       },
       {
         "kind": "build",
@@ -364,7 +364,7 @@
         ],
         "why": "Use suggest + -ing to put forward an idea when it is clear who could act on it. I suggest taking a taxi.",
         "rule": 0,
-        "clue": "suggest"
+        "clue": null
       }
     ],
     "rules": [
@@ -396,7 +396,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "I decided"
+        "clue": "decided"
       },
       {
         "kind": "build",
@@ -491,7 +491,7 @@
         ],
         "why": "Use decide + to + base verb to say which action someone chooses. We decided to stay home.",
         "rule": 0,
-        "clue": "decide"
+        "clue": null
       }
     ],
     "rules": [
@@ -523,7 +523,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "Max promised"
+        "clue": "promised"
       },
       {
         "kind": "build",
@@ -567,7 +567,7 @@
         "why": "Liz made the promise and offered the help, so use promised to help.",
         "accept": [],
         "rule": 0,
-        "clue": "I give you my word"
+        "clue": null
       },
       {
         "kind": "builder",
@@ -618,7 +618,7 @@
         ],
         "why": "Use promise + to + base verb to give your word that you will do something. I promise to call tonight.",
         "rule": 0,
-        "clue": "promise"
+        "clue": null
       }
     ],
     "rules": [
@@ -650,7 +650,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "I managed"
+        "clue": "managed"
       },
       {
         "kind": "build",
@@ -742,7 +742,7 @@
         ],
         "why": "Use manage + to + base verb when someone succeeds in doing something difficult. We managed to catch the last bus.",
         "rule": 0,
-        "clue": "manage"
+        "clue": null
       }
     ],
     "rules": [
@@ -861,7 +861,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "a change in the weather"
+        "clue": null
       },
       {
         "kind": "sort",
@@ -875,7 +875,7 @@
         ],
         "why": "Begin can take an -ing form or a to-infinitive. Both usually describe the same first moment of an activity. It began to rain.",
         "rule": 0,
-        "clue": "begin"
+        "clue": null
       }
     ],
     "rules": [
@@ -1009,7 +1009,7 @@
         ],
         "why": "Use start + -ing or start + to + base verb for the beginning of an activity or change. The meaning is usually the same. I started learning Spanish.",
         "rule": 0,
-        "clue": "start"
+        "clue": null
       }
     ],
     "rules": [
@@ -1135,7 +1135,7 @@
         ],
         "why": "Use remember + -ing when you look back on something you did or experienced. I remember seeing the sea for the first time.",
         "rule": 1,
-        "clue": "remember"
+        "clue": null
       }
     ],
     "rules": [
@@ -1259,7 +1259,7 @@
         ],
         "why": "Use remember + to + verb to keep a task in mind and do it when needed. Please remember to bring your passport tomorrow.",
         "rule": 1,
-        "clue": "remember"
+        "clue": null
       }
     ],
     "rules": [
@@ -1382,7 +1382,7 @@
         ],
         "why": "Use stop + -ing to name the activity that ends. The baby stopped crying and fell asleep.",
         "rule": 1,
-        "clue": "stop"
+        "clue": null
       }
     ],
     "rules": [
@@ -1505,7 +1505,7 @@
         ],
         "why": "Use stop + to + verb to explain why you pause one activity to do something else. We were walking home when we stopped to tie our shoes.",
         "rule": 1,
-        "clue": "stop"
+        "clue": null
       }
     ],
     "rules": [
@@ -1569,7 +1569,7 @@
         "why": "The experiment tests whether less caffeine helps.",
         "accept": [],
         "rule": 0,
-        "clue": "see if you sleep better"
+        "clue": null
       },
       {
         "kind": "transform",
@@ -1628,7 +1628,7 @@
         ],
         "why": "Use try + -ing to suggest or test a method and see whether it helps. As an experiment, try adding a little salt to the soup.",
         "rule": 1,
-        "clue": "try"
+        "clue": null
       }
     ],
     "rules": [
@@ -1693,7 +1693,7 @@
         "why": "Catching the bus was your goal.",
         "accept": [],
         "rule": 0,
-        "clue": "as fast as you could"
+        "clue": null
       },
       {
         "kind": "transform",
@@ -1752,7 +1752,7 @@
         ],
         "why": "Use try + to + verb to describe an effort to achieve a goal. I tried to lift the box, but it was too heavy.",
         "rule": 1,
-        "clue": "try"
+        "clue": null
       }
     ],
     "rules": [
@@ -1848,7 +1848,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "told me that story yesterday"
+        "clue": null
       },
       {
         "kind": "same",
@@ -1875,7 +1875,7 @@
         ],
         "why": "Use forget + -ing when an experience has happened and you are talking about the memory of it. I'll never forget hearing my daughter's first words.",
         "rule": 1,
-        "clue": "forget"
+        "clue": null
       }
     ],
     "rules": [
@@ -1998,7 +1998,7 @@
         ],
         "why": "Use forget + to + verb when a task slips your mind and you miss it. I forgot to set my alarm, so I woke up late.",
         "rule": 1,
-        "clue": "forget"
+        "clue": null
       }
     ],
     "rules": [
@@ -2131,7 +2131,7 @@
         ],
         "why": "Use regret + -ing when you feel sorry about something you did earlier. I regret selling my bike.",
         "rule": 1,
-        "clue": "regret"
+        "clue": null
       }
     ],
     "rules": [
@@ -2255,7 +2255,7 @@
         ],
         "why": "Use regret + to + verb to introduce bad news politely in a formal message. We regret to inform you that your application was unsuccessful.",
         "rule": 1,
-        "clue": "regret"
+        "clue": null
       }
     ],
     "rules": [
@@ -2288,7 +2288,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "Catching the first train means"
+        "clue": null
       },
       {
         "kind": "build",
@@ -2320,7 +2320,7 @@
         "why": "The broken lift makes climbing the stairs necessary.",
         "accept": [],
         "rule": 0,
-        "clue": "Getting to my office means"
+        "clue": null
       },
       {
         "kind": "transform",
@@ -2365,7 +2365,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "If we miss this bus"
+        "clue": null
       },
       {
         "kind": "sort",
@@ -2379,7 +2379,7 @@
         ],
         "why": "Use mean + -ing to describe what a choice involves or what its result will be. Taking this job means moving abroad.",
         "rule": 1,
-        "clue": "mean"
+        "clue": null
       }
     ],
     "rules": [
@@ -2489,7 +2489,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "but my last meeting ran late"
+        "clue": null
       },
       {
         "kind": "sort",
@@ -2503,7 +2503,7 @@
         ],
         "why": "Use mean + to + verb to talk about what someone intends to do. I meant to call you yesterday.",
         "rule": 1,
-        "clue": "mean"
+        "clue": null
       }
     ],
     "rules": [
@@ -2627,7 +2627,7 @@
         ],
         "why": "Use go on + -ing when someone continues the same activity. She went on reading despite the noise.",
         "rule": 1,
-        "clue": "go on"
+        "clue": null
       }
     ],
     "rules": [
@@ -2660,7 +2660,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "After finishing"
+        "clue": "finishing"
       },
       {
         "kind": "build",
@@ -2751,7 +2751,7 @@
         ],
         "why": "Use go on + to + verb when someone finishes one activity and starts another. After introducing herself, she went on to describe the project.",
         "rule": 1,
-        "clue": "go on"
+        "clue": null
       }
     ],
     "rules": [
@@ -2784,7 +2784,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "driver admitted"
+        "clue": "admitted"
       },
       {
         "kind": "build",
@@ -2836,7 +2836,7 @@
           "admitted to having lost"
         ],
         "rule": 0,
-        "clue": "Yes, I lost the key"
+        "clue": null
       },
       {
         "kind": "builder",
@@ -2887,7 +2887,7 @@
         ],
         "why": "Use admit + -ing to say that you accept something is true, especially something you did wrong. I admitted breaking the vase.",
         "rule": 0,
-        "clue": "admit"
+        "clue": null
       }
     ],
     "rules": [
@@ -2919,7 +2919,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "don't mind"
+        "clue": "mind"
       },
       {
         "kind": "build",
@@ -3011,7 +3011,7 @@
         ],
         "why": "Use mind + -ing to ask if an activity bothers someone or to say how you feel about it. Would you mind closing the door?",
         "rule": 0,
-        "clue": "mind"
+        "clue": null
       }
     ],
     "rules": [
@@ -3043,7 +3043,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "you finish"
+        "clue": "finish"
       },
       {
         "kind": "build",
@@ -3135,7 +3135,7 @@
         ],
         "why": "Use finish + -ing when you reach the end of an activity. I've finished packing my suitcase.",
         "rule": 0,
-        "clue": "finish"
+        "clue": null
       }
     ],
     "rules": [
@@ -3167,7 +3167,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "you considered"
+        "clue": "considered"
       },
       {
         "kind": "build",
@@ -3259,7 +3259,7 @@
         ],
         "why": "Use consider + -ing to describe an action you are thinking about as a possible choice. We're considering moving abroad.",
         "rule": 0,
-        "clue": "consider"
+        "clue": null
       }
     ],
     "rules": [
@@ -3291,7 +3291,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "player denied"
+        "clue": "denied"
       },
       {
         "kind": "build",
@@ -3389,7 +3389,7 @@
         ],
         "why": "Use deny + -ing to say that you did not do something people think you did. He denied opening the letter.",
         "rule": 0,
-        "clue": "deny"
+        "clue": null
       }
     ],
     "rules": [
@@ -3421,7 +3421,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "I miss"
+        "clue": "miss"
       },
       {
         "kind": "build",
@@ -3513,7 +3513,7 @@
         ],
         "why": "Use miss + -ing to say you feel sad because you no longer do something you enjoyed. I miss playing tennis.",
         "rule": 0,
-        "clue": "miss"
+        "clue": null
       }
     ],
     "rules": [
@@ -3545,7 +3545,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "goalkeeper practises"
+        "clue": "practises"
       },
       {
         "kind": "build",
@@ -3640,7 +3640,7 @@
         ],
         "why": "Use practise + -ing when you repeat an activity to improve a skill. We practise speaking English.",
         "rule": 0,
-        "clue": "practise"
+        "clue": null
       }
     ],
     "rules": [
@@ -3672,7 +3672,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "They postponed"
+        "clue": "postponed"
       },
       {
         "kind": "build",
@@ -3764,7 +3764,7 @@
         ],
         "why": "Use postpone + -ing to say you will do a planned activity later than you originally intended. We postponed launching the website.",
         "rule": 0,
-        "clue": "postpone"
+        "clue": null
       }
     ],
     "rules": [
@@ -3796,7 +3796,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "We hope"
+        "clue": "hope"
       },
       {
         "kind": "build",
@@ -3888,7 +3888,7 @@
         ],
         "why": "Use hope + to + verb for something you want to happen but cannot be sure of. I hope to hear from you soon.",
         "rule": 0,
-        "clue": "hope"
+        "clue": null
       }
     ],
     "rules": [
@@ -3920,7 +3920,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "teams agreed"
+        "clue": "agreed"
       },
       {
         "kind": "build",
@@ -4015,7 +4015,7 @@
         ],
         "why": "Use agree + to + verb when you say yes to a request or accept a plan. Sam agreed to drive us home.",
         "rule": 0,
-        "clue": "agree"
+        "clue": null
       }
     ],
     "rules": [
@@ -4047,7 +4047,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "customer refused"
+        "clue": "refused"
       },
       {
         "kind": "build",
@@ -4139,7 +4139,7 @@
         ],
         "why": "Use refuse + to + verb when someone firmly says no or is unwilling to act. He refused to answer my question.",
         "rule": 0,
-        "clue": "refuse"
+        "clue": null
       }
     ],
     "rules": [
@@ -4171,7 +4171,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "can afford"
+        "clue": "afford"
       },
       {
         "kind": "build",
@@ -4263,7 +4263,7 @@
         ],
         "why": "Use can afford + to + verb when you have enough money or time for an action. We can't afford to rent a bigger flat.",
         "rule": 0,
-        "clue": "afford"
+        "clue": null
       }
     ],
     "rules": [
@@ -4295,7 +4295,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "school plans"
+        "clue": "plans"
       },
       {
         "kind": "build",
@@ -4396,7 +4396,7 @@
         ],
         "why": "Use plan + to + verb to describe an action you intend to take. They plan to build a greenhouse.",
         "rule": 0,
-        "clue": "plan"
+        "clue": null
       }
     ],
     "rules": [
@@ -4428,7 +4428,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "Leo offered"
+        "clue": "offered"
       },
       {
         "kind": "build",
@@ -4520,7 +4520,7 @@
         ],
         "why": "Use offer + to + verb when you say you are willing to do something for someone. Jo offered to carry my bag.",
         "rule": 0,
-        "clue": "offer"
+        "clue": null
       }
     ],
     "rules": [
@@ -4552,7 +4552,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "is learning"
+        "clue": "learning"
       },
       {
         "kind": "build",
@@ -4655,7 +4655,7 @@
         ],
         "why": "Use learn + to + verb when you develop a skill through practice or experience. I learnt to swim at school.",
         "rule": 0,
-        "clue": "learn"
+        "clue": null
       }
     ],
     "rules": [

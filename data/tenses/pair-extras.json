@@ -9,7 +9,7 @@
     ],
     [
       "Here’s a fact about shapes. A triangle ___ (have) three sides.",
-      "a fact about shapes",
+      null,
       "has",
       "Three sides are a basic property of every triangle. The fact is always true.",
       1
@@ -34,14 +34,14 @@
   "Present Perfect": [
     [
       "Here’s our total so far today. We ___ (collect) exactly 82 bags of rubbish.",
-      "our total so far today",
+      "so far",
       "have collected",
       "We are counting completed bags up to now. The result is what matters.",
       3
     ],
     [
       "This is the first time I ___ (taste) fresh coconut in my life.",
-      "This is the first time",
+      "the first time",
       "have tasted",
       "We count experiences from the start of my life up to this first taste now.",
       6
@@ -66,14 +66,14 @@
   "Past Simple": [
     [
       "The race ended yesterday. In the final second, Kim ___ (win) the gold medal.",
-      "In the final second",
+      null,
       "won",
       "Winning was a single event at a specific point in yesterday’s race.",
       0
     ],
     [
       "What happened next? The magician waved his hand. A white rabbit suddenly ___ (appear) and the crowd cheered.",
-      "What happened next?",
+      null,
       "appeared",
       "The rabbit appeared in an instant. This event moves the past story forward.",
       1
@@ -82,14 +82,14 @@
   "Past Continuous": [
     [
       "What was happening at the exact moment the camera flashed yesterday? I ___ (jump) over a puddle, still in the air.",
-      "still in the air",
+      null,
       "was jumping",
       "The photo caught the middle of the jump. My feet had left the ground but had yet to land.",
       0
     ],
     [
       "At noon yesterday, the parade was halfway down the street. The musicians ___ (march) past my window just then.",
-      "just then",
+      "At noon yesterday",
       "were marching",
       "This is a view of the parade in progress at one past moment.",
       0
@@ -98,7 +98,7 @@
   "Past Perfect": [
     [
       "It was the first time Luis ___ (wear) a suit in his life. That was back in 2015.",
-      "It was the first time",
+      "the first time",
       "had worn",
       "We look back over Luis’s experience up to his first day in a suit in 2015.",
       2
@@ -130,7 +130,7 @@
   "Future Simple": [
     [
       "The doorbell’s ringing. I’ve just decided. I ___ (get) it!",
-      "I’ve just decided",
+      null,
       "will get",
       "The speaker makes a quick offer at the moment of speaking. Use will and the base verb.",
       1
@@ -146,14 +146,14 @@
   "Future Continuous": [
     [
       "Picture the middle of tomorrow’s race. At exactly noon, the runners ___ (run) through the park, with half the race still ahead.",
-      "half the race still ahead",
+      null,
       "will be running",
       "The aim is to picture the race in progress at noon tomorrow. The finish is still ahead.",
       0
     ],
     [
       "What will be happening on stage at nine tomorrow night? The choir ___ (sing) the second verse just then.",
-      "just then",
+      "at nine tomorrow",
       "will be singing",
       "We are imagining a moment inside tomorrow’s performance. The second verse will be in progress.",
       0
@@ -162,7 +162,7 @@
   "Future Perfect": [
     [
       "Think of the finished result. By noon tomorrow the builders ___ (install) all ten windows. None will be left to fit.",
-      "all ten windows",
+      null,
       "will have installed",
       "We look back from noon tomorrow at a completed total of ten windows.",
       1
@@ -178,7 +178,7 @@
   "Future Perfect Continuous": [
     [
       "How long will the swim have been going on by noon tomorrow? Jo ___ (swim) for five hours by then, with miles still to go.",
-      "for five hours by then",
+      "for five hours",
       "will have been swimming",
       "We count five hours of activity up to a future moment while the swim is still in progress.",
       0

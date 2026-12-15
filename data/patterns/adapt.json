@@ -31,7 +31,7 @@
         "why": "Mia takes is. Driving on the left now feels familiar.",
         "accept": [],
         "rule": 0,
-        "clue": "After ten years in London"
+        "clue": null
       },
       {
         "kind": "meaning",
@@ -130,7 +130,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "It took us a month"
+        "clue": null
       },
       {
         "kind": "build",
@@ -238,7 +238,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "but now she only uses an app"
+        "clue": null
       },
       {
         "kind": "build",
@@ -302,7 +302,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "but now I buy it"
+        "clue": null
       },
       {
         "kind": "same",
@@ -316,7 +316,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "haven't played tennis for years"
+        "clue": null
       }
     ],
     "rules": [

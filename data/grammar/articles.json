@@ -159,7 +159,7 @@
           "A single dog needs a determiner. The links it to the first sentence. We already met this dog in the first sentence."
         ],
         "rule": 0,
-        "clue": "A dog followed us home",
+        "clue": "A dog",
         "incorrect": [
           "an",
           "Ø"
@@ -205,7 +205,7 @@
           "Here apple means one whole fruit, so it needs an article. The apple is the one in your order."
         ],
         "rule": 0,
-        "clue": "a sandwich and an apple",
+        "clue": "a sandwich",
         "incorrect": [
           "a",
           "Ø"
@@ -228,7 +228,7 @@
           "Owl is a singular countable noun. It needs an article here. An owl introduces the bird. The next sentence tells us more about it."
         ],
         "rule": 1,
-        "clue": "for the first time in my life",
+        "clue": "the first time",
         "incorrect": [
           "a",
           "Ø"
@@ -251,7 +251,7 @@
           "Boat is singular and countable. Use the to refer back to the rental. You returned the same boat you rented."
         ],
         "rule": 0,
-        "clue": "We rented a small boat",
+        "clue": "a small boat",
         "incorrect": [
           "an",
           "Ø"
@@ -289,7 +289,7 @@
           "Lamp is a singular countable noun. Only doesn't replace the article. Only tells you there's just one possible lamp."
         ],
         "rule": 0,
-        "clue": "only lamp in the room",
+        "clue": "only lamp",
         "incorrect": [
           "a",
           "an",
@@ -313,7 +313,7 @@
           "Sink is singular and countable. It needs an article in this phrase. You can both see which sink to use."
         ],
         "rule": 0,
-        "clue": "a kitchen with one sink",
+        "clue": "one sink",
         "incorrect": [
           "an",
           "Ø"
@@ -359,7 +359,7 @@
           "The superlative tallest before player needs the here. Tallest singles out one player in the team."
         ],
         "rule": 1,
-        "clue": "tallest player on our team",
+        "clue": "tallest",
         "incorrect": [
           "a",
           "an",
@@ -383,7 +383,7 @@
           "Code is singular and countable. Six-digit describes its length. I just sent you tells the listener exactly which code to enter."
         ],
         "rule": 0,
-        "clue": "I sent only one",
+        "clue": "only one",
         "incorrect": [
           "an",
           "Ø"
@@ -514,7 +514,7 @@
           "Coffee alone works for a general preference. This compliment is about a specific drink. You're praising the particular coffee someone made this morning."
         ],
         "rule": 2,
-        "clue": "you made me this morning",
+        "clue": "you made me",
         "incorrect": [
           "a",
           "an"
@@ -685,7 +685,7 @@
           ""
         ],
         "rule": 0,
-        "clue": "most children start",
+        "clue": "most children",
         "incorrect": [
           "an"
         ]
@@ -751,7 +751,7 @@
           ""
         ],
         "rule": 0,
-        "clue": "As a punishment for his crime",
+        "clue": "As a punishment",
         "incorrect": [
           "an"
         ]
@@ -773,7 +773,7 @@
           "In prison describes a prisoner's situation. Here prison is a building in a photo. The photographer is looking at the town's one prison building."
         ],
         "rule": 1,
-        "clue": "Our town has just one prison",
+        "clue": "just one prison",
         "incorrect": [
           "an",
           "Ø"

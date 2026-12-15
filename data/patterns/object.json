@@ -54,7 +54,7 @@
         "why": "You are telling the reader what you would like them to check.",
         "accept": [],
         "rule": 0,
-        "clue": "want / you / check"
+        "clue": null
       },
       {
         "kind": "transform",
@@ -242,7 +242,7 @@
         "why": "The alarm caused an immediate reaction. Made carries the past tense, so jump stays in the base form.",
         "accept": [],
         "rule": 0,
-        "clue": "so sudden that you jumped"
+        "clue": null
       },
       {
         "kind": "transform",

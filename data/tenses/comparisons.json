@@ -58,7 +58,7 @@
           "burst",
           "was bursting"
         ],
-        "clue": "with a loud bang",
+        "clue": null,
         "why": "The balloon burst in one short moment during the meal.",
         "contrast": "Was bursting would show a process. Here we hear one sudden bang.",
         "rule": 0
@@ -70,7 +70,7 @@
           "painted",
           "was painting"
         ],
-        "clue": "only halfway through",
+        "clue": "halfway through",
         "why": "Leo started before I arrived and was still busy when I saw him.",
         "contrast": "Painted would present the job as a whole event, but I saw it in progress.",
         "rule": 0
@@ -130,7 +130,7 @@
           "has written",
           "has been writing"
         ],
-        "clue": "All six are ready",
+        "clue": null,
         "why": "We are counting the reports Nina has finished.",
         "contrast": "Has been writing describes the work but does not tell us that she finished all six.",
         "rule": 1
@@ -142,7 +142,7 @@
           "have written",
           "have been writing"
         ],
-        "clue": "still haven't finished",
+        "clue": "for an hour",
         "why": "The hour measures time spent working on one unfinished email.",
         "contrast": "Have written this email would suggest the email is complete.",
         "rule": 0
@@ -166,7 +166,7 @@
           "unlocked",
           "had unlocked"
         ],
-        "clue": "and then",
+        "clue": null,
         "why": "Unlocking the door is the next step after taking out the key.",
         "contrast": "Had unlocked would look back to an earlier step in the story.",
         "rule": 1
@@ -205,7 +205,7 @@
           "have seen",
           "had seen"
         ],
-        "clue": "This is the first time",
+        "clue": "the first time",
         "why": "I am talking about my experience up to this moment.",
         "contrast": "Had seen would fit a past point of view, such as that was the first time.",
         "rule": 6
@@ -217,7 +217,7 @@
           "have sold",
           "had sold"
         ],
-        "clue": "closed yesterday",
+        "clue": "yesterday",
         "why": "All the bikes were gone before closing time yesterday.",
         "contrast": "Have sold would count sales up to now. Our end point is yesterday.",
         "rule": 0,
@@ -244,7 +244,7 @@
           "will be working",
           "will have worked"
         ],
-        "clue": "with five hours left",
+        "clue": null,
         "why": "Noon falls inside the shift, so the work will still be in progress.",
         "contrast": "Will have worked my shift would mean the whole shift is over.",
         "rule": 0
@@ -256,7 +256,7 @@
           "will be crossing",
           "will have crossed"
         ],
-        "clue": "the track will be empty",
+        "clue": null,
         "why": "We look back from noon at a race that will already be over.",
         "contrast": "Will be crossing would put the last runner at the finish line at noon.",
         "rule": 0

@@ -20,7 +20,7 @@
       {
         "title": "Give a time from a fixed timetable",
         "example": "The last train leaves at midnight.",
-        "why": "The time comes from a timetable, even if the train leaves later today."
+        "why": "Use the Present Simple for events on a fixed schedule, even when they happen in the future."
       },
       {
         "title": "Describe a current state of ownership",
@@ -271,7 +271,7 @@
     ],
     "markers": [
       "while",
-      "when",
+      null,
       "at that moment",
       "at eight last night"
     ],
@@ -282,7 +282,7 @@
     "drill": {
       "sentence": "I ___ (sleep) when the alarm went off.",
       "form": "was sleeping",
-      "clue": "when the alarm went off",
+      "clue": null,
       "why": "Sleep was already in progress when the alarm rang. Use was with I and add sleeping."
     }
   },
@@ -328,7 +328,7 @@
     "drill": {
       "sentence": "By the time we got to the cinema, the film ___ (begin).",
       "form": "had begun",
-      "clue": "By the time we got to the cinema",
+      "clue": "By the time",
       "why": "The film started before we arrived. Use had and the past participle begun."
     }
   },
@@ -482,7 +482,7 @@
     "drill": {
       "sentence": "By the end of next week, Mia ___ (write) all five chapters.",
       "form": "will have written",
-      "clue": "By the end of next week",
+      "clue": "By the end",
       "why": "All five chapters will be complete by that point. Use will have and the past participle written."
     }
   },

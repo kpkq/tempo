@@ -54,7 +54,7 @@
         "why": "After will, use have. The alarm receives the action.",
         "accept": [],
         "rule": 0,
-        "clue": "technician will do the work"
+        "clue": null
       },
       {
         "kind": "transform",

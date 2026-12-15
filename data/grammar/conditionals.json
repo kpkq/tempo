@@ -38,7 +38,7 @@
         ],
         "verb": "add",
         "rule": 0,
-        "clue": "the number stays the same",
+        "clue": "stays the same",
         "incorrect": [
           "added",
           "will add",
@@ -91,7 +91,7 @@
         ],
         "verb": "be",
         "rule": 0,
-        "clue": "I usually water their plants",
+        "clue": "usually",
         "incorrect": [
           "will be",
           "had been",
@@ -118,7 +118,7 @@
         ],
         "verb": "lose",
         "rule": 1,
-        "clue": "Under our current rules",
+        "clue": "current rules",
         "incorrect": [
           "would have lost"
         ]
@@ -143,7 +143,7 @@
         ],
         "verb": "detect",
         "rule": 0,
-        "clue": "the light comes on automatically",
+        "clue": "automatically",
         "incorrect": [
           "detected",
           "had detected",
@@ -192,7 +192,7 @@
         ],
         "verb": "arrive",
         "rule": 0,
-        "clue": "I will bring it to your office",
+        "clue": "tomorrow",
         "incorrect": [
           "will arrive",
           "had arrived",
@@ -247,7 +247,7 @@
         ],
         "verb": "miss",
         "rule": 0,
-        "clue": "we will take a taxi home",
+        "clue": "tonight",
         "incorrect": [
           "missed",
           "will miss",
@@ -275,7 +275,7 @@
         ],
         "verb": "see",
         "rule": 1,
-        "clue": "If the sky clears this evening",
+        "clue": "this evening",
         "incorrect": [
           "saw",
           "would have seen",
@@ -302,7 +302,7 @@
         ],
         "verb": "be",
         "rule": 0,
-        "clue": "will start at noon tomorrow",
+        "clue": "at noon tomorrow",
         "incorrect": [
           "will be",
           "had been",
@@ -352,7 +352,7 @@
         ],
         "verb": "have",
         "rule": 0,
-        "clue": "My flat has no garden",
+        "clue": "would grow",
         "incorrect": [
           "would have",
           "have",
@@ -407,7 +407,7 @@
         ],
         "verb": "be",
         "rule": 2,
-        "clue": "I would ask for a second opinion",
+        "clue": "would ask",
         "incorrect": [
           "am",
           "will be",
@@ -435,7 +435,7 @@
         ],
         "verb": "invite",
         "rule": 1,
-        "clue": "if we had space for a big table",
+        "clue": "if we had",
         "incorrect": [
           "will invite",
           "invited",
@@ -462,7 +462,7 @@
         ],
         "verb": "speak",
         "rule": 0,
-        "clue": "I only speak English",
+        "clue": "would chat",
         "incorrect": [
           "speak",
           "would speak",
@@ -511,7 +511,7 @@
         ],
         "verb": "bring",
         "rule": 0,
-        "clue": "I forgot my ticket yesterday",
+        "clue": "would have got",
         "incorrect": [
           "brought",
           "would have brought",
@@ -539,7 +539,7 @@
         ],
         "verb": "win",
         "rule": 1,
-        "clue": "If I had scored twice more",
+        "clue": "had scored",
         "incorrect": [
           "had won",
           "will win",
@@ -566,7 +566,7 @@
         ],
         "verb": "know",
         "rule": 0,
-        "clue": "She would have joined us",
+        "clue": "would have joined",
         "incorrect": [
           "knows",
           "would have known",
@@ -594,7 +594,7 @@
         ],
         "verb": "answer",
         "rule": 1,
-        "clue": "If I had taken it",
+        "clue": "had taken",
         "incorrect": [
           "had answered",
           "will answer",
@@ -621,7 +621,7 @@
         ],
         "verb": "get",
         "rule": 0,
-        "clue": "we would have bought the cake",
+        "clue": "would have bought",
         "incorrect": [
           "would have got",
           "get",
@@ -669,7 +669,7 @@
         ],
         "verb": "not feel",
         "rule": 1,
-        "clue": "so tired right now",
+        "clue": "right now",
         "incorrect": [
           "will not feel",
           "did not feel",
@@ -696,7 +696,7 @@
         ],
         "verb": "take",
         "rule": 0,
-        "clue": "would live near the park now",
+        "clue": "now",
         "incorrect": [
           "take",
           "would have taken",
@@ -723,7 +723,7 @@
         ],
         "verb": "be",
         "rule": 1,
-        "clue": "at work right now",
+        "clue": "right now",
         "incorrect": [
           "will be",
           "had been",
@@ -751,7 +751,7 @@
         ],
         "verb": "not lose",
         "rule": 0,
-        "clue": "I would be able to read this menu now",
+        "clue": "now",
         "incorrect": [
           "would not have lost",
           "do not lose",
@@ -778,7 +778,7 @@
         ],
         "verb": "have",
         "rule": 1,
-        "clue": "enough for a deposit right now",
+        "clue": "right now",
         "incorrect": [
           "will have",
           "had had",
@@ -826,7 +826,7 @@
         ],
         "verb": "not be",
         "rule": 0,
-        "clue": "I am afraid of heights",
+        "clue": "yesterday",
         "incorrect": [
           "am not",
           "will not be",
@@ -854,7 +854,7 @@
         ],
         "verb": "order",
         "rule": 1,
-        "clue": "after dinner last night",
+        "clue": "last night",
         "incorrect": [
           "had ordered",
           "will order",
@@ -881,7 +881,7 @@
         ],
         "verb": "have",
         "rule": 0,
-        "clue": "Our village has no station",
+        "clue": "last Sunday",
         "incorrect": [
           "has",
           "would have",
@@ -909,7 +909,7 @@
         ],
         "verb": "ask",
         "rule": 1,
-        "clue": "at yesterday’s talk",
+        "clue": "yesterday’s talk",
         "incorrect": [
           "will ask",
           "asked",
@@ -936,7 +936,7 @@
         ],
         "verb": "know",
         "rule": 0,
-        "clue": "I cannot swim",
+        "clue": "last weekend’s",
         "incorrect": [
           "would know",
           "know",

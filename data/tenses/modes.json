@@ -198,7 +198,7 @@
           "Dad is cooking dinner now that I’m home."
         ],
         "answer": 0,
-        "clue": "already cooking",
+        "clue": null,
         "forms": [
           "was cooking",
           "cooked",
@@ -274,7 +274,7 @@
           "I will be running at noon tomorrow."
         ],
         "answer": 3,
-        "clue": "in the middle",
+        "clue": "at noon tomorrow",
         "forms": [
           "will have run",
           "ran",
@@ -337,7 +337,7 @@
           "Maya inspects the ropes."
         ],
         "rule": 0,
-        "clue": "Maya’s usual safety duty"
+        "clue": null
       },
       {
         "verb": "cycle",
@@ -375,7 +375,7 @@
           "I cycle to campus."
         ],
         "rule": 0,
-        "clue": "normal way"
+        "clue": null
       },
       {
         "verb": "serve",
@@ -413,7 +413,7 @@
           "The café serves breakfast."
         ],
         "rule": 0,
-        "clue": "regular service"
+        "clue": null
       },
       {
         "verb": "sort",
@@ -451,7 +451,7 @@
           "We sort the recycling."
         ],
         "rule": 0,
-        "clue": "household routine"
+        "clue": null
       },
       {
         "verb": "coach",
@@ -489,7 +489,7 @@
           "Eli coaches the juniors."
         ],
         "rule": 0,
-        "clue": "Eli’s regular role at the club"
+        "clue": null
       },
       {
         "verb": "carry",
@@ -565,7 +565,7 @@
           "Nora collects old postcards."
         ],
         "rule": 0,
-        "clue": "Nora’s hobby"
+        "clue": null
       },
       {
         "verb": "deliver",
@@ -603,7 +603,7 @@
           "They deliver fresh bread."
         ],
         "rule": 0,
-        "clue": "regular delivery service"
+        "clue": null
       },
       {
         "verb": "stop",
@@ -679,7 +679,7 @@
           "I teach piano."
         ],
         "rule": 0,
-        "clue": "what I do for a living"
+        "clue": null
       },
       {
         "verb": "film",
@@ -717,7 +717,7 @@
           "Eva is filming the parade."
         ],
         "rule": 0,
-        "clue": "Eva behind the camera right now"
+        "clue": "right now"
       },
       {
         "verb": "repair",
@@ -831,7 +831,7 @@
           "Ben is painting the ceiling."
         ],
         "rule": 0,
-        "clue": "in the middle of now"
+        "clue": null
       },
       {
         "verb": "cross",
@@ -869,7 +869,7 @@
           "We are crossing the border."
         ],
         "rule": 0,
-        "clue": "a live update"
+        "clue": null
       },
       {
         "verb": "dig",
@@ -907,7 +907,7 @@
           "A fox is digging under the fence."
         ],
         "rule": 0,
-        "clue": "scene unfolding"
+        "clue": null
       },
       {
         "verb": "taste",
@@ -983,7 +983,7 @@
           "I am learning sign language."
         ],
         "rule": 1,
-        "clue": "currently under way"
+        "clue": null
       },
       {
         "verb": "unload",
@@ -1021,7 +1021,7 @@
           "They are unloading the van."
         ],
         "rule": 0,
-        "clue": "in progress as we speak"
+        "clue": "in progress"
       },
       {
         "verb": "test",
@@ -1097,7 +1097,7 @@
           "Sam has broken his glasses."
         ],
         "rule": 1,
-        "clue": "cannot see now"
+        "clue": null
       },
       {
         "verb": "finish",
@@ -1135,7 +1135,7 @@
           "We have finished the survey."
         ],
         "rule": 1,
-        "clue": "a result we can use now"
+        "clue": null
       },
       {
         "verb": "visit",
@@ -1173,7 +1173,7 @@
           "Ella has visited Iceland."
         ],
         "rule": 0,
-        "clue": "experience up to now"
+        "clue": "up to now"
       },
       {
         "verb": "lose",
@@ -1211,7 +1211,7 @@
           "I have lost my ticket."
         ],
         "rule": 1,
-        "clue": "my present problem"
+        "clue": null
       },
       {
         "verb": "approve",
@@ -1249,7 +1249,7 @@
           "They have approved the budget."
         ],
         "rule": 1,
-        "clue": "that approval is now in place"
+        "clue": null
       },
       {
         "verb": "win",
@@ -1287,7 +1287,7 @@
           "Our team has won three medals."
         ],
         "rule": 3,
-        "clue": "total so far"
+        "clue": "so far"
       },
       {
         "verb": "try",
@@ -1325,7 +1325,7 @@
           "I have tried scuba diving."
         ],
         "rule": 0,
-        "clue": "at least once in my life so far"
+        "clue": "so far"
       },
       {
         "verb": "fall",
@@ -1363,7 +1363,7 @@
           "The price has fallen again."
         ],
         "rule": 4,
-        "clue": "a fresh drop"
+        "clue": null
       },
       {
         "verb": "leave",
@@ -1401,7 +1401,7 @@
           "You have left your bag here."
         ],
         "rule": 1,
-        "clue": "still here now"
+        "clue": null
       },
       {
         "verb": "bark",
@@ -1439,7 +1439,7 @@
           "The dog has been barking for hours."
         ],
         "rule": 0,
-        "clue": "now at hours of noise"
+        "clue": null
       },
       {
         "verb": "work",
@@ -1477,7 +1477,7 @@
           "I have been working on the mural since March."
         ],
         "rule": 0,
-        "clue": "from March up to the present",
+        "clue": null,
         "incorrect": [
           "am working"
         ]
@@ -1518,7 +1518,7 @@
           "We have been looking for the keys all morning."
         ],
         "rule": 0,
-        "clue": "continues now"
+        "clue": null
       },
       {
         "verb": "practise",
@@ -1556,7 +1556,7 @@
           "Leo has been practising the violin for weeks."
         ],
         "rule": 0,
-        "clue": "weeks of practice"
+        "clue": null
       },
       {
         "verb": "argue",
@@ -1594,7 +1594,7 @@
           "They have been arguing about the bill for ages."
         ],
         "rule": 0,
-        "clue": "up to the moment of speaking"
+        "clue": null
       },
       {
         "verb": "rain",
@@ -1632,7 +1632,7 @@
           "It has been raining since dawn."
         ],
         "rule": 1,
-        "clue": "today’s puddles",
+        "clue": null,
         "incorrect": [
           "is raining"
         ]
@@ -1711,7 +1711,7 @@
           "I have been baking bread."
         ],
         "rule": 1,
-        "clue": "the kitchen smells good now"
+        "clue": null
       },
       {
         "verb": "swim",
@@ -1749,7 +1749,7 @@
           "Jo has been swimming in the sea."
         ],
         "rule": 1,
-        "clue": "Jo’s wet hair"
+        "clue": null
       },
       {
         "verb": "wait",
@@ -1787,7 +1787,7 @@
           "We have been waiting for an answer for months."
         ],
         "rule": 0,
-        "clue": "time spent waiting up to today"
+        "clue": null
       },
       {
         "verb": "send",
@@ -1825,7 +1825,7 @@
           "I sent the invoice."
         ],
         "rule": 0,
-        "clue": "finished past period"
+        "clue": null
       },
       {
         "verb": "board",
@@ -1863,7 +1863,7 @@
           "We boarded the train."
         ],
         "rule": 1,
-        "clue": "next completed action"
+        "clue": null
       },
       {
         "verb": "sell",
@@ -1901,7 +1901,7 @@
           "Nina sold her car."
         ],
         "rule": 0,
-        "clue": "finished past event"
+        "clue": null
       },
       {
         "verb": "catch",
@@ -1939,7 +1939,7 @@
           "The goalkeeper caught the ball."
         ],
         "rule": 1,
-        "clue": "one completed action"
+        "clue": null
       },
       {
         "verb": "open",
@@ -1977,7 +1977,7 @@
           "They opened the exhibition."
         ],
         "rule": 0,
-        "clue": "last year’s calendar"
+        "clue": null
       },
       {
         "verb": "meet",
@@ -2053,7 +2053,7 @@
           "He dropped his wallet."
         ],
         "rule": 0,
-        "clue": "single incident"
+        "clue": null
       },
       {
         "verb": "play",
@@ -2091,7 +2091,7 @@
           "The band played an encore."
         ],
         "rule": 1,
-        "clue": "what happened next"
+        "clue": null
       },
       {
         "verb": "choose",
@@ -2129,7 +2129,7 @@
           "We chose the blue design."
         ],
         "rule": 0,
-        "clue": "ended yesterday"
+        "clue": "yesterday"
       },
       {
         "verb": "lock",
@@ -2167,7 +2167,7 @@
           "Amir locked the gate."
         ],
         "rule": 1,
-        "clue": "completed step in a story"
+        "clue": null
       },
       {
         "verb": "wash",
@@ -2243,7 +2243,7 @@
           "They were dancing outside."
         ],
         "rule": 1,
-        "clue": "background scene"
+        "clue": null
       },
       {
         "verb": "cheer",
@@ -2281,7 +2281,7 @@
           "The crowd was cheering for the runners."
         ],
         "rule": 1,
-        "clue": "already in progress"
+        "clue": "in progress"
       },
       {
         "verb": "eat",
@@ -2319,7 +2319,7 @@
           "We were eating lunch."
         ],
         "rule": 0,
-        "clue": "in the middle of lunch"
+        "clue": null
       },
       {
         "verb": "drive",
@@ -2357,7 +2357,7 @@
           "Liam was driving home."
         ],
         "rule": 0,
-        "clue": "when I called"
+        "clue": null
       },
       {
         "verb": "write",
@@ -2395,7 +2395,7 @@
           "She was writing a letter."
         ],
         "rule": 0,
-        "clue": "in progress at six yesterday"
+        "clue": "at six yesterday"
       },
       {
         "verb": "draw",
@@ -2433,7 +2433,7 @@
           "A child was drawing on the wall."
         ],
         "rule": 1,
-        "clue": "when the teacher walked in"
+        "clue": null
       },
       {
         "verb": "carry",
@@ -2471,7 +2471,7 @@
           "I was carrying a tray."
         ],
         "rule": 1,
-        "clue": "sets the scene"
+        "clue": null
       },
       {
         "verb": "load",
@@ -2509,7 +2509,7 @@
           "The crew was loading the ship."
         ],
         "rule": 0,
-        "clue": "in progress when the storm hit"
+        "clue": "in progress"
       },
       {
         "verb": "land",
@@ -2547,7 +2547,7 @@
           "The plane had landed safely."
         ],
         "rule": 0,
-        "clue": "before a second event"
+        "clue": null
       },
       {
         "verb": "book",
@@ -2585,7 +2585,7 @@
           "Mia had booked a room."
         ],
         "rule": 0,
-        "clue": "a booking already made"
+        "clue": null
       },
       {
         "verb": "miss",
@@ -2623,7 +2623,7 @@
           "We had missed the last bus."
         ],
         "rule": 1,
-        "clue": "looking further back"
+        "clue": null
       },
       {
         "verb": "read",
@@ -2661,7 +2661,7 @@
           "He had read the report."
         ],
         "rule": 0,
-        "clue": "complete before"
+        "clue": null
       },
       {
         "verb": "close",
@@ -2699,7 +2699,7 @@
           "They had closed the account."
         ],
         "rule": 1,
-        "clue": "an earlier closure"
+        "clue": null
       },
       {
         "verb": "melt",
@@ -2775,7 +2775,7 @@
           "I had seen the play twice."
         ],
         "rule": 2,
-        "clue": "up to an earlier point"
+        "clue": null
       },
       {
         "verb": "change",
@@ -2813,7 +2813,7 @@
           "Ava had changed the password."
         ],
         "rule": 1,
-        "clue": "why the old password failed"
+        "clue": null
       },
       {
         "verb": "pack",
@@ -2851,7 +2851,7 @@
           "We had packed our bags."
         ],
         "rule": 0,
-        "clue": "before a knock"
+        "clue": null
       },
       {
         "verb": "study",
@@ -2889,7 +2889,7 @@
           "I had been studying for three hours."
         ],
         "rule": 0,
-        "clue": "study time up to a break"
+        "clue": null
       },
       {
         "verb": "travel",
@@ -2927,7 +2927,7 @@
           "They had been travelling all night."
         ],
         "rule": 1,
-        "clue": "yesterday’s exhaustion"
+        "clue": null
       },
       {
         "verb": "train",
@@ -2965,7 +2965,7 @@
           "Max had been training for months."
         ],
         "rule": 0,
-        "clue": "long preparation leading up to"
+        "clue": null
       },
       {
         "verb": "climb",
@@ -3003,7 +3003,7 @@
           "We had been climbing for two hours."
         ],
         "rule": 0,
-        "clue": "duration of a climb"
+        "clue": null
       },
       {
         "verb": "run",
@@ -3041,7 +3041,7 @@
           "The engine had been running for a week."
         ],
         "rule": 0,
-        "clue": "running time before"
+        "clue": null
       },
       {
         "verb": "cry",
@@ -3079,7 +3079,7 @@
           "Sara had been crying in the car."
         ],
         "rule": 1,
-        "clue": "Sara’s red eyes"
+        "clue": null
       },
       {
         "verb": "work",
@@ -3117,7 +3117,7 @@
           "The builders had been working since sunrise."
         ],
         "rule": 0,
-        "clue": "noon yesterday",
+        "clue": "yesterday",
         "incorrect": [
           "were working"
         ]
@@ -3158,7 +3158,7 @@
           "I had been waiting for a taxi for an hour."
         ],
         "rule": 0,
-        "clue": "a wait that led up to"
+        "clue": null
       },
       {
         "verb": "cook",
@@ -3196,7 +3196,7 @@
           "Tom had been cooking all afternoon."
         ],
         "rule": 1,
-        "clue": "tired by dinner yesterday"
+        "clue": "yesterday"
       },
       {
         "verb": "search",
@@ -3234,7 +3234,7 @@
           "They had been searching for survivors for days."
         ],
         "rule": 0,
-        "clue": "leading up to last week’s rescue"
+        "clue": "last week"
       },
       {
         "verb": "help",
@@ -3272,7 +3272,7 @@
           "I will help with the boxes."
         ],
         "rule": 1,
-        "clue": "offers help at the moment"
+        "clue": "at the moment"
       },
       {
         "verb": "call",
@@ -3310,7 +3310,7 @@
           "We will call a taxi."
         ],
         "rule": 1,
-        "clue": "decision made just now"
+        "clue": null
       },
       {
         "verb": "reach",
@@ -3386,7 +3386,7 @@
           "I will pay for lunch."
         ],
         "rule": 1,
-        "clue": "offers to cover the bill"
+        "clue": null
       },
       {
         "verb": "snow",
@@ -3424,7 +3424,7 @@
           "It will snow in the hills."
         ],
         "rule": 0,
-        "clue": "a simple forecast for tomorrow"
+        "clue": "tomorrow"
       },
       {
         "verb": "win",
@@ -3462,7 +3462,7 @@
           "She will win the election."
         ],
         "rule": 0,
-        "clue": "without setting a deadline"
+        "clue": null
       },
       {
         "verb": "keep",
@@ -3500,7 +3500,7 @@
           "I will keep your secret."
         ],
         "rule": 2,
-        "clue": "makes a promise"
+        "clue": "promise"
       },
       {
         "verb": "like",
@@ -3538,7 +3538,7 @@
           "They will like the surprise."
         ],
         "rule": 0,
-        "clue": "their reaction"
+        "clue": null
       },
       {
         "verb": "answer",
@@ -3576,7 +3576,7 @@
           "I will answer the door."
         ],
         "rule": 1,
-        "clue": "spontaneous response"
+        "clue": null
       },
       {
         "verb": "rise",
@@ -3614,7 +3614,7 @@
           "Sales will rise again."
         ],
         "rule": 0,
-        "clue": "straightforward prediction"
+        "clue": null
       },
       {
         "verb": "fly",
@@ -3652,7 +3652,7 @@
           "We will be flying over Spain."
         ],
         "rule": 0,
-        "clue": "in mid-flight"
+        "clue": null
       },
       {
         "verb": "sleep",
@@ -3728,7 +3728,7 @@
           "The orchestra will be rehearsing on stage."
         ],
         "rule": 0,
-        "clue": "in progress at six tomorrow"
+        "clue": "at six tomorrow"
       },
       {
         "verb": "interview",
@@ -3766,7 +3766,7 @@
           "She will be interviewing a candidate."
         ],
         "rule": 0,
-        "clue": "busy when you call tomorrow"
+        "clue": "tomorrow"
       },
       {
         "verb": "sail",
@@ -3842,7 +3842,7 @@
           "Noah will be working at the front desk."
         ],
         "rule": 0,
-        "clue": "when we arrive tomorrow"
+        "clue": null
       },
       {
         "verb": "give",
@@ -3880,7 +3880,7 @@
           "I will be giving a lecture."
         ],
         "rule": 0,
-        "clue": "in the middle of a talk"
+        "clue": null
       },
       {
         "verb": "drive",
@@ -3956,7 +3956,7 @@
           "The class will be watching a documentary."
         ],
         "rule": 0,
-        "clue": "screening in progress"
+        "clue": "in progress"
       },
       {
         "verb": "finish",
@@ -3994,7 +3994,7 @@
           "The printer will have finished the run."
         ],
         "rule": 0,
-        "clue": "tomorrow’s deadline"
+        "clue": null
       },
       {
         "verb": "save",
@@ -4032,7 +4032,7 @@
           "We will have saved enough money."
         ],
         "rule": 1,
-        "clue": "already be met by June"
+        "clue": null
       },
       {
         "verb": "write",
@@ -4070,7 +4070,7 @@
           "I will have written ten chapters."
         ],
         "rule": 1,
-        "clue": "completed total"
+        "clue": null
       },
       {
         "verb": "build",
@@ -4108,7 +4108,7 @@
           "They will have built the bridge."
         ],
         "rule": 0,
-        "clue": "already complete by next summer"
+        "clue": "by next summer"
       },
       {
         "verb": "submit",
@@ -4146,7 +4146,7 @@
           "Mila will have submitted her application."
         ],
         "rule": 0,
-        "clue": "already sent"
+        "clue": null
       },
       {
         "verb": "leave",
@@ -4184,7 +4184,7 @@
           "The guests will have left the hotel."
         ],
         "rule": 0,
-        "clue": "already be gone"
+        "clue": null
       },
       {
         "verb": "pay",
@@ -4222,7 +4222,7 @@
           "He will have paid the final instalment."
         ],
         "rule": 0,
-        "clue": "before a future appointment"
+        "clue": null
       },
       {
         "verb": "plant",
@@ -4298,7 +4298,7 @@
           "I will have completed the course."
         ],
         "rule": 0,
-        "clue": "finished by then"
+        "clue": "by then"
       },
       {
         "verb": "cover",
@@ -4336,7 +4336,7 @@
           "The tide will have covered the path."
         ],
         "rule": 0,
-        "clue": "by the time we return"
+        "clue": "by the time"
       },
       {
         "verb": "walk",
@@ -4374,7 +4374,7 @@
           "We will have been walking for six hours."
         ],
         "rule": 0,
-        "clue": "walking time up to a rest stop"
+        "clue": null
       },
       {
         "verb": "teach",
@@ -4412,7 +4412,7 @@
           "I will have been teaching here for a decade."
         ],
         "rule": 0,
-        "clue": "up to next September"
+        "clue": null
       },
       {
         "verb": "sleep",
@@ -4450,7 +4450,7 @@
           "The baby will have been sleeping for two hours."
         ],
         "rule": 0,
-        "clue": "the nap up to then"
+        "clue": "up to then"
       },
       {
         "verb": "dig",
@@ -4488,7 +4488,7 @@
           "They will have been digging for a month."
         ],
         "rule": 0,
-        "clue": "time spent digging"
+        "clue": null
       },
       {
         "verb": "train",
@@ -4526,7 +4526,7 @@
           "Anna will have been training for a year."
         ],
         "rule": 0,
-        "clue": "training up to her first race"
+        "clue": null
       },
       {
         "verb": "run",
@@ -4564,7 +4564,7 @@
           "The machine will have been running for 48 hours."
         ],
         "rule": 0,
-        "clue": "running time accumulated"
+        "clue": "tomorrow morning"
       },
       {
         "verb": "drive",
@@ -4602,7 +4602,7 @@
           "We will have been driving since dawn."
         ],
         "rule": 1,
-        "clue": "tired when we arrive tonight",
+        "clue": "tonight",
         "incorrect": [
           "will be driving"
         ]
@@ -4643,7 +4643,7 @@
           "The musicians will have been practising for weeks."
         ],
         "rule": 0,
-        "clue": "leading up to next month’s show"
+        "clue": null
       },
       {
         "verb": "stand",
@@ -4681,7 +4681,7 @@
           "I will have been standing for four hours."
         ],
         "rule": 0,
-        "clue": "measures time on my feet"
+        "clue": null
       },
       {
         "verb": "collect",
@@ -4719,7 +4719,7 @@
           "The research team will have been collecting samples for a year."
         ],
         "rule": 0,
-        "clue": "up to a future review"
+        "clue": null
       }
     ]
   }

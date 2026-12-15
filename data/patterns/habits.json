@@ -22,7 +22,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "before it became a café"
+        "clue": null
       },
       {
         "kind": "build",
@@ -86,7 +86,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "but I gave it up"
+        "clue": null
       },
       {
         "kind": "same",
@@ -262,7 +262,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "every July in the 1990s"
+        "clue": null
       },
       {
         "kind": "situation",
@@ -289,7 +289,7 @@
         "why": "Trained places the sessions in the past. Twice a week gives their frequency.",
         "accept": [],
         "rule": 0,
-        "clue": "twice a week and last season"
+        "clue": null
       },
       {
         "kind": "dialogue",

@@ -52,12 +52,12 @@ for (const [skill, rows] of Object.entries(cases)) {
     const key = sentence.toLowerCase().replace(/___ \([^)]+\)/, "").replace(/[^a-z]+/g, " ");
     assert.ok(!situations.has(key), sentence);
     situations.add(key);
-    assert.ok(row.slice(0,12).every(s => typeof s === "string" && s.trim()), sentence);
+    assert.ok(row.slice(0,12).every((s,i) => (i === 1 && s === null) || (typeof s === "string" && s.trim())), sentence);
     assert.ok(!sentences.has(sentence), sentence);
     sentences.add(sentence);
     const parts = sentence.split(/___ \([^)]+\)/);
     assert.equal(parts.length, 2, sentence);
-    assert.ok(parts.some(s => s.includes(clue)), sentence);
+    assert.ok(clue === null || parts.some(s => s.includes(clue)), sentence);
     assert.ok(names.includes(rival) && rival !== skill, sentence);
     assert.notEqual(form, other, sentence);
     assert.equal(form, form.trim().toLowerCase(), sentence);

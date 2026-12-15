@@ -60,7 +60,7 @@
           "should've worn"
         ],
         "rule": 0,
-        "clue": "without a coat and felt cold"
+        "clue": null
       },
       {
         "kind": "transform",
@@ -81,7 +81,7 @@
         "why": "Told takes the listener us before the message the truth.",
         "accept": [],
         "rule": 0,
-        "clue": "kept the truth from us"
+        "clue": null
       },
       {
         "kind": "dialogue",
@@ -175,7 +175,7 @@
           "could've walked"
         ],
         "rule": 0,
-        "clue": "but we took a taxi"
+        "clue": null
       },
       {
         "kind": "builder",
@@ -266,7 +266,7 @@
           "must've unlocked"
         ],
         "rule": 0,
-        "clue": "Only Max had a key"
+        "clue": null
       },
       {
         "kind": "transform",
@@ -434,7 +434,7 @@
         ],
         "accept": [],
         "rule": 0,
-        "clue": "milk was out of date"
+        "clue": null
       },
       {
         "kind": "build",

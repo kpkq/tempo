@@ -26,7 +26,7 @@
     ],
     [
       "When I was a child, my grandfather ___ (tell) me a story every Sunday. He died many years ago.",
-      "When I was a child",
+      null,
       "told",
       "Present Simple",
       "tells",
@@ -50,7 +50,7 @@
     ],
     [
       "The players were warming up when the referee suddenly ___ (blow) the whistle once.",
-      "suddenly",
+      null,
       "blew",
       "Past Continuous",
       "was blowing",
@@ -72,7 +72,7 @@
     ],
     [
       "First I mixed the flour and sugar. Then I ___ (add) two eggs and stirred everything together.",
-      "Then",
+      null,
       "added",
       "Past Perfect",
       "had added",
@@ -167,7 +167,7 @@
     ],
     [
       "First I unlocked the shed, then I ___ (take) out the mower and cut the grass.",
-      "then",
+      null,
       "took",
       "Past Perfect",
       "had taken",
@@ -237,7 +237,7 @@
   "Past Continuous": [
     [
       "At the moment the lights went out, I ___ (cut) my own hair. Only one side was done.",
-      "Only one side was done",
+      null,
       "was cutting",
       "Past Perfect",
       "had cut",
@@ -281,7 +281,7 @@
     ],
     [
       "I was holding the ladder while my uncle ___ (climb) it. He was still halfway up when it shook.",
-      "still halfway up",
+      null,
       "was climbing",
       "Past Perfect",
       "had climbed",
@@ -303,7 +303,7 @@
     ],
     [
       "When the storm hit, I ___ (cross) the lake in a small boat. I was still far from the other side.",
-      "still far from the other side",
+      null,
       "was crossing",
       "Past Simple",
       "crossed",
@@ -347,7 +347,7 @@
     ],
     [
       "Last night I heard a noise in the garden. Two foxes ___ (dig) under the fence when I shone my torch on them.",
-      "when I shone my torch on them",
+      null,
       "were digging",
       "Past Perfect",
       "had dug",
@@ -369,7 +369,7 @@
     ],
     [
       "While I was reading the map, Ben ___ (drive) and keeping an eye out for road signs.",
-      "While I was reading",
+      "While",
       "was driving",
       "Past Simple",
       "drove",
@@ -413,7 +413,7 @@
     ],
     [
       "The guests ___ (dance) when the lights suddenly went out halfway through the song.",
-      "when the lights suddenly went out",
+      null,
       "were dancing",
       "Past Simple",
       "danced",
@@ -435,7 +435,7 @@
     ],
     [
       "At noon yesterday, while the adults were setting up the tents, the children ___ (gather) sticks nearby. Both jobs were still in progress.",
-      "Both jobs were still in progress",
+      "in progress",
       "were gathering",
       "Past Simple",
       "gathered",
@@ -459,7 +459,7 @@
   "Past Perfect": [
     [
       "By the time the rescue team arrived, all six hikers ___ (reach) safety. Nobody was still on the mountain.",
-      "By the time the rescue team arrived",
+      "By the time",
       "had reached",
       "Past Continuous",
       "were reaching",
@@ -503,7 +503,7 @@
     ],
     [
       "It was the first time Maya ___ (ride) a horse. She had never even sat on one before.",
-      "It was the first time",
+      "the first time",
       "had ridden",
       "Present Perfect",
       "has ridden",
@@ -549,7 +549,7 @@
     ],
     [
       "By noon yesterday, the mechanic ___ (repair) exactly seven bikes. All seven were ready for collection.",
-      "All seven were ready for collection",
+      null,
       "had repaired",
       "Past Perfect Continuous",
       "had been repairing",
@@ -593,7 +593,7 @@
     ],
     [
       "I couldn't pay for lunch because I ___ (lose) my wallet on the way to the cafe.",
-      "couldn't pay",
+      null,
       "had lost",
       "Present Perfect",
       "have lost",
@@ -615,7 +615,7 @@
     ],
     [
       "Until that trip in 2019, I ___ (see) snow only in photographs.",
-      "Until that trip in 2019",
+      null,
       "had seen",
       "Present Perfect",
       "have seen",
@@ -637,7 +637,7 @@
     ],
     [
       "By the time the police arrived, the thief ___ (escape). The street was empty.",
-      "By the time the police arrived",
+      "By the time",
       "had escaped",
       "Past Continuous",
       "was escaping",
@@ -659,7 +659,7 @@
     ],
     [
       "When I opened the parcel, I found that someone ___ (remove) the batteries before shipping it.",
-      "before shipping it",
+      null,
       "had removed",
       "Present Perfect",
       "has removed",
@@ -705,7 +705,7 @@
     ],
     [
       "When I saw Ella yesterday, her hands were covered in flour. She ___ (bake) all morning and had just stopped.",
-      "had just stopped",
+      null,
       "had been baking",
       "Past Continuous",
       "was baking",
@@ -752,7 +752,7 @@
     ],
     [
       "When the editor called last Friday, I ___ (translate) the same page for two hours and was still only halfway through.",
-      "still only halfway through",
+      "halfway through",
       "had been translating",
       "Past Perfect",
       "had translated",
@@ -843,7 +843,7 @@
     ],
     [
       "Sam's eyes were red when he came downstairs. He ___ (rub) them for several minutes before he put his glasses back on.",
-      "eyes were red",
+      null,
       "had been rubbing",
       "Past Continuous",
       "was rubbing",
@@ -865,7 +865,7 @@
     ],
     [
       "By the time the whistle blew, the players ___ (run) laps for twenty minutes without a break.",
-      "for twenty minutes without a break",
+      "for twenty minutes",
       "had been running",
       "Past Continuous",
       "were running",
@@ -887,7 +887,7 @@
     ],
     [
       "The hall was empty when we arrived. Someone ___ (mop) it. Half the floor was wet and the rest was still dusty.",
-      "Half the floor was wet",
+      null,
       "had been mopping",
       "Past Continuous",
       "was mopping",
