@@ -48,7 +48,8 @@
     const errors=rows.map((a,i)=>({a,i})).filter(({a})=>!a.correct&&(a.extraRetry||a.retry)).reverse();
     mistakes.innerHTML='<summary>Review mistakes · '+errors.length+'</summary>';
     for (const {a,i} of errors) {
-      const q = a.retry || a.extraRetry;
+      const saved = a.retry || a.extraRetry;
+      const q = a.modeId === "situation" ? window.tenseChoices(saved, {id:a.modeId}) : saved;
       const target = q.answer ?? q.options?.indexOf(q.skill);
       const solution = a.extraRetry ? q.answer : [q.options?.[target],q.form].filter(Boolean).join(" · ");
       const card=document.createElement("div");

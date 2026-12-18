@@ -42,6 +42,12 @@
   // Keep the authored rival and fill the remaining slots from the same
   // time frames and aspects. Rank by the whole pair so either can be correct.
   window.tenseChoices = (q,mode) => {
+    // Saved sessions and retries may still contain the old leading question.
+    if (mode.id === "situation") {
+      const bank = window.extraModes?.find(m => m.id === mode.id);
+      const current = bank?.questions.find(item => item.answer === q.answer && item.skill === q.skill);
+      if (current && current !== q) q = {...q, prompt:current.prompt, context:current.context, clue:current.clue};
+    }
     if (!q.options || q.options.length >= 4) return q;
     if (q.alternatives && q.forms && !Array.isArray(q.alternatives)) {
       return {...q, options:[...q.options, ...Object.keys(q.alternatives)],

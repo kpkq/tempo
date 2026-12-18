@@ -195,3 +195,14 @@ test("multiple tense targets filter every format before picking a session",()=>{
   assert.equal(tenseRows({lesson:""}).length,0);
   assert.equal(tenseRows({lesson:app.lessons.map(l=>encodeURIComponent(l.name)).join(",")}).length,852);
 });
+
+test("Saved Situation questions use neutral instructions without changing the options", () => {
+  const mode = app.extraModes.find(m => m.id === "situation");
+  for (const q of mode.questions) {
+    const saved = {...q, prompt:"What will you be doing?", context:"Old context", options:[...q.options].reverse()};
+    const restored = app.tenseChoices(saved, mode);
+    assert.equal(restored.prompt, q.prompt);
+    assert.equal(restored.context, q.context);
+    assert.deepEqual(restored.options, saved.options);
+  }
+});

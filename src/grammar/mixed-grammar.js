@@ -29,7 +29,7 @@
       pool.push({
         clue:q.clue, ruleText:window.lessons.find(l=>l.name===(meaning?q.tenses[q.answer]:q.skill))?.rules[q.rule]?.title,
         module:"tenses", label:"Tenses", id, history, prompt:q.sentence || q.prompt,
-        context:q.context, options:q.options, answer, why:q.why, contrasts:q.contrasts,
+        situation:mode.id === "situation", context:q.context, options:q.options, answer, why:q.why, contrasts:q.contrasts,
         forms:q.forms, tenses:q.tenses, errors:q.errors, incorrect:q.incorrect, optionTenses:q.optionTenses,
         skill:meaning ? q.tenses[q.answer] : q.skill,
         save(correct, response) {
@@ -137,8 +137,8 @@
         bar.max = round.length;
         bar.value = index + 1;
         bar.setAttribute("aria-label", "Question number");
-        const prompt = el("h1", "mix-prompt", q.prompt);
-        window.styleExercisePrompt(prompt);
+        const prompt = el("h1", q.situation ? "situation-task" : "mix-prompt", q.prompt);
+        if (!q.situation) window.styleExercisePrompt(prompt);
         const feedback = el("div", "practice-feedback");
         feedback.setAttribute("role","status");
         const form = el("form", "");
@@ -155,7 +155,7 @@
         const panel = el("section", "practice card mix exercise-card",
           el("div", "practice-bar", el("span", "eyebrow", "Mixed grammar"), back("Exit")),
           bar, el("p", "practice-hint", (index + 1) + " of " + round.length + " · " + q.label),
-          ...(q.context ? [el("p","extra-context",q.context)] : []), prompt, form, feedback);
+          ...(q.context ? [el("p",q.situation ? "extra-context situation-context" : "extra-context",q.context)] : []), prompt, form, feedback);
         form.onsubmit = event => {
           event.preventDefault();
           const picked = choices.find(row => row.firstChild.checked);

@@ -243,8 +243,8 @@
       {
         "skill": "Present Simple",
         "rule": 2,
-        "context": "A tourist wants the regular departure time printed on the ferry timetable.",
-        "prompt": "What time does the last ferry leave?",
+        "context": "A tourist at the harbour needs the last departure on the ferry timetable.",
+        "prompt": "Give the time of the last ferry.",
         "answer": "The last ferry leaves at 9:15 every night.",
         "why": "A published timetable gives the same departure time each night. Use leaves for one ferry.",
         "verb": "leave",
@@ -265,13 +265,13 @@
           "The last ferry will leave at 9:15 every night.": "This can announce a new schedule. The tourist wants the one already in force.",
           "The last ferry left at 9:15 every night.": "This describes an earlier schedule. It might have changed."
         },
-        "clue": "timetable"
+        "clue": null
       },
       {
         "skill": "Present Continuous",
         "rule": 1,
-        "context": "Painters are working in your flat. You've moved into your cousin's spare room for just this week.",
-        "prompt": "Where are you living while the painters work?",
+        "context": "Painters are at work in your flat. Tonight is your third night in your cousin’s spare room, just until Friday.",
+        "prompt": "Tell a friend about your accommodation.",
         "answer": "I'm staying with my cousin until Friday.",
         "why": "You're already there. Until Friday sets a limit on this temporary arrangement.",
         "verb": "stay",
@@ -292,13 +292,13 @@
           "I stayed with my cousin until Friday.": "This looks back on a visit that has ended. You're still there.",
           "I'll stay with my cousin until Friday.": "This sounds like a decision about where to go. You've already moved in."
         },
-        "clue": "for just this week"
+        "clue": "until Friday"
       },
       {
         "skill": "Present Perfect",
         "rule": 1,
-        "context": "You're at the front door with empty pockets. Use British English and emphasise the present result.",
-        "prompt": "Why can't you open the door?",
+        "context": "You’re at the front door with empty pockets and no way in. Use British English.",
+        "prompt": "Explain the problem with your keys.",
         "answer": "Oh no, I've lost my keys!",
         "why": "The keys are still missing. I've lost links that earlier event to the problem you have now.",
         "verb": "lose",
@@ -324,8 +324,8 @@
       {
         "skill": "Past Continuous",
         "rule": 1,
-        "context": "You were halfway through the park on your bike when a friend called.",
-        "prompt": "Why didn't you answer your phone?",
+        "context": "Yesterday, halfway through a bike ride in the park, a call from a friend. No chance to pick up.",
+        "prompt": "Explain the missed call.",
         "answer": "I was cycling through the park when you rang.",
         "why": "The call came in the middle of the ride. Was cycling shows the activity already in progress.",
         "verb": "cycle",
@@ -346,13 +346,13 @@
           "I had cycled through the park when you rang.": "This puts the whole ride through the park before the call.",
           "I had been cycling through the park before you rang.": "This tells us about the ride leading up to the call. It leaves open whether you were still riding."
         },
-        "clue": "halfway through"
+        "clue": "Yesterday"
       },
       {
         "skill": "Future Simple",
         "rule": 1,
-        "context": "The doorbell rings during dinner. Make a spontaneous offer before anyone gets up.",
-        "prompt": "Who can answer the door?",
+        "context": "A ring at the door in the middle of dinner. You decide on the spot to help.",
+        "prompt": "Respond to the doorbell.",
         "answer": "Sit tight. I'll get it!",
         "why": "You're volunteering as you speak. I'll get it is a natural way to make that quick offer.",
         "verb": "get",
@@ -373,13 +373,13 @@
           "I usually get it.": "This describes a household routine. The family needs someone to volunteer right now.",
           "I'll be getting it.": "This sounds like a duty you already expect to have. The doorbell prompts a new offer."
         },
-        "clue": "spontaneous offer"
+        "clue": "on the spot"
       },
       {
         "skill": "Past Perfect",
         "rule": 0,
         "context": "The film started at 7:00. You sat down at 7:10. Tell a friend about that evening.",
-        "prompt": "What happened before you took your seat?",
+        "prompt": "Compare your arrival with the start of the film.",
         "answer": "The film had already started when I sat down.",
         "why": "Had already started puts the start ten minutes before the moment you sat down.",
         "verb": "start",
@@ -405,8 +405,8 @@
       {
         "skill": "Present Perfect Continuous",
         "rule": 1,
-        "context": "It's still morning. The last loaf is in the oven. Stress the time you've spent on this activity.",
-        "prompt": "Why is there flour all over your hands?",
+        "context": "It’s still morning. Flour on your hands, the last loaf in the oven, and no break since breakfast.",
+        "prompt": "Explain the flour on your hands.",
         "answer": "I've been baking bread all morning.",
         "why": "The flour is visible evidence of work stretching from early morning up to now.",
         "verb": "bake",
@@ -427,13 +427,13 @@
           "I've baked three loaves this morning.": "This counts finished loaves. The focus here is the time spent baking.",
           "I'm baking bread all morning.": "This could describe your plan for the morning, even if you've just started."
         },
-        "clue": null
+        "clue": "since breakfast"
       },
       {
         "skill": "Future Continuous",
         "rule": 0,
         "context": "Your driving test runs from ten to eleven tomorrow. A friend plans to call halfway through it.",
-        "prompt": "What will you be doing at 10:30?",
+        "prompt": "Explain the timing problem.",
         "answer": "At 10:30 I'll be taking my driving test.",
         "why": "Half past ten is inside the hour set aside for the test. I'll be taking shows it in progress.",
         "verb": "take",
@@ -459,8 +459,8 @@
       {
         "skill": "Past Simple",
         "rule": 2,
-        "context": "You're showing an old school photo. Sum up a settled routine throughout your school years as a finished past habit.",
-        "prompt": "How did you get to school back then?",
+        "context": "An old class photo brings back memories of the same walk with your friends every morning.",
+        "prompt": "Describe the journey to school.",
         "answer": "Back then, we walked to school together every day.",
         "why": "Back then places the walks in a period that has ended. Every day shows they were a habit.",
         "verb": "walk",
@@ -481,13 +481,13 @@
           "We've walked to school together every day.": "This counts walks up to now. Your school years are over.",
           "We'd walked to school together every day.": "This would look back from another past event, such as a move to a new town. Here the walks themselves are the story."
         },
-        "clue": null
+        "clue": "every morning"
       },
       {
         "skill": "Present Perfect",
         "rule": 2,
         "context": "You met your business partner in 2018 and are still friends. Include the starting year.",
-        "prompt": "How long have you known each other?",
+        "prompt": "Tell the story of your friendship.",
         "answer": "We've known each other since 2018.",
         "why": "Since 2018 marks the start of a state that continues today. Know describes a relationship.",
         "verb": "know",
@@ -513,8 +513,8 @@
       {
         "skill": "Future Perfect",
         "rule": 0,
-        "context": "Your report will be ready at noon. Look ahead to the meeting at two and stress the work will already be complete.",
-        "prompt": "Will the report be ready by the time the meeting starts?",
+        "context": "Your report is on track for completion at noon. The meeting starts at two. Focus on the result by the start of the meeting.",
+        "prompt": "Update the team on the report.",
         "answer": "By then I'll have finished the report.",
         "why": "Imagine looking back from two. The report will be complete, with two hours to spare.",
         "verb": "finish",
@@ -535,13 +535,13 @@
           "I'll finish the report by two.": "This can promise to meet the deadline. I'll have finished gives the requested view back from two.",
           "I'm finishing the report at two.": "This gives two as the planned finishing time. That's when the meeting starts."
         },
-        "clue": null
+        "clue": "at two"
       },
       {
         "skill": "Past Perfect Continuous",
         "rule": 0,
         "context": "Yesterday you reached the bus stop at five. The bus finally came at six. Stress the whole stretch of time leading up to its arrival.",
-        "prompt": "How long were you at the stop before the bus came?",
+        "prompt": "Describe the wait for the bus.",
         "answer": "When the bus came, I'd been waiting for an hour.",
         "why": "The waiting went on from five until the bus arrived at six. Had been waiting measures that stretch from a past point.",
         "verb": "wait",
@@ -568,8 +568,8 @@
         "skill": "Present Simple",
         "rule": 0,
         "verb": "check",
-        "context": "Explain your normal opening routine at the theatre.",
-        "prompt": "What do you do before the audience comes in?",
+        "context": "Your regular duty at the theatre before each performance is audience safety.",
+        "prompt": "Tell a new colleague about the safety checks.",
         "answer": "I check the fire exits.",
         "why": "Checking the exits is part of opening the theatre each day.",
         "options": [
@@ -589,14 +589,14 @@
           "I checked the fire exits.": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Checking the exits is part of opening the theatre each day.",
           "I will check the fire exits.": "This could announce what to expect on a future occasion. Checking the exits is part of opening the theatre each day."
         },
-        "clue": null
+        "clue": "before each performance"
       },
       {
         "skill": "Present Simple",
         "rule": 0,
         "verb": "run",
-        "context": "Introduce Nadia’s regular responsibility at the library.",
-        "prompt": "Who organises the monthly meetings?",
+        "context": "Nadia’s regular duties at the library include the monthly book club.",
+        "prompt": "Tell a visitor about the book club.",
         "answer": "Nadia runs the book club.",
         "why": "Running the book club is Nadia’s regular library duty.",
         "options": [
@@ -616,14 +616,14 @@
           "Nadia is running the book club.": "This could describe a temporary change to the usual pattern. Running the book club is Nadia’s regular library duty.",
           "Nadia ran the book club.": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. Running the book club is Nadia’s regular library duty."
         },
-        "clue": null
+        "clue": "monthly"
       },
       {
         "skill": "Present Simple",
         "rule": 0,
         "verb": "reuse",
-        "context": "Describe the shop’s standard policy for returned boxes.",
-        "prompt": "How do you cut down on waste?",
+        "context": "The shop’s policy for all returned boxes is to use them again.",
+        "prompt": "Explain the shop’s approach to waste.",
         "answer": "We reuse the packaging.",
         "why": "Reusing boxes is standard shop policy.",
         "options": [
@@ -649,8 +649,8 @@
         "skill": "Present Simple",
         "rule": 1,
         "verb": "produce",
-        "context": "List a permanent feature of the machine.",
-        "prompt": "What does this model print?",
+        "context": "A customer wants the printer’s standard features, including the types of labels.",
+        "prompt": "Describe the printer’s output.",
         "answer": "The printer produces colour labels.",
         "why": "Colour printing is a built-in feature of this machine.",
         "options": [
@@ -676,8 +676,8 @@
         "skill": "Present Simple",
         "rule": 1,
         "verb": "open",
-        "context": "Explain what the spare key is for.",
-        "prompt": "Which entrance can I use?",
+        "context": "A spare key with a tag marked “Side door”. A visitor needs directions.",
+        "prompt": "Point out the correct entrance.",
         "answer": "This key opens the side door.",
         "why": "Opening the side door is the key’s permanent function.",
         "options": [
@@ -703,8 +703,8 @@
         "skill": "Present Simple",
         "rule": 1,
         "verb": "offer",
-        "context": "Describe an ongoing service listed on the clinic website.",
-        "prompt": "What is available without a fee?",
+        "context": "The clinic website lists free tests as a standard service.",
+        "prompt": "Name a free service.",
         "answer": "The clinic offers free tests.",
         "why": "Free tests are part of the clinic’s regular service.",
         "options": [
@@ -730,8 +730,8 @@
         "skill": "Present Simple",
         "rule": 2,
         "verb": "begin",
-        "context": "Read the regular starting location from the programme.",
-        "prompt": "Where does the group meet?",
+        "context": "The tour programme lists reception as the meeting point for every group.",
+        "prompt": "Tell visitors where to meet.",
         "answer": "The tour begins at reception.",
         "why": "The programme gives reception as the starting point for tours.",
         "options": [
@@ -751,14 +751,14 @@
           "The tour began at reception.": "This would fit a routine that belonged to an earlier period. It leaves open whether it still holds. The programme gives reception as the starting point for tours.",
           "The tour had begun at reception.": "This places the event before a second point in the past. We would need a reason to look back from that point. The programme gives reception as the starting point for tours."
         },
-        "clue": null
+        "clue": "every group"
       },
       {
         "skill": "Present Simple",
         "rule": 2,
         "verb": "leave",
-        "context": "Give the usual morning departure from the timetable.",
-        "prompt": "When is the first shuttle?",
+        "context": "The first line of the airport shuttle timetable reads “06:30”.",
+        "prompt": "Give the time of the first shuttle.",
         "answer": "The shuttle leaves at half past six.",
         "why": "Half past six is the shuttle’s scheduled departure.",
         "options": [
@@ -784,8 +784,8 @@
         "skill": "Present Simple",
         "rule": 2,
         "verb": "close",
-        "context": "Give the permanent weekend hours on the sign.",
-        "prompt": "How late can I borrow a book on Saturday?",
+        "context": "Library opening hours on the sign — Saturdays, 9 am to noon.",
+        "prompt": "Tell a reader about Saturday closing time.",
         "answer": "The library closes at noon on Saturdays.",
         "why": "Noon is the library’s regular Saturday closing time.",
         "options": [
@@ -805,14 +805,14 @@
           "The library had closed at noon on Saturdays.": "This places the event before a second point in the past. We would need a reason to look back from that point. Noon is the library’s regular Saturday closing time.",
           "The library is closing at noon on Saturdays.": "This could describe a temporary change to the usual pattern. Noon is the library’s regular Saturday closing time."
         },
-        "clue": null
+        "clue": "Saturdays"
       },
       {
         "skill": "Present Continuous",
         "rule": 0,
         "verb": "measure",
         "context": "A customer can hear your tape measure sliding out right now.",
-        "prompt": "What are you doing in the bedroom?",
+        "prompt": "Explain the sound to the customer.",
         "answer": "I am measuring the window.",
         "why": "The sound of the tape tells us the measurement is happening now.",
         "options": [
@@ -839,7 +839,7 @@
         "rule": 0,
         "verb": "move",
         "context": "You can see the movers struggling with a heavy instrument right now.",
-        "prompt": "Why is the hallway blocked?",
+        "prompt": "Explain the delay in the hallway.",
         "answer": "They are moving the piano.",
         "why": "You can see the movers struggling with the piano as we speak.",
         "options": [
@@ -866,7 +866,7 @@
         "rule": 0,
         "verb": "change",
         "context": "Report what you can see through the open hospital door.",
-        "prompt": "What is happening at the bedside?",
+        "prompt": "Describe the scene at the bedside.",
         "answer": "The nurse is changing the dressing.",
         "why": "We catch the nurse partway through the dressing change.",
         "options": [
@@ -892,8 +892,8 @@
         "skill": "Present Continuous",
         "rule": 1,
         "verb": "rent",
-        "context": "Your flat is under repair. Explain your temporary housing this month.",
-        "prompt": "Where are you living during the repairs?",
+        "context": "Repairs at home this month. A one-month rental in a small studio until the work ends.",
+        "prompt": "Tell a neighbour about your accommodation.",
         "answer": "We are renting a small studio.",
         "why": "The studio is temporary accommodation during the repairs.",
         "options": [
@@ -919,8 +919,8 @@
         "skill": "Present Continuous",
         "rule": 1,
         "verb": "cover",
-        "context": "Omar is filling in for a colleague this week only.",
-        "prompt": "Who is taking the late calls this week?",
+        "context": "Omar’s colleague needs a substitute for this week only. Omar has the late shift.",
+        "prompt": "Tell the team about the night shift.",
         "answer": "Omar is covering the night shift.",
         "why": "Omar’s cover lasts only until his colleague returns.",
         "options": [
@@ -946,8 +946,8 @@
         "skill": "Present Continuous",
         "rule": 1,
         "verb": "use",
-        "context": "Your usual phone is at the repair shop. Explain the unfamiliar number.",
-        "prompt": "Why are you calling from a different number?",
+        "context": "Your phone is at the repair shop. A friend notices the unfamiliar number on this call.",
+        "prompt": "Explain the call to a friend.",
         "answer": "I am using a borrowed phone.",
         "why": "The borrowed phone is a temporary solution during the repair.",
         "options": [
@@ -973,8 +973,8 @@
         "skill": "Present Continuous",
         "rule": 2,
         "verb": "meet",
-        "context": "You have a confirmed appointment for tomorrow morning.",
-        "prompt": "What have you arranged for tomorrow?",
+        "context": "Tomorrow morning, ten o’clock. A confirmed appointment with the architect.",
+        "prompt": "Share the details of the appointment.",
         "answer": "We are meeting the architect at ten.",
         "why": "Ten is an appointment already agreed with the architect.",
         "options": [
@@ -994,14 +994,14 @@
           "We had met the architect at ten.": "This places the event before a second point in the past. We would need a reason to look back from that point. Ten is an appointment already agreed with the architect.",
           "We meet the architect at ten.": "This sounds like something that happens regularly. It leaves open what is happening on this occasion. Ten is an appointment already agreed with the architect."
         },
-        "clue": "tomorrow"
+        "clue": "Tomorrow morning"
       },
       {
         "skill": "Present Continuous",
         "rule": 2,
         "verb": "fly",
-        "context": "Liv has a ticket and a confirmed seat for this coming Friday.",
-        "prompt": "What travel plans has Liv made?",
+        "context": "Liv’s ticket shows a confirmed seat on Friday’s flight to Oslo.",
+        "prompt": "Tell a friend about Liv’s trip.",
         "answer": "Liv is flying to Oslo on Friday.",
         "why": "Liv’s reserved seat makes Friday’s flight a firm arrangement.",
         "options": [
@@ -1021,14 +1021,14 @@
           "Liv was flying to Oslo on Friday.": "This puts us in the middle of the action at a past moment. Liv’s reserved seat makes Friday’s flight a firm arrangement.",
           "Liv had flown to Oslo on Friday.": "This places the event before a second point in the past. We would need a reason to look back from that point. Liv’s reserved seat makes Friday’s flight a firm arrangement."
         },
-        "clue": "confirmed"
+        "clue": "confirmed seat"
       },
       {
         "skill": "Present Continuous",
         "rule": 2,
         "verb": "bring",
-        "context": "Two guests have agreed to provide the final course this evening.",
-        "prompt": "What have our friends arranged to bring?",
+        "context": "Two guests promised to bring dessert to dinner this evening. The host can count on them.",
+        "prompt": "Tell the host about dessert.",
         "answer": "They are bringing dessert tonight.",
         "why": "The guests have agreed on a plan for this evening. The Present Continuous shows that the arrangement is already in place.",
         "options": [
@@ -1054,8 +1054,8 @@
         "skill": "Present Perfect",
         "rule": 0,
         "verb": "climb",
-        "context": "Share an experience from your life so far without saying when.",
-        "prompt": "What unusual outdoor activity have you tried?",
+        "context": "A conversation about adventures from your life so far. The exact dates don’t matter.",
+        "prompt": "Share a memorable adventure.",
         "answer": "I have climbed a volcano.",
         "why": "The volcano climb is one of my experiences to date.",
         "options": [
@@ -1081,8 +1081,8 @@
         "skill": "Present Perfect",
         "rule": 0,
         "verb": "visit",
-        "context": "Give a lifetime travel total up to today.",
-        "prompt": "How much of the world have you seen?",
+        "context": "Your travel profile needs a total for all the continents on your list up to today.",
+        "prompt": "Summarise your travels.",
         "answer": "We have visited four continents.",
         "why": "Four is our running total of continents visited so far.",
         "options": [
@@ -1102,14 +1102,14 @@
           "We visit four continents.": "This presents the action as a regular pattern or a general fact. Four is our running total of continents visited so far.",
           "We had visited four continents.": "This would count only what had happened by an earlier point in time. Four is our running total of continents visited so far."
         },
-        "clue": null
+        "clue": "up to today"
       },
       {
         "skill": "Present Perfect",
         "rule": 1,
         "verb": "fix",
-        "context": "Report a fresh result. It is safe to turn the water back on now.",
-        "prompt": "Why can we use the sink again?",
+        "context": "The pipe is dry now. The water is safe to turn back on.",
+        "prompt": "Give the homeowner an update.",
         "answer": "The plumber has fixed the leak.",
         "why": "The repair is complete, so it is safe to turn the water back on.",
         "options": [
@@ -1135,8 +1135,8 @@
         "skill": "Present Perfect",
         "rule": 1,
         "verb": "forget",
-        "context": "Explain the present problem keeping you outside the office.",
-        "prompt": "Why are you still waiting by the keypad?",
+        "context": "You’re outside the office. The keypad needs a code and your mind is blank.",
+        "prompt": "Explain the problem at the door.",
         "answer": "I have forgotten the access code.",
         "why": "The missing code still keeps me out of the office.",
         "options": [
@@ -1162,8 +1162,8 @@
         "skill": "Present Perfect",
         "rule": 3,
         "verb": "write",
-        "context": "It is only Wednesday. Give the number completed so far.",
-        "prompt": "How productive has our critic been?",
+        "context": "It’s only Wednesday. The editor needs this week’s review count so far.",
+        "prompt": "Report the critic’s progress.",
         "answer": "She has written five reviews this week.",
         "why": "Five is Wednesday’s running total and the week is still open.",
         "options": [
@@ -1189,8 +1189,8 @@
         "skill": "Present Perfect",
         "rule": 4,
         "verb": "announce",
-        "context": "Share breaking news about an extra bus service.",
-        "prompt": "What is the latest transport news?",
+        "context": "Breaking news from the council about an extra bus route. Pass it on.",
+        "prompt": "Give the transport update.",
         "answer": "The council has announced a new route.",
         "why": "The new route is news to listeners now.",
         "options": [
@@ -1216,8 +1216,8 @@
         "skill": "Present Perfect",
         "rule": 5,
         "verb": "cancel",
-        "context": "The month is still in progress. Count cancellations to date.",
-        "prompt": "How reliable have the organisers been lately?",
+        "context": "The month is only half over. Two cancellations so far.",
+        "prompt": "Tell a friend about the organisers’ reliability.",
         "answer": "They have cancelled twice this month.",
         "why": "Two is the cancellation count so far and the month continues.",
         "options": [
@@ -1237,14 +1237,14 @@
           "They had cancelled twice this month.": "This would count only what had happened by an earlier point in time. Two is the cancellation count so far and the month continues.",
           "They will have cancelled twice this month.": "This looks ahead to a deadline and treats the result as already achieved by then. Two is the cancellation count so far and the month continues."
         },
-        "clue": "in progress"
+        "clue": "so far"
       },
       {
         "skill": "Present Perfect",
         "rule": 7,
         "verb": "win",
-        "context": "Announce a new achievement at assembly without giving a past date.",
-        "prompt": "What has the school achieved?",
+        "context": "Today’s big news at assembly is a national prize for the school.",
+        "prompt": "Share the school’s news.",
         "answer": "Our school has won a national prize.",
         "why": "Winning the prize is fresh news for the school assembly.",
         "options": [
@@ -1270,8 +1270,8 @@
         "skill": "Present Perfect Continuous",
         "rule": 0,
         "verb": "practise",
-        "context": "It is noon and you are still at the piano. Stress the time spent playing.",
-        "prompt": "How long have you been at the keyboard?",
+        "context": "Noon at the piano. Your fingers are still on the keys after a whole morning of scales.",
+        "prompt": "Describe your piano practice.",
         "answer": "I have been practising my scales since breakfast.",
         "why": "The practice stretches from breakfast to noon and I am still playing.",
         "options": [
@@ -1291,7 +1291,7 @@
           "I will have been practising my scales since breakfast.": "This measures the activity up to a point still in the future. The practice stretches from breakfast to noon and I am still playing.",
           "I am practising my scales since breakfast.": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. The practice stretches from breakfast to noon and I am still playing."
         },
-        "clue": null,
+        "clue": "still",
         "incorrect": [
           "I am practising my scales since breakfast."
         ]
@@ -1300,8 +1300,8 @@
         "skill": "Present Perfect Continuous",
         "rule": 0,
         "verb": "restore",
-        "context": "The bike is still in pieces. Emphasise the effort up to now.",
-        "prompt": "How long has the project been going on?",
+        "context": "Months of work on the motorbike and it’s still in pieces.",
+        "prompt": "Update a friend on the restoration.",
         "answer": "He has been restoring the motorbike for months.",
         "why": "Months of effort have gone into the bike and it is still in pieces.",
         "options": [
@@ -1321,14 +1321,14 @@
           "He will have been restoring the motorbike for months.": "This measures the activity up to a point still in the future. Months of effort have gone into the bike and it is still in pieces.",
           "He is restoring the motorbike for months.": "This shows the activity around now but leaves out the time leading up to now. Months of effort have gone into the bike and it is still in pieces."
         },
-        "clue": "up to now"
+        "clue": "Months of work"
       },
       {
         "skill": "Present Perfect Continuous",
         "rule": 0,
         "verb": "monitor",
         "context": "The monitoring began on Monday and continues today.",
-        "prompt": "How long has the team been on flood duty?",
+        "prompt": "Report on the river checks.",
         "answer": "They have been monitoring the river since Monday.",
         "why": "Monday marks the beginning of monitoring that continues today.",
         "options": [
@@ -1357,8 +1357,8 @@
         "skill": "Present Perfect Continuous",
         "rule": 0,
         "verb": "prepare",
-        "context": "The preparation continues. Explain why everyone is busy today.",
-        "prompt": "What has been taking up your time?",
+        "context": "The audit is tomorrow. Preparations began on Monday and everyone is still busy.",
+        "prompt": "Describe your team’s workload.",
         "answer": "We have been preparing for the audit all week.",
         "why": "The audit preparations have kept us busy all week and continue today.",
         "options": [
@@ -1378,14 +1378,14 @@
           "We had been preparing for the audit all week.": "This traces the activity leading up to a past moment. The audit preparations have kept us busy all week and continue today.",
           "We will have been preparing for the audit all week.": "This measures the activity up to a point still in the future. The audit preparations have kept us busy all week and continue today."
         },
-        "clue": null
+        "clue": "on Monday"
       },
       {
         "skill": "Present Perfect Continuous",
         "rule": 1,
         "verb": "sand",
-        "context": "Explain the dust on your clothes by mentioning the recent activity.",
-        "prompt": "Why are your trousers covered in sawdust?",
+        "context": "The floor is smooth now, the sander is off and your clothes are dusty.",
+        "prompt": "Explain the sawdust.",
         "answer": "I have been sanding the floor.",
         "why": "Recent sanding explains the dust still on my clothes.",
         "options": [
@@ -1411,8 +1411,8 @@
         "skill": "Present Perfect Continuous",
         "rule": 1,
         "verb": "peel",
-        "context": "Her eyes are watering now. Describe the activity responsible.",
-        "prompt": "Why are her eyes so red?",
+        "context": "Dinner is ready. The chopping board is clean but her eyes are still red and watery.",
+        "prompt": "Explain the tears.",
         "answer": "She has been peeling onions.",
         "why": "Peeling onions explains why her eyes are watering now.",
         "options": [
@@ -1438,8 +1438,8 @@
         "skill": "Present Perfect Continuous",
         "rule": 1,
         "verb": "jump",
-        "context": "Their shoes are wet now. Focus on the recent activity.",
-        "prompt": "What have the children been doing outside?",
+        "context": "The children are back indoors. Wet shoes, muddy puddles outside.",
+        "prompt": "Explain the children’s wet shoes.",
         "answer": "The children have been jumping in puddles.",
         "why": "The children’s wet shoes are evidence of recent puddle jumping.",
         "options": [
@@ -1465,8 +1465,8 @@
         "skill": "Present Perfect Continuous",
         "rule": 1,
         "verb": "lift",
-        "context": "Someone looks flushed and is still wearing gym gloves. Infer recent activity.",
-        "prompt": "What explains the sweat on my forehead?",
+        "context": "The workout is over. Your friend still looks flushed, gym gloves in hand.",
+        "prompt": "Make a guess about the workout.",
         "answer": "You have been lifting weights.",
         "why": "The gloves and flushed face point to a recent weightlifting session.",
         "options": [
@@ -1492,8 +1492,8 @@
         "skill": "Present Perfect Continuous",
         "rule": 1,
         "verb": "pick",
-        "context": "Show why your fingers are stained now by naming the activity.",
-        "prompt": "Where did those purple marks come from?",
+        "context": "A full basket of blackberries on the table and purple stains on your fingers.",
+        "prompt": "Explain the purple marks.",
         "answer": "We have been picking blackberries.",
         "why": "Blackberry picking explains the stains still on our fingers.",
         "options": [
@@ -1519,8 +1519,8 @@
         "skill": "Past Simple",
         "rule": 0,
         "verb": "return",
-        "context": "Give the exact finished day of the return.",
-        "prompt": "When did you take the equipment back?",
+        "context": "The camera is back at the shop. The receipt gives yesterday’s date.",
+        "prompt": "Tell the shop assistant about the camera.",
         "answer": "I returned the camera yesterday.",
         "why": "Yesterday puts the camera return on a finished day.",
         "options": [
@@ -1549,8 +1549,8 @@
         "skill": "Past Simple",
         "rule": 0,
         "verb": "open",
-        "context": "Name an event at a specific point in local history.",
-        "prompt": "What happened here in 2012?",
+        "context": "A local history entry for 2012 about the mayor and the new park.",
+        "prompt": "Describe the opening of the park.",
         "answer": "The mayor opened the park in 2012.",
         "why": "The park opening belongs to a specific year in local history.",
         "options": [
@@ -1570,7 +1570,7 @@
           "The mayor was opening the park in 2012.": "This would show the action partway through and leave its outcome open. The park opening belongs to a specific year in local history.",
           "The mayor had opened the park in 2012.": "This would take the story back a step. What later past event would we be looking back from? The park opening belongs to a specific year in local history."
         },
-        "clue": null,
+        "clue": "2012",
         "incorrect": [
           "The mayor has opened the park in 2012."
         ]
@@ -1579,8 +1579,8 @@
         "skill": "Past Simple",
         "rule": 0,
         "verb": "find",
-        "context": "Report the outcome of yesterday’s search.",
-        "prompt": "When did you locate the missing pet?",
+        "context": "Good news from yesterday’s search for the dog. A successful rescue after dark.",
+        "prompt": "Give the pet owner an update.",
         "answer": "We found the dog last night.",
         "why": "Finding the dog was the outcome of last night’s search.",
         "options": [
@@ -1609,8 +1609,8 @@
         "skill": "Past Simple",
         "rule": 1,
         "verb": "press",
-        "context": "Continue yesterday’s story with the next completed action after reading the instructions.",
-        "prompt": "What did he do next?",
+        "context": "The next event in yesterday’s story, just after the instructions and before the machine came to life.",
+        "prompt": "Continue the story with the red button.",
         "answer": "He pressed the red button.",
         "why": "Pressing the button comes next after reading the instructions.",
         "options": [
@@ -1636,8 +1636,8 @@
         "skill": "Past Simple",
         "rule": 1,
         "verb": "tear",
-        "context": "Narrate the next event after the letter arrived yesterday.",
-        "prompt": "How did she react to the letter?",
+        "context": "Yesterday’s story continues with a letter on her doorstep. Focus on her next action.",
+        "prompt": "Describe her reaction.",
         "answer": "She tore the envelope open.",
         "why": "Opening the envelope advances yesterday’s story from the letter’s arrival.",
         "options": [
@@ -1663,8 +1663,8 @@
         "skill": "Past Simple",
         "rule": 1,
         "verb": "lower",
-        "context": "Report the final step of last night’s ceremony.",
-        "prompt": "How did the ceremony end?",
+        "context": "The final item on the programme for last night’s ceremony: lowering the flag.",
+        "prompt": "Describe the flag ceremony.",
         "answer": "They lowered the flag.",
         "why": "Lowering the flag was the last step of last night’s ceremony.",
         "options": [
@@ -1690,8 +1690,8 @@
         "skill": "Past Simple",
         "rule": 2,
         "verb": "walk",
-        "context": "Describe your childhood routine in a village you left long ago.",
-        "prompt": "How did you travel to your village school?",
+        "context": "A childhood memory from your old village, the daily walk to school.",
+        "prompt": "Recall the journey to school.",
         "answer": "I walked to school every day.",
         "why": "The daily walk belonged to my childhood in that village.",
         "options": [
@@ -1711,14 +1711,14 @@
           "I was walking to school every day.": "This suggests a temporary pattern during that period. The daily walk belonged to my childhood in that village.",
           "I had walked to school every day.": "This would place the habit before a later point in the story. The daily walk belonged to my childhood in that village."
         },
-        "clue": null
+        "clue": "daily"
       },
       {
         "skill": "Past Simple",
         "rule": 2,
         "verb": "keep",
-        "context": "Describe a hobby your uncle gave up before retirement.",
-        "prompt": "What did he do in his spare time in the 1980s?",
+        "context": "An old photo of your uncle in his beekeeping suit, long before retirement.",
+        "prompt": "Talk about your uncle in the 1980s.",
         "answer": "My uncle kept bees.",
         "why": "Keeping bees was a hobby my uncle gave up.",
         "options": [
@@ -1744,8 +1744,8 @@
         "skill": "Past Simple",
         "rule": 2,
         "verb": "share",
-        "context": "Recall a school arrangement that ended years ago.",
-        "prompt": "How did you manage in that tiny classroom?",
+        "context": "An old school photo from years ago. A tiny classroom with one desk for every two pupils.",
+        "prompt": "Describe the seating in the tiny classroom.",
         "answer": "We shared a desk.",
         "why": "Sharing a desk belonged to our school years, which are over.",
         "options": [
@@ -1765,14 +1765,14 @@
           "We have shared a desk.": "This takes stock of the result or experience as of today. Sharing a desk belonged to our school years, which are over.",
           "We were sharing a desk.": "This suggests a temporary pattern during that period. Sharing a desk belonged to our school years, which are over."
         },
-        "clue": null
+        "clue": "years ago"
       },
       {
         "skill": "Past Continuous",
         "rule": 0,
         "verb": "iron",
-        "context": "Describe what you were halfway through at seven yesterday.",
-        "prompt": "What were you doing at seven?",
+        "context": "A snapshot at seven yesterday. An iron in your hand and a half-finished shirt on the board.",
+        "prompt": "Describe the scene at home.",
         "answer": "I was ironing a shirt.",
         "why": "Seven yesterday caught me halfway through ironing the shirt.",
         "options": [
@@ -1798,8 +1798,8 @@
         "skill": "Past Continuous",
         "rule": 0,
         "verb": "cycle",
-        "context": "Describe Kira’s location and ongoing activity at noon yesterday.",
-        "prompt": "What was Kira doing by the water?",
+        "context": "A photo of Kira on her bike beside the canal at noon yesterday.",
+        "prompt": "Describe the scene by the canal.",
         "answer": "Kira was cycling along the canal.",
         "why": "Noon yesterday fell during Kira’s ride along the canal.",
         "options": [
@@ -1825,10 +1825,10 @@
         "skill": "Past Continuous",
         "rule": 0,
         "verb": "record",
-        "context": "Explain what was in progress in the studio when you passed it.",
-        "prompt": "What was going on behind the glass?",
+        "context": "Yesterday at noon, you glanced through the studio window. Two hosts at their microphones, headphones on, the red REC light on.",
+        "prompt": "Describe the scene behind the glass.",
         "answer": "They were recording a podcast.",
-        "why": "I passed the studio in the middle of the recording.",
+        "why": "The red REC light shows that the recording was under way when you looked in. The Past Continuous describes that moment without saying when the recording started or ended.",
         "options": [
           "They recorded a podcast.",
           "They are recording a podcast.",
@@ -1842,18 +1842,18 @@
           "They were recording a podcast.": "Past Continuous"
         },
         "contrasts": {
-          "They recorded a podcast.": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. I passed the studio in the middle of the recording.",
-          "They are recording a podcast.": "This invites us to picture the activity under way now or as a current arrangement. I passed the studio in the middle of the recording.",
-          "They had been recording a podcast.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. I passed the studio in the middle of the recording."
+          "They recorded a podcast.": "The Past Simple reports the whole event. The question asks for a snapshot through the window.",
+          "They are recording a podcast.": "This describes a scene unfolding now. You looked in yesterday.",
+          "They had been recording a podcast.": "This looks back at the activity leading up to your visit. The focus here is on what you saw at that exact moment."
         },
-        "clue": "in progress"
+        "clue": "Yesterday at noon"
       },
       {
         "skill": "Past Continuous",
         "rule": 1,
         "verb": "watch",
-        "context": "Set the scene at the instant the power failed last night.",
-        "prompt": "What were you watching when the screen went dark?",
+        "context": "Last night, a power cut halfway through the final on TV. Picture the instant the screen went dark.",
+        "prompt": "Describe the scene in front of the TV.",
         "answer": "We were watching the final.",
         "why": "The power cut interrupted our viewing of the final.",
         "options": [
@@ -1873,14 +1873,14 @@
           "We are watching the final.": "This invites us to picture the activity under way now or as a current arrangement. The power cut interrupted our viewing of the final.",
           "We had been watching the final.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. The power cut interrupted our viewing of the final."
         },
-        "clue": null
+        "clue": "Last night"
       },
       {
         "skill": "Past Continuous",
         "rule": 1,
         "verb": "carry",
-        "context": "Describe the background activity at the moment he tripped.",
-        "prompt": "Why were his hands full when he fell?",
+        "context": "Yesterday’s photo captures the instant he tripped, both hands full with a ladder.",
+        "prompt": "Explain the difficulty of keeping his balance.",
         "answer": "He was carrying a ladder.",
         "why": "He already had the ladder in his hands when he tripped.",
         "options": [
@@ -1900,14 +1900,14 @@
           "He is carrying a ladder.": "This invites us to picture the activity under way now or as a current arrangement. He already had the ladder in his hands when he tripped.",
           "He had been carrying a ladder.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. He already had the ladder in his hands when he tripped."
         },
-        "clue": "at the moment"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
         "rule": 1,
         "verb": "count",
-        "context": "Explain what the customer interrupted yesterday.",
-        "prompt": "What were you doing when the customer called out?",
+        "context": "Yesterday, a customer’s shout halfway through the task of counting out coins.",
+        "prompt": "Describe your work at the till.",
         "answer": "I was counting the change.",
         "why": "The customer interrupted me in the middle of counting the change.",
         "options": [
@@ -1927,14 +1927,14 @@
           "I counted the change.": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. The customer interrupted me in the middle of counting the change.",
           "I am counting the change.": "This invites us to picture the activity under way now or as a current arrangement. The customer interrupted me in the middle of counting the change."
         },
-        "clue": "yesterday"
+        "clue": "halfway through"
       },
       {
         "skill": "Past Continuous",
         "rule": 2,
         "verb": "mix",
-        "context": "Two activities were in progress together yesterday. I was cleaning brushes.",
-        "prompt": "What was she doing at the same time?",
+        "context": "A snapshot from yesterday’s workshop shows me at the sink with the brushes and her at the paint table, spoon in hand.",
+        "prompt": "Describe her part of the job.",
         "answer": "She was mixing the paint.",
         "why": "Mixing the paint was going on alongside the other activity.",
         "options": [
@@ -1954,14 +1954,14 @@
           "She had been mixing the paint.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Mixing the paint was going on alongside the other activity.",
           "She mixed the paint.": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. Mixing the paint was going on alongside the other activity."
         },
-        "clue": "yesterday"
+        "clue": null
       },
       {
         "skill": "Past Continuous",
         "rule": 2,
         "verb": "build",
-        "context": "Describe the children’s ongoing activity while the adults were cooking at camp.",
-        "prompt": "What were the children making while we cooked?",
+        "context": "A photo from camp yesterday, halfway through dinner preparations. Adults at the stove, children inside a half-built den.",
+        "prompt": "Describe the children’s project.",
         "answer": "The children were building a den.",
         "why": "Building the den and cooking occupied the same stretch of time.",
         "options": [
@@ -1981,14 +1981,14 @@
           "The children had been building a den.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Building the den and cooking occupied the same stretch of time.",
           "The children built a den.": "This tells us what happened as a whole. It leaves us guessing whether the action was already under way at that instant. Building the den and cooking occupied the same stretch of time."
         },
-        "clue": "while"
+        "clue": "halfway through"
       },
       {
         "skill": "Past Continuous",
         "rule": 2,
         "verb": "pack",
-        "context": "Describe the ongoing warehouse work while the driver was checking the van.",
-        "prompt": "What were you doing alongside the driver’s checks?",
+        "context": "Yesterday, halfway through the driver’s van inspection, a photo of our team beside the open boxes in the warehouse.",
+        "prompt": "Describe your team’s part of the job.",
         "answer": "We were packing the orders.",
         "why": "Packing the orders overlapped with the driver’s inspection.",
         "options": [
@@ -2008,14 +2008,14 @@
           "We are packing the orders.": "This invites us to picture the activity under way now or as a current arrangement. Packing the orders overlapped with the driver’s inspection.",
           "We had been packing the orders.": "This shifts attention to the lead-up. The activity could even have stopped just before that moment. Packing the orders overlapped with the driver’s inspection."
         },
-        "clue": "while"
+        "clue": "halfway through"
       },
       {
         "skill": "Past Perfect",
         "rule": 0,
         "verb": "charge",
         "context": "By the time the lights failed last night, charging was already complete.",
-        "prompt": "What had you done before the blackout?",
+        "prompt": "Report on the battery.",
         "answer": "I had charged the battery.",
         "why": "The battery was already charged at the past moment in question.",
         "options": [
@@ -2042,7 +2042,7 @@
         "rule": 0,
         "verb": "prepare",
         "context": "The sauce was ready when the first guests arrived yesterday.",
-        "prompt": "Which task was already complete at opening time?",
+        "prompt": "Describe the chef’s progress.",
         "answer": "The chef had prepared the sauce.",
         "why": "The sauce was ready before the first guests arrived.",
         "options": [
@@ -2069,7 +2069,7 @@
         "rule": 0,
         "verb": "sign",
         "context": "The agreement was already final when we toured the building last week.",
-        "prompt": "What had the tenants done before the tour?",
+        "prompt": "Report on the tenants’ paperwork.",
         "answer": "They had signed the lease.",
         "why": "The lease was already binding when we toured the building.",
         "options": [
@@ -2096,7 +2096,7 @@
         "rule": 1,
         "verb": "leave",
         "context": "Explain why we got lost yesterday by looking back to an earlier oversight.",
-        "prompt": "Why were we unable to check the route?",
+        "prompt": "Explain the missing map.",
         "answer": "We had left the map at home.",
         "why": "Leaving the map behind explains the problem we faced later.",
         "options": [
@@ -2123,7 +2123,7 @@
         "rule": 1,
         "verb": "miss",
         "context": "Explain his confusion during yesterday’s meeting using an earlier event.",
-        "prompt": "Why did he know so little about the plan?",
+        "prompt": "Explain the gap in his knowledge.",
         "answer": "He had missed the briefing.",
         "why": "Missing the briefing was the earlier cause of his difficulty.",
         "options": [
@@ -2150,7 +2150,7 @@
         "rule": 1,
         "verb": "lock",
         "context": "Look back at the cause of my problem when I got to the car yesterday.",
-        "prompt": "Why was I unable to get in?",
+        "prompt": "Explain the lockout.",
         "answer": "I had locked my keys inside.",
         "why": "Locking my keys inside created the problem I faced afterwards.",
         "options": [
@@ -2176,8 +2176,8 @@
         "skill": "Past Perfect",
         "rule": 2,
         "verb": "direct",
-        "context": "Count films completed before she received her first award in 2015.",
-        "prompt": "How much directing experience did she have then?",
+        "context": "Her first film award came in 2015. The festival wants her film count on the day of the award.",
+        "prompt": "Summarise her directing experience.",
         "answer": "She had directed three films.",
         "why": "Three counts only films directed before her first award.",
         "options": [
@@ -2204,7 +2204,7 @@
         "rule": 0,
         "verb": "complete",
         "context": "Look back from his first day on site last week to training already finished.",
-        "prompt": "What had he completed before his first shift?",
+        "prompt": "Describe his safety training.",
         "answer": "He had completed the safety course.",
         "why": "The safety training was already complete at that point in his past.",
         "options": [
@@ -2231,7 +2231,7 @@
         "rule": 2,
         "verb": "work",
         "context": "Count places of employment up to the point when we moved to Spain in 2018.",
-        "prompt": "What experience did we have before the move?",
+        "prompt": "Summarise your work abroad.",
         "answer": "We had worked in two countries.",
         "why": "When we moved to Spain in 2018, our work experience already covered two countries. We count back from the move.",
         "options": [
@@ -2258,7 +2258,7 @@
         "rule": 0,
         "verb": "queue",
         "context": "The counter closed yesterday. Measure the wait leading up to that moment.",
-        "prompt": "How long had you been in line?",
+        "prompt": "Describe the queue at the counter.",
         "answer": "I had been queuing for forty minutes.",
         "why": "Forty minutes measures the wait in the queue up to that moment.",
         "options": [
@@ -2284,8 +2284,8 @@
         "skill": "Past Perfect Continuous",
         "rule": 0,
         "verb": "row",
-        "context": "Yesterday a storm forced them ashore. Focus on how long they had been rowing.",
-        "prompt": "How much time had they spent on the water?",
+        "context": "Yesterday a storm forced the rowers ashore after an hour on the water. Focus on the effort leading up to that moment.",
+        "prompt": "Describe their time on the water.",
         "answer": "They had been rowing for an hour.",
         "why": "The storm ended a stretch of rowing that had lasted an hour.",
         "options": [
@@ -2312,7 +2312,7 @@
         "rule": 0,
         "verb": "rehearse",
         "context": "The show was cancelled at noon yesterday. Describe his effort up to then.",
-        "prompt": "When had the rehearsal started?",
+        "prompt": "Mention the start of Sam’s rehearsal.",
         "answer": "Sam had been rehearsing since dawn.",
         "why": "Dawn marks the start of Sam’s rehearsal and we measure his effort up to that past point.",
         "options": [
@@ -2342,7 +2342,7 @@
         "rule": 0,
         "verb": "drive",
         "context": "We stopped at a motel last night. Measure the journey up to that stop.",
-        "prompt": "How long had you been on the road?",
+        "prompt": "Describe the time on the road.",
         "answer": "We had been driving for five hours.",
         "why": "Five hours measures our driving time up to the stop.",
         "options": [
@@ -2368,8 +2368,8 @@
         "skill": "Past Perfect Continuous",
         "rule": 1,
         "verb": "dig",
-        "context": "His hands were muddy when I saw him yesterday. Focus on the preceding activity.",
-        "prompt": "Why were his hands dirty?",
+        "context": "Yesterday I met him just outside the garden. Fresh mud on both hands and a spade by the gate.",
+        "prompt": "Explain the mud.",
         "answer": "He had been digging in the garden.",
         "why": "The digging explains the mud on his hands when we saw them.",
         "options": [
@@ -2395,8 +2395,8 @@
         "skill": "Past Perfect Continuous",
         "rule": 1,
         "verb": "chop",
-        "context": "Explain why my fingers were burning at dinner last night.",
-        "prompt": "What had I been doing before dinner?",
+        "context": "At dinner last night, my fingers felt like they were on fire.",
+        "prompt": "Name the cause of the burning sensation.",
         "answer": "I had been chopping chillies.",
         "why": "Chopping chillies earlier explains why my fingers were burning then.",
         "options": [
@@ -2416,14 +2416,14 @@
           "I was chopping chillies.": "This gives a snapshot of the activity then. It leaves out the stretch of time leading up to that moment. Chopping chillies earlier explains why my fingers were burning then.",
           "I have been chopping chillies.": "This follows the activity up to now and can explain evidence we see today. Chopping chillies earlier explains why my fingers were burning then."
         },
-        "clue": null
+        "clue": "last night"
       },
       {
         "skill": "Past Perfect Continuous",
         "rule": 1,
         "verb": "train",
-        "context": "Their kit was soaked when they came indoors yesterday. Describe the earlier activity.",
-        "prompt": "Why was their kit so wet?",
+        "context": "Yesterday the team came indoors with soaked kit. Outside, rain and deep puddles on the pitch.",
+        "prompt": "Explain the state of the team’s clothes.",
         "answer": "The team had been training in the rain.",
         "why": "Training in the rain explains why the kit was soaked at the time.",
         "options": [
@@ -2450,7 +2450,7 @@
         "rule": 1,
         "verb": "run",
         "context": "Explain why she was breathless when she arrived at yesterday’s interview.",
-        "prompt": "What had she been doing just beforehand?",
+        "prompt": "Explain her shortness of breath.",
         "answer": "She had been running up the stairs.",
         "why": "The run upstairs explains why she was breathless on arrival.",
         "options": [
@@ -2477,7 +2477,7 @@
         "rule": 1,
         "verb": "burn",
         "context": "Explain the smoke we could smell when we reached the farm yesterday.",
-        "prompt": "What was the source of the smoke?",
+        "prompt": "Identify the source of the smoke.",
         "answer": "They had been burning leaves.",
         "why": "Burning leaves earlier explains the smoke we smelled at the farm.",
         "options": [
@@ -2504,7 +2504,7 @@
         "rule": 1,
         "verb": "carry",
         "context": "You see someone struggling with a bag. Offer help immediately.",
-        "prompt": "Who can help me with this bag?",
+        "prompt": "Respond to the traveller.",
         "answer": "I will carry your suitcase.",
         "why": "Seeing the struggle prompts me to offer to carry the suitcase.",
         "options": [
@@ -2531,7 +2531,7 @@
         "rule": 1,
         "verb": "take",
         "context": "The fish is sold out. Make a decision on the spot.",
-        "prompt": "What would you like instead?",
+        "prompt": "Order a different dish.",
         "answer": "I will take the vegetarian option.",
         "why": "I choose the vegetarian dish on hearing that the fish is gone.",
         "options": [
@@ -2557,8 +2557,8 @@
         "skill": "Future Simple",
         "rule": 1,
         "verb": "get",
-        "context": "Your guest has just said they feel cold. Offer a solution now.",
-        "prompt": "Could you help me warm up?",
+        "context": "Your guest feels cold. Offer a solution now.",
+        "prompt": "Respond to your guest.",
         "answer": "I will get a blanket.",
         "why": "I offer a blanket in response to my guest feeling cold.",
         "options": [
@@ -2585,7 +2585,7 @@
         "rule": 2,
         "verb": "refund",
         "context": "Give a customer a firm promise about their money.",
-        "prompt": "Can you guarantee I will get my money back?",
+        "prompt": "Reassure the customer about a refund.",
         "answer": "We will refund your payment.",
         "why": "Saying this commits us to giving the customer their money back.",
         "options": [
@@ -2612,7 +2612,7 @@
         "rule": 2,
         "verb": "send",
         "context": "Promise to show a friend the new flat later.",
-        "prompt": "How can I see it from abroad?",
+        "prompt": "Tell your friend how to see the flat from abroad.",
         "answer": "I will send a photo.",
         "why": "I am promising my friend a photo of the flat.",
         "options": [
@@ -2639,7 +2639,7 @@
         "rule": 2,
         "verb": "feed",
         "context": "Reassure a neighbour by making a promise before their trip.",
-        "prompt": "Who will look after the cat while I am away?",
+        "prompt": "Reassure your neighbour about the cat.",
         "answer": "I will feed the cat.",
         "why": "I am making a commitment to care for the cat during the trip.",
         "options": [
@@ -2665,8 +2665,8 @@
         "skill": "Future Simple",
         "rule": 0,
         "verb": "pass",
-        "context": "Make a simple prediction based on your opinion.",
-        "prompt": "What do you think the weather will do?",
+        "context": "Dark clouds over the coast. A friend wants your best guess about the weather this evening.",
+        "prompt": "Give your view on the weather.",
         "answer": "The storm will pass by evening.",
         "why": "Evening is when I expect the storm to have passed.",
         "options": [
@@ -2686,14 +2686,14 @@
           "The storm passes by evening.": "This presents the action as a regular pattern or a general fact. Evening is when I expect the storm to have passed.",
           "The storm will have passed by evening.": "This suggests a future checkpoint at which we can look back on a completed result. Evening is when I expect the storm to have passed."
         },
-        "clue": null
+        "clue": "this evening"
       },
       {
         "skill": "Future Simple",
         "rule": 0,
         "verb": "reach",
         "context": "Predict the team’s chances this season.",
-        "prompt": "How far do you think the team will go?",
+        "prompt": "Give your opinion on the playoffs.",
         "answer": "They will reach the playoffs.",
         "why": "Reaching the playoffs is my prediction for this season.",
         "options": [
@@ -2719,8 +2719,8 @@
         "skill": "Future Simple",
         "rule": 0,
         "verb": "double",
-        "context": "Give a prediction about future ticket prices.",
-        "prompt": "What do you expect to happen to the price?",
+        "context": "A friend wants your opinion on ticket prices next year.",
+        "prompt": "Give your estimate for ticket prices.",
         "answer": "The price will double next year.",
         "why": "A twofold increase is my forecast for next year’s ticket prices.",
         "options": [
@@ -2740,14 +2740,14 @@
           "The price doubled next year.": "This reports what happened in the past as a fact in its own right. A twofold increase is my forecast for next year’s ticket prices.",
           "The price doubles next year.": "This presents the action as a regular pattern or a general fact. A twofold increase is my forecast for next year’s ticket prices."
         },
-        "clue": null
+        "clue": "next year"
       },
       {
         "skill": "Future Continuous",
         "rule": 0,
         "verb": "take",
-        "context": "Explain why you expect to be busy at ten tomorrow.",
-        "prompt": "What will you be doing at ten?",
+        "context": "Tomorrow’s exam starts at nine and ends at eleven. A friend suggests meeting at ten.",
+        "prompt": "Explain the scheduling conflict.",
         "answer": "I will be taking an exam.",
         "why": "Ten tomorrow falls in the middle of my exam.",
         "options": [
@@ -2767,14 +2767,14 @@
           "I will have been taking an exam.": "This measures the activity up to a point still in the future. Ten tomorrow falls in the middle of my exam.",
           "I was taking an exam.": "This puts us in the middle of the action at a past moment. Ten tomorrow falls in the middle of my exam."
         },
-        "clue": "at ten tomorrow"
+        "clue": "at ten"
       },
       {
         "skill": "Future Continuous",
         "rule": 0,
         "verb": "cross",
         "context": "Picture the expedition halfway through the crossing next Tuesday.",
-        "prompt": "Where will the expedition be next Tuesday?",
+        "prompt": "Describe the expedition’s location.",
         "answer": "They will be crossing the desert.",
         "why": "Next Tuesday finds them midway across the desert.",
         "options": [
@@ -2800,8 +2800,8 @@
         "skill": "Future Continuous",
         "rule": 0,
         "verb": "have",
-        "context": "A friend wants to ring at eight tomorrow. Describe the activity in progress then.",
-        "prompt": "Why is eight a bad time to call?",
+        "context": "Dinner tomorrow runs from 7:30 to 8:30. A friend wants to ring at eight.",
+        "prompt": "Respond to the proposed call.",
         "answer": "We will be having dinner.",
         "why": "The time in question falls during our dinner.",
         "options": [
@@ -2821,7 +2821,7 @@
           "We are having dinner.": "Here have expresses a property or possession. Use a simple form for this state. The time in question falls during our dinner.",
           "We will have been having dinner.": "Here have expresses a property or possession. Use a simple form for this state. The time in question falls during our dinner."
         },
-        "clue": "in progress",
+        "clue": "at eight",
         "incorrect": [
           "We were having dinner.",
           "We are having dinner.",
@@ -2833,7 +2833,7 @@
         "rule": 0,
         "verb": "present",
         "context": "Picture the host on stage halfway through tomorrow’s ceremony.",
-        "prompt": "What will she be doing on stage?",
+        "prompt": "Describe the host’s role.",
         "answer": "She will be presenting the awards.",
         "why": "Tomorrow’s ceremony will already be under way and she will be handing out awards.",
         "options": [
@@ -2859,8 +2859,8 @@
         "skill": "Future Continuous",
         "rule": 0,
         "verb": "test",
-        "context": "Describe work in progress when visitors arrive tomorrow afternoon.",
-        "prompt": "What will be happening in the workshop?",
+        "context": "Tomorrow’s visitors arrive halfway through a brake test at the workshop.",
+        "prompt": "Describe the scene in the workshop.",
         "answer": "The engineers will be testing the brakes.",
         "why": "The visitors will arrive during the brake tests.",
         "options": [
@@ -2880,14 +2880,14 @@
           "The engineers are testing the brakes.": "This presents an arrangement and leaves its stage at that future moment implicit. The visitors will arrive during the brake tests.",
           "The engineers will have been testing the brakes.": "This measures the activity up to a point still in the future. The visitors will arrive during the brake tests."
         },
-        "clue": "in progress"
+        "clue": "halfway through"
       },
       {
         "skill": "Future Continuous",
         "rule": 0,
         "verb": "work",
-        "context": "Describe tomorrow’s journey at the moment the conference call starts.",
-        "prompt": "Where will you be working during the call?",
+        "context": "Tomorrow’s conference call starts halfway through your train journey. You need your laptop for work.",
+        "prompt": "Tell the team about your location.",
         "answer": "I will be working from the train.",
         "why": "The conference call will start while I am already working on the train.",
         "options": [
@@ -2907,14 +2907,14 @@
           "I was working from the train.": "This puts us in the middle of the action at a past moment. The conference call will start while I am already working on the train.",
           "I am working from the train.": "This presents an arrangement and leaves its stage at that future moment implicit. The conference call will start while I am already working on the train."
         },
-        "clue": "at the moment"
+        "clue": "halfway through"
       },
       {
         "skill": "Future Continuous",
         "rule": 0,
         "verb": "perform",
         "context": "A festival set runs from eight to ten tomorrow. Picture nine o’clock.",
-        "prompt": "What will the band be doing at nine?",
+        "prompt": "Describe the main stage.",
         "answer": "The band will be performing on the main stage.",
         "why": "Nine is halfway through the band’s set from eight to ten.",
         "options": [
@@ -2940,8 +2940,8 @@
         "skill": "Future Continuous",
         "rule": 0,
         "verb": "ski",
-        "context": "Imagine your holiday in progress this time next week.",
-        "prompt": "What will you be doing a week from now?",
+        "context": "A week from now, halfway down a ski slope in the mountains. Picture that moment.",
+        "prompt": "Describe the scene in the mountains.",
         "answer": "We will be skiing in the mountains.",
         "why": "We picture ourselves on the slopes in the middle of next week’s holiday.",
         "options": [
@@ -2961,14 +2961,14 @@
           "We will have been skiing in the mountains.": "This measures the activity up to a point still in the future. We picture ourselves on the slopes in the middle of next week’s holiday.",
           "We were skiing in the mountains.": "This puts us in the middle of the action at a past moment. We picture ourselves on the slopes in the middle of next week’s holiday."
         },
-        "clue": "this time next week"
+        "clue": "A week from now"
       },
       {
         "skill": "Future Continuous",
         "rule": 0,
         "verb": "install",
         "context": "Tomorrow the job runs from six until ten. Describe the scene at eight.",
-        "prompt": "What work will be under way at eight?",
+        "prompt": "Describe the crew’s work.",
         "answer": "The crew will be installing the lights.",
         "why": "Eight falls between the start at six and the finish at ten.",
         "options": [
@@ -2994,8 +2994,8 @@
         "skill": "Future Perfect",
         "rule": 0,
         "verb": "finish",
-        "context": "Look ahead to Friday and describe the roof as already complete.",
-        "prompt": "What will the builders have done by Friday?",
+        "context": "The last roof tiles go on this Thursday. Imagine the result on Friday morning.",
+        "prompt": "Update the homeowner on the roof.",
         "answer": "They will have finished the roof.",
         "why": "On Friday we expect to see a finished roof.",
         "options": [
@@ -3015,14 +3015,14 @@
           "They have finished the roof.": "This takes stock of the result or experience as of today. On Friday we expect to see a finished roof.",
           "They will be finishing the roof.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. On Friday we expect to see a finished roof."
         },
-        "clue": null
+        "clue": "on Friday morning"
       },
       {
         "skill": "Future Perfect",
         "rule": 0,
         "verb": "depart",
-        "context": "Imagine arriving at noon tomorrow, ten minutes after departure.",
-        "prompt": "What will already have happened by noon?",
+        "context": "Your bus reaches the station at noon tomorrow. The train leaves at 11:50 that morning.",
+        "prompt": "Describe the situation on the platform.",
         "answer": "The train will have departed.",
         "why": "At noon the train will already be ten minutes into its journey.",
         "options": [
@@ -3048,8 +3048,8 @@
         "skill": "Future Perfect",
         "rule": 0,
         "verb": "submit",
-        "context": "Promise a completed result before the next meeting.",
-        "prompt": "What will be ready by the time we meet?",
+        "context": "The report deadline is tomorrow morning. The next meeting is in the afternoon. Your colleague wants a guarantee.",
+        "prompt": "Reassure your colleague about the report.",
         "answer": "I will have submitted the report.",
         "why": "I promise the report will be in before the meeting starts.",
         "options": [
@@ -3075,8 +3075,8 @@
         "skill": "Future Perfect",
         "rule": 0,
         "verb": "remove",
-        "context": "Describe the completed change visitors will see on opening day.",
-        "prompt": "What will be gone by opening day?",
+        "context": "It’s the week before opening day. The plan is to finish the work and clear the entrance before visitors arrive.",
+        "prompt": "Describe the building without scaffolding.",
         "answer": "We will have removed the scaffolding.",
         "why": "Visitors on opening day will see the building free of scaffolding.",
         "options": [
@@ -3102,8 +3102,8 @@
         "skill": "Future Perfect",
         "rule": 1,
         "verb": "run",
-        "context": "Include next month’s race in a completed total.",
-        "prompt": "How many marathons will she have completed by then?",
+        "context": "Nine marathons to her name so far. Imagine her total at the finish line of next month’s race.",
+        "prompt": "Give her marathon total.",
         "answer": "She will have run ten marathons.",
         "why": "Next month’s race will bring her completed marathon count to ten.",
         "options": [
@@ -3123,14 +3123,14 @@
           "She will be running ten marathons.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Next month’s race will bring her completed marathon count to ten.",
           "She had run ten marathons.": "This places the event before a second point in the past. We would need a reason to look back from that point. Next month’s race will bring her completed marathon count to ten."
         },
-        "clue": "by then"
+        "clue": null
       },
       {
         "skill": "Future Perfect",
         "rule": 1,
         "verb": "read",
-        "context": "Count the books you expect to finish before next term.",
-        "prompt": "How much of the series will you have finished?",
+        "context": "Six books on your reading list. Your goal is to finish the entire series before next term.",
+        "prompt": "Summarise your progress through the series.",
         "answer": "I will have read all six books.",
         "why": "All six books will be behind me when term starts.",
         "options": [
@@ -3150,14 +3150,14 @@
           "I have read all six books.": "This takes stock of the result or experience as of today. All six books will be behind me when term starts.",
           "I will be reading all six books.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. All six books will be behind me when term starts."
         },
-        "clue": null
+        "clue": "before next term"
       },
       {
         "skill": "Future Perfect",
         "rule": 1,
         "verb": "deliver",
-        "context": "Count completed deliveries by the end of tomorrow.",
-        "prompt": "What delivery milestone will you have reached?",
+        "context": "The courier’s target is a thousand parcels by the end of tomorrow. Assume the team meets it.",
+        "prompt": "Give the parcel total.",
         "answer": "We will have delivered a thousand parcels.",
         "why": "Tomorrow’s final delivery count will reach a thousand parcels.",
         "options": [
@@ -3183,8 +3183,8 @@
         "skill": "Future Perfect",
         "rule": 1,
         "verb": "sell",
-        "context": "Give a predicted total by closing time tomorrow.",
-        "prompt": "How many rolls will the bakery have sold by then?",
+        "context": "Tomorrow’s sales target is five hundred rolls. Imagine the bakery hitting the target at closing time.",
+        "prompt": "Estimate the bakery’s sales of rolls.",
         "answer": "The bakery will have sold five hundred rolls.",
         "why": "Five hundred is the sales total expected at closing time tomorrow.",
         "options": [
@@ -3204,14 +3204,14 @@
           "The bakery has sold five hundred rolls.": "This takes stock of the result or experience as of today. Five hundred is the sales total expected at closing time tomorrow.",
           "The bakery will be selling five hundred rolls.": "This puts us in the middle of the action and leaves open whether the target will be reached in time. Five hundred is the sales total expected at closing time tomorrow."
         },
-        "clue": "by then"
+        "clue": "at closing time"
       },
       {
         "skill": "Future Perfect",
         "rule": 0,
         "verb": "save",
-        "context": "Look ahead to his birthday and describe the savings goal as achieved.",
-        "prompt": "What will he have managed by his birthday?",
+        "context": "One more deposit next week gives him enough for a bike. His birthday is the following weekend.",
+        "prompt": "Report on his savings for the bike.",
         "answer": "He will have saved enough for a bike.",
         "why": "On his birthday the savings will already cover the bike.",
         "options": [
@@ -3231,14 +3231,14 @@
           "He had saved enough for a bike.": "This places the event before a second point in the past. We would need a reason to look back from that point. On his birthday the savings will already cover the bike.",
           "He has saved enough for a bike.": "This takes stock of the result or experience as of today. On his birthday the savings will already cover the bike."
         },
-        "clue": null
+        "clue": "next week"
       },
       {
         "skill": "Future Perfect Continuous",
         "rule": 0,
         "verb": "study",
-        "context": "Measure the length of your studies up to next June.",
-        "prompt": "How long will you have been studying by June?",
+        "context": "Next June marks three years at this school, with another year still to go.",
+        "prompt": "Describe your time at the school.",
         "answer": "I will have been studying here for three years.",
         "why": "Next June marks three years of studying here.",
         "options": [
@@ -3258,14 +3258,14 @@
           "I will be studying here for three years.": "This pictures the activity at that moment without measuring the time leading up to it. Next June marks three years of studying here.",
           "I had been studying here for three years.": "This traces the activity leading up to a past moment. Next June marks three years of studying here."
         },
-        "clue": null
+        "clue": "Next June"
       },
       {
         "skill": "Future Perfect Continuous",
         "rule": 0,
         "verb": "sail",
-        "context": "Look ahead to the next port and measure time at sea.",
-        "prompt": "How long will the voyage have been going on?",
+        "context": "Five full days at sea so far, with five more to go before the next port. The voyage continues beyond that stop.",
+        "prompt": "Give the length of the voyage.",
         "answer": "We will have been sailing for ten days.",
         "why": "Ten days measures our time at sea on reaching the next port.",
         "options": [
@@ -3285,14 +3285,14 @@
           "We will be sailing for ten days.": "This pictures the activity at that moment without measuring the time leading up to it. Ten days measures our time at sea on reaching the next port.",
           "We had been sailing for ten days.": "This traces the activity leading up to a past moment. Ten days measures our time at sea on reaching the next port."
         },
-        "clue": null
+        "clue": "five more"
       },
       {
         "skill": "Future Perfect Continuous",
         "rule": 0,
         "verb": "teach",
-        "context": "Measure Nora’s teaching career up to next spring.",
-        "prompt": "How long will she have been teaching then?",
+        "context": "Next spring marks Nora’s twentieth anniversary in the classroom. Retirement is still years away.",
+        "prompt": "Summarise Nora’s years in the classroom.",
         "answer": "Nora will have been teaching for twenty years.",
         "why": "Next spring marks twenty years of teaching for Nora.",
         "options": [
@@ -3312,14 +3312,14 @@
           "Nora has been teaching for twenty years.": "This follows the activity up to now and can explain evidence we see today. Next spring marks twenty years of teaching for Nora.",
           "Nora will be teaching for twenty years.": "This pictures the activity at that moment without measuring the time leading up to it. Next spring marks twenty years of teaching for Nora."
         },
-        "clue": null
+        "clue": "Next spring"
       },
       {
         "skill": "Future Perfect Continuous",
         "rule": 1,
         "verb": "work",
-        "context": "Explain why the crew will be exhausted when dawn comes.",
-        "prompt": "Why will they need a break at sunrise?",
+        "context": "Tonight’s shift starts at midnight. No breaks until sunrise tomorrow.",
+        "prompt": "Explain the crew’s need for a break.",
         "answer": "The crew will have been working since midnight.",
         "why": "Working from midnight until dawn explains the exhaustion we expect then.",
         "options": [
@@ -3339,7 +3339,7 @@
           "The crew has been working since midnight.": "This follows the activity up to now and can explain evidence we see today. Working from midnight until dawn explains the exhaustion we expect then.",
           "The crew will be working since midnight.": "“Since” marks the start of the activity. A continuous form alone gives a snapshot. Add the perfect to measure the whole stretch from that start. Working from midnight until dawn explains the exhaustion we expect then."
         },
-        "clue": null,
+        "clue": "at midnight",
         "incorrect": [
           "The crew will be working since midnight."
         ]
@@ -3348,8 +3348,8 @@
         "skill": "Future Perfect Continuous",
         "rule": 1,
         "verb": "drive",
-        "context": "Predict why he will need rest when he reaches the border.",
-        "prompt": "Why will he be tired by the border?",
+        "context": "Tomorrow’s drive to the border takes eight hours without a stop. Imagine the driver at the end of that journey.",
+        "prompt": "Explain the need for a rest.",
         "answer": "He will have been driving for eight hours.",
         "why": "Eight hours at the wheel will explain his need for rest at the border.",
         "options": [
@@ -3369,14 +3369,14 @@
           "He has been driving for eight hours.": "This follows the activity up to now and can explain evidence we see today. Eight hours at the wheel will explain his need for rest at the border.",
           "He will be driving for eight hours.": "This pictures the activity at that moment without measuring the time leading up to it. Eight hours at the wheel will explain his need for rest at the border."
         },
-        "clue": null
+        "clue": "eight hours"
       },
       {
         "skill": "Future Perfect Continuous",
         "rule": 0,
         "verb": "camp",
-        "context": "Look ahead to the final morning and stress time spent outdoors.",
-        "prompt": "How long will they have been camping then?",
+        "context": "Tomorrow marks two weeks in tents. Picture the campers on their final morning outdoors.",
+        "prompt": "Describe the length of the camping trip.",
         "answer": "They will have been camping for a fortnight.",
         "why": "The final morning will mark two weeks spent camping.",
         "options": [
@@ -3396,14 +3396,14 @@
           "They had been camping for a fortnight.": "This traces the activity leading up to a past moment. The final morning will mark two weeks spent camping.",
           "They have been camping for a fortnight.": "This follows the activity up to now and can explain evidence we see today. The final morning will mark two weeks spent camping."
         },
-        "clue": null
+        "clue": "two weeks"
       },
       {
         "skill": "Future Perfect Continuous",
         "rule": 1,
         "verb": "stand",
-        "context": "Explain why my feet will hurt by the end of tomorrow’s fair.",
-        "prompt": "Why will I want a seat afterwards?",
+        "context": "Tomorrow’s fair lasts all day. There are no chairs at my stall.",
+        "prompt": "Explain the need for a seat.",
         "answer": "I will have been standing all day.",
         "why": "A whole day on my feet explains the pain I expect after the fair.",
         "options": [
@@ -3423,14 +3423,14 @@
           "I will be standing all day.": "This pictures the activity at that moment without measuring the time leading up to it. A whole day on my feet explains the pain I expect after the fair.",
           "I had been standing all day.": "This traces the activity leading up to a past moment. A whole day on my feet explains the pain I expect after the fair."
         },
-        "clue": null
+        "clue": "all day"
       },
       {
         "skill": "Future Perfect Continuous",
         "rule": 0,
         "verb": "practise",
-        "context": "Measure the preparation leading up to next year’s recital.",
-        "prompt": "How long will they have been preparing?",
+        "context": "Next year’s recital falls exactly six months after the children’s first practice. Rehearsals continue right up to the performance.",
+        "prompt": "Describe the children’s preparation.",
         "answer": "The children will have been practising for six months.",
         "why": "Six months of practice will lead up to next year’s recital.",
         "options": [
@@ -3450,14 +3450,14 @@
           "The children will be practising for six months.": "This pictures the activity at that moment without measuring the time leading up to it. Six months of practice will lead up to next year’s recital.",
           "The children had been practising for six months.": "This traces the activity leading up to a past moment. Six months of practice will lead up to next year’s recital."
         },
-        "clue": null
+        "clue": "six months"
       },
       {
         "skill": "Future Perfect Continuous",
         "rule": 1,
         "verb": "walk",
-        "context": "Look forward to dinner and explain why everyone will be hungry.",
-        "prompt": "Why will everyone be ready for a big meal?",
+        "context": "On tomorrow’s hike, the group sets off at breakfast and walks all the way to dinner.",
+        "prompt": "Explain the group’s appetite.",
         "answer": "We will have been walking since breakfast.",
         "why": "Walking from breakfast until dinner explains the hunger we expect then.",
         "options": [
@@ -3486,8 +3486,8 @@
         "skill": "Future Perfect Continuous",
         "rule": 0,
         "verb": "manage",
-        "context": "Measure the length of her work as manager up to next Monday.",
-        "prompt": "How long will she have been managing it?",
+        "context": "Next Monday marks her first anniversary as shop manager. She plans to stay.",
+        "prompt": "Summarise her time in charge of the shop.",
         "answer": "She will have been managing the shop for a year.",
         "why": "Next Monday marks a full year of managing the shop.",
         "options": [
@@ -3507,7 +3507,7 @@
           "She has been managing the shop for a year.": "This follows the activity up to now and can explain evidence we see today. Next Monday marks a full year of managing the shop.",
           "She will be managing the shop for a year.": "This pictures the activity at that moment without measuring the time leading up to it. Next Monday marks a full year of managing the shop."
         },
-        "clue": null
+        "clue": "Next Monday"
       }
     ]
   },

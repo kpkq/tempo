@@ -58,7 +58,12 @@
   window.showExtraQuestion = (root,{mode,q:original},index,total,session,exit,record,nextQuestion) => {
       const q = window.tenseChoices(original,mode);
       const lesson = window.lessons?.find(item => item.name === q.skill);
-      const hints = clues(q, lesson);
+      const situation = mode.id === "situation";
+      // The rule and its worked example belong in feedback, after submission.
+      const hints = situation ? [
+        "Pick a reference point in the story. Place the action before, at or after that point.",
+        "Compare the meanings of the options. Look for a routine, an activity, a result or a length of time."
+      ] : clues(q, lesson);
       if (q.clue) hints.unshift("Look at “" + q.clue + "”.");
       let used = 0, checked = false;
       root.replaceChildren();
@@ -73,7 +78,7 @@
         : mode.description;
       if (!visual) add(panel, "p", "practice-hint", instruction);
       if (!visual && q.group) add(panel, "h2", "extra-group", q.group);
-      if (!visual && q.context) add(panel, "p", "extra-context", q.context);
+      if (!visual && q.context) add(panel, "p", situation ? "extra-context situation-context" : "extra-context", q.context);
       if (q.timeline && window.timeline) {
         const chart = window.timeline(q.timeline,{challenge:visual});
         chart.querySelector("figcaption")?.remove();
@@ -84,7 +89,7 @@
         }
       }
       if (!visual) {
-        const prompt = add(panel, "p", "practice-prompt");
+        const prompt = add(panel, "p", situation ? "situation-task" : "practice-prompt");
         q.prompt.split("___").forEach((part, i) => {
           if (i) add(prompt, "span", "gap", "___");
           prompt.append(part);
