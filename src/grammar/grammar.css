@@ -32,6 +32,16 @@
   .gr-row a.secondary {font-size:14px;padding:10px 16px}
 }
 .gr-config {display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.gr-rules {margin-top:8px}
+.gr-group {padding:6px clamp(14px,3vw,22px) 16px}
+.gr-group + .gr-group {border-top:1px solid var(--line)}
+.gr-group h3 {font-size:16px;flex:1;min-width:140px}
+.gr-group .vp-toggle {font-size:14px}
+.gr-chips {display:flex;flex-wrap:wrap;gap:8px}
+.gr-chip {display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #d6d7e8;border-radius:20px;background:white;color:#44476a;font-size:14px;font-weight:600}
+.gr-chip small {font-size:12px;padding:0 5px;background:#eeedff;color:#4137b3;border-radius:10px}
+.gr-chip:hover {border-color:var(--accent)}
+.gr-chip[aria-pressed=true] {background:var(--accent);border-color:var(--accent);color:white}
 .gr-config h2,.gr-formats legend {font-size:19px;font-weight:700;letter-spacing:-.025em}
 .gr-formats {min-width:0;padding:0;margin:0;border:none}
 .gr-formats legend {margin-bottom:10px}

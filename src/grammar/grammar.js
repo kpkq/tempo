@@ -6,12 +6,88 @@
       .replace(/^(would|had|were)n't\b/, "$1 not").replace(/^(?:0|none|no article)$/, "ø");
   }
 
-  function plan(groups, history, picker) {
+  const ruleKey = (s, index) => s.id + "/" + index;
+  const articleGroups = [
+    ["A / An", [
+      ["first-repeat", 1, "First mention"],
+      ["sound", 1, "Consonant sounds"],
+      ["sound", 0, "Vowel sounds"]
+    ]],
+    ["The", [
+      ["first-repeat", 0, "Repeat mention"],
+      ["shared", 0, "Shared context"],
+      ["shared", 1, "Superlatives"],
+      ["general", 2, "Specific groups or amounts"],
+      ["geography", 1, "Rivers, seas and oceans"],
+      ["geography", 2, "Plural country names"],
+      ["institutions", 1, "Specific buildings"]
+    ]],
+    ["Ø · No article", [
+      ["general", 0, "Plurals in general"],
+      ["general", 1, "Uncountable nouns in general"],
+      ["geography", 0, "Cities"],
+      ["geography", 3, "Mount + name"],
+      ["institutions", 0, "School, hospital and prison"]
+    ]]
+  ];
+
+  function rulePicker(topic, sections, selected, update) {
+    const groups = topic === "articles" ? articleGroups : sections.map(s =>
+      [s.title, s.rules.map((_, i) => [s.id, i, ["If-clause", "Result", "Advice · If I were you"][i]])]);
+    const list = el("div", "card gr-rules");
+    const reset = button("All rules", () => { selected.clear(); update(); }, "vp-toggle");
+    const summary = title("");
+    const buttons = new Map();
+    const toggles = [];
+    for (const [name, rules] of groups) {
+      const chips = el("div", "gr-chips");
+      chips.setAttribute("role", "group");
+      chips.setAttribute("aria-label", name);
+      const keys = [];
+      for (const [id, index, text] of rules) {
+        const s = sections.find(s => s.id === id);
+        const key = ruleKey(s, index);
+        keys.push(key);
+        const count = s.questions.filter(q => q.rule === index).length;
+        const chip = button(text, () => {
+          if (selected.has(key)) selected.delete(key);
+          else selected.add(key);
+          update();
+        }, "gr-chip");
+        chip.title = s.rules[index];
+        chip.append(el("small", "", String(count)));
+        buttons.set(key, chip);
+        chips.append(chip);
+      }
+      const toggle = button("", () => {
+        const clear = keys.every(key => selected.has(key));
+        for (const key of keys) clear ? selected.delete(key) : selected.add(key);
+        update();
+      }, "vp-toggle");
+      list.append(el("div", "gr-group", el("div", "vp-heading", el("h3", "", name), toggle), chips));
+      toggles.push({name, keys, toggle});
+    }
+    return {
+      node: el("div", "", el("div", "vp-heading", summary, reset), list),
+      refresh() {
+        summary.textContent = selected.size ? "Rules · " + selected.size + " selected" : "Rules · All";
+        reset.hidden = !selected.size;
+        for (const [key, chip] of buttons) chip.setAttribute("aria-pressed", String(selected.has(key)));
+        for (const {name, keys, toggle} of toggles) {
+          const action = keys.every(key => selected.has(key)) ? "Clear group" : "Select group";
+          toggle.textContent = action;
+          toggle.setAttribute("aria-label", action + " · " + name);
+        }
+      }
+    };
+  }
+
+  function plan(groups, history, picker, selected) {
     const rows = [];
     for (let i = 0; groups.some(s => i < s.questions.length); i++) {
       for (const s of groups) {
         const q = s.questions[i];
-        if (!q) continue;
+        if (!q || (selected.size && !selected.has(ruleKey(s, q.rule)))) continue;
         const attempts = history.filter(a => a.id === s.id && a.question === q.sentence);
         const last = attempts.findLast(a => Number.isInteger(a.level));
         rows.push({ id:q.sentence, history:attempts, s, q, last });
@@ -89,13 +165,12 @@
     function picker() {
       const key = topic + "/" + (id || "");
       const pref = (id !== "difficult" && preferences.get(key)) || {
-        selected:new Set(section ? [section.id] : sections.map(s => s.id)),
+        selected:new Set(section?.rules.map((_, i) => ruleKey(section, i))),
         length:section ? 5 : 10, kind:id === "difficult" ? "difficult" : "smart"
       };
       preferences.set(key,pref);
       const {selected} = pref;
-      const list = el("div", "card mode-list");
-      const chosen = () => sections.filter(s => selected.has(s.id));
+      const rules = rulePicker(topic, sections, selected, update);
       const options = el("div", "mode-list card");
       const formats = el("fieldset", "gr-formats", el("legend", "", "Question formats"), options);
       const selectedFormats = window.taskPicker.formatsFor(topic);
@@ -109,37 +184,19 @@
       const selection = window.taskPicker.mount(controls, {length:pref.length, kind:pref.kind, onChange:update});
       let queue;
       const start = button("", () => practice(queue, answerFormat(), pref.kind === "smart"), "primary start-practice");
-      const toggle = button("", () => {
-        const check = selected.size !== sections.length;
-        for (const box of list.querySelectorAll("input")) box.checked = check;
-        selected.clear();
-        if (check) sections.forEach(s => selected.add(s.id));
-        update();
-      }, "vp-toggle");
       function update() {
         pref.kind = selection.kind;
         pref.length = selection.length;
-        toggle.textContent = selected.size === sections.length ? "Clear all" : "Select all";
-        queue = plan(answerFormat() ? chosen() : [], window.grammarHistory(topic), selection);
+        rules.refresh();
+        queue = plan(sections, window.grammarHistory(topic), selection, selected);
         const count = queue.length;
-        start.disabled = !count;
-        start.textContent = !selected.size ? "Choose a lesson" : !answerFormat() ? "Choose a format" : !count ? "No questions match this selection" :
+        start.disabled = !answerFormat() || !count;
+        start.textContent = !answerFormat() ? "Choose a format" : !count ? "No questions match this selection" :
           "Start practice · " + count + (count === 1 ? " question" : " questions");
       }
-      for (const s of sections) {
-        const box = el("input", "");
-        box.type = "checkbox";
-        box.checked = selected.has(s.id);
-        box.onchange = () => {
-          if (box.checked) selected.add(s.id);
-          else selected.delete(s.id);
-          update();
-        };
-        list.append(el("label", "mode-row", el("span", "", el("strong", "", s.title), el("small", "", s.summary)), box));
-      }
       update();
-      show(intro(name, "Practise one or more lessons. With both formats, you start with choices and type answers on later reviews."),
-        el("div", "gr-config", el("div", "vp-heading", title("Lessons"), toggle), list, formats, controls, start));
+      show(intro(name, "Pick one or more rules, or leave all unselected to practise everything. Numbers show question counts."),
+        el("div", "gr-config", rules.node, formats, controls, start));
     }
     function exit() {
       if (location.hash === "#" + path) picker();
@@ -156,7 +213,7 @@
         const actions = el("div", "result-actions");
         if (mistakes.length) actions.append(button("Retry mistakes (" + mistakes.length + ")", () => retry(mistakes)));
         actions.append(button("Try again", () => retry(queue), mistakes.length ? "secondary" : "primary"),
-          button("Choose lessons", exit, "secondary"));
+          button("Choose rules", exit, "secondary"));
         show(el("div", "card result", label(name),
           el("h1", "", (queue.length - mistakes.length) + " out of " + queue.length + " correct"),
           p(mistakes.length ? "Try the questions you missed again." : "Great work! You got every answer right."), actions));

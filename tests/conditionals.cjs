@@ -76,6 +76,53 @@ test("lesson links, mixed answers and weak-question links use the same question 
   }
 });
 
+test("rule chips isolate every rule, combine across groups and reset to the full bank",()=>{
+  const {app,root}=setup();
+  vm.runInNewContext(fs.readFileSync(require("./helpers/source.cjs")("selection"),"utf8"),app);
+  let rows;
+  app.taskPicker.mount=(_,options)=>({...options,select:items=>rows=items});
+  for (const topic of ["articles","conditionals"]) {
+    app.renderGrammar(root,topic,"practice");
+    const panel=root.children[0].children.at(-1);
+    const [heading,list]=panel.children[0].children;
+    const reset=heading.children[1];
+    const seen=new Set();
+    const total=rows.length;
+    for (const group of list.children) {
+      const [header,chips]=group.children;
+      const groupQuestions=new Set();
+      for (const chip of chips.children) {
+        chip.onclick();
+        const {s,q}=rows[0];
+        assert.equal(chip.title,s.rules[q.rule]);
+        assert.equal(rows.length,s.questions.filter(item=>item.rule===q.rule).length);
+        assert.ok(rows.every(row=>row.s===s && row.q.rule===q.rule));
+        if (topic==="articles") {
+          const article=header.children[0].text.toLowerCase();
+          assert.ok(rows.every(({q})=>article.split(/ |·/).includes(q.options[q.answer].toLowerCase())));
+        }
+        for (const row of rows) {
+          assert.ok(!seen.has(row.q));
+          seen.add(row.q);
+          groupQuestions.add(row.q);
+        }
+        chip.onclick();
+        assert.equal(rows.length,total);
+      }
+      header.children[1].onclick();
+      assert.deepEqual(new Set(rows.map(row=>row.q)),groupQuestions);
+      reset.onclick();
+    }
+    assert.equal(seen.size,total);
+    list.children[0].children[1].children[0].onclick();
+    const first=Array.from(rows,row=>row.q);
+    list.children[1].children[1].children[0].onclick();
+    assert.ok(rows.length>first.length && first.every(q=>rows.some(row=>row.q===q)));
+    reset.onclick();
+    assert.equal(rows.length,total);
+  }
+});
+
 test("conditional results survive reload and appear in overview and lesson stats",()=>{
   const data=new Map();
   const first=setup(data);
