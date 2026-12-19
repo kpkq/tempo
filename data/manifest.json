@@ -1,4 +1,5 @@
 {
+  "tenseTexts": "tenses/texts.json",
   "pairExtras": "tenses/pair-extras.json",
   "lessons": "tenses/theory.json",
   "comparisons": "tenses/comparisons.json",

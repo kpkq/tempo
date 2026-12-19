@@ -27,4 +27,5 @@ import "./tenses/resume.js";
 import "./tenses/irregular.js";
 import "./shared/selection.js";
 import "./progress/trends.js";
+import "./grammar/texts.js";
 import "./app.js";

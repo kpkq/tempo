@@ -2,7 +2,10 @@
   const root = document.getElementById("app");
   const icon = d => `<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
   window.prepareSkills();
-  const startMode = id => { location.hash = (window.practiceModes.some(m=>m.id===id) ? "mode/" : "train/") + encodeURIComponent(id); };
+  const startMode = id => {
+    location.hash = id === "texts" ? "practice/tenses/texts" :
+      (window.practiceModes.some(m=>m.id===id) ? "mode/" : "train/") + encodeURIComponent(id);
+  };
   const home = () => { location.hash = "practice"; };
   window.practiceConfusion = (expected, chosen) => {
     location.hash = "confusion/" + [expected, chosen].map(encodeURIComponent).join("/");
@@ -74,6 +77,8 @@
     const chosenModes = () => formats.filter(mode => checked.has(mode.id));
     const difficult = route === "tenses/difficult";
     root.append(document.getElementById("home").content.cloneNode(true));
+    if (route === "tenses/texts") return window.textPractice.setup(root, record);
+    if (!lesson && !difficult) window.textPractice.switcher(root);
     if (lesson) {
       root.querySelector(".hero h1").textContent = lesson.name;
       root.querySelector(".hero p:last-child").textContent = lesson.rules[rule]?.title || "Choose the formats to practise for this tense.";

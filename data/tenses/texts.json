@@ -1,0 +1,1077 @@
+[
+  {
+    "id": "pier",
+    "title": "The missing pier",
+    "pair": [
+      "Past Simple",
+      "Present Perfect"
+    ],
+    "text": "I ___ this coast since childhood, but my old photographs look nothing like the beach today. In 2012 a winter storm ___ the wooden pier. The council ___ a new one the following summer.\n\nSince then, three cafés ___ along the waterfront. My sister runs one of them. I ___ her there six times so far this month, and every time she has found another old photograph for my collection. She says the next one will show the pier on opening day.",
+    "gaps": [
+      {
+        "verb": "know",
+        "skill": "Present Perfect",
+        "rule": 2,
+        "form": "have known",
+        "options": {
+          "knew": "Past Simple"
+        },
+        "clue": "since childhood",
+        "why": "My knowledge of the coast continues today. A finished past period would leave that link out."
+      },
+      {
+        "verb": "destroy",
+        "skill": "Past Simple",
+        "rule": 0,
+        "form": "destroyed",
+        "options": {
+          "has destroyed": "Present Perfect"
+        },
+        "clue": "In 2012",
+        "why": "The year fixes the storm in a finished period, even though its effects are visible today."
+      },
+      {
+        "verb": "build",
+        "skill": "Past Simple",
+        "rule": 0,
+        "form": "built",
+        "options": {
+          "has built": "Present Perfect"
+        },
+        "clue": "the following summer",
+        "why": "The summer after the 2012 storm is over. We know when the work happened."
+      },
+      {
+        "verb": "open",
+        "skill": "Present Perfect",
+        "rule": 3,
+        "form": "have opened",
+        "options": {
+          "opened": "Past Simple"
+        },
+        "clue": "Since then",
+        "why": "The story counts new businesses from that summer right up to today."
+      },
+      {
+        "verb": "visit",
+        "skill": "Present Perfect",
+        "rule": 5,
+        "form": "have visited",
+        "options": {
+          "visited": "Past Simple"
+        },
+        "clue": "so far this month",
+        "why": "Six is the running total for a month that is still in progress."
+      }
+    ]
+  },
+  {
+    "id": "radio",
+    "title": "A voice on the air",
+    "pair": [
+      "Past Simple",
+      "Present Perfect"
+    ],
+    "text": "Our school radio station ___ on the air for ten years now. I remember the first show very well. We ___ it in a cupboard in May 2016, and only four people ___ that day.\n\nThings are different now. We ___ more than two hundred guests so far. Last Friday a local pilot ___ us about flying through storms. Her episode is already our most popular one. The pilot has promised to come back next spring with a recording from the cockpit.",
+    "gaps": [
+      {
+        "verb": "be",
+        "skill": "Present Perfect",
+        "rule": 2,
+        "form": "has been",
+        "options": {
+          "was": "Past Simple"
+        },
+        "clue": "for ten years now",
+        "why": "The station is still broadcasting. The ten years extend to the present."
+      },
+      {
+        "verb": "record",
+        "skill": "Past Simple",
+        "rule": 0,
+        "form": "recorded",
+        "options": {
+          "have recorded": "Present Perfect"
+        },
+        "clue": "in May 2016",
+        "why": "The date places the recording in a closed period."
+      },
+      {
+        "verb": "listen",
+        "skill": "Past Simple",
+        "rule": 0,
+        "form": "listened",
+        "options": {
+          "have listened": "Present Perfect"
+        },
+        "clue": "that day",
+        "why": "The audience count belongs to the day of the first show, not the station’s lifetime."
+      },
+      {
+        "verb": "interview",
+        "skill": "Present Perfect",
+        "rule": 5,
+        "form": "have interviewed",
+        "options": {
+          "interviewed": "Past Simple"
+        },
+        "clue": "so far",
+        "why": "The guest list is still growing. This is the total up to now."
+      },
+      {
+        "verb": "tell",
+        "skill": "Past Simple",
+        "rule": 0,
+        "form": "told",
+        "options": {
+          "has told": "Present Perfect"
+        },
+        "clue": "Last Friday",
+        "why": "The interview took place on a specific Friday that has ended."
+      }
+    ]
+  },
+  {
+    "id": "stage",
+    "title": "The unexpected solo",
+    "pair": [
+      "Past Simple",
+      "Past Continuous"
+    ],
+    "text": "At eight last night I was halfway through a song. I ___ the piano when a string suddenly ___ with a loud crack. For a second nobody moved. Then our drummer ___ up and gave me a little bow.\n\nAt that very moment the director ___ to a reporter backstage, so she missed the whole thing. The drummer picked up the tune and the audience immediately ___ into applause. We still laugh about our surprise solo. Even the director asked for an encore.",
+    "gaps": [
+      {
+        "verb": "play",
+        "skill": "Past Continuous",
+        "rule": 1,
+        "form": "was playing",
+        "options": {
+          "played": "Past Simple"
+        },
+        "clue": "halfway through a song",
+        "why": "The song was already in progress when the string broke. Playing sets the scene."
+      },
+      {
+        "verb": "snap",
+        "skill": "Past Simple",
+        "rule": 1,
+        "form": "snapped",
+        "options": {
+          "was snapping": "Past Continuous"
+        },
+        "clue": "a loud crack",
+        "why": "One abrupt break interrupted the music. There is no extended process here."
+      },
+      {
+        "verb": "stand",
+        "skill": "Past Simple",
+        "rule": 1,
+        "form": "stood",
+        "options": {
+          "was standing": "Past Continuous"
+        },
+        "clue": "Then",
+        "why": "Standing up was the next complete action before the bow."
+      },
+      {
+        "verb": "talk",
+        "skill": "Past Continuous",
+        "rule": 0,
+        "form": "was talking",
+        "options": {
+          "talked": "Past Simple"
+        },
+        "clue": "At that very moment",
+        "why": "We look inside an ongoing interview to explain why the director missed the noise."
+      },
+      {
+        "verb": "burst",
+        "skill": "Past Simple",
+        "rule": 1,
+        "form": "burst",
+        "options": {
+          "was bursting": "Past Continuous"
+        },
+        "clue": "immediately",
+        "why": "The crowd’s reaction is a sudden event that follows the change of tune."
+      }
+    ]
+  },
+  {
+    "id": "lake",
+    "title": "A visitor at the lake",
+    "pair": [
+      "Past Simple",
+      "Past Continuous"
+    ],
+    "text": "Our camera took a picture every minute during the picnic. In the first picture, Mum ___ a sandwich, with the knife still halfway through the bread. Dad ___ a plate under her hand at the same time.\n\nSuddenly a gull ___ on our table. It immediately ___ the cheese and flew away. In the last picture I ___ after it, still only halfway down the path. My brother kept the photos as evidence. The gull looks much more impressive than I do.",
+    "gaps": [
+      {
+        "verb": "cut",
+        "skill": "Past Continuous",
+        "rule": 0,
+        "form": "was cutting",
+        "options": {
+          "cut": "Past Simple"
+        },
+        "clue": "halfway through the bread",
+        "why": "The photo catches the cut before it is complete."
+      },
+      {
+        "verb": "hold",
+        "skill": "Past Continuous",
+        "rule": 2,
+        "form": "was holding",
+        "options": {
+          "held": "Past Simple"
+        },
+        "clue": "at the same time",
+        "why": "Holding the plate overlaps the cutting. The photo shows both activities in progress."
+      },
+      {
+        "verb": "land",
+        "skill": "Past Simple",
+        "rule": 1,
+        "form": "landed",
+        "options": {
+          "was landing": "Past Continuous"
+        },
+        "clue": "Suddenly",
+        "why": "The landing starts the chain of events after the first photo."
+      },
+      {
+        "verb": "grab",
+        "skill": "Past Simple",
+        "rule": 1,
+        "form": "grabbed",
+        "options": {
+          "was grabbing": "Past Continuous"
+        },
+        "clue": "flew away",
+        "why": "The gull took the cheese in one quick movement before leaving."
+      },
+      {
+        "verb": "run",
+        "skill": "Past Continuous",
+        "rule": 0,
+        "form": "was running",
+        "options": {
+          "ran": "Past Simple"
+        },
+        "clue": "halfway down the path",
+        "why": "The last photo freezes the chase in progress, before the runner reaches the end."
+      }
+    ]
+  },
+  {
+    "id": "bakery",
+    "title": "Behind the counter",
+    "pair": [
+      "Present Simple",
+      "Present Continuous"
+    ],
+    "text": "My parents ___ a small bakery near the market. Every weekday Dad ___ the doors at six sharp. I normally ___ orders from home, so most customers have never seen me.\n\nLook through the window right now. I ___ a birthday cake for a little girl in a red coat. She ___ at the counter as I write this, watching every move I make with the icing bag. I hope she likes pink! Her birthday party starts in just ten minutes.",
+    "gaps": [
+      {
+        "verb": "own",
+        "skill": "Present Simple",
+        "rule": 3,
+        "form": "own",
+        "options": {
+          "are owning": "Present Continuous"
+        },
+        "clue": "My parents",
+        "why": "Ownership is a state. It describes whose bakery this is."
+      },
+      {
+        "verb": "open",
+        "skill": "Present Simple",
+        "rule": 0,
+        "form": "opens",
+        "options": {
+          "is opening": "Present Continuous"
+        },
+        "clue": "Every weekday",
+        "why": "Six o’clock is Dad’s regular opening time, not one action in progress."
+      },
+      {
+        "verb": "take",
+        "skill": "Present Simple",
+        "rule": 0,
+        "form": "take",
+        "options": {
+          "am taking": "Present Continuous"
+        },
+        "clue": "normally",
+        "why": "Working from home is my usual routine, unlike today’s work at the bakery."
+      },
+      {
+        "verb": "decorate",
+        "skill": "Present Continuous",
+        "rule": 0,
+        "form": "am decorating",
+        "options": {
+          "decorate": "Present Simple"
+        },
+        "clue": "right now",
+        "why": "The reader can see this particular cake being decorated as we speak."
+      },
+      {
+        "verb": "wait",
+        "skill": "Present Continuous",
+        "rule": 0,
+        "form": "is waiting",
+        "options": {
+          "waits": "Present Simple"
+        },
+        "clue": "as I write this",
+        "why": "The girl is at the counter at this moment. We know nothing about a regular visit."
+      }
+    ]
+  },
+  {
+    "id": "ferry",
+    "title": "A different commute",
+    "pair": [
+      "Present Simple",
+      "Present Continuous"
+    ],
+    "text": "The island ferry ___ the harbour at seven every morning according to the timetable. On a normal day I ___ my bike on board and read the paper upstairs. My office ___ just across the water.\n\nToday the upper deck is closed. Right now I ___ beside the engine room with my fingers in my ears. Two engineers ___ a new alarm at this very moment. I can barely hear my own thoughts! Tomorrow I might take the early boat instead.",
+    "gaps": [
+      {
+        "verb": "leave",
+        "skill": "Present Simple",
+        "rule": 2,
+        "form": "leaves",
+        "options": {
+          "is leaving": "Present Continuous"
+        },
+        "clue": "according to the timetable",
+        "why": "The departure is a published daily schedule, not a single arrangement."
+      },
+      {
+        "verb": "take",
+        "skill": "Present Simple",
+        "rule": 0,
+        "form": "take",
+        "options": {
+          "am taking": "Present Continuous"
+        },
+        "clue": "On a normal day",
+        "why": "The bike is part of the narrator’s daily commute."
+      },
+      {
+        "verb": "stand",
+        "skill": "Present Simple",
+        "rule": 1,
+        "form": "stands",
+        "options": {
+          "is standing": "Present Continuous"
+        },
+        "clue": "just across the water",
+        "why": "This is the fixed location of the building, not a temporary activity."
+      },
+      {
+        "verb": "sit",
+        "skill": "Present Continuous",
+        "rule": 0,
+        "form": "am sitting",
+        "options": {
+          "sit": "Present Simple"
+        },
+        "clue": "Right now",
+        "why": "This seat is where the narrator is at the moment of speaking."
+      },
+      {
+        "verb": "test",
+        "skill": "Present Continuous",
+        "rule": 0,
+        "form": "are testing",
+        "options": {
+          "test": "Present Simple"
+        },
+        "clue": "at this very moment",
+        "why": "The noise comes from a test happening as the narrator speaks."
+      }
+    ]
+  },
+  {
+    "id": "mural",
+    "title": "Colour on the wall",
+    "pair": [
+      "Present Perfect",
+      "Present Perfect Continuous"
+    ],
+    "text": "Look at the blue paint in my hair! I ___ the school mural all morning and I am still only halfway through the sky. So far I ___ exactly three clouds. My sister ___ the design by heart since Monday.\n\nHer hands are green because she ___ leaves for the last two hours without a break and she is still at it. Together we ___ two entire walls so far. Only one more to go! The children have already picked out a colour for it.",
+    "gaps": [
+      {
+        "verb": "paint",
+        "skill": "Present Perfect Continuous",
+        "rule": 1,
+        "form": "have been painting",
+        "options": {
+          "have painted": "Present Perfect"
+        },
+        "clue": "blue paint in my hair",
+        "why": "The paint is evidence of ongoing work. The sky is still unfinished."
+      },
+      {
+        "verb": "finish",
+        "skill": "Present Perfect",
+        "rule": 5,
+        "form": "have finished",
+        "options": {
+          "have been finishing": "Present Perfect Continuous"
+        },
+        "clue": "exactly three clouds",
+        "why": "The number counts completed clouds rather than time spent on them."
+      },
+      {
+        "verb": "know",
+        "skill": "Present Perfect",
+        "rule": 2,
+        "form": "has known",
+        "options": {
+          "has been knowing": "Present Perfect Continuous"
+        },
+        "clue": "since Monday",
+        "why": "Knowing the design is a continuing state. Know rarely takes a continuous form."
+      },
+      {
+        "verb": "draw",
+        "skill": "Present Perfect Continuous",
+        "rule": 0,
+        "form": "has been drawing",
+        "options": {
+          "has drawn": "Present Perfect"
+        },
+        "clue": "still at it",
+        "why": "The two hours measure an uninterrupted activity that continues now."
+      },
+      {
+        "verb": "complete",
+        "skill": "Present Perfect",
+        "rule": 7,
+        "form": "have completed",
+        "options": {
+          "have been completing": "Present Perfect Continuous"
+        },
+        "clue": "two entire walls",
+        "why": "Two finished walls are the achievement. The third is separate."
+      }
+    ]
+  },
+  {
+    "id": "archive",
+    "title": "A box of letters",
+    "pair": [
+      "Present Perfect",
+      "Present Perfect Continuous"
+    ],
+    "text": "My aunt ___ this house since 1998. Today we are sorting the letters in her attic. I ___ through the first box for three hours and I am still nowhere near the bottom. I ___ four postcards from Brazil so far.\n\nMy eyes hurt because I ___ tiny handwriting under a weak lamp all morning and I am still on page one. At least my aunt ___ the missing key at last. Here it is in her hand! Now we can open the little red suitcase.",
+    "gaps": [
+      {
+        "verb": "own",
+        "skill": "Present Perfect",
+        "rule": 2,
+        "form": "has owned",
+        "options": {
+          "has been owning": "Present Perfect Continuous"
+        },
+        "clue": "since 1998",
+        "why": "Ownership is a state that continues to this day."
+      },
+      {
+        "verb": "dig",
+        "skill": "Present Perfect Continuous",
+        "rule": 0,
+        "form": "have been digging",
+        "options": {
+          "have dug": "Present Perfect"
+        },
+        "clue": "nowhere near the bottom",
+        "why": "The three hours describe ongoing work. The box is far from finished."
+      },
+      {
+        "verb": "find",
+        "skill": "Present Perfect",
+        "rule": 5,
+        "form": "have found",
+        "options": {
+          "have been finding": "Present Perfect Continuous"
+        },
+        "clue": "four postcards",
+        "why": "The speaker reports the exact number of discoveries up to now."
+      },
+      {
+        "verb": "read",
+        "skill": "Present Perfect Continuous",
+        "rule": 1,
+        "form": "have been reading",
+        "options": {
+          "have read": "Present Perfect"
+        },
+        "clue": "My eyes hurt",
+        "why": "The sore eyes are a present effect of prolonged reading that is still in progress."
+      },
+      {
+        "verb": "find",
+        "skill": "Present Perfect",
+        "rule": 1,
+        "form": "has found",
+        "options": {
+          "has been finding": "Present Perfect Continuous"
+        },
+        "clue": "in her hand",
+        "why": "The key is in her hand. A single successful discovery explains that result."
+      }
+    ]
+  },
+  {
+    "id": "hotel",
+    "title": "Room twelve",
+    "pair": [
+      "Past Simple",
+      "Past Perfect"
+    ],
+    "text": "Yesterday I ___ at a tiny mountain hotel just before dark. By the time I reached the desk, another guest ___ the only room with a view. I ___ the key to room twelve and went upstairs.\n\nThe door was open. A wet umbrella lay on the bed. Someone ___ it there hours earlier, judging by the size of the puddle. I ___ downstairs at once and asked the receptionist who else had a key. She pointed to my little brother. He was laughing just outside the door.",
+    "gaps": [
+      {
+        "verb": "arrive",
+        "skill": "Past Simple",
+        "rule": 0,
+        "form": "arrived",
+        "options": {
+          "had arrived": "Past Perfect"
+        },
+        "clue": "Yesterday",
+        "why": "The arrival opens the story. There is no later past reference point yet."
+      },
+      {
+        "verb": "already / book",
+        "skill": "Past Perfect",
+        "rule": 0,
+        "form": "had already booked",
+        "options": {
+          "already booked": "Past Simple"
+        },
+        "clue": "By the time I reached the desk",
+        "why": "The booking was complete before I got to the desk."
+      },
+      {
+        "verb": "take",
+        "skill": "Past Simple",
+        "rule": 1,
+        "form": "took",
+        "options": {
+          "had taken": "Past Perfect"
+        },
+        "clue": "went upstairs",
+        "why": "Taking the key moves the story forward and comes just before going upstairs."
+      },
+      {
+        "verb": "leave",
+        "skill": "Past Perfect",
+        "rule": 1,
+        "form": "had left",
+        "options": {
+          "left": "Past Simple"
+        },
+        "clue": "hours earlier",
+        "why": "The umbrella was already there when I saw the bed. We look back to explain why."
+      },
+      {
+        "verb": "rush",
+        "skill": "Past Simple",
+        "rule": 1,
+        "form": "rushed",
+        "options": {
+          "had rushed": "Past Perfect"
+        },
+        "clue": "at once",
+        "why": "Running downstairs follows the discovery. It does not precede it."
+      }
+    ]
+  },
+  {
+    "id": "race",
+    "title": "The last runner",
+    "pair": [
+      "Past Simple",
+      "Past Perfect"
+    ],
+    "text": "Last Saturday our village ___ a charity race. By the time the starter raised his flag, the runners ___ more than a thousand pounds already. At noon the gun ___ and everyone set off down the hill.\n\nI was nervous. Until that day I ___ in a race of any kind. An hour later I finally ___ the finish line, just behind a man in a giant carrot costume. My friends were still cheering. The carrot turned out to be our maths teacher.",
+    "gaps": [
+      {
+        "verb": "hold",
+        "skill": "Past Simple",
+        "rule": 0,
+        "form": "held",
+        "options": {
+          "had held": "Past Perfect"
+        },
+        "clue": "Last Saturday",
+        "why": "The race is the main event on a specified past day."
+      },
+      {
+        "verb": "raise",
+        "skill": "Past Perfect",
+        "rule": 0,
+        "form": "had raised",
+        "options": {
+          "raised": "Past Simple"
+        },
+        "clue": "By the time the starter raised his flag",
+        "why": "The money was already in the fund when the starter lifted the flag."
+      },
+      {
+        "verb": "go off",
+        "skill": "Past Simple",
+        "rule": 1,
+        "form": "went off",
+        "options": {
+          "had gone off": "Past Perfect"
+        },
+        "clue": "At noon",
+        "why": "The shot starts the next event in the narrative."
+      },
+      {
+        "verb": "never / compete",
+        "skill": "Past Perfect",
+        "rule": 2,
+        "form": "had never competed",
+        "options": {
+          "never competed": "Past Simple"
+        },
+        "clue": "Until that day",
+        "why": "The speaker looks back over all experience before the race."
+      },
+      {
+        "verb": "cross",
+        "skill": "Past Simple",
+        "rule": 1,
+        "form": "crossed",
+        "options": {
+          "had crossed": "Past Perfect"
+        },
+        "clue": "An hour later",
+        "why": "Crossing the line is the next event after the start, not a flashback."
+      }
+    ]
+  },
+  {
+    "id": "bridge",
+    "title": "Two visits to the valley",
+    "pair": [
+      "Present Perfect",
+      "Past Perfect"
+    ],
+    "text": "When I first came here in 2010, the valley was silent. A flood ___ the old bridge the week before my visit. By that morning all the shops ___ their doors for good.\n\nNow the valley is busy again. Since my return last month, I ___ three new cafés so far. The new bridge ___ open for two years now. This is the first time I ___ across it on my own. I can finally see my old school from here.",
+    "gaps": [
+      {
+        "verb": "destroy",
+        "skill": "Past Perfect",
+        "rule": 1,
+        "form": "had destroyed",
+        "options": {
+          "has destroyed": "Present Perfect"
+        },
+        "clue": "the week before my visit",
+        "why": "The flood explains the damage in 2010. The reference point is that visit."
+      },
+      {
+        "verb": "close",
+        "skill": "Past Perfect",
+        "rule": 0,
+        "form": "had closed",
+        "options": {
+          "have closed": "Present Perfect"
+        },
+        "clue": "By that morning",
+        "why": "The shops were already closed on the morning of the past visit."
+      },
+      {
+        "verb": "visit",
+        "skill": "Present Perfect",
+        "rule": 5,
+        "form": "have visited",
+        "options": {
+          "had visited": "Past Perfect"
+        },
+        "clue": "Since my return last month",
+        "why": "The visits count towards a total up to the present return trip."
+      },
+      {
+        "verb": "be",
+        "skill": "Present Perfect",
+        "rule": 2,
+        "form": "has been",
+        "options": {
+          "had been": "Past Perfect"
+        },
+        "clue": "for two years now",
+        "why": "The bridge is still open now. There is no past endpoint."
+      },
+      {
+        "verb": "walk",
+        "skill": "Present Perfect",
+        "rule": 6,
+        "form": "have walked",
+        "options": {
+          "had walked": "Past Perfect"
+        },
+        "clue": "This is the first time",
+        "why": "The first experience is being reported now, not from the viewpoint of 2010."
+      }
+    ]
+  },
+  {
+    "id": "band",
+    "title": "Back on stage",
+    "pair": [
+      "Present Perfect",
+      "Past Perfect"
+    ],
+    "text": "At our first concert in 2018 I was terrified. I ___ in front of an audience before that night. By the time we went on stage, our drummer ___ both his sticks, so we borrowed a pair.\n\nToday things are different. We ___ together for eight years now and we still love it. We ___ exactly forty shows so far this year. This is the first time our drummer ___ a spare pair with him! Perhaps he remembers that first concert as well as I do.",
+    "gaps": [
+      {
+        "verb": "never / sing",
+        "skill": "Past Perfect",
+        "rule": 2,
+        "form": "had never sung",
+        "options": {
+          "have never sung": "Present Perfect"
+        },
+        "clue": "before that night",
+        "why": "The experience is measured up to the concert in 2018."
+      },
+      {
+        "verb": "lose",
+        "skill": "Past Perfect",
+        "rule": 1,
+        "form": "had lost",
+        "options": {
+          "has lost": "Present Perfect"
+        },
+        "clue": "we borrowed a pair",
+        "why": "The earlier loss explains why the band needed sticks at that past concert."
+      },
+      {
+        "verb": "be",
+        "skill": "Present Perfect",
+        "rule": 2,
+        "form": "have been",
+        "options": {
+          "had been": "Past Perfect"
+        },
+        "clue": "eight years now",
+        "why": "The band is still together. The eight years reach the present."
+      },
+      {
+        "verb": "play",
+        "skill": "Present Perfect",
+        "rule": 5,
+        "form": "have played",
+        "options": {
+          "had played": "Past Perfect"
+        },
+        "clue": "so far this year",
+        "why": "Forty is the current total in a year that is still open."
+      },
+      {
+        "verb": "bring",
+        "skill": "Present Perfect",
+        "rule": 6,
+        "form": "has brought",
+        "options": {
+          "had brought": "Past Perfect"
+        },
+        "clue": "This is the first time",
+        "why": "This first experience includes the present concert."
+      }
+    ]
+  },
+  {
+    "id": "studio",
+    "title": "Tomorrow in the studio",
+    "pair": [
+      "Future Continuous",
+      "Future Perfect"
+    ],
+    "text": "Our recording session tomorrow runs from nine to eleven. At ten we ___ the opening song, right in the middle of the first take. By noon we ___ all six tracks and the studio will be empty.\n\nFrom one to three I will be on the road. At two I ___ home, still halfway there. By four I ___ home and put the car away. By then the producer ___ all six files to the radio station. Then we can celebrate.",
+    "gaps": [
+      {
+        "verb": "record",
+        "skill": "Future Continuous",
+        "rule": 0,
+        "form": "will be recording",
+        "options": {
+          "will have recorded": "Future Perfect"
+        },
+        "clue": "middle of the first take",
+        "why": "At ten the take is still happening, so the song cannot be complete."
+      },
+      {
+        "verb": "finish",
+        "skill": "Future Perfect",
+        "rule": 0,
+        "form": "will have finished",
+        "options": {
+          "will be finishing": "Future Continuous"
+        },
+        "clue": "studio will be empty",
+        "why": "The room will already be empty at noon. Recording must be complete by then."
+      },
+      {
+        "verb": "drive",
+        "skill": "Future Continuous",
+        "rule": 0,
+        "form": "will be driving",
+        "options": {
+          "will have driven": "Future Perfect"
+        },
+        "clue": "still halfway there",
+        "why": "Two falls inside the journey, before arrival."
+      },
+      {
+        "verb": "reach",
+        "skill": "Future Perfect",
+        "rule": 0,
+        "form": "will have reached",
+        "options": {
+          "will be reaching": "Future Continuous"
+        },
+        "clue": "put the car away",
+        "why": "The car will already be parked. Arrival must be complete first."
+      },
+      {
+        "verb": "send",
+        "skill": "Future Perfect",
+        "rule": 1,
+        "form": "will have sent",
+        "options": {
+          "will be sending": "Future Continuous"
+        },
+        "clue": "all six files",
+        "why": "The target is the total number of files delivered by four."
+      }
+    ]
+  },
+  {
+    "id": "train",
+    "title": "A night on the rails",
+    "pair": [
+      "Future Continuous",
+      "Future Perfect"
+    ],
+    "text": "Tomorrow our train enters the long tunnel at five and comes out at six. At half past five we ___ through solid rock, with another thirty minutes to go. By seven we ___ the tunnel far behind.\n\nDinner lasts from eight until nine. At half past eight we ___ dinner, halfway through the main course. By midnight our train ___ a total of 600 kilometres. At midnight I ___ in my bunk, right in the middle of my usual eight hours of sleep.",
+    "gaps": [
+      {
+        "verb": "travel",
+        "skill": "Future Continuous",
+        "rule": 0,
+        "form": "will be travelling",
+        "options": {
+          "will have travelled": "Future Perfect"
+        },
+        "clue": "another thirty minutes to go",
+        "why": "The train is still inside the tunnel at the chosen moment.",
+        "accept": [
+          "will be traveling"
+        ]
+      },
+      {
+        "verb": "leave",
+        "skill": "Future Perfect",
+        "rule": 0,
+        "form": "will have left",
+        "options": {
+          "will be leaving": "Future Continuous"
+        },
+        "clue": "comes out at six",
+        "why": "Seven is an hour after the exit. The tunnel will already be behind us."
+      },
+      {
+        "verb": "eat",
+        "skill": "Future Continuous",
+        "rule": 0,
+        "form": "will be eating",
+        "options": {
+          "will have eaten": "Future Perfect"
+        },
+        "clue": "halfway through the main course",
+        "why": "The meal is in progress at half past eight."
+      },
+      {
+        "verb": "cover",
+        "skill": "Future Perfect",
+        "rule": 1,
+        "form": "will have covered",
+        "options": {
+          "will be covering": "Future Continuous"
+        },
+        "clue": "a total of 600 kilometres",
+        "why": "The distance is a cumulative result by midnight."
+      },
+      {
+        "verb": "sleep",
+        "skill": "Future Continuous",
+        "rule": 0,
+        "form": "will be sleeping",
+        "options": {
+          "will have slept": "Future Perfect"
+        },
+        "clue": "middle of my usual eight hours",
+        "why": "Midnight falls within the sleep period, not at its end."
+      }
+    ]
+  },
+  {
+    "id": "puppy",
+    "title": "The house guest",
+    "pair": null,
+    "text": "Last Tuesday my neighbour ___ a puppy on my doorstep with a note. I ___ breakfast when the doorbell rang, so I still had a spoon in my hand. By the time I opened the door, my neighbour ___ out of sight.\n\nThe puppy is still here. I ___ three pairs of shoes so far this week. Look! He ___ my last good boot right now. His owner gets back tonight, and I can hardly wait. I need those boots for work!",
+    "gaps": [
+      {
+        "verb": "leave",
+        "skill": "Past Simple",
+        "rule": 0,
+        "form": "left",
+        "options": {
+          "has left": "Present Perfect",
+          "leaves": "Present Simple"
+        },
+        "clue": "Last Tuesday",
+        "why": "The puppy arrived on a particular day that has ended."
+      },
+      {
+        "verb": "eat",
+        "skill": "Past Continuous",
+        "rule": 1,
+        "form": "was eating",
+        "options": {
+          "ate": "Past Simple",
+          "am eating": "Present Continuous"
+        },
+        "clue": "still had a spoon in my hand",
+        "why": "The bell interrupted breakfast while it was in progress."
+      },
+      {
+        "verb": "disappear",
+        "skill": "Past Perfect",
+        "rule": 0,
+        "form": "had disappeared",
+        "options": {
+          "has disappeared": "Present Perfect",
+          "was disappearing": "Past Continuous"
+        },
+        "clue": "By the time I opened the door",
+        "why": "The neighbour was already gone at the moment the door opened."
+      },
+      {
+        "verb": "lose",
+        "skill": "Present Perfect",
+        "rule": 5,
+        "form": "have lost",
+        "options": {
+          "had lost": "Past Perfect",
+          "lose": "Present Simple"
+        },
+        "clue": "so far this week",
+        "why": "The shoes are a running total for the current week."
+      },
+      {
+        "verb": "chew",
+        "skill": "Present Continuous",
+        "rule": 0,
+        "form": "is chewing",
+        "options": {
+          "chews": "Present Simple",
+          "was chewing": "Past Continuous"
+        },
+        "clue": "right now",
+        "why": "The speaker points to something visible as it happens."
+      }
+    ]
+  },
+  {
+    "id": "kite",
+    "title": "A kite for Sunday",
+    "pair": null,
+    "text": "My grandfather ___ a kite for me every spring. Last year he ___ a dragon with a tail ten metres long. We ___ it on the beach when a sudden gust tore the tail off.\n\nThis year we are trying a bird instead. So far we ___ both wings, and at this very moment Grandpa ___ the beak bright yellow. Tomorrow at noon we ___ the kite, halfway through our test flight above the dunes. Wish us luck with the wind!",
+    "gaps": [
+      {
+        "verb": "make",
+        "skill": "Present Simple",
+        "rule": 0,
+        "form": "makes",
+        "options": {
+          "made": "Past Simple",
+          "has made": "Present Perfect"
+        },
+        "clue": "every spring",
+        "why": "This is a recurring family tradition that continues today."
+      },
+      {
+        "verb": "build",
+        "skill": "Past Simple",
+        "rule": 0,
+        "form": "built",
+        "options": {
+          "has built": "Present Perfect",
+          "builds": "Present Simple"
+        },
+        "clue": "Last year",
+        "why": "The dragon belongs to a finished year."
+      },
+      {
+        "verb": "fly",
+        "skill": "Past Continuous",
+        "rule": 1,
+        "form": "were flying",
+        "options": {
+          "are flying": "Present Continuous",
+          "had flown": "Past Perfect"
+        },
+        "clue": "a sudden gust",
+        "why": "The wind interrupted a flight that was in progress."
+      },
+      {
+        "verb": "finish",
+        "skill": "Present Perfect",
+        "rule": 1,
+        "form": "have finished",
+        "options": {
+          "had finished": "Past Perfect",
+          "finish": "Present Simple"
+        },
+        "clue": "So far",
+        "why": "The finished wings are the current result of this year’s work."
+      },
+      {
+        "verb": "paint",
+        "skill": "Present Continuous",
+        "rule": 0,
+        "form": "is painting",
+        "options": {
+          "paints": "Present Simple",
+          "was painting": "Past Continuous"
+        },
+        "clue": "at this very moment",
+        "why": "Grandpa is working on the beak while the speaker talks."
+      },
+      {
+        "verb": "test",
+        "skill": "Future Continuous",
+        "rule": 0,
+        "form": "will be testing",
+        "options": {
+          "will have tested": "Future Perfect",
+          "were testing": "Past Continuous"
+        },
+        "clue": "halfway through our test flight",
+        "why": "Noon is inside tomorrow’s test, before it ends."
+      }
+    ]
+  }
+]

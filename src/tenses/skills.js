@@ -24,7 +24,7 @@
     extraModes.forEach(m=>m.questions.forEach((q,i)=>q.id=m.id+"-"+i));
     const retired = new Set(["battle","transform","visual"]);
     const active = [...modes,...extraModes].filter(mode => !retired.has(mode.id));
-    window.statsModes = active;
+    window.statsModes = [...active, {id:"texts",title:"Texts"}];
     window.practiceModes = active;
   };
   window.skillHome = root => {
@@ -75,6 +75,7 @@
       if(!mode)return home();
       const done=(...result) => finish(mode.title, ...result);
       const back=()=>{location.hash="stats/grammar";};
+      if (a.modeId==="texts") return window.textPractice.review(root,record,a,back);
       if(a.modeId==="build") return window.startDrill(root,"#drill/"+encodeURIComponent(a.skill)+"/combine",record,finish,back);
       if (a.extraRetry && mode.id==="combine") {
         const q=window.combineBank().find(q=>q.id===a.questionId);
