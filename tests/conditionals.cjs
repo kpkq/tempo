@@ -21,11 +21,21 @@ function setup(data=new Map()) {
   return {app,root:element()};
 }
 
+test("each article and conditional rule supports a full ten-question session",()=>{
+  const {app}=setup();
+  for (const section of [...app.articles,...app.conditionals]) {
+    section.rules.forEach((rule,index)=>{
+      const prompts=new Set(section.questions.filter(q=>q.rule===index).map(q=>q.sentence));
+      assert.ok(prompts.size>=10,section.id+" / "+rule);
+    });
+  }
+});
+
 test("all six conditional types have five distinct choices with aligned feedback",()=>{
   const {app}=setup();
   assert.equal(app.conditionals.length,6);
   for(const section of app.conditionals){
-    assert.equal(section.questions.length,5);
+
     for (const key of ["mood","when","then","note"]) assert.ok(section.timeline[key]?.trim());
     for(const q of section.questions){
       assert.match(q.verb,/^(?:not )?[a-z]+$/);

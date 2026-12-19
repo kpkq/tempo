@@ -150,6 +150,372 @@
           "will detect",
           "would detect"
         ]
+      },
+      {
+        "sentence": "If you ___ this button, the door always opens automatically.",
+        "clue": "always opens",
+        "why": "The button works the same way every time.",
+        "rule": 0,
+        "verb": "press",
+        "options": [
+          "press",
+          "pressed",
+          "had pressed",
+          "will press",
+          "would press"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "The past simple can describe a past event or an imagined present. The button works the same way every time. Use the present simple in the if-clause of a general rule or routine.",
+          "The past perfect looks back to an earlier event. The button works the same way every time. Use the present simple in the if-clause of a general rule or routine.",
+          "Will predicts a future outcome. Here the gap is in the condition. The button works the same way every time. Use the present simple in the if-clause of a general rule or routine.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The button works the same way every time. Use the present simple in the if-clause of a general rule or routine."
+        ],
+        "incorrect": [
+          "will press",
+          "would press"
+        ]
+      },
+      {
+        "sentence": "The heating comes on automatically if the temperature ___ below 18 degrees.",
+        "clue": "comes on",
+        "why": "This is how the thermostat normally works.",
+        "rule": 0,
+        "verb": "drop",
+        "options": [
+          "dropped",
+          "had dropped",
+          "will drop",
+          "would drop",
+          "drops"
+        ],
+        "answer": 4,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. This is how the thermostat normally works. Use the present simple in the if-clause of a general rule or routine.",
+          "The past perfect looks back to an earlier event. This is how the thermostat normally works. Use the present simple in the if-clause of a general rule or routine.",
+          "Will predicts a future outcome. Here the gap is in the condition. This is how the thermostat normally works. Use the present simple in the if-clause of a general rule or routine.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. This is how the thermostat normally works. Use the present simple in the if-clause of a general rule or routine.",
+          ""
+        ],
+        "incorrect": [
+          "will drop",
+          "would drop"
+        ]
+      },
+      {
+        "sentence": "If I ___ late, I usually order dinner online.",
+        "clue": "usually order",
+        "why": "Usually marks a regular habit on late working days.",
+        "rule": 0,
+        "verb": "work",
+        "options": [
+          "had worked",
+          "will work",
+          "would work",
+          "work",
+          "worked"
+        ],
+        "answer": 3,
+        "errors": [
+          "The past perfect looks back to an earlier event. Usually marks a regular habit on late working days. Use the present simple in the if-clause of a general rule or routine.",
+          "Will predicts a future outcome. Here the gap is in the condition. Usually marks a regular habit on late working days. Use the present simple in the if-clause of a general rule or routine.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Usually marks a regular habit on late working days. Use the present simple in the if-clause of a general rule or routine.",
+          "",
+          "The past simple can describe a past event or an imagined present. Usually marks a regular habit on late working days. Use the present simple in the if-clause of a general rule or routine."
+        ],
+        "incorrect": [
+          "will work",
+          "would work"
+        ]
+      },
+      {
+        "sentence": "In this game, if a player ___ the red line, the round ends immediately.",
+        "clue": "ends immediately",
+        "why": "The same rule applies in every round.",
+        "rule": 0,
+        "verb": "touch",
+        "options": [
+          "will touch",
+          "would touch",
+          "touches",
+          "touched",
+          "had touched"
+        ],
+        "answer": 2,
+        "errors": [
+          "Will predicts a future outcome. Here the gap is in the condition. The same rule applies in every round. Use the present simple in the if-clause of a general rule or routine.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The same rule applies in every round. Use the present simple in the if-clause of a general rule or routine.",
+          "",
+          "The past simple can describe a past event or an imagined present. The same rule applies in every round. Use the present simple in the if-clause of a general rule or routine.",
+          "The past perfect looks back to an earlier event. The same rule applies in every round. Use the present simple in the if-clause of a general rule or routine."
+        ],
+        "incorrect": [
+          "will touch",
+          "would touch"
+        ]
+      },
+      {
+        "sentence": "If the bell ___ twice, everyone stands up as a matter of routine.",
+        "clue": "stands up",
+        "why": "This is the group's usual response to the signal.",
+        "rule": 0,
+        "verb": "ring",
+        "options": [
+          "would ring",
+          "rings",
+          "rang",
+          "had rung",
+          "will ring"
+        ],
+        "answer": 1,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. This is the group's usual response to the signal. Use the present simple in the if-clause of a general rule or routine.",
+          "",
+          "The past simple can describe a past event or an imagined present. This is the group's usual response to the signal. Use the present simple in the if-clause of a general rule or routine.",
+          "The past perfect looks back to an earlier event. This is the group's usual response to the signal. Use the present simple in the if-clause of a general rule or routine.",
+          "Will predicts a future outcome. Here the gap is in the condition. This is the group's usual response to the signal. Use the present simple in the if-clause of a general rule or routine."
+        ],
+        "incorrect": [
+          "would ring",
+          "will ring"
+        ]
+      },
+      {
+        "sentence": "If we ___ to lock the car, the app always sends a reminder.",
+        "clue": "always sends",
+        "why": "The reminder is an automatic response each time.",
+        "rule": 0,
+        "verb": "forget",
+        "options": [
+          "forget",
+          "forgot",
+          "had forgotten",
+          "will forget",
+          "would forget"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "The past simple can describe a past event or an imagined present. The reminder is an automatic response each time. Use the present simple in the if-clause of a general rule or routine.",
+          "The past perfect looks back to an earlier event. The reminder is an automatic response each time. Use the present simple in the if-clause of a general rule or routine.",
+          "Will predicts a future outcome. Here the gap is in the condition. The reminder is an automatic response each time. Use the present simple in the if-clause of a general rule or routine.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The reminder is an automatic response each time. Use the present simple in the if-clause of a general rule or routine."
+        ],
+        "incorrect": [
+          "will forget",
+          "would forget"
+        ]
+      },
+      {
+        "sentence": "If you ___ red and white paint, you get pink every time.",
+        "clue": "get pink",
+        "why": "The sentence describes a repeatable result of mixing paint.",
+        "rule": 0,
+        "verb": "mix",
+        "options": [
+          "mixed",
+          "had mixed",
+          "will mix",
+          "would mix",
+          "mix"
+        ],
+        "answer": 4,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. The sentence describes a repeatable result of mixing paint. Use the present simple in the if-clause of a general rule or routine.",
+          "The past perfect looks back to an earlier event. The sentence describes a repeatable result of mixing paint. Use the present simple in the if-clause of a general rule or routine.",
+          "Will predicts a future outcome. Here the gap is in the condition. The sentence describes a repeatable result of mixing paint. Use the present simple in the if-clause of a general rule or routine.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The sentence describes a repeatable result of mixing paint. Use the present simple in the if-clause of a general rule or routine.",
+          ""
+        ],
+        "incorrect": [
+          "will mix",
+          "would mix"
+        ]
+      },
+      {
+        "sentence": "Our gate always ___ automatically if nobody passes through for a minute.",
+        "clue": "nobody passes through",
+        "why": "This is the gate's usual setting.",
+        "rule": 1,
+        "verb": "close",
+        "options": [
+          "had closed",
+          "would close",
+          "would have closed",
+          "closes",
+          "closed"
+        ],
+        "answer": 3,
+        "errors": [
+          "The past perfect looks back to an earlier event. This is the gate's usual setting. Use the present simple for a result that follows every time the condition holds.",
+          "Would with the base verb suggests an imagined present or future result. This is the gate's usual setting. Use the present simple for a result that follows every time the condition holds.",
+          "Would have with a past participle places the imagined result in the past. This is the gate's usual setting. Use the present simple for a result that follows every time the condition holds.",
+          "",
+          "The past simple can describe a past event or an imagined present. This is the gate's usual setting. Use the present simple for a result that follows every time the condition holds."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If it rains, I usually ___ the bus to work.",
+        "clue": "usually",
+        "why": "Usually signals a habit on rainy days.",
+        "rule": 1,
+        "verb": "take",
+        "options": [
+          "would take",
+          "would have taken",
+          "take",
+          "took",
+          "had taken"
+        ],
+        "answer": 2,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Usually signals a habit on rainy days. Use the present simple for a result that follows every time the condition holds.",
+          "Would have with a past participle places the imagined result in the past. Usually signals a habit on rainy days. Use the present simple for a result that follows every time the condition holds.",
+          "",
+          "The past simple can describe a past event or an imagined present. Usually signals a habit on rainy days. Use the present simple for a result that follows every time the condition holds.",
+          "The past perfect looks back to an earlier event. Usually signals a habit on rainy days. Use the present simple for a result that follows every time the condition holds."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If the battery is low, this watch automatically ___ into power-saving mode.",
+        "clue": "automatically",
+        "why": "The watch responds the same way each time.",
+        "rule": 1,
+        "verb": "go",
+        "options": [
+          "would have gone",
+          "goes",
+          "went",
+          "had gone",
+          "would go"
+        ],
+        "answer": 1,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. The watch responds the same way each time. Use the present simple for a result that follows every time the condition holds.",
+          "",
+          "The past simple can describe a past event or an imagined present. The watch responds the same way each time. Use the present simple for a result that follows every time the condition holds.",
+          "The past perfect looks back to an earlier event. The watch responds the same way each time. Use the present simple for a result that follows every time the condition holds.",
+          "Would with the base verb suggests an imagined present or future result. The watch responds the same way each time. Use the present simple for a result that follows every time the condition holds."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "Under our standard policy, the shop ___ a refund if a product is faulty.",
+        "clue": "standard policy",
+        "why": "This policy applies to every eligible purchase.",
+        "rule": 1,
+        "verb": "give",
+        "options": [
+          "gives",
+          "gave",
+          "had given",
+          "would give",
+          "would have given"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "The past simple can describe a past event or an imagined present. This policy applies to every eligible purchase. Use the present simple for a result that follows every time the condition holds.",
+          "The past perfect looks back to an earlier event. This policy applies to every eligible purchase. Use the present simple for a result that follows every time the condition holds.",
+          "Would with the base verb suggests an imagined present or future result. This policy applies to every eligible purchase. Use the present simple for a result that follows every time the condition holds.",
+          "Would have with a past participle places the imagined result in the past. This policy applies to every eligible purchase. Use the present simple for a result that follows every time the condition holds."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If two players tie, we always ___ the winner by drawing lots.",
+        "clue": "always",
+        "why": "This is our regular way to settle a tie.",
+        "rule": 1,
+        "verb": "choose",
+        "options": [
+          "chose",
+          "had chosen",
+          "would choose",
+          "would have chosen",
+          "choose"
+        ],
+        "answer": 4,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. This is our regular way to settle a tie. Use the present simple for a result that follows every time the condition holds.",
+          "The past perfect looks back to an earlier event. This is our regular way to settle a tie. Use the present simple for a result that follows every time the condition holds.",
+          "Would with the base verb suggests an imagined present or future result. This is our regular way to settle a tie. Use the present simple for a result that follows every time the condition holds.",
+          "Would have with a past participle places the imagined result in the past. This is our regular way to settle a tie. Use the present simple for a result that follows every time the condition holds.",
+          ""
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "My dog always ___ a funny noise if someone whistles.",
+        "clue": "always",
+        "why": "The noise is a predictable response to whistling.",
+        "rule": 1,
+        "verb": "make",
+        "options": [
+          "had made",
+          "would make",
+          "would have made",
+          "makes",
+          "made"
+        ],
+        "answer": 3,
+        "errors": [
+          "The past perfect looks back to an earlier event. The noise is a predictable response to whistling. Use the present simple for a result that follows every time the condition holds.",
+          "Would with the base verb suggests an imagined present or future result. The noise is a predictable response to whistling. Use the present simple for a result that follows every time the condition holds.",
+          "Would have with a past participle places the imagined result in the past. The noise is a predictable response to whistling. Use the present simple for a result that follows every time the condition holds.",
+          "",
+          "The past simple can describe a past event or an imagined present. The noise is a predictable response to whistling. Use the present simple for a result that follows every time the condition holds."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "Under normal conditions, pure water ___ if you cool it far enough.",
+        "clue": "cool it",
+        "why": "This describes a physical process that can be repeated.",
+        "rule": 1,
+        "verb": "freeze",
+        "options": [
+          "would freeze",
+          "would have frozen",
+          "freezes",
+          "froze",
+          "had frozen"
+        ],
+        "answer": 2,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. This describes a physical process that can be repeated. Use the present simple for a result that follows every time the condition holds.",
+          "Would have with a past participle places the imagined result in the past. This describes a physical process that can be repeated. Use the present simple for a result that follows every time the condition holds.",
+          "",
+          "The past simple can describe a past event or an imagined present. This describes a physical process that can be repeated. Use the present simple for a result that follows every time the condition holds.",
+          "The past perfect looks back to an earlier event. This describes a physical process that can be repeated. Use the present simple for a result that follows every time the condition holds."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If a password is too short, the box always ___ red.",
+        "clue": "always",
+        "why": "The colour change is a built-in response.",
+        "rule": 1,
+        "verb": "turn",
+        "options": [
+          "would have turned",
+          "turns",
+          "turned",
+          "had turned",
+          "would turn"
+        ],
+        "answer": 1,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. The colour change is a built-in response. Use the present simple for a result that follows every time the condition holds.",
+          "",
+          "The past simple can describe a past event or an imagined present. The colour change is a built-in response. Use the present simple for a result that follows every time the condition holds.",
+          "The past perfect looks back to an earlier event. The colour change is a built-in response. Use the present simple for a result that follows every time the condition holds.",
+          "Would with the base verb suggests an imagined present or future result. The colour change is a built-in response. Use the present simple for a result that follows every time the condition holds."
+        ],
+        "incorrect": []
       }
     ]
   },
@@ -309,6 +675,372 @@
           "were",
           "would be"
         ]
+      },
+      {
+        "sentence": "If I ___ early today, I will meet you at the café.",
+        "clue": "today",
+        "why": "Finishing early is still possible today. Use the present form after if.",
+        "rule": 0,
+        "verb": "finish",
+        "options": [
+          "finish",
+          "finished",
+          "had finished",
+          "will finish",
+          "would finish"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "The past simple can describe a past event or an imagined present. Finishing early is still possible today. Use the present form after if. Use the present simple after if for a real future possibility.",
+          "The past perfect looks back to an earlier event. Finishing early is still possible today. Use the present form after if. Use the present simple after if for a real future possibility.",
+          "Will predicts a future outcome. Here the gap is in the condition. Finishing early is still possible today. Use the present form after if. Use the present simple after if for a real future possibility.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Finishing early is still possible today. Use the present form after if. Use the present simple after if for a real future possibility."
+        ],
+        "incorrect": [
+          "will finish",
+          "would finish"
+        ]
+      },
+      {
+        "sentence": "If our team ___ tomorrow, we will celebrate after the match.",
+        "clue": "tomorrow",
+        "why": "Tomorrow's match is still open, so wins expresses the condition.",
+        "rule": 0,
+        "verb": "win",
+        "options": [
+          "won",
+          "had won",
+          "will win",
+          "would win",
+          "wins"
+        ],
+        "answer": 4,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. Tomorrow's match is still open, so wins expresses the condition. Use the present simple after if for a real future possibility.",
+          "The past perfect looks back to an earlier event. Tomorrow's match is still open, so wins expresses the condition. Use the present simple after if for a real future possibility.",
+          "Will predicts a future outcome. Here the gap is in the condition. Tomorrow's match is still open, so wins expresses the condition. Use the present simple after if for a real future possibility.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Tomorrow's match is still open, so wins expresses the condition. Use the present simple after if for a real future possibility.",
+          ""
+        ],
+        "incorrect": [
+          "will win",
+          "would win"
+        ]
+      },
+      {
+        "sentence": "I will pass on your message if Ana ___ this afternoon.",
+        "clue": "this afternoon",
+        "why": "The call is a real possibility later today. Use calls in the condition.",
+        "rule": 0,
+        "verb": "call",
+        "options": [
+          "had called",
+          "will call",
+          "would call",
+          "calls",
+          "called"
+        ],
+        "answer": 3,
+        "errors": [
+          "The past perfect looks back to an earlier event. The call is a real possibility later today. Use calls in the condition. Use the present simple after if for a real future possibility.",
+          "Will predicts a future outcome. Here the gap is in the condition. The call is a real possibility later today. Use calls in the condition. Use the present simple after if for a real future possibility.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The call is a real possibility later today. Use calls in the condition. Use the present simple after if for a real future possibility.",
+          "",
+          "The past simple can describe a past event or an imagined present. The call is a real possibility later today. Use calls in the condition. Use the present simple after if for a real future possibility."
+        ],
+        "incorrect": [
+          "will call",
+          "would call"
+        ]
+      },
+      {
+        "sentence": "If we ___ your ring during today's search, we will let you know immediately.",
+        "clue": "during today's search",
+        "why": "The search may succeed today. Use find after if.",
+        "rule": 0,
+        "verb": "find",
+        "options": [
+          "will find",
+          "would find",
+          "find",
+          "found",
+          "had found"
+        ],
+        "answer": 2,
+        "errors": [
+          "Will predicts a future outcome. Here the gap is in the condition. The search may succeed today. Use find after if. Use the present simple after if for a real future possibility.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The search may succeed today. Use find after if. Use the present simple after if for a real future possibility.",
+          "",
+          "The past simple can describe a past event or an imagined present. The search may succeed today. Use find after if. Use the present simple after if for a real future possibility.",
+          "The past perfect looks back to an earlier event. The search may succeed today. Use find after if. Use the present simple after if for a real future possibility."
+        ],
+        "incorrect": [
+          "will find",
+          "would find"
+        ]
+      },
+      {
+        "sentence": "If the client ___ our offer next week, we will start in May.",
+        "clue": "next week",
+        "why": "The decision is still pending. Accepts describes the possible condition.",
+        "rule": 0,
+        "verb": "accept",
+        "options": [
+          "would accept",
+          "accepts",
+          "accepted",
+          "had accepted",
+          "will accept"
+        ],
+        "answer": 1,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The decision is still pending. Accepts describes the possible condition. Use the present simple after if for a real future possibility.",
+          "",
+          "The past simple can describe a past event or an imagined present. The decision is still pending. Accepts describes the possible condition. Use the present simple after if for a real future possibility.",
+          "The past perfect looks back to an earlier event. The decision is still pending. Accepts describes the possible condition. Use the present simple after if for a real future possibility.",
+          "Will predicts a future outcome. Here the gap is in the condition. The decision is still pending. Accepts describes the possible condition. Use the present simple after if for a real future possibility."
+        ],
+        "incorrect": [
+          "would accept",
+          "will accept"
+        ]
+      },
+      {
+        "sentence": "We will go for a walk if the rain ___ before dinner tonight.",
+        "clue": "before dinner tonight",
+        "why": "The rain may stop later today. Use stops in the if-clause.",
+        "rule": 0,
+        "verb": "stop",
+        "options": [
+          "stops",
+          "stopped",
+          "had stopped",
+          "will stop",
+          "would stop"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "The past simple can describe a past event or an imagined present. The rain may stop later today. Use stops in the if-clause. Use the present simple after if for a real future possibility.",
+          "The past perfect looks back to an earlier event. The rain may stop later today. Use stops in the if-clause. Use the present simple after if for a real future possibility.",
+          "Will predicts a future outcome. Here the gap is in the condition. The rain may stop later today. Use stops in the if-clause. Use the present simple after if for a real future possibility.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The rain may stop later today. Use stops in the if-clause. Use the present simple after if for a real future possibility."
+        ],
+        "incorrect": [
+          "will stop",
+          "would stop"
+        ]
+      },
+      {
+        "sentence": "If you ___ me the draft by noon tomorrow, I will review it before lunch.",
+        "clue": "by noon tomorrow",
+        "why": "The deadline is in the future, but the condition uses the present form.",
+        "rule": 0,
+        "verb": "send",
+        "options": [
+          "sent",
+          "had sent",
+          "will send",
+          "would send",
+          "send"
+        ],
+        "answer": 4,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. The deadline is in the future, but the condition uses the present form. Use the present simple after if for a real future possibility.",
+          "The past perfect looks back to an earlier event. The deadline is in the future, but the condition uses the present form. Use the present simple after if for a real future possibility.",
+          "Will predicts a future outcome. Here the gap is in the condition. The deadline is in the future, but the condition uses the present form. Use the present simple after if for a real future possibility.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The deadline is in the future, but the condition uses the present form. Use the present simple after if for a real future possibility.",
+          ""
+        ],
+        "incorrect": [
+          "will send",
+          "would send"
+        ]
+      },
+      {
+        "sentence": "I promise I ___ you a seat if I get there first tonight.",
+        "clue": "first tonight",
+        "why": "The speaker makes a promise about tonight.",
+        "rule": 1,
+        "verb": "save",
+        "options": [
+          "will save",
+          "would save",
+          "would have saved",
+          "saved",
+          "had saved"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Would with the base verb suggests an imagined present or future result. The speaker makes a promise about tonight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "Would have with a past participle places the imagined result in the past. The speaker makes a promise about tonight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past simple can describe a past event or an imagined present. The speaker makes a promise about tonight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past perfect looks back to an earlier event. The speaker makes a promise about tonight. Use will + base verb for the promised or predicted result of a real future possibility."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If the weather is good tomorrow, I ___ my camera. That's a promise.",
+        "clue": "tomorrow",
+        "why": "The camera is part of a future promise.",
+        "rule": 1,
+        "verb": "bring",
+        "options": [
+          "would bring",
+          "would have brought",
+          "brought",
+          "had brought",
+          "will bring"
+        ],
+        "answer": 4,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. The camera is part of a future promise. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "Would have with a past participle places the imagined result in the past. The camera is part of a future promise. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past simple can describe a past event or an imagined present. The camera is part of a future promise. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past perfect looks back to an earlier event. The camera is part of a future promise. Use will + base verb for the promised or predicted result of a real future possibility.",
+          ""
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If the wind gets stronger this evening, the captain says she ___ tonight's trip.",
+        "clue": "this evening",
+        "why": "The captain is announcing a possible decision about tonight.",
+        "rule": 1,
+        "verb": "cancel",
+        "options": [
+          "would have cancelled",
+          "cancelled",
+          "had cancelled",
+          "will cancel",
+          "would cancel"
+        ],
+        "answer": 3,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. The captain is announcing a possible decision about tonight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past simple can describe a past event or an imagined present. The captain is announcing a possible decision about tonight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past perfect looks back to an earlier event. The captain is announcing a possible decision about tonight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "",
+          "Would with the base verb suggests an imagined present or future result. The captain is announcing a possible decision about tonight. Use will + base verb for the promised or predicted result of a real future possibility."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If you still need a hand next Saturday, I ___ you move. You have my word.",
+        "clue": "next Saturday",
+        "why": "The speaker promises future help.",
+        "rule": 1,
+        "verb": "help",
+        "options": [
+          "helped",
+          "had helped",
+          "will help",
+          "would help",
+          "would have helped"
+        ],
+        "answer": 2,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. The speaker promises future help. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past perfect looks back to an earlier event. The speaker promises future help. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "",
+          "Would with the base verb suggests an imagined present or future result. The speaker promises future help. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "Would have with a past participle places the imagined result in the past. The speaker promises future help. Use will + base verb for the promised or predicted result of a real future possibility."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I give you my word that I ___ for dinner if I get the job next week.",
+        "clue": "next week",
+        "why": "The promise depends on a possible job offer.",
+        "rule": 1,
+        "verb": "pay",
+        "options": [
+          "had paid",
+          "will pay",
+          "would pay",
+          "would have paid",
+          "paid"
+        ],
+        "answer": 1,
+        "errors": [
+          "The past perfect looks back to an earlier event. The promise depends on a possible job offer. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "",
+          "Would with the base verb suggests an imagined present or future result. The promise depends on a possible job offer. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "Would have with a past participle places the imagined result in the past. The promise depends on a possible job offer. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past simple can describe a past event or an imagined present. The promise depends on a possible job offer. Use will + base verb for the promised or predicted result of a real future possibility."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If we leave any later this morning, we ___ our flight. I'm sure of it.",
+        "clue": "this morning",
+        "why": "The speaker predicts a consequence for this morning's flight.",
+        "rule": 1,
+        "verb": "miss",
+        "options": [
+          "will miss",
+          "would miss",
+          "would have missed",
+          "missed",
+          "had missed"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Would with the base verb suggests an imagined present or future result. The speaker predicts a consequence for this morning's flight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "Would have with a past participle places the imagined result in the past. The speaker predicts a consequence for this morning's flight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past simple can describe a past event or an imagined present. The speaker predicts a consequence for this morning's flight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past perfect looks back to an earlier event. The speaker predicts a consequence for this morning's flight. Use will + base verb for the promised or predicted result of a real future possibility."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If I see Max at lunch today, I ___ him the news. I promise.",
+        "clue": "at lunch today",
+        "why": "The speaker promises to pass on news later today.",
+        "rule": 1,
+        "verb": "tell",
+        "options": [
+          "would tell",
+          "would have told",
+          "told",
+          "had told",
+          "will tell"
+        ],
+        "answer": 4,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. The speaker promises to pass on news later today. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "Would have with a past participle places the imagined result in the past. The speaker promises to pass on news later today. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past simple can describe a past event or an imagined present. The speaker promises to pass on news later today. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past perfect looks back to an earlier event. The speaker promises to pass on news later today. Use will + base verb for the promised or predicted result of a real future possibility.",
+          ""
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If traffic stays this light, I think we ___ an hour early tonight.",
+        "clue": "tonight",
+        "why": "This is a forecast about one journey tonight.",
+        "rule": 1,
+        "verb": "arrive",
+        "options": [
+          "would have arrived",
+          "arrived",
+          "had arrived",
+          "will arrive",
+          "would arrive"
+        ],
+        "answer": 3,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. This is a forecast about one journey tonight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past simple can describe a past event or an imagined present. This is a forecast about one journey tonight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "The past perfect looks back to an earlier event. This is a forecast about one journey tonight. Use will + base verb for the promised or predicted result of a real future possibility.",
+          "",
+          "Would with the base verb suggests an imagined present or future result. This is a forecast about one journey tonight. Use will + base verb for the promised or predicted result of a real future possibility."
+        ],
+        "incorrect": []
       }
     ]
   },
@@ -469,6 +1201,649 @@
           "will speak",
           "would have spoken"
         ]
+      },
+      {
+        "sentence": "I live far inland. If I ___ by the sea, I would surf every day.",
+        "clue": "by the sea",
+        "why": "Living by the sea is an alternative to my actual home now.",
+        "rule": 0,
+        "verb": "live",
+        "options": [
+          "live",
+          "lived",
+          "will live",
+          "would live",
+          "would have lived"
+        ],
+        "answer": 1,
+        "errors": [
+          "The present simple treats this as a real fact or routine. Living by the sea is an alternative to my actual home now. Use the past simple after if to imagine a present situation that differs from reality.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Living by the sea is an alternative to my actual home now. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Living by the sea is an alternative to my actual home now. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. Living by the sea is an alternative to my actual home now. Use the past simple after if to imagine a present situation that differs from reality."
+        ],
+        "incorrect": [
+          "will live",
+          "would live",
+          "would have lived"
+        ]
+      },
+      {
+        "sentence": "We rent our flat. If we ___ it ourselves, we would paint the walls blue.",
+        "clue": "ourselves",
+        "why": "We are tenants now, so ownership is imaginary.",
+        "rule": 0,
+        "verb": "own",
+        "options": [
+          "owned",
+          "will own",
+          "would own",
+          "would have owned",
+          "own"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. We are tenants now, so ownership is imaginary. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. We are tenants now, so ownership is imaginary. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. We are tenants now, so ownership is imaginary. Use the past simple after if to imagine a present situation that differs from reality.",
+          "The present simple treats this as a real fact or routine. We are tenants now, so ownership is imaginary. Use the past simple after if to imagine a present situation that differs from reality."
+        ],
+        "incorrect": [
+          "will own",
+          "would own",
+          "would have owned"
+        ]
+      },
+      {
+        "sentence": "I have no idea. If I ___ the answer, I would tell you right now.",
+        "clue": "no idea",
+        "why": "Knew imagines knowledge I lack at present.",
+        "rule": 0,
+        "verb": "know",
+        "options": [
+          "will know",
+          "would know",
+          "would have known",
+          "know",
+          "knew"
+        ],
+        "answer": 4,
+        "errors": [
+          "Will predicts a future outcome. Here the gap is in the condition. Knew imagines knowledge I lack at present. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Knew imagines knowledge I lack at present. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. Knew imagines knowledge I lack at present. Use the past simple after if to imagine a present situation that differs from reality.",
+          "The present simple treats this as a real fact or routine. Knew imagines knowledge I lack at present. Use the past simple after if to imagine a present situation that differs from reality.",
+          ""
+        ],
+        "incorrect": [
+          "will know",
+          "would know",
+          "would have known"
+        ]
+      },
+      {
+        "sentence": "My salary is low. If I ___ twice as much, I would rent a bigger flat.",
+        "clue": "twice as much",
+        "why": "The imagined salary differs from my current pay.",
+        "rule": 0,
+        "verb": "earn",
+        "options": [
+          "would earn",
+          "would have earned",
+          "earn",
+          "earned",
+          "will earn"
+        ],
+        "answer": 3,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The imagined salary differs from my current pay. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The imagined salary differs from my current pay. Use the past simple after if to imagine a present situation that differs from reality.",
+          "The present simple treats this as a real fact or routine. The imagined salary differs from my current pay. Use the past simple after if to imagine a present situation that differs from reality.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The imagined salary differs from my current pay. Use the past simple after if to imagine a present situation that differs from reality."
+        ],
+        "incorrect": [
+          "would earn",
+          "would have earned",
+          "will earn"
+        ]
+      },
+      {
+        "sentence": "My brother never drives. If he ___ to work instead, he would spend more on fuel.",
+        "clue": "to work instead",
+        "why": "Driving is an imagined change to his present routine.",
+        "rule": 0,
+        "verb": "drive",
+        "options": [
+          "would have driven",
+          "drives",
+          "drove",
+          "will drive",
+          "would drive"
+        ],
+        "answer": 2,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. Driving is an imagined change to his present routine. Use the past simple after if to imagine a present situation that differs from reality.",
+          "The present simple treats this as a real fact or routine. Driving is an imagined change to his present routine. Use the past simple after if to imagine a present situation that differs from reality.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Driving is an imagined change to his present routine. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Driving is an imagined change to his present routine. Use the past simple after if to imagine a present situation that differs from reality."
+        ],
+        "incorrect": [
+          "would have driven",
+          "will drive",
+          "would drive"
+        ]
+      },
+      {
+        "sentence": "I can't follow this film. If I ___ Japanese, I would enjoy it more.",
+        "clue": "Japanese",
+        "why": "The speaker imagines having a language skill now.",
+        "rule": 0,
+        "verb": "understand",
+        "options": [
+          "understand",
+          "understood",
+          "will understand",
+          "would understand",
+          "would have understood"
+        ],
+        "answer": 1,
+        "errors": [
+          "The present simple treats this as a real fact or routine. The speaker imagines having a language skill now. Use the past simple after if to imagine a present situation that differs from reality.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The speaker imagines having a language skill now. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The speaker imagines having a language skill now. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The speaker imagines having a language skill now. Use the past simple after if to imagine a present situation that differs from reality."
+        ],
+        "incorrect": [
+          "will understand",
+          "would understand",
+          "would have understood"
+        ]
+      },
+      {
+        "sentence": "This desk is too wide. If it ___ through the door, I would keep it.",
+        "clue": "too wide",
+        "why": "The desk does not fit, so the speaker imagines the opposite.",
+        "rule": 0,
+        "verb": "fit",
+        "options": [
+          "fitted",
+          "will fit",
+          "would fit",
+          "would have fitted",
+          "fits"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The desk does not fit, so the speaker imagines the opposite. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The desk does not fit, so the speaker imagines the opposite. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The desk does not fit, so the speaker imagines the opposite. Use the past simple after if to imagine a present situation that differs from reality.",
+          "The present simple treats this as a real fact or routine. The desk does not fit, so the speaker imagines the opposite. Use the past simple after if to imagine a present situation that differs from reality."
+        ],
+        "incorrect": [
+          "will fit",
+          "would fit",
+          "would have fitted"
+        ]
+      },
+      {
+        "sentence": "Trains here stop at ten. If they ___ all night, I would take the train home after my shift.",
+        "clue": "all night",
+        "why": "An overnight service is contrary to the current timetable.",
+        "rule": 0,
+        "verb": "run",
+        "options": [
+          "will run",
+          "would run",
+          "would have run",
+          "run",
+          "ran"
+        ],
+        "answer": 4,
+        "errors": [
+          "Will predicts a future outcome. Here the gap is in the condition. An overnight service is contrary to the current timetable. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. An overnight service is contrary to the current timetable. Use the past simple after if to imagine a present situation that differs from reality.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. An overnight service is contrary to the current timetable. Use the past simple after if to imagine a present situation that differs from reality.",
+          "The present simple treats this as a real fact or routine. An overnight service is contrary to the current timetable. Use the past simple after if to imagine a present situation that differs from reality.",
+          ""
+        ],
+        "incorrect": [
+          "will run",
+          "would run",
+          "would have run"
+        ]
+      },
+      {
+        "sentence": "I can't afford that bike. If I had the money, I ___ it right now.",
+        "clue": "right now",
+        "why": "Buying the bike is an imagined choice now.",
+        "rule": 1,
+        "verb": "buy",
+        "options": [
+          "would buy",
+          "would have bought",
+          "buy",
+          "bought",
+          "will buy"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Would have with a past participle places the imagined result in the past. Buying the bike is an imagined choice now. Use would + base verb for the present or future result of an imagined condition.",
+          "The present simple treats this as a real fact or routine. Buying the bike is an imagined choice now. Use would + base verb for the present or future result of an imagined condition.",
+          "The past simple can describe a past event or an imagined present. Buying the bike is an imagined choice now. Use would + base verb for the present or future result of an imagined condition.",
+          "Will predicts a future outcome. Buying the bike is an imagined choice now. Use would + base verb for the present or future result of an imagined condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "We have no spare time. If we had more, we ___ more often.",
+        "clue": "no spare time",
+        "why": "More travel is an imagined change to our routine.",
+        "rule": 1,
+        "verb": "travel",
+        "options": [
+          "would have travelled",
+          "travel",
+          "travelled",
+          "will travel",
+          "would travel"
+        ],
+        "answer": 4,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. More travel is an imagined change to our routine. Use would + base verb for the present or future result of an imagined condition.",
+          "The present simple treats this as a real fact or routine. More travel is an imagined change to our routine. Use would + base verb for the present or future result of an imagined condition.",
+          "The past simple can describe a past event or an imagined present. More travel is an imagined change to our routine. Use would + base verb for the present or future result of an imagined condition.",
+          "Will predicts a future outcome. More travel is an imagined change to our routine. Use would + base verb for the present or future result of an imagined condition.",
+          ""
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I can't swim. If I could, I ___ your swimming club today.",
+        "clue": "can't swim",
+        "why": "Joining the club is a present possibility only in the imagined situation.",
+        "rule": 1,
+        "verb": "join",
+        "options": [
+          "join",
+          "joined",
+          "will join",
+          "would join",
+          "would have joined"
+        ],
+        "answer": 3,
+        "errors": [
+          "The present simple treats this as a real fact or routine. Joining the club is a present possibility only in the imagined situation. Use would + base verb for the present or future result of an imagined condition.",
+          "The past simple can describe a past event or an imagined present. Joining the club is a present possibility only in the imagined situation. Use would + base verb for the present or future result of an imagined condition.",
+          "Will predicts a future outcome. Joining the club is a present possibility only in the imagined situation. Use would + base verb for the present or future result of an imagined condition.",
+          "",
+          "Would have with a past participle places the imagined result in the past. Joining the club is a present possibility only in the imagined situation. Use would + base verb for the present or future result of an imagined condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "We love our neighbourhood. If it were noisy here, we ___ away, but it's very quiet.",
+        "clue": "very quiet",
+        "why": "Moving is the imagined result of a different neighbourhood.",
+        "rule": 1,
+        "verb": "move",
+        "options": [
+          "moved",
+          "will move",
+          "would move",
+          "would have moved",
+          "move"
+        ],
+        "answer": 2,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. Moving is the imagined result of a different neighbourhood. Use would + base verb for the present or future result of an imagined condition.",
+          "Will predicts a future outcome. Moving is the imagined result of a different neighbourhood. Use would + base verb for the present or future result of an imagined condition.",
+          "",
+          "Would have with a past participle places the imagined result in the past. Moving is the imagined result of a different neighbourhood. Use would + base verb for the present or future result of an imagined condition.",
+          "The present simple treats this as a real fact or routine. Moving is the imagined result of a different neighbourhood. Use would + base verb for the present or future result of an imagined condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "These shoes are too small. If they fitted me, I ___ them to the party tonight.",
+        "clue": "too small",
+        "why": "Wearing the shoes tonight depends on an unreal condition.",
+        "rule": 1,
+        "verb": "wear",
+        "options": [
+          "will wear",
+          "would wear",
+          "would have worn",
+          "wear",
+          "wore"
+        ],
+        "answer": 1,
+        "errors": [
+          "Will predicts a future outcome. Wearing the shoes tonight depends on an unreal condition. Use would + base verb for the present or future result of an imagined condition.",
+          "",
+          "Would have with a past participle places the imagined result in the past. Wearing the shoes tonight depends on an unreal condition. Use would + base verb for the present or future result of an imagined condition.",
+          "The present simple treats this as a real fact or routine. Wearing the shoes tonight depends on an unreal condition. Use would + base verb for the present or future result of an imagined condition.",
+          "The past simple can describe a past event or an imagined present. Wearing the shoes tonight depends on an unreal condition. Use would + base verb for the present or future result of an imagined condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "Our landlord forbids pets. If dogs were allowed, we ___ one here.",
+        "clue": "forbids pets",
+        "why": "Having a dog is an imagined alternative to the present ban.",
+        "rule": 1,
+        "verb": "keep",
+        "options": [
+          "would keep",
+          "would have kept",
+          "keep",
+          "kept",
+          "will keep"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Would have with a past participle places the imagined result in the past. Having a dog is an imagined alternative to the present ban. Use would + base verb for the present or future result of an imagined condition.",
+          "The present simple treats this as a real fact or routine. Having a dog is an imagined alternative to the present ban. Use would + base verb for the present or future result of an imagined condition.",
+          "The past simple can describe a past event or an imagined present. Having a dog is an imagined alternative to the present ban. Use would + base verb for the present or future result of an imagined condition.",
+          "Will predicts a future outcome. Having a dog is an imagined alternative to the present ban. Use would + base verb for the present or future result of an imagined condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "My office is too far away. I ___ to work every day if I lived closer.",
+        "clue": "too far away",
+        "why": "Cycling is the imagined routine in a different home.",
+        "rule": 1,
+        "verb": "cycle",
+        "options": [
+          "would have cycled",
+          "cycle",
+          "cycled",
+          "will cycle",
+          "would cycle"
+        ],
+        "answer": 4,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. Cycling is the imagined routine in a different home. Use would + base verb for the present or future result of an imagined condition.",
+          "The present simple treats this as a real fact or routine. Cycling is the imagined routine in a different home. Use would + base verb for the present or future result of an imagined condition.",
+          "The past simple can describe a past event or an imagined present. Cycling is the imagined routine in a different home. Use would + base verb for the present or future result of an imagined condition.",
+          "Will predicts a future outcome. Cycling is the imagined routine in a different home. Use would + base verb for the present or future result of an imagined condition.",
+          ""
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I lack the required degree. If I had it, I ___ for this job today.",
+        "clue": "today",
+        "why": "Applying today depends on a qualification I do not have.",
+        "rule": 1,
+        "verb": "apply",
+        "options": [
+          "apply",
+          "applied",
+          "will apply",
+          "would apply",
+          "would have applied"
+        ],
+        "answer": 3,
+        "errors": [
+          "The present simple treats this as a real fact or routine. Applying today depends on a qualification I do not have. Use would + base verb for the present or future result of an imagined condition.",
+          "The past simple can describe a past event or an imagined present. Applying today depends on a qualification I do not have. Use would + base verb for the present or future result of an imagined condition.",
+          "Will predicts a future outcome. Applying today depends on a qualification I do not have. Use would + base verb for the present or future result of an imagined condition.",
+          "",
+          "Would have with a past participle places the imagined result in the past. Applying today depends on a qualification I do not have. Use would + base verb for the present or future result of an imagined condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "If I ___ you, I would back up those photos before deleting anything.",
+        "clue": "back up",
+        "why": "The speaker imagines being in the listener's position to recommend a backup.",
+        "rule": 2,
+        "verb": "be",
+        "options": [
+          "were",
+          "will be",
+          "would be",
+          "would have been",
+          "am"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The speaker imagines being in the listener's position to recommend a backup. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The speaker imagines being in the listener's position to recommend a backup. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The speaker imagines being in the listener's position to recommend a backup. Use If I were you to give advice by imagining yourself in another person's position.",
+          "The present simple treats this as a real fact or routine. The speaker imagines being in the listener's position to recommend a backup. Use If I were you to give advice by imagining yourself in another person's position."
+        ],
+        "incorrect": [
+          "will be",
+          "would be",
+          "would have been"
+        ]
+      },
+      {
+        "sentence": "I would check the contract before signing if I ___ you.",
+        "clue": "before signing",
+        "why": "The advice comes first and the familiar expression follows it.",
+        "rule": 2,
+        "verb": "be",
+        "options": [
+          "will be",
+          "would be",
+          "would have been",
+          "am",
+          "were"
+        ],
+        "answer": 4,
+        "errors": [
+          "Will predicts a future outcome. Here the gap is in the condition. The advice comes first and the familiar expression follows it. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The advice comes first and the familiar expression follows it. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The advice comes first and the familiar expression follows it. Use If I were you to give advice by imagining yourself in another person's position.",
+          "The present simple treats this as a real fact or routine. The advice comes first and the familiar expression follows it. Use If I were you to give advice by imagining yourself in another person's position.",
+          ""
+        ],
+        "incorrect": [
+          "will be",
+          "would be",
+          "would have been"
+        ]
+      },
+      {
+        "sentence": "If I ___ you, I would take an umbrella. Those clouds look dark.",
+        "clue": "take an umbrella",
+        "why": "The speaker imagines being the listener to suggest taking an umbrella.",
+        "rule": 2,
+        "verb": "be",
+        "options": [
+          "would be",
+          "would have been",
+          "am",
+          "were",
+          "will be"
+        ],
+        "answer": 3,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The speaker imagines being the listener to suggest taking an umbrella. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The speaker imagines being the listener to suggest taking an umbrella. Use If I were you to give advice by imagining yourself in another person's position.",
+          "The present simple treats this as a real fact or routine. The speaker imagines being the listener to suggest taking an umbrella. Use If I were you to give advice by imagining yourself in another person's position.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The speaker imagines being the listener to suggest taking an umbrella. Use If I were you to give advice by imagining yourself in another person's position."
+        ],
+        "incorrect": [
+          "would be",
+          "would have been",
+          "will be"
+        ]
+      },
+      {
+        "sentence": "I would ask for directions if I ___ you. This map is out of date.",
+        "clue": "ask for directions",
+        "why": "The speaker uses the conventional advice formula after the recommendation.",
+        "rule": 2,
+        "verb": "be",
+        "options": [
+          "would have been",
+          "am",
+          "were",
+          "will be",
+          "would be"
+        ],
+        "answer": 2,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The speaker uses the conventional advice formula after the recommendation. Use If I were you to give advice by imagining yourself in another person's position.",
+          "The present simple treats this as a real fact or routine. The speaker uses the conventional advice formula after the recommendation. Use If I were you to give advice by imagining yourself in another person's position.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The speaker uses the conventional advice formula after the recommendation. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The speaker uses the conventional advice formula after the recommendation. Use If I were you to give advice by imagining yourself in another person's position."
+        ],
+        "incorrect": [
+          "would have been",
+          "will be",
+          "would be"
+        ]
+      },
+      {
+        "sentence": "If I ___ you, I would book a seat now. Tickets sell fast.",
+        "clue": "book a seat",
+        "why": "The speaker imagines the listener's position to recommend booking early.",
+        "rule": 2,
+        "verb": "be",
+        "options": [
+          "am",
+          "were",
+          "will be",
+          "would be",
+          "would have been"
+        ],
+        "answer": 1,
+        "errors": [
+          "The present simple treats this as a real fact or routine. The speaker imagines the listener's position to recommend booking early. Use If I were you to give advice by imagining yourself in another person's position.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The speaker imagines the listener's position to recommend booking early. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The speaker imagines the listener's position to recommend booking early. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The speaker imagines the listener's position to recommend booking early. Use If I were you to give advice by imagining yourself in another person's position."
+        ],
+        "incorrect": [
+          "will be",
+          "would be",
+          "would have been"
+        ]
+      },
+      {
+        "sentence": "If I ___ you, I would give her time to think about it.",
+        "clue": "give her time",
+        "why": "This is advice about letting someone make a decision.",
+        "rule": 2,
+        "verb": "be",
+        "options": [
+          "were",
+          "will be",
+          "would be",
+          "would have been",
+          "am"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. This is advice about letting someone make a decision. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. This is advice about letting someone make a decision. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. This is advice about letting someone make a decision. Use If I were you to give advice by imagining yourself in another person's position.",
+          "The present simple treats this as a real fact or routine. This is advice about letting someone make a decision. Use If I were you to give advice by imagining yourself in another person's position."
+        ],
+        "incorrect": [
+          "will be",
+          "would be",
+          "would have been"
+        ]
+      },
+      {
+        "sentence": "I would try the soup if I ___ you. It's excellent.",
+        "clue": "try the soup",
+        "why": "The speaker recommends a dish by imagining a change of places.",
+        "rule": 2,
+        "verb": "be",
+        "options": [
+          "will be",
+          "would be",
+          "would have been",
+          "am",
+          "were"
+        ],
+        "answer": 4,
+        "errors": [
+          "Will predicts a future outcome. Here the gap is in the condition. The speaker recommends a dish by imagining a change of places. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The speaker recommends a dish by imagining a change of places. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The speaker recommends a dish by imagining a change of places. Use If I were you to give advice by imagining yourself in another person's position.",
+          "The present simple treats this as a real fact or routine. The speaker recommends a dish by imagining a change of places. Use If I were you to give advice by imagining yourself in another person's position.",
+          ""
+        ],
+        "incorrect": [
+          "will be",
+          "would be",
+          "would have been"
+        ]
+      },
+      {
+        "sentence": "If I ___ you, I would keep the receipt in case the shoes don't fit.",
+        "clue": "keep the receipt",
+        "why": "The speaker gives advice about a possible return.",
+        "rule": 2,
+        "verb": "be",
+        "options": [
+          "would be",
+          "would have been",
+          "am",
+          "were",
+          "will be"
+        ],
+        "answer": 3,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The speaker gives advice about a possible return. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The speaker gives advice about a possible return. Use If I were you to give advice by imagining yourself in another person's position.",
+          "The present simple treats this as a real fact or routine. The speaker gives advice about a possible return. Use If I were you to give advice by imagining yourself in another person's position.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The speaker gives advice about a possible return. Use If I were you to give advice by imagining yourself in another person's position."
+        ],
+        "incorrect": [
+          "would be",
+          "would have been",
+          "will be"
+        ]
+      },
+      {
+        "sentence": "I would leave ten minutes early if I ___ you. The road is busy.",
+        "clue": "leave ten minutes",
+        "why": "The recommendation to leave early uses the conventional advice expression.",
+        "rule": 2,
+        "verb": "be",
+        "options": [
+          "would have been",
+          "am",
+          "were",
+          "will be",
+          "would be"
+        ],
+        "answer": 2,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The recommendation to leave early uses the conventional advice expression. Use If I were you to give advice by imagining yourself in another person's position.",
+          "The present simple treats this as a real fact or routine. The recommendation to leave early uses the conventional advice expression. Use If I were you to give advice by imagining yourself in another person's position.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The recommendation to leave early uses the conventional advice expression. Use If I were you to give advice by imagining yourself in another person's position.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The recommendation to leave early uses the conventional advice expression. Use If I were you to give advice by imagining yourself in another person's position."
+        ],
+        "incorrect": [
+          "would have been",
+          "will be",
+          "would be"
+        ]
       }
     ]
   },
@@ -627,6 +2002,373 @@
           "get",
           "would get"
         ]
+      },
+      {
+        "sentence": "I overslept yesterday. If I ___ an alarm the night before, I would have caught the train.",
+        "clue": "yesterday",
+        "why": "Setting an alarm was a missed opportunity before yesterday's journey.",
+        "rule": 0,
+        "verb": "set",
+        "options": [
+          "set",
+          "had set",
+          "will set",
+          "would set",
+          "would have set"
+        ],
+        "answer": 1,
+        "errors": [
+          "The present simple treats this as a real fact or routine. Setting an alarm was a missed opportunity before yesterday's journey. Use had + past participle after if to imagine a different past event.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Setting an alarm was a missed opportunity before yesterday's journey. Use had + past participle after if to imagine a different past event.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Setting an alarm was a missed opportunity before yesterday's journey. Use had + past participle after if to imagine a different past event.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. Setting an alarm was a missed opportunity before yesterday's journey. Use had + past participle after if to imagine a different past event."
+        ],
+        "incorrect": [
+          "will set",
+          "would set",
+          "would have set"
+        ]
+      },
+      {
+        "sentence": "We got stuck in traffic last Friday. If we ___ earlier that day, we would have arrived on time.",
+        "clue": "last Friday",
+        "why": "The departure and the late arrival are both in the past.",
+        "rule": 0,
+        "verb": "leave",
+        "options": [
+          "left",
+          "had left",
+          "will leave",
+          "would leave",
+          "leave"
+        ],
+        "answer": 1,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. The departure and the late arrival are both in the past. Use had + past participle after if to imagine a different past event.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The departure and the late arrival are both in the past. Use had + past participle after if to imagine a different past event.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The departure and the late arrival are both in the past. Use had + past participle after if to imagine a different past event.",
+          "The present simple treats this as a real fact or routine. The departure and the late arrival are both in the past. Use had + past participle after if to imagine a different past event."
+        ],
+        "incorrect": [
+          "will leave",
+          "would leave"
+        ]
+      },
+      {
+        "sentence": "I sent the wrong file yesterday. If I ___ the attachment first, I would have spotted the mistake.",
+        "clue": "yesterday",
+        "why": "Checking needed to happen before the email went out.",
+        "rule": 0,
+        "verb": "check",
+        "options": [
+          "had checked",
+          "will check",
+          "would check",
+          "check",
+          "checked"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Checking needed to happen before the email went out. Use had + past participle after if to imagine a different past event.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Checking needed to happen before the email went out. Use had + past participle after if to imagine a different past event.",
+          "The present simple treats this as a real fact or routine. Checking needed to happen before the email went out. Use had + past participle after if to imagine a different past event.",
+          "The past simple can describe a past event or an imagined present. Checking needed to happen before the email went out. Use had + past participle after if to imagine a different past event."
+        ],
+        "incorrect": [
+          "will check",
+          "would check"
+        ]
+      },
+      {
+        "sentence": "He walked straight past me last night. If he ___ me then, he would have stopped.",
+        "clue": "last night",
+        "why": "Seeing me was a missed chance during last night's encounter.",
+        "rule": 0,
+        "verb": "see",
+        "options": [
+          "will see",
+          "would see",
+          "sees",
+          "saw",
+          "had seen"
+        ],
+        "answer": 4,
+        "errors": [
+          "Will predicts a future outcome. Here the gap is in the condition. Seeing me was a missed chance during last night's encounter. Use had + past participle after if to imagine a different past event.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Seeing me was a missed chance during last night's encounter. Use had + past participle after if to imagine a different past event.",
+          "The present simple treats this as a real fact or routine. Seeing me was a missed chance during last night's encounter. Use had + past participle after if to imagine a different past event.",
+          "The past simple can describe a past event or an imagined present. Seeing me was a missed chance during last night's encounter. Use had + past participle after if to imagine a different past event.",
+          ""
+        ],
+        "incorrect": [
+          "will see",
+          "would see"
+        ]
+      },
+      {
+        "sentence": "We got lost on yesterday's hike. We would have found the path if we ___ a map with us.",
+        "clue": "on yesterday's hike",
+        "why": "Taking a map would have changed a completed hike.",
+        "rule": 0,
+        "verb": "take",
+        "options": [
+          "would take",
+          "take",
+          "took",
+          "had taken",
+          "will take"
+        ],
+        "answer": 3,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Taking a map would have changed a completed hike. Use had + past participle after if to imagine a different past event.",
+          "The present simple treats this as a real fact or routine. Taking a map would have changed a completed hike. Use had + past participle after if to imagine a different past event.",
+          "The past simple can describe a past event or an imagined present. Taking a map would have changed a completed hike. Use had + past participle after if to imagine a different past event.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Taking a map would have changed a completed hike. Use had + past participle after if to imagine a different past event."
+        ],
+        "incorrect": [
+          "would take",
+          "will take"
+        ]
+      },
+      {
+        "sentence": "I ignored your warning last week. If I ___ to you then, I would have avoided the fine.",
+        "clue": "last week",
+        "why": "Listening was the unreal alternative to ignoring last week's warning.",
+        "rule": 0,
+        "verb": "listen",
+        "options": [
+          "listen",
+          "listened",
+          "had listened",
+          "will listen",
+          "would listen"
+        ],
+        "answer": 2,
+        "errors": [
+          "The present simple treats this as a real fact or routine. Listening was the unreal alternative to ignoring last week's warning. Use had + past participle after if to imagine a different past event.",
+          "The past simple can describe a past event or an imagined present. Listening was the unreal alternative to ignoring last week's warning. Use had + past participle after if to imagine a different past event.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Listening was the unreal alternative to ignoring last week's warning. Use had + past participle after if to imagine a different past event.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Listening was the unreal alternative to ignoring last week's warning. Use had + past participle after if to imagine a different past event."
+        ],
+        "incorrect": [
+          "will listen",
+          "would listen"
+        ]
+      },
+      {
+        "sentence": "Eva forgot to invite Tom last month. If she ___ him then, he would have attended the wedding.",
+        "clue": "last month",
+        "why": "The missing invitation came before the wedding.",
+        "rule": 0,
+        "verb": "invite",
+        "options": [
+          "invited",
+          "had invited",
+          "will invite",
+          "would invite",
+          "invites"
+        ],
+        "answer": 1,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. The missing invitation came before the wedding. Use had + past participle after if to imagine a different past event.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The missing invitation came before the wedding. Use had + past participle after if to imagine a different past event.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The missing invitation came before the wedding. Use had + past participle after if to imagine a different past event.",
+          "The present simple treats this as a real fact or routine. The missing invitation came before the wedding. Use had + past participle after if to imagine a different past event."
+        ],
+        "incorrect": [
+          "will invite",
+          "would invite"
+        ]
+      },
+      {
+        "sentence": "I failed the exam last June. If I had answered one more question correctly, I ___ it.",
+        "clue": "last June",
+        "why": "Passing was a possible outcome of that finished exam.",
+        "rule": 1,
+        "verb": "pass",
+        "options": [
+          "will pass",
+          "would pass",
+          "would have passed",
+          "pass",
+          "passed"
+        ],
+        "answer": 2,
+        "errors": [
+          "Will predicts a future outcome. Passing was a possible outcome of that finished exam. Use would have + past participle for an imagined result in the past.",
+          "Would with the base verb suggests an imagined present or future result. Passing was a possible outcome of that finished exam. Use would have + past participle for an imagined result in the past.",
+          "",
+          "The present simple treats this as a real fact or routine. Passing was a possible outcome of that finished exam. Use would have + past participle for an imagined result in the past.",
+          "The past simple can describe a past event or an imagined present. Passing was a possible outcome of that finished exam. Use would have + past participle for an imagined result in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "We missed the ferry yesterday. If we had run, we ___ it.",
+        "clue": "yesterday",
+        "why": "Catching the ferry is an imagined result of yesterday's run that never happened.",
+        "rule": 1,
+        "verb": "catch",
+        "options": [
+          "would catch",
+          "would have caught",
+          "catch",
+          "caught",
+          "will catch"
+        ],
+        "answer": 1,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Catching the ferry is an imagined result of yesterday's run that never happened. Use would have + past participle for an imagined result in the past.",
+          "",
+          "The present simple treats this as a real fact or routine. Catching the ferry is an imagined result of yesterday's run that never happened. Use would have + past participle for an imagined result in the past.",
+          "The past simple can describe a past event or an imagined present. Catching the ferry is an imagined result of yesterday's run that never happened. Use would have + past participle for an imagined result in the past.",
+          "Will predicts a future outcome. Catching the ferry is an imagined result of yesterday's run that never happened. Use would have + past participle for an imagined result in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "Maya left her wallet at home. If she had brought it, she ___ the dress yesterday.",
+        "clue": "yesterday",
+        "why": "The purchase was a missed opportunity yesterday.",
+        "rule": 1,
+        "verb": "buy",
+        "options": [
+          "would have bought",
+          "buys",
+          "bought",
+          "will buy",
+          "would buy"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "The present simple treats this as a real fact or routine. The purchase was a missed opportunity yesterday. Use would have + past participle for an imagined result in the past.",
+          "The past simple can describe a past event or an imagined present. The purchase was a missed opportunity yesterday. Use would have + past participle for an imagined result in the past.",
+          "Will predicts a future outcome. The purchase was a missed opportunity yesterday. Use would have + past participle for an imagined result in the past.",
+          "Would with the base verb suggests an imagined present or future result. The purchase was a missed opportunity yesterday. Use would have + past participle for an imagined result in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "We ran out of paint last weekend. If we had bought another tin, we ___ the job that Sunday.",
+        "clue": "last weekend",
+        "why": "The imagined completion belongs to last Sunday.",
+        "rule": 1,
+        "verb": "finish",
+        "options": [
+          "finish",
+          "finished",
+          "will finish",
+          "would finish",
+          "would have finished"
+        ],
+        "answer": 4,
+        "errors": [
+          "The present simple treats this as a real fact or routine. The imagined completion belongs to last Sunday. Use would have + past participle for an imagined result in the past.",
+          "The past simple can describe a past event or an imagined present. The imagined completion belongs to last Sunday. Use would have + past participle for an imagined result in the past.",
+          "Will predicts a future outcome. The imagined completion belongs to last Sunday. Use would have + past participle for an imagined result in the past.",
+          "Would with the base verb suggests an imagined present or future result. The imagined completion belongs to last Sunday. Use would have + past participle for an imagined result in the past.",
+          ""
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I walked right past Sam at yesterday's reunion. If he had taken off his mask, I ___ him then.",
+        "clue": "at yesterday's reunion",
+        "why": "Recognition would have happened at the reunion.",
+        "rule": 1,
+        "verb": "recognise",
+        "options": [
+          "recognised",
+          "will recognise",
+          "would recognise",
+          "would have recognised",
+          "recognise"
+        ],
+        "answer": 3,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. Recognition would have happened at the reunion. Use would have + past participle for an imagined result in the past.",
+          "Will predicts a future outcome. Recognition would have happened at the reunion. Use would have + past participle for an imagined result in the past.",
+          "Would with the base verb suggests an imagined present or future result. Recognition would have happened at the reunion. Use would have + past participle for an imagined result in the past.",
+          "",
+          "The present simple treats this as a real fact or routine. Recognition would have happened at the reunion. Use would have + past participle for an imagined result in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "We left at nine last night. If the band had played another set, we ___ until ten.",
+        "clue": "last night",
+        "why": "The extra hour belongs to last night's event.",
+        "rule": 1,
+        "verb": "stay",
+        "options": [
+          "will stay",
+          "would stay",
+          "would have stayed",
+          "stay",
+          "stayed"
+        ],
+        "answer": 2,
+        "errors": [
+          "Will predicts a future outcome. The extra hour belongs to last night's event. Use would have + past participle for an imagined result in the past.",
+          "Would with the base verb suggests an imagined present or future result. The extra hour belongs to last night's event. Use would have + past participle for an imagined result in the past.",
+          "",
+          "The present simple treats this as a real fact or routine. The extra hour belongs to last night's event. Use would have + past participle for an imagined result in the past.",
+          "The past simple can describe a past event or an imagined present. The extra hour belongs to last night's event. Use would have + past participle for an imagined result in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "Ali ordered fish last night. If he had seen the vegetarian menu, he ___ the curry instead.",
+        "clue": "last night",
+        "why": "This imagines a different order at a finished meal.",
+        "rule": 1,
+        "verb": "choose",
+        "options": [
+          "would choose",
+          "would have chosen",
+          "chooses",
+          "chose",
+          "will choose"
+        ],
+        "answer": 1,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. This imagines a different order at a finished meal. Use would have + past participle for an imagined result in the past.",
+          "",
+          "The present simple treats this as a real fact or routine. This imagines a different order at a finished meal. Use would have + past participle for an imagined result in the past.",
+          "The past simple can describe a past event or an imagined present. This imagines a different order at a finished meal. Use would have + past participle for an imagined result in the past.",
+          "Will predicts a future outcome. This imagines a different order at a finished meal. Use would have + past participle for an imagined result in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "The goalkeeper stopped my shot yesterday. If she had jumped the other way, I ___ in that match.",
+        "clue": "yesterday",
+        "why": "Scoring is an imagined outcome of a specific past shot.",
+        "rule": 1,
+        "verb": "score",
+        "options": [
+          "would have scored",
+          "score",
+          "scored",
+          "will score",
+          "would score"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "The present simple treats this as a real fact or routine. Scoring is an imagined outcome of a specific past shot. Use would have + past participle for an imagined result in the past.",
+          "The past simple can describe a past event or an imagined present. Scoring is an imagined outcome of a specific past shot. Use would have + past participle for an imagined result in the past.",
+          "Will predicts a future outcome. Scoring is an imagined outcome of a specific past shot. Use would have + past participle for an imagined result in the past.",
+          "Would with the base verb suggests an imagined present or future result. Scoring is an imagined outcome of a specific past shot. Use would have + past participle for an imagined result in the past."
+        ],
+        "incorrect": []
       }
     ]
   },
@@ -784,6 +2526,375 @@
           "had had",
           "had"
         ]
+      },
+      {
+        "sentence": "I skipped French at school. If I ___ it back then, I would understand this letter now.",
+        "clue": "at school",
+        "why": "The missed lessons were in the past, but the letter is in front of me now.",
+        "rule": 0,
+        "verb": "study",
+        "options": [
+          "study",
+          "studied",
+          "had studied",
+          "will study",
+          "would study"
+        ],
+        "answer": 2,
+        "errors": [
+          "The present simple treats this as a real fact or routine. The missed lessons were in the past, but the letter is in front of me now. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The past simple can describe a past event or an imagined present. The missed lessons were in the past, but the letter is in front of me now. Use had + past participle after if for an unreal past condition that affects the present.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The missed lessons were in the past, but the letter is in front of me now. Use had + past participle after if for an unreal past condition that affects the present.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The missed lessons were in the past, but the letter is in front of me now. Use had + past participle after if for an unreal past condition that affects the present."
+        ],
+        "incorrect": [
+          "will study",
+          "would study"
+        ]
+      },
+      {
+        "sentence": "I turned down the job last year. If I ___ it then, I would work in Madrid now.",
+        "clue": "last year",
+        "why": "Last year's decision determines my workplace today.",
+        "rule": 0,
+        "verb": "accept",
+        "options": [
+          "accepted",
+          "had accepted",
+          "will accept",
+          "would accept",
+          "accept"
+        ],
+        "answer": 1,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. Last year's decision determines my workplace today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Last year's decision determines my workplace today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Last year's decision determines my workplace today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The present simple treats this as a real fact or routine. Last year's decision determines my workplace today. Use had + past participle after if for an unreal past condition that affects the present."
+        ],
+        "incorrect": [
+          "will accept",
+          "would accept"
+        ]
+      },
+      {
+        "sentence": "I forgot my phone charger last night. If I ___ my phone then, it would work now.",
+        "clue": "last night",
+        "why": "Charging was possible last night. The flat battery is a problem now.",
+        "rule": 0,
+        "verb": "charge",
+        "options": [
+          "had charged",
+          "will charge",
+          "would charge",
+          "charge",
+          "charged"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Charging was possible last night. The flat battery is a problem now. Use had + past participle after if for an unreal past condition that affects the present.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Charging was possible last night. The flat battery is a problem now. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The present simple treats this as a real fact or routine. Charging was possible last night. The flat battery is a problem now. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The past simple can describe a past event or an imagined present. Charging was possible last night. The flat battery is a problem now. Use had + past participle after if for an unreal past condition that affects the present."
+        ],
+        "incorrect": [
+          "will charge",
+          "would charge"
+        ]
+      },
+      {
+        "sentence": "We rented a car ten years ago instead of buying it. If we ___ it then, we would still own it today.",
+        "clue": "ten years ago",
+        "why": "The imagined purchase was ten years ago and ownership would continue today.",
+        "rule": 0,
+        "verb": "buy",
+        "options": [
+          "will buy",
+          "would buy",
+          "buy",
+          "bought",
+          "had bought"
+        ],
+        "answer": 4,
+        "errors": [
+          "Will predicts a future outcome. Here the gap is in the condition. The imagined purchase was ten years ago and ownership would continue today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The imagined purchase was ten years ago and ownership would continue today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The present simple treats this as a real fact or routine. The imagined purchase was ten years ago and ownership would continue today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The past simple can describe a past event or an imagined present. The imagined purchase was ten years ago and ownership would continue today. Use had + past participle after if for an unreal past condition that affects the present.",
+          ""
+        ],
+        "incorrect": [
+          "will buy",
+          "would buy"
+        ]
+      },
+      {
+        "sentence": "We missed the booking deadline last Monday. If we ___ in time, we would have a reservation now.",
+        "clue": "last Monday",
+        "why": "The booking deadline passed last Monday. The reservation would exist now.",
+        "rule": 0,
+        "verb": "book",
+        "options": [
+          "would book",
+          "book",
+          "booked",
+          "had booked",
+          "will book"
+        ],
+        "answer": 3,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The booking deadline passed last Monday. The reservation would exist now. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The present simple treats this as a real fact or routine. The booking deadline passed last Monday. The reservation would exist now. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The past simple can describe a past event or an imagined present. The booking deadline passed last Monday. The reservation would exist now. Use had + past participle after if for an unreal past condition that affects the present.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The booking deadline passed last Monday. The reservation would exist now. Use had + past participle after if for an unreal past condition that affects the present."
+        ],
+        "incorrect": [
+          "would book",
+          "will book"
+        ]
+      },
+      {
+        "sentence": "I threw away the manual last week. If I ___ it then, I would know how to reset this machine now.",
+        "clue": "last week",
+        "why": "Keeping the manual was a past choice with a consequence today.",
+        "rule": 0,
+        "verb": "keep",
+        "options": [
+          "keep",
+          "kept",
+          "had kept",
+          "will keep",
+          "would keep"
+        ],
+        "answer": 2,
+        "errors": [
+          "The present simple treats this as a real fact or routine. Keeping the manual was a past choice with a consequence today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The past simple can describe a past event or an imagined present. Keeping the manual was a past choice with a consequence today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Keeping the manual was a past choice with a consequence today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Keeping the manual was a past choice with a consequence today. Use had + past participle after if for an unreal past condition that affects the present."
+        ],
+        "incorrect": [
+          "will keep",
+          "would keep"
+        ]
+      },
+      {
+        "sentence": "Leo stayed in Rome in 2020. If he ___ to Paris that year, he would live near us now.",
+        "clue": "in 2020",
+        "why": "The move would have happened in 2020. The imagined home is current.",
+        "rule": 0,
+        "verb": "move",
+        "options": [
+          "moved",
+          "had moved",
+          "will move",
+          "would move",
+          "moves"
+        ],
+        "answer": 1,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. The move would have happened in 2020. The imagined home is current. Use had + past participle after if for an unreal past condition that affects the present.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The move would have happened in 2020. The imagined home is current. Use had + past participle after if for an unreal past condition that affects the present.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The move would have happened in 2020. The imagined home is current. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The present simple treats this as a real fact or routine. The move would have happened in 2020. The imagined home is current. Use had + past participle after if for an unreal past condition that affects the present."
+        ],
+        "incorrect": [
+          "will move",
+          "would move"
+        ]
+      },
+      {
+        "sentence": "We never planted trees when we moved in. If we ___ some back then, we would have shade now.",
+        "clue": "when we moved in",
+        "why": "The planting opportunity is past, but the shade would be available today.",
+        "rule": 0,
+        "verb": "plant",
+        "options": [
+          "had planted",
+          "will plant",
+          "would plant",
+          "plant",
+          "planted"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The planting opportunity is past, but the shade would be available today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The planting opportunity is past, but the shade would be available today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The present simple treats this as a real fact or routine. The planting opportunity is past, but the shade would be available today. Use had + past participle after if for an unreal past condition that affects the present.",
+          "The past simple can describe a past event or an imagined present. The planting opportunity is past, but the shade would be available today. Use had + past participle after if for an unreal past condition that affects the present."
+        ],
+        "incorrect": [
+          "will plant",
+          "would plant"
+        ]
+      },
+      {
+        "sentence": "I dropped Spanish ten years ago. If I had kept studying, I ___ it fluently by now.",
+        "clue": "by now",
+        "why": "Fluency would be a present skill resulting from years of study.",
+        "rule": 1,
+        "verb": "speak",
+        "options": [
+          "would speak",
+          "would have spoken",
+          "speak",
+          "spoke",
+          "will speak"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Would have with a past participle places the imagined result in the past. Fluency would be a present skill resulting from years of study. Use would + base verb for the present result of an imagined change in the past.",
+          "The present simple treats this as a real fact or routine. Fluency would be a present skill resulting from years of study. Use would + base verb for the present result of an imagined change in the past.",
+          "The past simple can describe a past event or an imagined present. Fluency would be a present skill resulting from years of study. Use would + base verb for the present result of an imagined change in the past.",
+          "Will predicts a future outcome. Fluency would be a present skill resulting from years of study. Use would + base verb for the present result of an imagined change in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "We sold our cottage in 2019. If we had kept it, we ___ there today instead of in this flat.",
+        "clue": "today",
+        "why": "The sale was years ago. The imagined home is where we live now.",
+        "rule": 1,
+        "verb": "live",
+        "options": [
+          "would have lived",
+          "live",
+          "lived",
+          "will live",
+          "would live"
+        ],
+        "answer": 4,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. The sale was years ago. The imagined home is where we live now. Use would + base verb for the present result of an imagined change in the past.",
+          "The present simple treats this as a real fact or routine. The sale was years ago. The imagined home is where we live now. Use would + base verb for the present result of an imagined change in the past.",
+          "The past simple can describe a past event or an imagined present. The sale was years ago. The imagined home is where we live now. Use would + base verb for the present result of an imagined change in the past.",
+          "Will predicts a future outcome. The sale was years ago. The imagined home is where we live now. Use would + base verb for the present result of an imagined change in the past.",
+          ""
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I missed the briefing yesterday. If I had attended, I ___ the plan right now.",
+        "clue": "right now",
+        "why": "Yesterday's briefing would give me knowledge I lack now.",
+        "rule": 1,
+        "verb": "know",
+        "options": [
+          "know",
+          "knew",
+          "will know",
+          "would know",
+          "would have known"
+        ],
+        "answer": 3,
+        "errors": [
+          "The present simple treats this as a real fact or routine. Yesterday's briefing would give me knowledge I lack now. Use would + base verb for the present result of an imagined change in the past.",
+          "The past simple can describe a past event or an imagined present. Yesterday's briefing would give me knowledge I lack now. Use would + base verb for the present result of an imagined change in the past.",
+          "Will predicts a future outcome. Yesterday's briefing would give me knowledge I lack now. Use would + base verb for the present result of an imagined change in the past.",
+          "",
+          "Would have with a past participle places the imagined result in the past. Yesterday's briefing would give me knowledge I lack now. Use would + base verb for the present result of an imagined change in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "Rita sold her violin last year. If she had kept it, she ___ it to this day.",
+        "clue": "to this day",
+        "why": "Ownership would continue into the present after a different past choice.",
+        "rule": 1,
+        "verb": "own",
+        "options": [
+          "owned",
+          "will own",
+          "would own",
+          "would have owned",
+          "owns"
+        ],
+        "answer": 2,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. Ownership would continue into the present after a different past choice. Use would + base verb for the present result of an imagined change in the past.",
+          "Will predicts a future outcome. Ownership would continue into the present after a different past choice. Use would + base verb for the present result of an imagined change in the past.",
+          "",
+          "Would have with a past participle places the imagined result in the past. Ownership would continue into the present after a different past choice. Use would + base verb for the present result of an imagined change in the past.",
+          "The present simple treats this as a real fact or routine. Ownership would continue into the present after a different past choice. Use would + base verb for the present result of an imagined change in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I took a wrong turn an hour ago. If I had followed the signs, I ___ at home right now.",
+        "clue": "right now",
+        "why": "A different turn in the past changes my imagined location now.",
+        "rule": 1,
+        "verb": "be",
+        "options": [
+          "will be",
+          "would be",
+          "would have been",
+          "am",
+          "was"
+        ],
+        "answer": 1,
+        "errors": [
+          "Will predicts a future outcome. A different turn in the past changes my imagined location now. Use would + base verb for the present result of an imagined change in the past.",
+          "",
+          "Would have with a past participle places the imagined result in the past. A different turn in the past changes my imagined location now. Use would + base verb for the present result of an imagined change in the past.",
+          "The present simple treats this as a real fact or routine. A different turn in the past changes my imagined location now. Use would + base verb for the present result of an imagined change in the past.",
+          "The past simple can describe a past event or an imagined present. A different turn in the past changes my imagined location now. Use would + base verb for the present result of an imagined change in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I turned down a permanent role in 2021. If I had accepted, I ___ for that company now instead of this one.",
+        "clue": "now",
+        "why": "The past offer affects my imagined current employer.",
+        "rule": 1,
+        "verb": "work",
+        "options": [
+          "would work",
+          "would have worked",
+          "work",
+          "worked",
+          "will work"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Would have with a past participle places the imagined result in the past. The past offer affects my imagined current employer. Use would + base verb for the present result of an imagined change in the past.",
+          "The present simple treats this as a real fact or routine. The past offer affects my imagined current employer. Use would + base verb for the present result of an imagined change in the past.",
+          "The past simple can describe a past event or an imagined present. The past offer affects my imagined current employer. Use would + base verb for the present result of an imagined change in the past.",
+          "Will predicts a future outcome. The past offer affects my imagined current employer. Use would + base verb for the present result of an imagined change in the past."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "We repaired the roof last summer. If we had ignored the leak, we ___ a new roof right now.",
+        "clue": "right now",
+        "why": "The imagined need exists today because of a decision last summer.",
+        "rule": 1,
+        "verb": "need",
+        "options": [
+          "would have needed",
+          "need",
+          "needed",
+          "will need",
+          "would need"
+        ],
+        "answer": 4,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. The imagined need exists today because of a decision last summer. Use would + base verb for the present result of an imagined change in the past.",
+          "The present simple treats this as a real fact or routine. The imagined need exists today because of a decision last summer. Use would + base verb for the present result of an imagined change in the past.",
+          "The past simple can describe a past event or an imagined present. The imagined need exists today because of a decision last summer. Use would + base verb for the present result of an imagined change in the past.",
+          "Will predicts a future outcome. The imagined need exists today because of a decision last summer. Use would + base verb for the present result of an imagined change in the past.",
+          ""
+        ],
+        "incorrect": []
       }
     ]
   },
@@ -943,6 +3054,379 @@
           "will know",
           "would have known"
         ]
+      },
+      {
+        "sentence": "I only speak English. If I ___ Polish, I would have translated the letter for you yesterday.",
+        "clue": "only speak English",
+        "why": "My continuing lack of Polish explains yesterday's missed translation.",
+        "rule": 0,
+        "verb": "speak",
+        "options": [
+          "speak",
+          "spoke",
+          "will speak",
+          "would speak",
+          "would have spoken"
+        ],
+        "answer": 1,
+        "errors": [
+          "The present simple treats this as a real fact or routine. My continuing lack of Polish explains yesterday's missed translation. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. My continuing lack of Polish explains yesterday's missed translation. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. My continuing lack of Polish explains yesterday's missed translation. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. My continuing lack of Polish explains yesterday's missed translation. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past."
+        ],
+        "incorrect": [
+          "will speak",
+          "would speak",
+          "would have spoken"
+        ]
+      },
+      {
+        "sentence": "We live too far away. If we ___ nearby, we would have joined you last night.",
+        "clue": "too far away",
+        "why": "Our permanent location explains why we missed last night's event.",
+        "rule": 0,
+        "verb": "live",
+        "options": [
+          "lived",
+          "will live",
+          "would live",
+          "would have lived",
+          "live"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. Our permanent location explains why we missed last night's event. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. Our permanent location explains why we missed last night's event. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. Our permanent location explains why we missed last night's event. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "The present simple treats this as a real fact or routine. Our permanent location explains why we missed last night's event. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past."
+        ],
+        "incorrect": [
+          "will live",
+          "would live",
+          "would have lived"
+        ]
+      },
+      {
+        "sentence": "Max hates jazz. If he ___ it, he would have come to the concert last Friday.",
+        "clue": "hates jazz",
+        "why": "His lasting taste in music affected last Friday's choice.",
+        "rule": 0,
+        "verb": "like",
+        "options": [
+          "will like",
+          "would like",
+          "would have liked",
+          "likes",
+          "liked"
+        ],
+        "answer": 4,
+        "errors": [
+          "Will predicts a future outcome. Here the gap is in the condition. His lasting taste in music affected last Friday's choice. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. His lasting taste in music affected last Friday's choice. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. His lasting taste in music affected last Friday's choice. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "The present simple treats this as a real fact or routine. His lasting taste in music affected last Friday's choice. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          ""
+        ],
+        "incorrect": [
+          "will like",
+          "would like",
+          "would have liked"
+        ]
+      },
+      {
+        "sentence": "I have no car. If I ___ one, I would have driven you home yesterday.",
+        "clue": "have no car",
+        "why": "My current lack of a car also mattered yesterday.",
+        "rule": 0,
+        "verb": "own",
+        "options": [
+          "would own",
+          "would have owned",
+          "own",
+          "owned",
+          "will own"
+        ],
+        "answer": 3,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. My current lack of a car also mattered yesterday. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. My current lack of a car also mattered yesterday. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "The present simple treats this as a real fact or routine. My current lack of a car also mattered yesterday. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. My current lack of a car also mattered yesterday. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past."
+        ],
+        "incorrect": [
+          "would own",
+          "would have owned",
+          "will own"
+        ]
+      },
+      {
+        "sentence": "She knows no German. If she ___ German, she would have laughed at yesterday's joke.",
+        "clue": "knows no German",
+        "why": "The same language barrier still exists after the joke.",
+        "rule": 0,
+        "verb": "understand",
+        "options": [
+          "would have understood",
+          "understands",
+          "understood",
+          "will understand",
+          "would understand"
+        ],
+        "answer": 2,
+        "errors": [
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. The same language barrier still exists after the joke. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "The present simple treats this as a real fact or routine. The same language barrier still exists after the joke. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. The same language barrier still exists after the joke. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. The same language barrier still exists after the joke. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past."
+        ],
+        "incorrect": [
+          "would have understood",
+          "will understand",
+          "would understand"
+        ]
+      },
+      {
+        "sentence": "I dislike camping. If I ___ it, I would have joined the trip last summer.",
+        "clue": "dislike camping",
+        "why": "My general preference explains a decision last summer.",
+        "rule": 0,
+        "verb": "enjoy",
+        "options": [
+          "enjoy",
+          "enjoyed",
+          "will enjoy",
+          "would enjoy",
+          "would have enjoyed"
+        ],
+        "answer": 1,
+        "errors": [
+          "The present simple treats this as a real fact or routine. My general preference explains a decision last summer. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. My general preference explains a decision last summer. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. My general preference explains a decision last summer. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. My general preference explains a decision last summer. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past."
+        ],
+        "incorrect": [
+          "will enjoy",
+          "would enjoy",
+          "would have enjoyed"
+        ]
+      },
+      {
+        "sentence": "I cannot play chess. If I ___ chess, I would have entered last month's tournament.",
+        "clue": "cannot play chess",
+        "why": "A skill I still lack would have changed my decision last month.",
+        "rule": 0,
+        "verb": "play",
+        "options": [
+          "played",
+          "will play",
+          "would play",
+          "would have played",
+          "play"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Will predicts a future outcome. Here the gap is in the condition. A skill I still lack would have changed my decision last month. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would with the base verb suggests an imagined present or future result. Here the gap is in the condition. A skill I still lack would have changed my decision last month. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "Would have with a past participle places the imagined result in the past. Here the gap is in the condition. A skill I still lack would have changed my decision last month. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past.",
+          "The present simple treats this as a real fact or routine. A skill I still lack would have changed my decision last month. Use the past simple after if to imagine a different lasting trait or situation that could have changed the past."
+        ],
+        "incorrect": [
+          "will play",
+          "would play",
+          "would have played"
+        ]
+      },
+      {
+        "sentence": "I have a permanent fear of flying. If I liked flying, I ___ that job abroad last month.",
+        "clue": "last month",
+        "why": "My enduring dislike of flying affected last month's job decision.",
+        "rule": 1,
+        "verb": "accept",
+        "options": [
+          "will accept",
+          "would accept",
+          "would have accepted",
+          "accept",
+          "accepted"
+        ],
+        "answer": 2,
+        "errors": [
+          "Will predicts a future outcome. My enduring dislike of flying affected last month's job decision. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Would with the base verb suggests an imagined present or future result. My enduring dislike of flying affected last month's job decision. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "",
+          "The present simple treats this as a real fact or routine. My enduring dislike of flying affected last month's job decision. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "The past simple can describe a past event or an imagined present. My enduring dislike of flying affected last month's job decision. Use would have + past participle for a different past outcome of an imagined lasting condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I can't carry a tune. If I had a good voice, I ___ at your wedding last Saturday.",
+        "clue": "last Saturday",
+        "why": "My voice is a lasting trait. The performance would have been last Saturday.",
+        "rule": 1,
+        "verb": "sing",
+        "options": [
+          "would sing",
+          "would have sung",
+          "sing",
+          "sang",
+          "will sing"
+        ],
+        "answer": 1,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. My voice is a lasting trait. The performance would have been last Saturday. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "",
+          "The present simple treats this as a real fact or routine. My voice is a lasting trait. The performance would have been last Saturday. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "The past simple can describe a past event or an imagined present. My voice is a lasting trait. The performance would have been last Saturday. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Will predicts a future outcome. My voice is a lasting trait. The performance would have been last Saturday. Use would have + past participle for a different past outcome of an imagined lasting condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "We don't own a car. If we owned one, we ___ to the coast last weekend.",
+        "clue": "last weekend",
+        "why": "Our continuing lack of a car affected a past trip.",
+        "rule": 1,
+        "verb": "drive",
+        "options": [
+          "would have driven",
+          "drive",
+          "drove",
+          "will drive",
+          "would drive"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "The present simple treats this as a real fact or routine. Our continuing lack of a car affected a past trip. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "The past simple can describe a past event or an imagined present. Our continuing lack of a car affected a past trip. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Will predicts a future outcome. Our continuing lack of a car affected a past trip. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Would with the base verb suggests an imagined present or future result. Our continuing lack of a car affected a past trip. Use would have + past participle for a different past outcome of an imagined lasting condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "Mia is allergic to nuts. If she could eat nuts, she ___ the walnut cake last night.",
+        "clue": "last night",
+        "why": "The allergy still exists, but the choice of cake happened last night.",
+        "rule": 1,
+        "verb": "order",
+        "options": [
+          "orders",
+          "ordered",
+          "will order",
+          "would order",
+          "would have ordered"
+        ],
+        "answer": 4,
+        "errors": [
+          "The present simple treats this as a real fact or routine. The allergy still exists, but the choice of cake happened last night. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "The past simple can describe a past event or an imagined present. The allergy still exists, but the choice of cake happened last night. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Will predicts a future outcome. The allergy still exists, but the choice of cake happened last night. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Would with the base verb suggests an imagined present or future result. The allergy still exists, but the choice of cake happened last night. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          ""
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I am too young for the competition. If I were older, I ___ it last spring.",
+        "clue": "last spring",
+        "why": "My age is the present condition. Entry closed last spring.",
+        "rule": 1,
+        "verb": "enter",
+        "options": [
+          "entered",
+          "will enter",
+          "would enter",
+          "would have entered",
+          "enter"
+        ],
+        "answer": 3,
+        "errors": [
+          "The past simple can describe a past event or an imagined present. My age is the present condition. Entry closed last spring. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Will predicts a future outcome. My age is the present condition. Entry closed last spring. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Would with the base verb suggests an imagined present or future result. My age is the present condition. Entry closed last spring. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "",
+          "The present simple treats this as a real fact or routine. My age is the present condition. Entry closed last spring. Use would have + past participle for a different past outcome of an imagined lasting condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "I know nothing about art. If I knew more, I ___ that painting at the auction yesterday.",
+        "clue": "yesterday",
+        "why": "The knowledge I lack now would have helped at yesterday's auction.",
+        "rule": 1,
+        "verb": "recognise",
+        "options": [
+          "will recognise",
+          "would recognise",
+          "would have recognised",
+          "recognise",
+          "recognised"
+        ],
+        "answer": 2,
+        "errors": [
+          "Will predicts a future outcome. The knowledge I lack now would have helped at yesterday's auction. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Would with the base verb suggests an imagined present or future result. The knowledge I lack now would have helped at yesterday's auction. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "",
+          "The present simple treats this as a real fact or routine. The knowledge I lack now would have helped at yesterday's auction. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "The past simple can describe a past event or an imagined present. The knowledge I lack now would have helped at yesterday's auction. Use would have + past participle for a different past outcome of an imagined lasting condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "Our flat has no spare room. If we had one, we ___ in a guest last winter.",
+        "clue": "last winter",
+        "why": "Our home still lacks space. The imagined stay was last winter.",
+        "rule": 1,
+        "verb": "take",
+        "options": [
+          "would take",
+          "would have taken",
+          "take",
+          "took",
+          "will take"
+        ],
+        "answer": 1,
+        "errors": [
+          "Would with the base verb suggests an imagined present or future result. Our home still lacks space. The imagined stay was last winter. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "",
+          "The present simple treats this as a real fact or routine. Our home still lacks space. The imagined stay was last winter. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "The past simple can describe a past event or an imagined present. Our home still lacks space. The imagined stay was last winter. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Will predicts a future outcome. Our home still lacks space. The imagined stay was last winter. Use would have + past participle for a different past outcome of an imagined lasting condition."
+        ],
+        "incorrect": []
+      },
+      {
+        "sentence": "Sam lives overseas. If he lived nearby, he ___ us in person on my birthday last week.",
+        "clue": "on my birthday",
+        "why": "Sam's permanent home explains a missed visit last week.",
+        "rule": 1,
+        "verb": "visit",
+        "options": [
+          "would have visited",
+          "visits",
+          "visited",
+          "will visit",
+          "would visit"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "The present simple treats this as a real fact or routine. Sam's permanent home explains a missed visit last week. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "The past simple can describe a past event or an imagined present. Sam's permanent home explains a missed visit last week. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Will predicts a future outcome. Sam's permanent home explains a missed visit last week. Use would have + past participle for a different past outcome of an imagined lasting condition.",
+          "Would with the base verb suggests an imagined present or future result. Sam's permanent home explains a missed visit last week. Use would have + past participle for a different past outcome of an imagined lasting condition."
+        ],
+        "incorrect": []
       }
     ]
   }

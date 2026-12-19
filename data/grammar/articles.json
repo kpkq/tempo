@@ -126,6 +126,351 @@
           "an",
           "Ø"
         ]
+      },
+      {
+        "sentence": "I need ___ honest opinion from someone outside the team.",
+        "clue": "honest opinion",
+        "why": "The h in honest is silent, so the first sound is a vowel.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “honest opinion”, the indefinite article would be “an”. The h in honest is silent, so the first sound is a vowel.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. The h in honest is silent, so the first sound is a vowel.",
+          "The singular count noun in this phrase needs a determiner. The h in honest is silent, so the first sound is a vowel."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "The doctor recommended ___ MRI scan to find out what was wrong.",
+        "clue": "MRI scan",
+        "why": "The letter M is pronounced “em”, which starts with a vowel sound.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “MRI scan”, the indefinite article would be “an”. The letter M is pronounced “em”, which starts with a vowel sound.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. The letter M is pronounced “em”, which starts with a vowel sound.",
+          "The singular count noun in this phrase needs a determiner. The letter M is pronounced “em”, which starts with a vowel sound."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "We want to rent ___ eight-seat van. Any model will do.",
+        "clue": "eight-seat van",
+        "why": "Eight starts with a vowel sound and comes before van.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “eight-seat van”, the indefinite article would be “an”. Eight starts with a vowel sound and comes before van.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. Eight starts with a vowel sound and comes before van.",
+          "The singular count noun in this phrase needs a determiner. Eight starts with a vowel sound and comes before van."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "I'm looking for ___ unusual gift for my aunt. Any ideas?",
+        "clue": "unusual gift",
+        "why": "Unusual begins with a vowel sound, unlike useful.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “unusual gift”, the indefinite article would be “an”. Unusual begins with a vowel sound, unlike useful.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. Unusual begins with a vowel sound, unlike useful.",
+          "The singular count noun in this phrase needs a determiner. Unusual begins with a vowel sound, unlike useful."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Her dream is to become ___ FBI agent.",
+        "clue": "FBI agent",
+        "why": "The first letter is pronounced “eff”, so the job title starts with a vowel sound.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “FBI agent”, the indefinite article would be “an”. The first letter is pronounced “eff”, so the job title starts with a vowel sound.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. The first letter is pronounced “eff”, so the job title starts with a vowel sound.",
+          "The singular count noun in this phrase needs a determiner. The first letter is pronounced “eff”, so the job title starts with a vowel sound."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "I'd like to buy ___ old bicycle to repair. Any make is fine.",
+        "clue": "old bicycle",
+        "why": "Listen to old, the adjective immediately after the gap. It starts with a vowel.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “old bicycle”, the indefinite article would be “an”. Listen to old, the adjective immediately after the gap. It starts with a vowel.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. Listen to old, the adjective immediately after the gap. It starts with a vowel.",
+          "The singular count noun in this phrase needs a determiner. Listen to old, the adjective immediately after the gap. It starts with a vowel."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "The king died without leaving ___ heir to the throne.",
+        "clue": "heir",
+        "why": "Heir sounds like air because the h is silent.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “heir”, the indefinite article would be “an”. Heir sounds like air because the h is silent.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. Heir sounds like air because the h is silent.",
+          "The singular count noun in this phrase needs a determiner. Heir sounds like air because the h is silent."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "My sister wants to study at ___ university abroad. She hasn't picked one yet.",
+        "clue": "university",
+        "why": "University starts with the consonant sound at the beginning of yes.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “university”, the indefinite article would be “a”. University starts with the consonant sound at the beginning of yes.",
+          "“The” assumes the listener can already identify which one you mean. University starts with the consonant sound at the beginning of yes.",
+          "The singular count noun in this phrase needs a determiner. University starts with the consonant sound at the beginning of yes."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "How much does ___ one-way ticket to Oxford usually cost?",
+        "clue": "one-way ticket",
+        "why": "One starts with the same consonant sound as win.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “one-way ticket”, the indefinite article would be “a”. One starts with the same consonant sound as win.",
+          "“The” assumes the listener can already identify which one you mean. One starts with the same consonant sound as win.",
+          "The singular count noun in this phrase needs a determiner. One starts with the same consonant sound as win."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Pick ___ European city for our next trip. Any city will do.",
+        "clue": "European city",
+        "why": "European begins with a y sound even though it starts with E.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “European city”, the indefinite article would be “a”. European begins with a y sound even though it starts with E.",
+          "“The” assumes the listener can already identify which one you mean. European begins with a y sound even though it starts with E.",
+          "The singular count noun in this phrase needs a determiner. European begins with a y sound even though it starts with E."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Does every recruit get ___ uniform on arrival?",
+        "clue": "uniform",
+        "why": "The first sound of uniform is the consonant in you.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “uniform”, the indefinite article would be “a”. The first sound of uniform is the consonant in you.",
+          "“The” assumes the listener can already identify which one you mean. The first sound of uniform is the consonant in you.",
+          "The singular count noun in this phrase needs a determiner. The first sound of uniform is the consonant in you."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Can you recommend ___ hotel near the station? Any price range is fine.",
+        "clue": "hotel",
+        "why": "The h in hotel is pronounced in standard British English.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “hotel”, the indefinite article would be “a”. The h in hotel is pronounced in standard British English.",
+          "“The” assumes the listener can already identify which one you mean. The h in hotel is pronounced in standard British English.",
+          "The singular count noun in this phrase needs a determiner. The h in hotel is pronounced in standard British English."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Each year we give this prize to ___ young artist under twenty.",
+        "clue": "young artist",
+        "why": "Young begins with a consonant sound and comes before artist.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “young artist”, the indefinite article would be “a”. Young begins with a consonant sound and comes before artist.",
+          "“The” assumes the listener can already identify which one you mean. Young begins with a consonant sound and comes before artist.",
+          "The singular count noun in this phrase needs a determiner. Young begins with a consonant sound and comes before artist."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Can I apply for ___ UK passport online if I've never had one?",
+        "clue": "UK passport",
+        "why": "The letter U is pronounced like you, starting with a consonant.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “UK passport”, the indefinite article would be “a”. The letter U is pronounced like you, starting with a consonant.",
+          "“The” assumes the listener can already identify which one you mean. The letter U is pronounced like you, starting with a consonant.",
+          "The singular count noun in this phrase needs a determiner. The letter U is pronounced like you, starting with a consonant."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "I need ___ wooden box of any size for a craft project.",
+        "clue": "wooden box",
+        "why": "Wooden starts with the consonant sound in we.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “wooden box”, the indefinite article would be “a”. Wooden starts with the consonant sound in we.",
+          "“The” assumes the listener can already identify which one you mean. Wooden starts with the consonant sound in we.",
+          "The singular count noun in this phrase needs a determiner. Wooden starts with the consonant sound in we."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
       }
     ]
   },
@@ -254,6 +599,351 @@
         "clue": "a small boat",
         "incorrect": [
           "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "I found a key in my coat. There was a tiny number on ___ key.",
+        "clue": "a key",
+        "why": "The number is on the very key I found in my coat.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a key” would introduce one of several possibilities. The number is on the very key I found in my coat.",
+          "Before the consonant sound in “key”, the indefinite article would be “a”. The number is on the very key I found in my coat.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The number is on the very key I found in my coat."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "A courier handed me an envelope. I opened ___ envelope immediately.",
+        "clue": "an envelope",
+        "why": "Opened refers back to the envelope the courier handed me.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "Before the vowel sound in “envelope”, the indefinite article would be “an”. Opened refers back to the envelope the courier handed me.",
+          "“an envelope” would introduce one of several possibilities. Opened refers back to the envelope the courier handed me.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Opened refers back to the envelope the courier handed me."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "We called a taxi. Ten minutes later, ___ taxi arrived.",
+        "clue": "a taxi",
+        "why": "The arriving taxi is the one we called.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a taxi” would introduce one of several possibilities. The arriving taxi is the one we called.",
+          "Before the consonant sound in “taxi”, the indefinite article would be “a”. The arriving taxi is the one we called.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The arriving taxi is the one we called."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Jo bought a painting at auction. She hung ___ painting above her desk.",
+        "clue": "a painting",
+        "why": "We can identify the picture from Jo's purchase.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a painting” would introduce one of several possibilities. We can identify the picture from Jo's purchase.",
+          "Before the consonant sound in “painting”, the indefinite article would be “a”. We can identify the picture from Jo's purchase.",
+          "",
+          "The singular count noun in this phrase needs a determiner. We can identify the picture from Jo's purchase."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "I trapped an insect under a glass. Then I released ___ insect outside.",
+        "clue": "an insect",
+        "why": "The insect being released is the one under the glass.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "Before the vowel sound in “insect”, the indefinite article would be “an”. The insect being released is the one under the glass.",
+          "“an insect” would introduce one of several possibilities. The insect being released is the one under the glass.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The insect being released is the one under the glass."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Ben knitted a scarf for me. I wore ___ scarf to his birthday party.",
+        "clue": "a scarf",
+        "why": "The second sentence refers to Ben's gift.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a scarf” would introduce one of several possibilities. The second sentence refers to Ben's gift.",
+          "Before the consonant sound in “scarf”, the indefinite article would be “a”. The second sentence refers to Ben's gift.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The second sentence refers to Ben's gift."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "A pupil suggested an idea for the show. Everyone loved ___ idea.",
+        "clue": "an idea",
+        "why": "Everyone is reacting to the suggestion just mentioned.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "Before the vowel sound in “idea”, the indefinite article would be “an”. Everyone is reacting to the suggestion just mentioned.",
+          "“an idea” would introduce one of several possibilities. Everyone is reacting to the suggestion just mentioned.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Everyone is reacting to the suggestion just mentioned."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Once upon a time, ___ violinist lived in a village by the sea. The violinist had a secret.",
+        "clue": "Once upon a time",
+        "why": "The story introduces one musician for the first time.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “violinist”, the indefinite article would be “a”. The story introduces one musician for the first time.",
+          "“The” assumes the listener can already identify which one you mean. The story introduces one musician for the first time.",
+          "The singular count noun in this phrase needs a determiner. The story introduces one musician for the first time."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "There was ___ accident on my way home. The accident blocked both lanes.",
+        "clue": "on my way",
+        "why": "The first sentence introduces a previously unknown event.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “accident”, the indefinite article would be “an”. The first sentence introduces a previously unknown event.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. The first sentence introduces a previously unknown event.",
+          "The singular count noun in this phrase needs a determiner. The first sentence introduces a previously unknown event."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "While I was waiting, ___ stranger asked me for directions. I had never seen him before.",
+        "clue": "never seen him",
+        "why": "The speaker introduces an unfamiliar person.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “stranger”, the indefinite article would be “a”. The speaker introduces an unfamiliar person.",
+          "“The” assumes the listener can already identify which one you mean. The speaker introduces an unfamiliar person.",
+          "The singular count noun in this phrase needs a determiner. The speaker introduces an unfamiliar person."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Our crew discovered ___ island missing from every map. We named it Star Island.",
+        "clue": "missing from every map",
+        "why": "This is the first mention of one newly discovered island.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “island”, the indefinite article would be “an”. This is the first mention of one newly discovered island.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. This is the first mention of one newly discovered island.",
+          "The singular count noun in this phrase needs a determiner. This is the first mention of one newly discovered island."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Guess what I found in a hedge today! It was ___ kitten. The kitten was barely awake.",
+        "clue": "in a hedge",
+        "why": "The listener learns about this animal for the first time.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “kitten”, the indefinite article would be “a”. The listener learns about this animal for the first time.",
+          "“The” assumes the listener can already identify which one you mean. The listener learns about this animal for the first time.",
+          "The singular count noun in this phrase needs a determiner. The listener learns about this animal for the first time."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "At the conference I met ___ engineer I'd never met before. The engineer designed bridges.",
+        "clue": "I'd never met",
+        "why": "One new person enters the story here.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “engineer”, the indefinite article would be “an”. One new person enters the story here.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. One new person enters the story here.",
+          "The singular count noun in this phrase needs a determiner. One new person enters the story here."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "A child dug up ___ coin by chance on the beach. The coin was over a century old.",
+        "clue": "by chance",
+        "why": "The discovery introduces one previously unknown coin.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 0,
+        "errors": [
+          "",
+          "Before the consonant sound in “coin”, the indefinite article would be “a”. The discovery introduces one previously unknown coin.",
+          "“The” assumes the listener can already identify which one you mean. The discovery introduces one previously unknown coin.",
+          "The singular count noun in this phrase needs a determiner. The discovery introduces one previously unknown coin."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "For the first time ever, we saw ___ eagle in the wild. The eagle flew right over us.",
+        "clue": "first time ever",
+        "why": "The bird enters the story as a new sighting.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 1,
+        "errors": [
+          "Before the vowel sound in “eagle”, the indefinite article would be “an”. The bird enters the story as a new sighting.",
+          "",
+          "“The” assumes the listener can already identify which one you mean. The bird enters the story as a new sighting.",
+          "The singular count noun in this phrase needs a determiner. The bird enters the story as a new sighting."
+        ],
+        "incorrect": [
+          "a",
           "Ø"
         ]
       }
@@ -388,6 +1078,351 @@
           "an",
           "Ø"
         ]
+      },
+      {
+        "sentence": "There's only one way out. Follow the arrows to ___ exit.",
+        "clue": "one way out",
+        "why": "With only one way out, both people can identify the exit.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "Before the vowel sound in “exit”, the indefinite article would be “an”. With only one way out, both people can identify the exit.",
+          "“an exit” would introduce one of several possibilities. With only one way out, both people can identify the exit.",
+          "",
+          "The singular count noun in this phrase needs a determiner. With only one way out, both people can identify the exit."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Our bus has just one driver. Please hand this note to ___ driver.",
+        "clue": "just one driver",
+        "why": "Only one person is driving this bus.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a driver” would introduce one of several possibilities. Only one person is driving this bus.",
+          "Before the consonant sound in “driver”, the indefinite article would be “a”. Only one person is driving this bus.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Only one person is driving this bus."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Look up at Earth's only natural satellite. Can you see ___ moon tonight?",
+        "clue": "only natural satellite",
+        "why": "Earth's one natural satellite is familiar to both speakers.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a moon” would introduce one of several possibilities. Earth's one natural satellite is familiar to both speakers.",
+          "Before the consonant sound in “moon”, the indefinite article would be “a”. Earth's one natural satellite is familiar to both speakers.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Earth's one natural satellite is familiar to both speakers."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "I gave you just one address. Send the parcel to ___ address I gave you.",
+        "clue": "just one address",
+        "why": "The shared instruction identifies a single address.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "Before the vowel sound in “address”, the indefinite article would be “an”. The shared instruction identifies a single address.",
+          "“an address” would introduce one of several possibilities. The shared instruction identifies a single address.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The shared instruction identifies a single address."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "This house has one front door. Please leave the flowers by ___ front door.",
+        "clue": "one front door",
+        "why": "Both speakers can locate the same entrance.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a front door” would introduce one of several possibilities. Both speakers can locate the same entrance.",
+          "Before the consonant sound in “front door”, the indefinite article would be “a”. Both speakers can locate the same entrance.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Both speakers can locate the same entrance."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "What is ___ capital of France?",
+        "clue": "France",
+        "why": "The country identifies one capital city.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a capital” would introduce one of several possibilities. The country identifies one capital city.",
+          "Before the consonant sound in “capital”, the indefinite article would be “a”. The country identifies one capital city.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The country identifies one capital city."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Leo beat everyone else. He was ___ fastest runner in the race.",
+        "clue": "fastest runner",
+        "why": "Fastest puts Leo ahead of every other runner in this race.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a fastest runner” would introduce one of several possibilities. Fastest puts Leo ahead of every other runner in this race.",
+          "Before the consonant sound in “fastest runner”, the indefinite article would be “a”. Fastest puts Leo ahead of every other runner in this race.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Fastest puts Leo ahead of every other runner in this race."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "No other tree here is as old. This is ___ oldest tree in the park.",
+        "clue": "oldest tree",
+        "why": "Oldest singles out one tree by age.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "Before the vowel sound in “oldest tree”, the indefinite article would be “an”. Oldest singles out one tree by age.",
+          "“an oldest tree” would introduce one of several possibilities. Oldest singles out one tree by age.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Oldest singles out one tree by age."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Of all six tickets, this is ___ cheapest option. All the others cost more.",
+        "clue": "cheapest option",
+        "why": "Cheapest identifies the one ticket with the lowest price.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a cheapest option” would introduce one of several possibilities. Cheapest identifies the one ticket with the lowest price.",
+          "Before the consonant sound in “cheapest option”, the indefinite article would be “a”. Cheapest identifies the one ticket with the lowest price.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Cheapest identifies the one ticket with the lowest price."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Kim got 99 points, ___ highest score in the class. Everyone else scored less.",
+        "clue": "highest score",
+        "why": "Highest ranks one score above the rest.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a highest score” would introduce one of several possibilities. Highest ranks one score above the rest.",
+          "Before the consonant sound in “highest score”, the indefinite article would be “a”. Highest ranks one score above the rest.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Highest ranks one score above the rest."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Of the three paths, this is by far ___ easiest route to the lake.",
+        "clue": "easiest route",
+        "why": "Easiest identifies the least demanding of the three routes.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "Before the vowel sound in “easiest route”, the indefinite article would be “an”. Easiest identifies the least demanding of the three routes.",
+          "“an easiest route” would introduce one of several possibilities. Easiest identifies the least demanding of the three routes.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Easiest identifies the least demanding of the three routes."
+        ],
+        "incorrect": [
+          "a",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "That was ___ best meal I've ever eaten. Nothing else comes close.",
+        "clue": "best meal",
+        "why": "Best singles out one meal among all those the speaker remembers.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a best meal” would introduce one of several possibilities. Best singles out one meal among all those the speaker remembers.",
+          "Before the consonant sound in “best meal”, the indefinite article would be “a”. Best singles out one meal among all those the speaker remembers.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Best singles out one meal among all those the speaker remembers."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Which date is ___ longest day of the year here?",
+        "clue": "longest day",
+        "why": "Longest asks for the date with the most daylight.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a longest day” would introduce one of several possibilities. Longest asks for the date with the most daylight.",
+          "Before the consonant sound in “longest day”, the indefinite article would be “a”. Longest asks for the date with the most daylight.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Longest asks for the date with the most daylight."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "At £500, this coat is ___ most expensive item in the shop. Nothing else costs as much.",
+        "clue": "most expensive item",
+        "why": "The comparison ranks the coat first by price.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a most expensive item” would introduce one of several possibilities. The comparison ranks the coat first by price.",
+          "Before the consonant sound in “most expensive item”, the indefinite article would be “a”. The comparison ranks the coat first by price.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The comparison ranks the coat first by price."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Of all the rooms in our flat, this is ___ smallest room by far.",
+        "clue": "smallest room",
+        "why": "Smallest identifies one room by comparing its size with all the others.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a smallest room” would introduce one of several possibilities. Smallest identifies one room by comparing its size with all the others.",
+          "Before the consonant sound in “smallest room”, the indefinite article would be “a”. Smallest identifies one room by comparing its size with all the others.",
+          "",
+          "The singular count noun in this phrase needs a determiner. Smallest identifies one room by comparing its size with all the others."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
       }
     ]
   },
@@ -515,6 +1550,581 @@
         ],
         "rule": 2,
         "clue": "you made me",
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "In general, ___ bees help pollinate flowers.",
+        "clue": "pollinate flowers",
+        "why": "This describes bees as a class, with no particular hive in mind.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“bees” is plural. Use “a” only with a singular count noun. This describes bees as a class, with no particular hive in mind.",
+          "“bees” is plural. Use “an” only with a singular count noun. This describes bees as a class, with no particular hive in mind.",
+          "“The” would normally single out a particular group. This describes bees as a class, with no particular hive in mind.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Generally speaking, ___ bicycles take up less space than cars.",
+        "clue": "Generally speaking",
+        "why": "The comparison concerns two types of transport in general.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“bicycles” is plural. Use “a” only with a singular count noun. The comparison concerns two types of transport in general.",
+          "“bicycles” is plural. Use “an” only with a singular count noun. The comparison concerns two types of transport in general.",
+          "“The” would normally single out a particular group. The comparison concerns two types of transport in general.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "As a rule, ___ children learn through play.",
+        "clue": "through play",
+        "why": "This is a general observation about children.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“children” is plural. Use “a” only with a singular count noun. This is a general observation about children.",
+          "“children” is plural. Use “an” only with a singular count noun. This is a general observation about children.",
+          "“The” would normally single out a particular group. This is a general observation about children.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "I think ___ libraries play a vital role in society as a whole.",
+        "clue": "society as a whole",
+        "why": "The speaker is discussing libraries as a kind of institution.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“libraries” is plural. Use “a” only with a singular count noun. The speaker is discussing libraries as a kind of institution.",
+          "“libraries” is plural. Use “an” only with a singular count noun. The speaker is discussing libraries as a kind of institution.",
+          "“The” would normally single out a particular group. The speaker is discussing libraries as a kind of institution.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "As a group, ___ sharks are fish, even though some give birth to live young.",
+        "clue": "fish",
+        "why": "The classification applies to sharks as a whole.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“sharks” is plural. Use “a” only with a singular count noun. The classification applies to sharks as a whole.",
+          "“sharks” is plural. Use “an” only with a singular count noun. The classification applies to sharks as a whole.",
+          "“The” would normally single out a particular group. The classification applies to sharks as a whole.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "In general, ___ musicians need time to practise.",
+        "clue": "In general",
+        "why": "This refers to people in a profession as a whole.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“musicians” is plural. Use “a” only with a singular count noun. This refers to people in a profession as a whole.",
+          "“musicians” is plural. Use “an” only with a singular count noun. This refers to people in a profession as a whole.",
+          "“The” would normally single out a particular group. This refers to people in a profession as a whole.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Broadly speaking, ___ trees provide shade and shelter.",
+        "clue": "shade and shelter",
+        "why": "This describes what trees do in general.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“trees” is plural. Use “a” only with a singular count noun. This describes what trees do in general.",
+          "“trees” is plural. Use “an” only with a singular count noun. This describes what trees do in general.",
+          "“The” would normally single out a particular group. This describes what trees do in general.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "I find ___ dictionaries useful in general, whatever language I'm studying.",
+        "clue": "in general",
+        "why": "The opinion covers dictionaries of all kinds.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“dictionaries” is plural. Use “a” only with a singular count noun. The opinion covers dictionaries of all kinds.",
+          "“dictionaries” is plural. Use “an” only with a singular count noun. The opinion covers dictionaries of all kinds.",
+          "“The” would normally single out a particular group. The opinion covers dictionaries of all kinds.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "By definition, ___ penguins are flightless birds.",
+        "clue": "flightless birds",
+        "why": "The sentence classifies penguins in general.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“penguins” is plural. Use “a” only with a singular count noun. The sentence classifies penguins in general.",
+          "“penguins” is plural. Use “an” only with a singular count noun. The sentence classifies penguins in general.",
+          "“The” would normally single out a particular group. The sentence classifies penguins in general.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Learning a language takes ___ patience, whatever language you choose.",
+        "clue": "whatever language",
+        "why": "Patience is an abstract quality used in a general sense.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“patience” is uncountable here. “a” would require a countable unit. Patience is an abstract quality used in a general sense.",
+          "“patience” is uncountable here. “an” would require a countable unit. Patience is an abstract quality used in a general sense.",
+          "“The” would normally single out a particular amount or kind. Patience is an abstract quality used in a general sense.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "I love ___ music of every kind, from jazz to opera.",
+        "clue": "of every kind",
+        "why": "The speaker means music as an art form.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“music” is uncountable here. “a” would require a countable unit. The speaker means music as an art form.",
+          "“music” is uncountable here. “an” would require a countable unit. The speaker means music as an art form.",
+          "“The” would normally single out a particular amount or kind. The speaker means music as an art form.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "In general, ___ information travels faster than ever.",
+        "clue": "faster than ever",
+        "why": "Information is an uncountable noun used broadly.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“information” is uncountable here. “a” would require a countable unit. Information is an uncountable noun used broadly.",
+          "“information” is uncountable here. “an” would require a countable unit. Information is an uncountable noun used broadly.",
+          "“The” would normally single out a particular amount or kind. Information is an uncountable noun used broadly.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "As a rule, ___ furniture is harder to move than clothing.",
+        "clue": "than clothing",
+        "why": "The comparison concerns furniture as a whole category.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“furniture” is uncountable here. “a” would require a countable unit. The comparison concerns furniture as a whole category.",
+          "“furniture” is uncountable here. “an” would require a countable unit. The comparison concerns furniture as a whole category.",
+          "“The” would normally single out a particular amount or kind. The comparison concerns furniture as a whole category.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Around the world, ___ rice is a staple food for many people.",
+        "clue": "staple food",
+        "why": "Rice names a food in general.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“rice” is uncountable here. “a” would require a countable unit. Rice names a food in general.",
+          "“rice” is uncountable here. “an” would require a countable unit. Rice names a food in general.",
+          "“The” would normally single out a particular amount or kind. Rice names a food in general.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "In my view, ___ honesty is essential in any friendship.",
+        "clue": "any friendship",
+        "why": "The speaker means honesty as a quality.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“honesty” is uncountable here. “a” would require a countable unit. The speaker means honesty as a quality.",
+          "“honesty” is uncountable here. “an” would require a countable unit. The speaker means honesty as a quality.",
+          "“The” would normally single out a particular amount or kind. The speaker means honesty as a quality.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "In general, ___ luggage is easier to handle if it has wheels.",
+        "clue": "In general",
+        "why": "The statement covers luggage of all kinds.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“luggage” is uncountable here. “a” would require a countable unit. The statement covers luggage of all kinds.",
+          "“luggage” is uncountable here. “an” would require a countable unit. The statement covers luggage of all kinds.",
+          "“The” would normally single out a particular amount or kind. The statement covers luggage of all kinds.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Everyone needs ___ sleep, regardless of age.",
+        "clue": "regardless of age",
+        "why": "Sleep names a general human need.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“sleep” is uncountable here. “a” would require a countable unit. Sleep names a general human need.",
+          "“sleep” is uncountable here. “an” would require a countable unit. Sleep names a general human need.",
+          "“The” would normally single out a particular amount or kind. Sleep names a general human need.",
+          ""
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "I bought one carton yesterday. All ___ milk in that carton has gone sour.",
+        "clue": "in that carton",
+        "why": "The carton identifies exactly which milk went sour.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“milk” is uncountable here. “a” would require a countable unit. The carton identifies exactly which milk went sour.",
+          "“milk” is uncountable here. “an” would require a countable unit. The carton identifies exactly which milk went sour.",
+          "",
+          "Without an article the phrase can refer to things in general. The carton identifies exactly which milk went sour."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "I gave you three keys. Where are ___ keys I gave you?",
+        "clue": "I gave you",
+        "why": "The question asks for the complete set of three known keys.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“keys” is plural. Use “a” only with a singular count noun. The question asks for the complete set of three known keys.",
+          "“keys” is plural. Use “an” only with a singular count noun. The question asks for the complete set of three known keys.",
+          "",
+          "Without an article the phrase can refer to things in general. The question asks for the complete set of three known keys."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "We baked one loaf. By noon we had eaten all ___ bread we had baked.",
+        "clue": "we had baked",
+        "why": "The speaker means the whole amount from that baking session.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“bread” is uncountable here. “a” would require a countable unit. The speaker means the whole amount from that baking session.",
+          "“bread” is uncountable here. “an” would require a countable unit. The speaker means the whole amount from that baking session.",
+          "",
+          "Without an article the phrase can refer to things in general. The speaker means the whole amount from that baking session."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "I sent you six photos. Did you get all six of ___ photos I sent you?",
+        "clue": "I sent you",
+        "why": "Both people can identify the same set of six pictures.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“photos” is plural. Use “a” only with a singular count noun. Both people can identify the same set of six pictures.",
+          "“photos” is plural. Use “an” only with a singular count noun. Both people can identify the same set of six pictures.",
+          "",
+          "Without an article the phrase can refer to things in general. Both people can identify the same set of six pictures."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "We tested one well. Is ___ water in that well safe to drink?",
+        "clue": "in that well",
+        "why": "The named source specifies exactly which water is being tested.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“water” is uncountable here. “a” would require a countable unit. The named source specifies exactly which water is being tested.",
+          "“water” is uncountable here. “an” would require a countable unit. The named source specifies exactly which water is being tested.",
+          "",
+          "Without an article the phrase can refer to things in general. The named source specifies exactly which water is being tested."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "I booked two tickets for us. Both of ___ tickets I booked are in my bag.",
+        "clue": "I booked",
+        "why": "Both refers to the two tickets already booked.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“tickets” is plural. Use “a” only with a singular count noun. Both refers to the two tickets already booked.",
+          "“tickets” is plural. Use “an” only with a singular count noun. Both refers to the two tickets already booked.",
+          "",
+          "Without an article the phrase can refer to things in general. Both refers to the two tickets already booked."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "You made one pot of soup. What did you put in ___ soup you made today?",
+        "clue": "you made",
+        "why": "The question concerns one particular batch of soup.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“soup” is uncountable here. “a” would require a countable unit. The question concerns one particular batch of soup.",
+          "“soup” is uncountable here. “an” would require a countable unit. The question concerns one particular batch of soup.",
+          "",
+          "Without an article the phrase can refer to things in general. The question concerns one particular batch of soup."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "There were four chairs on the balcony. I brought all four of ___ chairs on the balcony inside.",
+        "clue": "on the balcony",
+        "why": "The location and number identify a particular set of chairs.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“chairs” is plural. Use “a” only with a singular count noun. The location and number identify a particular set of chairs.",
+          "“chairs” is plural. Use “an” only with a singular count noun. The location and number identify a particular set of chairs.",
+          "",
+          "Without an article the phrase can refer to things in general. The location and number identify a particular set of chairs."
+        ],
         "incorrect": [
           "a",
           "an"
@@ -652,6 +2262,785 @@
           "a",
           "Ø"
         ]
+      },
+      {
+        "sentence": "We changed trains in ___ Warsaw on the way to Kraków.",
+        "clue": "Warsaw",
+        "why": "Warsaw is a city name used on its own.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Warsaw is a city name used on its own.",
+          "Before the consonant sound in “Warsaw”, the indefinite article would be “a”. Warsaw is a city name used on its own.",
+          "The standard English name stands alone here. Warsaw is a city name used on its own.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "Our flight landed in ___ Oslo just before midnight.",
+        "clue": "Oslo",
+        "why": "Oslo is the ordinary name of the city.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "Before the vowel sound in “Oslo”, the indefinite article would be “an”. Oslo is the ordinary name of the city.",
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Oslo is the ordinary name of the city.",
+          "The standard English name stands alone here. Oslo is the ordinary name of the city.",
+          ""
+        ],
+        "incorrect": [
+          "a"
+        ]
+      },
+      {
+        "sentence": "My aunt moved to ___ Lisbon last spring.",
+        "clue": "Lisbon",
+        "why": "The destination is a city called Lisbon.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. The destination is a city called Lisbon.",
+          "Before the consonant sound in “Lisbon”, the indefinite article would be “a”. The destination is a city called Lisbon.",
+          "The standard English name stands alone here. The destination is a city called Lisbon.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "How long is the train journey from ___ Edinburgh to London?",
+        "clue": "Edinburgh",
+        "why": "Edinburgh names the city where the journey begins.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "Before the vowel sound in “Edinburgh”, the indefinite article would be “an”. Edinburgh names the city where the journey begins.",
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Edinburgh names the city where the journey begins.",
+          "The standard English name stands alone here. Edinburgh names the city where the journey begins.",
+          ""
+        ],
+        "incorrect": [
+          "a"
+        ]
+      },
+      {
+        "sentence": "I spent my birthday in ___ Paris last year.",
+        "clue": "Paris",
+        "why": "Paris is used here as a simple city name.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Paris is used here as a simple city name.",
+          "Before the consonant sound in “Paris”, the indefinite article would be “a”. Paris is used here as a simple city name.",
+          "The standard English name stands alone here. Paris is used here as a simple city name.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "The ferry trip was part of our holiday in ___ Athens.",
+        "clue": "Athens",
+        "why": "Athens is a city name despite the final s.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "Before the vowel sound in “Athens”, the indefinite article would be “an”. Athens is a city name despite the final s.",
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Athens is a city name despite the final s.",
+          "The standard English name stands alone here. Athens is a city name despite the final s.",
+          ""
+        ],
+        "incorrect": [
+          "a"
+        ]
+      },
+      {
+        "sentence": "Does this train stop in ___ Berlin?",
+        "clue": "Berlin",
+        "why": "Berlin names a city directly.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Berlin names a city directly.",
+          "Before the consonant sound in “Berlin”, the indefinite article would be “a”. Berlin names a city directly.",
+          "The standard English name stands alone here. Berlin names a city directly.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "My grandparents met in ___ Istanbul in 1980.",
+        "clue": "Istanbul",
+        "why": "Istanbul takes no article as a city name.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "Before the vowel sound in “Istanbul”, the indefinite article would be “an”. Istanbul takes no article as a city name.",
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Istanbul takes no article as a city name.",
+          "The standard English name stands alone here. Istanbul takes no article as a city name.",
+          ""
+        ],
+        "incorrect": [
+          "a"
+        ]
+      },
+      {
+        "sentence": "All roads lead to ___ Rome, as the saying goes.",
+        "clue": "Rome",
+        "why": "Rome is the name of the city in the proverb.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Rome is the name of the city in the proverb.",
+          "Before the consonant sound in “Rome”, the indefinite article would be “a”. Rome is the name of the city in the proverb.",
+          "The standard English name stands alone here. Rome is the name of the city in the proverb.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "We crossed ___ Thames on foot in London.",
+        "clue": "Thames",
+        "why": "The Thames is a river, so its name takes the.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. The Thames is a river, so its name takes the.",
+          "Before the consonant sound in “Thames”, the indefinite article would be “a”. The Thames is a river, so its name takes the.",
+          "",
+          "Leaving the article out changes the conventional English name. The Thames is a river, so its name takes the."
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "Their boat sailed across ___ Pacific Ocean from Japan to Canada.",
+        "clue": "Pacific Ocean",
+        "why": "The name of this ocean takes the.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. The name of this ocean takes the.",
+          "Before the consonant sound in “Pacific Ocean”, the indefinite article would be “a”. The name of this ocean takes the.",
+          "",
+          "Leaving the article out changes the conventional English name. The name of this ocean takes the."
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "Malta lies in ___ Mediterranean Sea.",
+        "clue": "Mediterranean Sea",
+        "why": "Use the with the full name of this sea.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Use the with the full name of this sea.",
+          "Before the consonant sound in “Mediterranean Sea”, the indefinite article would be “a”. Use the with the full name of this sea.",
+          "",
+          "Leaving the article out changes the conventional English name. Use the with the full name of this sea."
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "We watched boats on ___ Danube in Budapest.",
+        "clue": "Danube",
+        "why": "The Danube is a river running through Budapest.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. The Danube is a river running through Budapest.",
+          "Before the consonant sound in “Danube”, the indefinite article would be “a”. The Danube is a river running through Budapest.",
+          "",
+          "Leaving the article out changes the conventional English name. The Danube is a river running through Budapest."
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "Our ship sailed across ___ Indian Ocean towards Australia.",
+        "clue": "Indian Ocean",
+        "why": "Ocean names take the even when the adjective starts with a vowel.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "Before the vowel sound in “Indian Ocean”, the indefinite article would be “an”. Ocean names take the even when the adjective starts with a vowel.",
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Ocean names take the even when the adjective starts with a vowel.",
+          "",
+          "Leaving the article out changes the conventional English name. Ocean names take the even when the adjective starts with a vowel."
+        ],
+        "incorrect": [
+          "a"
+        ]
+      },
+      {
+        "sentence": "We spent a week on the coast of ___ Baltic Sea.",
+        "clue": "Baltic Sea",
+        "why": "The Baltic Sea follows the usual pattern for seas.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. The Baltic Sea follows the usual pattern for seas.",
+          "Before the consonant sound in “Baltic Sea”, the indefinite article would be “a”. The Baltic Sea follows the usual pattern for seas.",
+          "",
+          "Leaving the article out changes the conventional English name. The Baltic Sea follows the usual pattern for seas."
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "We travelled by boat down ___ Amazon in Brazil.",
+        "clue": "Amazon",
+        "why": "Here Amazon names the river.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "Before the vowel sound in “Amazon”, the indefinite article would be “an”. Here Amazon names the river.",
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Here Amazon names the river.",
+          "",
+          "Leaving the article out changes the conventional English name. Here Amazon names the river."
+        ],
+        "incorrect": [
+          "a"
+        ]
+      },
+      {
+        "sentence": "The Danube flows into ___ Black Sea.",
+        "clue": "Black Sea",
+        "why": "Use the before the name of this sea.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Use the before the name of this sea.",
+          "Before the consonant sound in “Black Sea”, the indefinite article would be “a”. Use the before the name of this sea.",
+          "",
+          "Leaving the article out changes the conventional English name. Use the before the name of this sea."
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "My cousins live in ___ Philippines, near Manila.",
+        "clue": "Philippines",
+        "why": "Philippines is a plural country name.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“Philippines” is plural. Use “a” only with a singular count noun. Philippines is a plural country name.",
+          "“Philippines” is plural. Use “an” only with a singular count noun. Philippines is a plural country name.",
+          "",
+          "Leaving the article out changes the conventional English name. Philippines is a plural country name."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "We flew to ___ Bahamas for a holiday in Nassau.",
+        "clue": "Bahamas",
+        "why": "The Bahamas is a plural name for an island country.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“Bahamas” is plural. Use “a” only with a singular count noun. The Bahamas is a plural name for an island country.",
+          "“Bahamas” is plural. Use “an” only with a singular count noun. The Bahamas is a plural name for an island country.",
+          "",
+          "Leaving the article out changes the conventional English name. The Bahamas is a plural name for an island country."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "My uncle moved to ___ United States in May.",
+        "clue": "United States",
+        "why": "States is the plural head of this country name.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“United States” is plural. Use “a” only with a singular count noun. States is the plural head of this country name.",
+          "“United States” is plural. Use “an” only with a singular count noun. States is the plural head of this country name.",
+          "",
+          "Leaving the article out changes the conventional English name. States is the plural head of this country name."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "The capital of ___ Maldives is Malé.",
+        "clue": "Maldives",
+        "why": "Maldives is a plural country name.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“Maldives” is plural. Use “a” only with a singular count noun. Maldives is a plural country name.",
+          "“Maldives” is plural. Use “an” only with a singular count noun. Maldives is a plural country name.",
+          "",
+          "Leaving the article out changes the conventional English name. Maldives is a plural country name."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Dubai is part of ___ United Arab Emirates.",
+        "clue": "United Arab Emirates",
+        "why": "The plural noun Emirates gives this country its name.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“United Arab Emirates” is plural. Use “a” only with a singular count noun. The plural noun Emirates gives this country its name.",
+          "“United Arab Emirates” is plural. Use “an” only with a singular count noun. The plural noun Emirates gives this country its name.",
+          "",
+          "Leaving the article out changes the conventional English name. The plural noun Emirates gives this country its name."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Our flight to ___ Seychelles landed on Mahé.",
+        "clue": "Seychelles",
+        "why": "The Seychelles is the conventional plural name of this island country.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“Seychelles” is plural. Use “a” only with a singular count noun. The Seychelles is the conventional plural name of this island country.",
+          "“Seychelles” is plural. Use “an” only with a singular count noun. The Seychelles is the conventional plural name of this island country.",
+          "",
+          "Leaving the article out changes the conventional English name. The Seychelles is the conventional plural name of this island country."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Rotterdam is a major port in ___ Netherlands.",
+        "clue": "Netherlands",
+        "why": "The plural form Netherlands takes the in English.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“Netherlands” is plural. Use “a” only with a singular count noun. The plural form Netherlands takes the in English.",
+          "“Netherlands” is plural. Use “an” only with a singular count noun. The plural form Netherlands takes the in English.",
+          "",
+          "Leaving the article out changes the conventional English name. The plural form Netherlands takes the in English."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Majuro is the capital of ___ Marshall Islands.",
+        "clue": "Marshall Islands",
+        "why": "Islands is a plural noun in the country's name.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“Marshall Islands” is plural. Use “a” only with a singular count noun. Islands is a plural noun in the country's name.",
+          "“Marshall Islands” is plural. Use “an” only with a singular count noun. Islands is a plural noun in the country's name.",
+          "",
+          "Leaving the article out changes the conventional English name. Islands is a plural noun in the country's name."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "Her family comes from ___ Solomon Islands in the Pacific.",
+        "clue": "Solomon Islands",
+        "why": "This country has a plural name ending in Islands.",
+        "rule": 2,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“Solomon Islands” is plural. Use “a” only with a singular count noun. This country has a plural name ending in Islands.",
+          "“Solomon Islands” is plural. Use “an” only with a singular count noun. This country has a plural name ending in Islands.",
+          "",
+          "Leaving the article out changes the conventional English name. This country has a plural name ending in Islands."
+        ],
+        "incorrect": [
+          "a",
+          "an"
+        ]
+      },
+      {
+        "sentence": "The climbers hoped to reach the summit of ___ Mount Everest.",
+        "clue": "Mount Everest",
+        "why": "Mount Everest names one peak.",
+        "rule": 3,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Mount Everest names one peak.",
+          "Before the consonant sound in “Mount Everest”, the indefinite article would be “a”. Mount Everest names one peak.",
+          "The standard English name stands alone here. Mount Everest names one peak.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "We could see ___ Mount Kilimanjaro above the clouds.",
+        "clue": "Mount Kilimanjaro",
+        "why": "Mount Kilimanjaro is the name of an individual mountain.",
+        "rule": 3,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Mount Kilimanjaro is the name of an individual mountain.",
+          "Before the consonant sound in “Mount Kilimanjaro”, the indefinite article would be “a”. Mount Kilimanjaro is the name of an individual mountain.",
+          "The standard English name stands alone here. Mount Kilimanjaro is the name of an individual mountain.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "We took a guided walk on ___ Mount Etna in Sicily.",
+        "clue": "Mount Etna",
+        "why": "Mount Etna names a single volcano.",
+        "rule": 3,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Mount Etna names a single volcano.",
+          "Before the consonant sound in “Mount Etna”, the indefinite article would be “a”. Mount Etna names a single volcano.",
+          "The standard English name stands alone here. Mount Etna names a single volcano.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "They photographed ___ Mount Kenya at dawn.",
+        "clue": "Mount Kenya",
+        "why": "Mount Kenya identifies one mountain.",
+        "rule": 3,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Mount Kenya identifies one mountain.",
+          "Before the consonant sound in “Mount Kenya”, the indefinite article would be “a”. Mount Kenya identifies one mountain.",
+          "The standard English name stands alone here. Mount Kenya identifies one mountain.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "We visited ___ Mount Vesuvius during our stay in Naples.",
+        "clue": "Mount Vesuvius",
+        "why": "The name of this volcano begins with Mount.",
+        "rule": 3,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. The name of this volcano begins with Mount.",
+          "Before the consonant sound in “Mount Vesuvius”, the indefinite article would be “a”. The name of this volcano begins with Mount.",
+          "The standard English name stands alone here. The name of this volcano begins with Mount.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "Our hiking trip took us to ___ Mount Olympus in Greece.",
+        "clue": "Mount Olympus",
+        "why": "Mount Olympus is an individual mountain name.",
+        "rule": 3,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Mount Olympus is an individual mountain name.",
+          "Before the consonant sound in “Mount Olympus”, the indefinite article would be “a”. Mount Olympus is an individual mountain name.",
+          "The standard English name stands alone here. Mount Olympus is an individual mountain name.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "On a clear day you can see ___ Mount Rainier from Seattle.",
+        "clue": "Mount Rainier",
+        "why": "Mount Rainier names a single mountain.",
+        "rule": 3,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Mount Rainier names a single mountain.",
+          "Before the consonant sound in “Mount Rainier”, the indefinite article would be “a”. Mount Rainier names a single mountain.",
+          "The standard English name stands alone here. Mount Rainier names a single mountain.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "Snow covered the slopes of ___ Mount Elbrus.",
+        "clue": "Mount Elbrus",
+        "why": "Mount Elbrus is the proper name of a mountain.",
+        "rule": 3,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Mount Elbrus is the proper name of a mountain.",
+          "Before the consonant sound in “Mount Elbrus”, the indefinite article would be “a”. Mount Elbrus is the proper name of a mountain.",
+          "The standard English name stands alone here. Mount Elbrus is the proper name of a mountain.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "Our pilot pointed out ___ Mount Cook in New Zealand.",
+        "clue": "Mount Cook",
+        "why": "Mount Cook is the name of one peak.",
+        "rule": 3,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "An indefinite article would suggest one version of the place rather than its ordinary name. Mount Cook is the name of one peak.",
+          "Before the consonant sound in “Mount Cook”, the indefinite article would be “a”. Mount Cook is the name of one peak.",
+          "The standard English name stands alone here. Mount Cook is the name of one peak.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
       }
     ]
   },
@@ -774,6 +3163,344 @@
         ],
         "rule": 1,
         "clue": "just one prison",
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "In Britain, children usually go to ___ school on weekdays to attend lessons.",
+        "clue": "to attend lessons",
+        "why": "Go to school describes the ordinary activity of pupils.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“a school” would introduce one of several possibilities. Go to school describes the ordinary activity of pupils.",
+          "Before the consonant sound in “school”, the indefinite article would be “a”. Go to school describes the ordinary activity of pupils.",
+          "“The” would normally single out a particular place or institution. Go to school describes the ordinary activity of pupils.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "In British English, we say that someone who needs inpatient care may have to go into ___ hospital.",
+        "clue": "inpatient care",
+        "why": "Going into hospital means being admitted as a patient.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“a hospital” would introduce one of several possibilities. Going into hospital means being admitted as a patient.",
+          "Before the consonant sound in “hospital”, the indefinite article would be “a”. Going into hospital means being admitted as a patient.",
+          "“The” would normally single out a particular place or institution. Going into hospital means being admitted as a patient.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "The judge said he would go to ___ prison for three years as punishment.",
+        "clue": "for three years",
+        "why": "Go to prison means serve a sentence.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“a prison” would introduce one of several possibilities. Go to prison means serve a sentence.",
+          "Before the consonant sound in “prison”, the indefinite article would be “a”. Go to prison means serve a sentence.",
+          "“The” would normally single out a particular place or institution. Go to prison means serve a sentence.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "In England, many young people leave ___ school at sixteen to start apprenticeships.",
+        "clue": "to start apprenticeships",
+        "why": "Leave school means finish one's time as a pupil.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“a school” would introduce one of several possibilities. Leave school means finish one's time as a pupil.",
+          "Before the consonant sound in “school”, the indefinite article would be “a”. Leave school means finish one's time as a pupil.",
+          "“The” would normally single out a particular place or institution. Leave school means finish one's time as a pupil.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "In Britain, patients often spend a few days in ___ hospital after major surgery.",
+        "clue": "after major surgery",
+        "why": "In hospital describes receiving care as a patient.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“a hospital” would introduce one of several possibilities. In hospital describes receiving care as a patient.",
+          "Before the consonant sound in “hospital”, the indefinite article would be “a”. In hospital describes receiving care as a patient.",
+          "“The” would normally single out a particular place or institution. In hospital describes receiving care as a patient.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "After serving his sentence, Dan was released from ___ prison and went home.",
+        "clue": "serving his sentence",
+        "why": "Release from prison ends a period of imprisonment.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“a prison” would introduce one of several possibilities. Release from prison ends a period of imprisonment.",
+          "Before the consonant sound in “prison”, the indefinite article would be “a”. Release from prison ends a period of imprisonment.",
+          "“The” would normally single out a particular place or institution. Release from prison ends a period of imprisonment.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "When I was still at ___ school as a pupil in Wales, I wore a uniform every day.",
+        "clue": "as a pupil",
+        "why": "At school refers to the speaker's years in education.",
+        "rule": 0,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 3,
+        "errors": [
+          "“a school” would introduce one of several possibilities. At school refers to the speaker's years in education.",
+          "Before the consonant sound in “school”, the indefinite article would be “a”. At school refers to the speaker's years in education.",
+          "“The” would normally single out a particular place or institution. At school refers to the speaker's years in education.",
+          ""
+        ],
+        "incorrect": [
+          "an"
+        ]
+      },
+      {
+        "sentence": "Our village has only one hospital. A roofer is repairing the roof of ___ hospital.",
+        "clue": "only one hospital",
+        "why": "The roofer is working on the one hospital building in the village.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a hospital” would introduce one of several possibilities. The roofer is working on the one hospital building in the village.",
+          "Before the consonant sound in “hospital”, the indefinite article would be “a”. The roofer is working on the one hospital building in the village.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The roofer is working on the one hospital building in the village."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "Our street has just one school. The council is repainting ___ school this weekend.",
+        "clue": "just one school",
+        "why": "The school is a particular building being painted.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a school” would introduce one of several possibilities. The school is a particular building being painted.",
+          "Before the consonant sound in “school”, the indefinite article would be “a”. The school is a particular building being painted.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The school is a particular building being painted."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "There is one prison on the island. Tourists photograph ___ prison from the ferry.",
+        "clue": "one prison",
+        "why": "The tourists see a particular building from the water.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a prison” would introduce one of several possibilities. The tourists see a particular building from the water.",
+          "Before the consonant sound in “prison”, the indefinite article would be “a”. The tourists see a particular building from the water.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The tourists see a particular building from the water."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "We passed a hospital with a glass entrance. A bus was parked outside ___ hospital.",
+        "clue": "a glass entrance",
+        "why": "The glass entrance helps identify the building we passed.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a hospital” would introduce one of several possibilities. The glass entrance helps identify the building we passed.",
+          "Before the consonant sound in “hospital”, the indefinite article would be “a”. The glass entrance helps identify the building we passed.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The glass entrance helps identify the building we passed."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "My old school is now a museum. We visited ___ school to see an exhibition.",
+        "clue": "now a museum",
+        "why": "The visit is to a known building now used as a museum.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a school” would introduce one of several possibilities. The visit is to a known building now used as a museum.",
+          "Before the consonant sound in “school”, the indefinite article would be “a”. The visit is to a known building now used as a museum.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The visit is to a known building now used as a museum."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "The town's only prison closed last year. Builders are turning ___ prison into flats.",
+        "clue": "closed last year",
+        "why": "The builders are converting the former prison building.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a prison” would introduce one of several possibilities. The builders are converting the former prison building.",
+          "Before the consonant sound in “prison”, the indefinite article would be “a”. The builders are converting the former prison building.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The builders are converting the former prison building."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "The town has just one hospital. Can you see ___ hospital from your balcony?",
+        "clue": "just one hospital",
+        "why": "The speaker asks about the visible building in that town.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a hospital” would introduce one of several possibilities. The speaker asks about the visible building in that town.",
+          "Before the consonant sound in “hospital”, the indefinite article would be “a”. The speaker asks about the visible building in that town.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The speaker asks about the visible building in that town."
+        ],
+        "incorrect": [
+          "an",
+          "Ø"
+        ]
+      },
+      {
+        "sentence": "There is one school in our village. The storm damaged the roof of ___ school.",
+        "clue": "one school",
+        "why": "The damage concerns a specific school building.",
+        "rule": 1,
+        "options": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "answer": 2,
+        "errors": [
+          "“a school” would introduce one of several possibilities. The damage concerns a specific school building.",
+          "Before the consonant sound in “school”, the indefinite article would be “a”. The damage concerns a specific school building.",
+          "",
+          "The singular count noun in this phrase needs a determiner. The damage concerns a specific school building."
+        ],
         "incorrect": [
           "an",
           "Ø"
