@@ -193,7 +193,6 @@
         (fields[target] || check).focus();
       }
       if (typing) input.onkeydown = e => { if (e.key === "Enter" && !e.isComposing) advance(); };
-      else input.onchange = advance;
     });
     add(passage,"span","text-fragment",fragments.at(-1));
     showHint();

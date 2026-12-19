@@ -203,7 +203,7 @@
         if (s.index>=s.tasks.length) s.stage="summary";
       }
     }
-    function draw() {
+    function draw(matchSelection) {
       if (!s.ids.length || (s.stage==="summary" && !s.results.length)) {
         engine.save(null);
         setup();
@@ -227,6 +227,11 @@
           <p>Another way to say it — <strong>${escape(c.variants[0].phrase)}</strong> · ${escape(c.variants[0].meaning)}</p>
           <div class="ct-row">${button("known","I know this")}${button("intro","Continue",true)}</div>`);
       } else show(s.stage === "match" ? matchView() : s.stage === "type" ? typedView() : summary());
+      if (matchSelection) {
+        // The grid was rebuilt. Keep the current tile and the reader's scroll position.
+        find(`[data-action="${matchSelection.action}"][data-index="${matchSelection.index}"]:enabled`)?.focus({preventScroll:true});
+        return;
+      }
       if (s.stage === "type") window.styleExercisePrompt(find("h2"));
       const focus = s.stage === "match" ? find(".primary") || find(s.pick === null ? '[data-action=pick]:enabled' : '[data-action=pair]:enabled') : find("input, .primary");
       focus?.focus({preventScroll:true});
@@ -268,7 +273,8 @@
         case "retry": begin(s.results.filter(r => !r.correct).map(r => r.task)); break;
         default: return;
       }
-      draw();
+      const {action} = event.target.dataset;
+      draw(action === "pick" || action === "pair" ? {action,index:i} : null);
     }
     setup();
   };
