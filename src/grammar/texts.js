@@ -114,9 +114,14 @@
   };
   const clean = value => value.trim().toLowerCase().replace(/\s+/g," ").replace(/’/g,"'");
   function grade(q,entry) {
+    if (clean(entry) === clean(q.formError.form)) return {correct:false,formError:q.formError.why};
     const correct = [q.form,...(q.accept || [])].some(v => clean(v) === clean(entry));
     const chosen = correct ? q.skill : Object.entries(q.options).find(([v]) => clean(v) === clean(entry))?.[1];
     return {correct,chosen};
+  }
+
+  function choices(q) {
+    return window.optionOrder([q.form, ...Object.keys(q.options), q.formError.form]);
   }
 
   function play(root,story,config,record,back,next,indices = story.gaps.map((_,i)=>i)) {
@@ -177,9 +182,7 @@
         input.maxLength = 80;
       } else {
         input.add(new Option("Choose…",""));
-        const options = Object.keys(q.options);
-        options.splice(Math.floor(Math.random()*(options.length+1)),0,q.form);
-        for (const value of options) input.add(new Option(value,value));
+        for (const value of choices(q)) input.add(new Option(value,value));
       }
       input.onfocus = () => { active = i; showHint(); };
       input.oninput = update;
@@ -207,7 +210,7 @@
       for (const i of indices) {
         const q = story.gaps[i];
         const entry = fields[i].value.trim();
-        const {correct,chosen} = grade(q,entry);
+        const {correct,chosen,formError} = grade(q,entry);
         const attempt = {modeId:"texts",storyId:story.id,gap:i,format:config.format,
           questionId:"texts-"+story.id+"-"+i,skill:q.skill,expected:q.skill,chosen,rule:q.rule,
           correct,hints:hints[i],at:Date.now()};
@@ -229,6 +232,7 @@
         detail.open = !correct;
         add(detail,"summary","",(correct ? "✓ " : "✗ ")+(i+1)+" · "+q.form+" · "+q.skill);
         if (!correct) add(detail,"p","","Your answer · "+entry+(chosen ? " ("+chosen+")" : ""));
+        if (formError) add(detail,"p","","Verb form · "+formError);
         add(detail,"p","","“"+q.clue+"” — "+q.why);
         add(detail,"p","text-rule",rule(q)+" · "+structure[q.skill]);
         add(detail,"a","","View theory →").href = "#learn/tense/"+encodeURIComponent(q.skill);
@@ -248,5 +252,5 @@
       panel.scrollIntoView({block:"start"});
     };
   }
-  window.textPractice = {setup,switcher,review,pick,grade};
+  window.textPractice = {setup,switcher,review,pick,grade,choices};
 })();

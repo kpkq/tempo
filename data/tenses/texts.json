@@ -14,10 +14,15 @@
         "rule": 2,
         "form": "have known",
         "options": {
-          "knew": "Past Simple"
+          "knew": "Past Simple",
+          "know": "Present Simple"
         },
         "clue": "since childhood",
-        "why": "My knowledge of the coast continues today. A finished past period would leave that link out."
+        "why": "My knowledge of the coast continues today. A finished past period would leave that link out.",
+        "formError": {
+          "form": "have knew",
+          "why": "The past participle of know is known. Knew is the simple past."
+        }
       },
       {
         "verb": "destroy",
@@ -25,10 +30,15 @@
         "rule": 0,
         "form": "destroyed",
         "options": {
-          "has destroyed": "Present Perfect"
+          "has destroyed": "Present Perfect",
+          "was destroying": "Past Continuous"
         },
         "clue": "In 2012",
-        "why": "The year fixes the storm in a finished period, even though its effects are visible today."
+        "why": "The year fixes the storm in a finished period, even though its effects are visible today.",
+        "formError": {
+          "form": "did destroyed",
+          "why": "After did, use destroy. Without did, use destroyed."
+        }
       },
       {
         "verb": "build",
@@ -36,10 +46,15 @@
         "rule": 0,
         "form": "built",
         "options": {
-          "has built": "Present Perfect"
+          "has built": "Present Perfect",
+          "was building": "Past Continuous"
         },
         "clue": "the following summer",
-        "why": "The summer after the 2012 storm is over. We know when the work happened."
+        "why": "The summer after the 2012 storm is over. We know when the work happened.",
+        "formError": {
+          "form": "builded",
+          "why": "Build has the irregular past form built."
+        }
       },
       {
         "verb": "open",
@@ -47,10 +62,15 @@
         "rule": 3,
         "form": "have opened",
         "options": {
-          "opened": "Past Simple"
+          "opened": "Past Simple",
+          "had opened": "Past Perfect"
         },
         "clue": "Since then",
-        "why": "The story counts new businesses from that summer right up to today."
+        "why": "The story counts new businesses from that summer right up to today.",
+        "formError": {
+          "form": "has opened",
+          "why": "Three cafés is plural, so use have."
+        }
       },
       {
         "verb": "visit",
@@ -58,10 +78,15 @@
         "rule": 5,
         "form": "have visited",
         "options": {
-          "visited": "Past Simple"
+          "visited": "Past Simple",
+          "had visited": "Past Perfect"
         },
         "clue": "so far this month",
-        "why": "Six is the running total for a month that is still in progress."
+        "why": "Six is the running total for a month that is still in progress.",
+        "formError": {
+          "form": "have visit",
+          "why": "Have needs the past participle visited."
+        }
       }
     ]
   },
@@ -80,10 +105,15 @@
         "rule": 2,
         "form": "has been",
         "options": {
-          "was": "Past Simple"
+          "was": "Past Simple",
+          "is": "Present Simple"
         },
         "clue": "for ten years now",
-        "why": "The station is still broadcasting. The ten years extend to the present."
+        "why": "The station is still broadcasting. The ten years extend to the present.",
+        "formError": {
+          "form": "has be",
+          "why": "The past participle of be is been."
+        }
       },
       {
         "verb": "record",
@@ -91,10 +121,15 @@
         "rule": 0,
         "form": "recorded",
         "options": {
-          "have recorded": "Present Perfect"
+          "have recorded": "Present Perfect",
+          "were recording": "Past Continuous"
         },
         "clue": "in May 2016",
-        "why": "The date places the recording in a closed period."
+        "why": "The date places the recording in a closed period.",
+        "formError": {
+          "form": "did recorded",
+          "why": "After did, use the base form record."
+        }
       },
       {
         "verb": "listen",
@@ -102,10 +137,15 @@
         "rule": 0,
         "form": "listened",
         "options": {
-          "have listened": "Present Perfect"
+          "have listened": "Present Perfect",
+          "had listened": "Past Perfect"
         },
         "clue": "that day",
-        "why": "The audience count belongs to the day of the first show, not the station’s lifetime."
+        "why": "The audience count belongs to the day of the first show, not the station’s lifetime.",
+        "formError": {
+          "form": "listenned",
+          "why": "Listen takes -ed without doubling the final n."
+        }
       },
       {
         "verb": "interview",
@@ -113,10 +153,15 @@
         "rule": 5,
         "form": "have interviewed",
         "options": {
-          "interviewed": "Past Simple"
+          "interviewed": "Past Simple",
+          "had interviewed": "Past Perfect"
         },
         "clue": "so far",
-        "why": "The guest list is still growing. This is the total up to now."
+        "why": "The guest list is still growing. This is the total up to now.",
+        "formError": {
+          "form": "have interviewing",
+          "why": "Use have interviewed for a count of completed interviews."
+        }
       },
       {
         "verb": "tell",
@@ -124,10 +169,15 @@
         "rule": 0,
         "form": "told",
         "options": {
-          "has told": "Present Perfect"
+          "has told": "Present Perfect",
+          "had told": "Past Perfect"
         },
         "clue": "Last Friday",
-        "why": "The interview took place on a specific Friday that has ended."
+        "why": "The interview took place on a specific Friday that has ended.",
+        "formError": {
+          "form": "telled",
+          "why": "The past form of tell is told."
+        }
       }
     ]
   },
@@ -146,10 +196,15 @@
         "rule": 1,
         "form": "was playing",
         "options": {
-          "played": "Past Simple"
+          "played": "Past Simple",
+          "am playing": "Present Continuous"
         },
         "clue": "halfway through a song",
-        "why": "The song was already in progress when the string broke. Playing sets the scene."
+        "why": "The song was already in progress when the string broke. Playing sets the scene.",
+        "formError": {
+          "form": "was play",
+          "why": "After was, use playing for an action in progress."
+        }
       },
       {
         "verb": "snap",
@@ -157,10 +212,15 @@
         "rule": 1,
         "form": "snapped",
         "options": {
-          "was snapping": "Past Continuous"
+          "was snapping": "Past Continuous",
+          "had snapped": "Past Perfect"
         },
         "clue": "a loud crack",
-        "why": "One abrupt break interrupted the music. There is no extended process here."
+        "why": "One abrupt break interrupted the music. There is no extended process here.",
+        "formError": {
+          "form": "snaped",
+          "why": "Double the final p before adding -ed to snap."
+        }
       },
       {
         "verb": "stand",
@@ -168,10 +228,15 @@
         "rule": 1,
         "form": "stood",
         "options": {
-          "was standing": "Past Continuous"
+          "was standing": "Past Continuous",
+          "has stood": "Present Perfect"
         },
         "clue": "Then",
-        "why": "Standing up was the next complete action before the bow."
+        "why": "Standing up was the next complete action before the bow.",
+        "formError": {
+          "form": "standed",
+          "why": "The past form of stand is stood."
+        }
       },
       {
         "verb": "talk",
@@ -179,10 +244,15 @@
         "rule": 0,
         "form": "was talking",
         "options": {
-          "talked": "Past Simple"
+          "talked": "Past Simple",
+          "is talking": "Present Continuous"
         },
         "clue": "At that very moment",
-        "why": "We look inside an ongoing interview to explain why the director missed the noise."
+        "why": "We look inside an ongoing interview to explain why the director missed the noise.",
+        "formError": {
+          "form": "were talking",
+          "why": "The singular subject the director takes was."
+        }
       },
       {
         "verb": "burst",
@@ -190,10 +260,15 @@
         "rule": 1,
         "form": "burst",
         "options": {
-          "was bursting": "Past Continuous"
+          "was bursting": "Past Continuous",
+          "has burst": "Present Perfect"
         },
         "clue": "immediately",
-        "why": "The crowd’s reaction is a sudden event that follows the change of tune."
+        "why": "The crowd’s reaction is a sudden event that follows the change of tune.",
+        "formError": {
+          "form": "bursted",
+          "why": "Burst stays the same in the simple past."
+        }
       }
     ]
   },
@@ -212,10 +287,15 @@
         "rule": 0,
         "form": "was cutting",
         "options": {
-          "cut": "Past Simple"
+          "cut": "Past Simple",
+          "is cutting": "Present Continuous"
         },
         "clue": "halfway through the bread",
-        "why": "The photo catches the cut before it is complete."
+        "why": "The photo catches the cut before it is complete.",
+        "formError": {
+          "form": "was cuting",
+          "why": "Double the t before adding -ing to cut."
+        }
       },
       {
         "verb": "hold",
@@ -223,10 +303,15 @@
         "rule": 2,
         "form": "was holding",
         "options": {
-          "held": "Past Simple"
+          "held": "Past Simple",
+          "is holding": "Present Continuous"
         },
         "clue": "at the same time",
-        "why": "Holding the plate overlaps the cutting. The photo shows both activities in progress."
+        "why": "Holding the plate overlaps the cutting. The photo shows both activities in progress.",
+        "formError": {
+          "form": "was helding",
+          "why": "Add -ing to hold, not to the past form held."
+        }
       },
       {
         "verb": "land",
@@ -234,10 +319,15 @@
         "rule": 1,
         "form": "landed",
         "options": {
-          "was landing": "Past Continuous"
+          "was landing": "Past Continuous",
+          "has landed": "Present Perfect"
         },
         "clue": "Suddenly",
-        "why": "The landing starts the chain of events after the first photo."
+        "why": "The landing starts the chain of events after the first photo.",
+        "formError": {
+          "form": "did landed",
+          "why": "Use land after did, or landed on its own."
+        }
       },
       {
         "verb": "grab",
@@ -245,10 +335,15 @@
         "rule": 1,
         "form": "grabbed",
         "options": {
-          "was grabbing": "Past Continuous"
+          "was grabbing": "Past Continuous",
+          "has grabbed": "Present Perfect"
         },
         "clue": "flew away",
-        "why": "The gull took the cheese in one quick movement before leaving."
+        "why": "The gull took the cheese in one quick movement before leaving.",
+        "formError": {
+          "form": "grabed",
+          "why": "Double the final b before adding -ed to grab."
+        }
       },
       {
         "verb": "run",
@@ -256,10 +351,15 @@
         "rule": 0,
         "form": "was running",
         "options": {
-          "ran": "Past Simple"
+          "ran": "Past Simple",
+          "am running": "Present Continuous"
         },
         "clue": "halfway down the path",
-        "why": "The last photo freezes the chase in progress, before the runner reaches the end."
+        "why": "The last photo freezes the chase in progress, before the runner reaches the end.",
+        "formError": {
+          "form": "was runing",
+          "why": "Double the final n before adding -ing to run."
+        }
       }
     ]
   },
@@ -278,10 +378,15 @@
         "rule": 3,
         "form": "own",
         "options": {
-          "are owning": "Present Continuous"
+          "are owning": "Present Continuous",
+          "had owned": "Past Perfect"
         },
         "clue": "My parents",
-        "why": "Ownership is a state. It describes whose bakery this is."
+        "why": "Ownership is a state. It describes whose bakery this is.",
+        "formError": {
+          "form": "owns",
+          "why": "My parents is a plural subject, so the verb takes no -s."
+        }
       },
       {
         "verb": "open",
@@ -289,10 +394,15 @@
         "rule": 0,
         "form": "opens",
         "options": {
-          "is opening": "Present Continuous"
+          "is opening": "Present Continuous",
+          "has opened": "Present Perfect"
         },
         "clue": "Every weekday",
-        "why": "Six o’clock is Dad’s regular opening time, not one action in progress."
+        "why": "Six o’clock is Dad’s regular opening time, not one action in progress.",
+        "formError": {
+          "form": "open",
+          "why": "Dad is third person singular. Add -s to open."
+        }
       },
       {
         "verb": "take",
@@ -300,10 +410,15 @@
         "rule": 0,
         "form": "take",
         "options": {
-          "am taking": "Present Continuous"
+          "am taking": "Present Continuous",
+          "had taken": "Past Perfect"
         },
         "clue": "normally",
-        "why": "Working from home is my usual routine, unlike today’s work at the bakery."
+        "why": "Working from home is my usual routine, unlike today’s work at the bakery.",
+        "formError": {
+          "form": "takes",
+          "why": "With I, use take without the third-person ending."
+        }
       },
       {
         "verb": "decorate",
@@ -311,10 +426,15 @@
         "rule": 0,
         "form": "am decorating",
         "options": {
-          "decorate": "Present Simple"
+          "decorate": "Present Simple",
+          "was decorating": "Past Continuous"
         },
         "clue": "right now",
-        "why": "The reader can see this particular cake being decorated as we speak."
+        "why": "The reader can see this particular cake being decorated as we speak.",
+        "formError": {
+          "form": "am decorate",
+          "why": "After am, use decorating for an action in progress."
+        }
       },
       {
         "verb": "wait",
@@ -322,10 +442,15 @@
         "rule": 0,
         "form": "is waiting",
         "options": {
-          "waits": "Present Simple"
+          "waits": "Present Simple",
+          "was waiting": "Past Continuous"
         },
         "clue": "as I write this",
-        "why": "The girl is at the counter at this moment. We know nothing about a regular visit."
+        "why": "The girl is at the counter at this moment. We know nothing about a regular visit.",
+        "formError": {
+          "form": "is wait",
+          "why": "The continuous form needs waiting after is."
+        }
       }
     ]
   },
@@ -344,10 +469,15 @@
         "rule": 2,
         "form": "leaves",
         "options": {
-          "is leaving": "Present Continuous"
+          "is leaving": "Present Continuous",
+          "has left": "Present Perfect"
         },
         "clue": "according to the timetable",
-        "why": "The departure is a published daily schedule, not a single arrangement."
+        "why": "The departure is a published daily schedule, not a single arrangement.",
+        "formError": {
+          "form": "leave",
+          "why": "The island ferry is singular. Use leaves."
+        }
       },
       {
         "verb": "take",
@@ -355,10 +485,15 @@
         "rule": 0,
         "form": "take",
         "options": {
-          "am taking": "Present Continuous"
+          "am taking": "Present Continuous",
+          "had taken": "Past Perfect"
         },
         "clue": "On a normal day",
-        "why": "The bike is part of the narrator’s daily commute."
+        "why": "The bike is part of the narrator’s daily commute.",
+        "formError": {
+          "form": "takes",
+          "why": "With I, the present simple form is take."
+        }
       },
       {
         "verb": "stand",
@@ -366,10 +501,15 @@
         "rule": 1,
         "form": "stands",
         "options": {
-          "is standing": "Present Continuous"
+          "is standing": "Present Continuous",
+          "had stood": "Past Perfect"
         },
         "clue": "just across the water",
-        "why": "This is the fixed location of the building, not a temporary activity."
+        "why": "This is the fixed location of the building, not a temporary activity.",
+        "formError": {
+          "form": "stand",
+          "why": "My office takes the third-person form stands."
+        }
       },
       {
         "verb": "sit",
@@ -377,10 +517,15 @@
         "rule": 0,
         "form": "am sitting",
         "options": {
-          "sit": "Present Simple"
+          "sit": "Present Simple",
+          "was sitting": "Past Continuous"
         },
         "clue": "Right now",
-        "why": "This seat is where the narrator is at the moment of speaking."
+        "why": "This seat is where the narrator is at the moment of speaking.",
+        "formError": {
+          "form": "am satting",
+          "why": "Add -ing to sit and double the t to make sitting."
+        }
       },
       {
         "verb": "test",
@@ -388,10 +533,15 @@
         "rule": 0,
         "form": "are testing",
         "options": {
-          "test": "Present Simple"
+          "test": "Present Simple",
+          "were testing": "Past Continuous"
         },
         "clue": "at this very moment",
-        "why": "The noise comes from a test happening as the narrator speaks."
+        "why": "The noise comes from a test happening as the narrator speaks.",
+        "formError": {
+          "form": "is testing",
+          "why": "Two engineers is plural, so use are."
+        }
       }
     ]
   },
@@ -410,10 +560,15 @@
         "rule": 1,
         "form": "have been painting",
         "options": {
-          "have painted": "Present Perfect"
+          "have painted": "Present Perfect",
+          "had been painting": "Past Perfect Continuous"
         },
         "clue": "blue paint in my hair",
-        "why": "The paint is evidence of ongoing work. The sky is still unfinished."
+        "why": "The paint is evidence of ongoing work. The sky is still unfinished.",
+        "formError": {
+          "form": "have been paint",
+          "why": "Use the -ing form after have been for an ongoing action."
+        }
       },
       {
         "verb": "finish",
@@ -421,10 +576,15 @@
         "rule": 5,
         "form": "have finished",
         "options": {
-          "have been finishing": "Present Perfect Continuous"
+          "have been finishing": "Present Perfect Continuous",
+          "had finished": "Past Perfect"
         },
         "clue": "exactly three clouds",
-        "why": "The number counts completed clouds rather than time spent on them."
+        "why": "The number counts completed clouds rather than time spent on them.",
+        "formError": {
+          "form": "have finish",
+          "why": "After have, use the participle finished."
+        }
       },
       {
         "verb": "know",
@@ -432,10 +592,15 @@
         "rule": 2,
         "form": "has known",
         "options": {
-          "has been knowing": "Present Perfect Continuous"
+          "has been knowing": "Present Perfect Continuous",
+          "knew": "Past Simple"
         },
         "clue": "since Monday",
-        "why": "Knowing the design is a continuing state. Know rarely takes a continuous form."
+        "why": "Knowing the design is a continuing state. Know rarely takes a continuous form.",
+        "formError": {
+          "form": "has knew",
+          "why": "Know has the participle known. Knew is the simple past."
+        }
       },
       {
         "verb": "draw",
@@ -443,10 +608,15 @@
         "rule": 0,
         "form": "has been drawing",
         "options": {
-          "has drawn": "Present Perfect"
+          "has drawn": "Present Perfect",
+          "had been drawing": "Past Perfect Continuous"
         },
         "clue": "still at it",
-        "why": "The two hours measure an uninterrupted activity that continues now."
+        "why": "The two hours measure an uninterrupted activity that continues now.",
+        "formError": {
+          "form": "has been drew",
+          "why": "Use drawing after has been. Drew is the simple past."
+        }
       },
       {
         "verb": "complete",
@@ -454,10 +624,15 @@
         "rule": 7,
         "form": "have completed",
         "options": {
-          "have been completing": "Present Perfect Continuous"
+          "have been completing": "Present Perfect Continuous",
+          "had completed": "Past Perfect"
         },
         "clue": "two entire walls",
-        "why": "Two finished walls are the achievement. The third is separate."
+        "why": "Two finished walls are the achievement. The third is separate.",
+        "formError": {
+          "form": "have completing",
+          "why": "Use have completed for a finished total."
+        }
       }
     ]
   },
@@ -476,10 +651,15 @@
         "rule": 2,
         "form": "has owned",
         "options": {
-          "has been owning": "Present Perfect Continuous"
+          "has been owning": "Present Perfect Continuous",
+          "owned": "Past Simple"
         },
         "clue": "since 1998",
-        "why": "Ownership is a state that continues to this day."
+        "why": "Ownership is a state that continues to this day.",
+        "formError": {
+          "form": "has own",
+          "why": "The participle of own is owned."
+        }
       },
       {
         "verb": "dig",
@@ -487,10 +667,15 @@
         "rule": 0,
         "form": "have been digging",
         "options": {
-          "have dug": "Present Perfect"
+          "have dug": "Present Perfect",
+          "had been digging": "Past Perfect Continuous"
         },
         "clue": "nowhere near the bottom",
-        "why": "The three hours describe ongoing work. The box is far from finished."
+        "why": "The three hours describe ongoing work. The box is far from finished.",
+        "formError": {
+          "form": "have been diging",
+          "why": "Double the g in digging."
+        }
       },
       {
         "verb": "find",
@@ -498,10 +683,15 @@
         "rule": 5,
         "form": "have found",
         "options": {
-          "have been finding": "Present Perfect Continuous"
+          "have been finding": "Present Perfect Continuous",
+          "had found": "Past Perfect"
         },
         "clue": "four postcards",
-        "why": "The speaker reports the exact number of discoveries up to now."
+        "why": "The speaker reports the exact number of discoveries up to now.",
+        "formError": {
+          "form": "have finded",
+          "why": "The past participle of find is found."
+        }
       },
       {
         "verb": "read",
@@ -509,10 +699,15 @@
         "rule": 1,
         "form": "have been reading",
         "options": {
-          "have read": "Present Perfect"
+          "have read": "Present Perfect",
+          "had been reading": "Past Perfect Continuous"
         },
         "clue": "My eyes hurt",
-        "why": "The sore eyes are a present effect of prolonged reading that is still in progress."
+        "why": "The sore eyes are a present effect of prolonged reading that is still in progress.",
+        "formError": {
+          "form": "have reading",
+          "why": "Have needs been before the -ing form here."
+        }
       },
       {
         "verb": "find",
@@ -520,10 +715,15 @@
         "rule": 1,
         "form": "has found",
         "options": {
-          "has been finding": "Present Perfect Continuous"
+          "has been finding": "Present Perfect Continuous",
+          "had found": "Past Perfect"
         },
         "clue": "in her hand",
-        "why": "The key is in her hand. A single successful discovery explains that result."
+        "why": "The key is in her hand. A single successful discovery explains that result.",
+        "formError": {
+          "form": "has find",
+          "why": "Use the past participle found after has."
+        }
       }
     ]
   },
@@ -542,10 +742,15 @@
         "rule": 0,
         "form": "arrived",
         "options": {
-          "had arrived": "Past Perfect"
+          "had arrived": "Past Perfect",
+          "have arrived": "Present Perfect"
         },
         "clue": "Yesterday",
-        "why": "The arrival opens the story. There is no later past reference point yet."
+        "why": "The arrival opens the story. There is no later past reference point yet.",
+        "formError": {
+          "form": "arriveed",
+          "why": "Arrive already ends in e. Add only d."
+        }
       },
       {
         "verb": "already / book",
@@ -553,10 +758,15 @@
         "rule": 0,
         "form": "had already booked",
         "options": {
-          "already booked": "Past Simple"
+          "already booked": "Past Simple",
+          "has already booked": "Present Perfect"
         },
         "clue": "By the time I reached the desk",
-        "why": "The booking was complete before I got to the desk."
+        "why": "The booking was complete before I got to the desk.",
+        "formError": {
+          "form": "had already book",
+          "why": "After had, use booked even with already in between."
+        }
       },
       {
         "verb": "take",
@@ -564,10 +774,15 @@
         "rule": 1,
         "form": "took",
         "options": {
-          "had taken": "Past Perfect"
+          "had taken": "Past Perfect",
+          "have taken": "Present Perfect"
         },
         "clue": "went upstairs",
-        "why": "Taking the key moves the story forward and comes just before going upstairs."
+        "why": "Taking the key moves the story forward and comes just before going upstairs.",
+        "formError": {
+          "form": "taked",
+          "why": "The simple past of take is took."
+        }
       },
       {
         "verb": "leave",
@@ -575,10 +790,15 @@
         "rule": 1,
         "form": "had left",
         "options": {
-          "left": "Past Simple"
+          "left": "Past Simple",
+          "has left": "Present Perfect"
         },
         "clue": "hours earlier",
-        "why": "The umbrella was already there when I saw the bed. We look back to explain why."
+        "why": "The umbrella was already there when I saw the bed. We look back to explain why.",
+        "formError": {
+          "form": "had leaved",
+          "why": "For leave in the sense of putting something somewhere, use left after had."
+        }
       },
       {
         "verb": "rush",
@@ -586,10 +806,15 @@
         "rule": 1,
         "form": "rushed",
         "options": {
-          "had rushed": "Past Perfect"
+          "had rushed": "Past Perfect",
+          "have rushed": "Present Perfect"
         },
         "clue": "at once",
-        "why": "Running downstairs follows the discovery. It does not precede it."
+        "why": "Running downstairs follows the discovery. It does not precede it.",
+        "formError": {
+          "form": "did rushed",
+          "why": "Use rush after did, or rushed on its own."
+        }
       }
     ]
   },
@@ -608,10 +833,15 @@
         "rule": 0,
         "form": "held",
         "options": {
-          "had held": "Past Perfect"
+          "had held": "Past Perfect",
+          "has held": "Present Perfect"
         },
         "clue": "Last Saturday",
-        "why": "The race is the main event on a specified past day."
+        "why": "The race is the main event on a specified past day.",
+        "formError": {
+          "form": "holded",
+          "why": "The past form of hold is held."
+        }
       },
       {
         "verb": "raise",
@@ -619,10 +849,15 @@
         "rule": 0,
         "form": "had raised",
         "options": {
-          "raised": "Past Simple"
+          "raised": "Past Simple",
+          "have raised": "Present Perfect"
         },
         "clue": "By the time the starter raised his flag",
-        "why": "The money was already in the fund when the starter lifted the flag."
+        "why": "The money was already in the fund when the starter lifted the flag.",
+        "formError": {
+          "form": "had raise",
+          "why": "Had needs the past participle raised."
+        }
       },
       {
         "verb": "go off",
@@ -630,10 +865,15 @@
         "rule": 1,
         "form": "went off",
         "options": {
-          "had gone off": "Past Perfect"
+          "had gone off": "Past Perfect",
+          "has gone off": "Present Perfect"
         },
         "clue": "At noon",
-        "why": "The shot starts the next event in the narrative."
+        "why": "The shot starts the next event in the narrative.",
+        "formError": {
+          "form": "goed off",
+          "why": "The simple past of go off is went off."
+        }
       },
       {
         "verb": "never / compete",
@@ -641,10 +881,15 @@
         "rule": 2,
         "form": "had never competed",
         "options": {
-          "never competed": "Past Simple"
+          "never competed": "Past Simple",
+          "have never competed": "Present Perfect"
         },
         "clue": "Until that day",
-        "why": "The speaker looks back over all experience before the race."
+        "why": "The speaker looks back over all experience before the race.",
+        "formError": {
+          "form": "had never compete",
+          "why": "Use competed after had, even with never in between."
+        }
       },
       {
         "verb": "cross",
@@ -652,10 +897,15 @@
         "rule": 1,
         "form": "crossed",
         "options": {
-          "had crossed": "Past Perfect"
+          "had crossed": "Past Perfect",
+          "have crossed": "Present Perfect"
         },
         "clue": "An hour later",
-        "why": "Crossing the line is the next event after the start, not a flashback."
+        "why": "Crossing the line is the next event after the start, not a flashback.",
+        "formError": {
+          "form": "did crossed",
+          "why": "After did, use cross. Without did, use crossed."
+        }
       }
     ]
   },
@@ -674,10 +924,15 @@
         "rule": 1,
         "form": "had destroyed",
         "options": {
-          "has destroyed": "Present Perfect"
+          "has destroyed": "Present Perfect",
+          "was destroying": "Past Continuous"
         },
         "clue": "the week before my visit",
-        "why": "The flood explains the damage in 2010. The reference point is that visit."
+        "why": "The flood explains the damage in 2010. The reference point is that visit.",
+        "formError": {
+          "form": "had destroy",
+          "why": "Use the past participle destroyed after had."
+        }
       },
       {
         "verb": "close",
@@ -685,10 +940,15 @@
         "rule": 0,
         "form": "had closed",
         "options": {
-          "have closed": "Present Perfect"
+          "have closed": "Present Perfect",
+          "are closing": "Present Continuous"
         },
         "clue": "By that morning",
-        "why": "The shops were already closed on the morning of the past visit."
+        "why": "The shops were already closed on the morning of the past visit.",
+        "formError": {
+          "form": "had close",
+          "why": "The past participle after had is closed."
+        }
       },
       {
         "verb": "visit",
@@ -696,10 +956,15 @@
         "rule": 5,
         "form": "have visited",
         "options": {
-          "had visited": "Past Perfect"
+          "had visited": "Past Perfect",
+          "was visiting": "Past Continuous"
         },
         "clue": "Since my return last month",
-        "why": "The visits count towards a total up to the present return trip."
+        "why": "The visits count towards a total up to the present return trip.",
+        "formError": {
+          "form": "have visit",
+          "why": "Use visited after have."
+        }
       },
       {
         "verb": "be",
@@ -707,10 +972,15 @@
         "rule": 2,
         "form": "has been",
         "options": {
-          "had been": "Past Perfect"
+          "had been": "Past Perfect",
+          "was": "Past Simple"
         },
         "clue": "for two years now",
-        "why": "The bridge is still open now. There is no past endpoint."
+        "why": "The bridge is still open now. There is no past endpoint.",
+        "formError": {
+          "form": "has was",
+          "why": "The participle of be is been. Was is a past tense form."
+        }
       },
       {
         "verb": "walk",
@@ -718,10 +988,15 @@
         "rule": 6,
         "form": "have walked",
         "options": {
-          "had walked": "Past Perfect"
+          "had walked": "Past Perfect",
+          "walked": "Past Simple"
         },
         "clue": "This is the first time",
-        "why": "The first experience is being reported now, not from the viewpoint of 2010."
+        "why": "The first experience is being reported now, not from the viewpoint of 2010.",
+        "formError": {
+          "form": "have walk",
+          "why": "Use the past participle walked after have."
+        }
       }
     ]
   },
@@ -740,10 +1015,15 @@
         "rule": 2,
         "form": "had never sung",
         "options": {
-          "have never sung": "Present Perfect"
+          "have never sung": "Present Perfect",
+          "was never singing": "Past Continuous"
         },
         "clue": "before that night",
-        "why": "The experience is measured up to the concert in 2018."
+        "why": "The experience is measured up to the concert in 2018.",
+        "formError": {
+          "form": "had never sang",
+          "why": "The participle of sing is sung. Sang is the simple past."
+        }
       },
       {
         "verb": "lose",
@@ -751,10 +1031,15 @@
         "rule": 1,
         "form": "had lost",
         "options": {
-          "has lost": "Present Perfect"
+          "has lost": "Present Perfect",
+          "was losing": "Past Continuous"
         },
         "clue": "we borrowed a pair",
-        "why": "The earlier loss explains why the band needed sticks at that past concert."
+        "why": "The earlier loss explains why the band needed sticks at that past concert.",
+        "formError": {
+          "form": "had losed",
+          "why": "Use lost as the past participle of lose."
+        }
       },
       {
         "verb": "be",
@@ -762,10 +1047,15 @@
         "rule": 2,
         "form": "have been",
         "options": {
-          "had been": "Past Perfect"
+          "had been": "Past Perfect",
+          "were": "Past Simple"
         },
         "clue": "eight years now",
-        "why": "The band is still together. The eight years reach the present."
+        "why": "The band is still together. The eight years reach the present.",
+        "formError": {
+          "form": "have were",
+          "why": "Use been after have. Were is a past tense form."
+        }
       },
       {
         "verb": "play",
@@ -773,10 +1063,15 @@
         "rule": 5,
         "form": "have played",
         "options": {
-          "had played": "Past Perfect"
+          "had played": "Past Perfect",
+          "were playing": "Past Continuous"
         },
         "clue": "so far this year",
-        "why": "Forty is the current total in a year that is still open."
+        "why": "Forty is the current total in a year that is still open.",
+        "formError": {
+          "form": "have play",
+          "why": "The participle of play is played."
+        }
       },
       {
         "verb": "bring",
@@ -784,10 +1079,15 @@
         "rule": 6,
         "form": "has brought",
         "options": {
-          "had brought": "Past Perfect"
+          "had brought": "Past Perfect",
+          "brought": "Past Simple"
         },
         "clue": "This is the first time",
-        "why": "This first experience includes the present concert."
+        "why": "This first experience includes the present concert.",
+        "formError": {
+          "form": "has brang",
+          "why": "The past participle of bring is brought."
+        }
       }
     ]
   },
@@ -806,10 +1106,15 @@
         "rule": 0,
         "form": "will be recording",
         "options": {
-          "will have recorded": "Future Perfect"
+          "will have recorded": "Future Perfect",
+          "were recording": "Past Continuous"
         },
         "clue": "middle of the first take",
-        "why": "At ten the take is still happening, so the song cannot be complete."
+        "why": "At ten the take is still happening, so the song cannot be complete.",
+        "formError": {
+          "form": "will recording",
+          "why": "The future continuous needs be between will and recording."
+        }
       },
       {
         "verb": "finish",
@@ -817,10 +1122,15 @@
         "rule": 0,
         "form": "will have finished",
         "options": {
-          "will be finishing": "Future Continuous"
+          "will be finishing": "Future Continuous",
+          "had finished": "Past Perfect"
         },
         "clue": "studio will be empty",
-        "why": "The room will already be empty at noon. Recording must be complete by then."
+        "why": "The room will already be empty at noon. Recording must be complete by then.",
+        "formError": {
+          "form": "will have finish",
+          "why": "Use the past participle finished after will have."
+        }
       },
       {
         "verb": "drive",
@@ -828,10 +1138,15 @@
         "rule": 0,
         "form": "will be driving",
         "options": {
-          "will have driven": "Future Perfect"
+          "will have driven": "Future Perfect",
+          "was driving": "Past Continuous"
         },
         "clue": "still halfway there",
-        "why": "Two falls inside the journey, before arrival."
+        "why": "Two falls inside the journey, before arrival.",
+        "formError": {
+          "form": "will be drive",
+          "why": "Use driving after will be for an ongoing journey."
+        }
       },
       {
         "verb": "reach",
@@ -839,10 +1154,15 @@
         "rule": 0,
         "form": "will have reached",
         "options": {
-          "will be reaching": "Future Continuous"
+          "will be reaching": "Future Continuous",
+          "had reached": "Past Perfect"
         },
         "clue": "put the car away",
-        "why": "The car will already be parked. Arrival must be complete first."
+        "why": "The car will already be parked. Arrival must be complete first.",
+        "formError": {
+          "form": "will has reached",
+          "why": "After will, use the base form have."
+        }
       },
       {
         "verb": "send",
@@ -850,10 +1170,15 @@
         "rule": 1,
         "form": "will have sent",
         "options": {
-          "will be sending": "Future Continuous"
+          "will be sending": "Future Continuous",
+          "had sent": "Past Perfect"
         },
         "clue": "all six files",
-        "why": "The target is the total number of files delivered by four."
+        "why": "The target is the total number of files delivered by four.",
+        "formError": {
+          "form": "will have sended",
+          "why": "The past participle of send is sent."
+        }
       }
     ]
   },
@@ -872,13 +1197,18 @@
         "rule": 0,
         "form": "will be travelling",
         "options": {
-          "will have travelled": "Future Perfect"
+          "will have travelled": "Future Perfect",
+          "were travelling": "Past Continuous"
         },
         "clue": "another thirty minutes to go",
         "why": "The train is still inside the tunnel at the chosen moment.",
         "accept": [
           "will be traveling"
-        ]
+        ],
+        "formError": {
+          "form": "will travelling",
+          "why": "Use will be before travelling."
+        }
       },
       {
         "verb": "leave",
@@ -886,10 +1216,15 @@
         "rule": 0,
         "form": "will have left",
         "options": {
-          "will be leaving": "Future Continuous"
+          "will be leaving": "Future Continuous",
+          "had left": "Past Perfect"
         },
         "clue": "comes out at six",
-        "why": "Seven is an hour after the exit. The tunnel will already be behind us."
+        "why": "Seven is an hour after the exit. The tunnel will already be behind us.",
+        "formError": {
+          "form": "will have leave",
+          "why": "Use the participle left after will have."
+        }
       },
       {
         "verb": "eat",
@@ -897,10 +1232,15 @@
         "rule": 0,
         "form": "will be eating",
         "options": {
-          "will have eaten": "Future Perfect"
+          "will have eaten": "Future Perfect",
+          "were eating": "Past Continuous"
         },
         "clue": "halfway through the main course",
-        "why": "The meal is in progress at half past eight."
+        "why": "The meal is in progress at half past eight.",
+        "formError": {
+          "form": "will be ate",
+          "why": "An ongoing meal needs eating after will be."
+        }
       },
       {
         "verb": "cover",
@@ -908,10 +1248,15 @@
         "rule": 1,
         "form": "will have covered",
         "options": {
-          "will be covering": "Future Continuous"
+          "will be covering": "Future Continuous",
+          "had covered": "Past Perfect"
         },
         "clue": "a total of 600 kilometres",
-        "why": "The distance is a cumulative result by midnight."
+        "why": "The distance is a cumulative result by midnight.",
+        "formError": {
+          "form": "will has covered",
+          "why": "Use have after will, even with a singular subject."
+        }
       },
       {
         "verb": "sleep",
@@ -919,10 +1264,15 @@
         "rule": 0,
         "form": "will be sleeping",
         "options": {
-          "will have slept": "Future Perfect"
+          "will have slept": "Future Perfect",
+          "was sleeping": "Past Continuous"
         },
         "clue": "middle of my usual eight hours",
-        "why": "Midnight falls within the sleep period, not at its end."
+        "why": "Midnight falls within the sleep period, not at its end.",
+        "formError": {
+          "form": "will be sleep",
+          "why": "Use sleeping after will be for an action in progress."
+        }
       }
     ]
   },
@@ -942,7 +1292,11 @@
           "leaves": "Present Simple"
         },
         "clue": "Last Tuesday",
-        "why": "The puppy arrived on a particular day that has ended."
+        "why": "The puppy arrived on a particular day that has ended.",
+        "formError": {
+          "form": "leaved",
+          "why": "The simple past of leave is left."
+        }
       },
       {
         "verb": "eat",
@@ -954,7 +1308,11 @@
           "am eating": "Present Continuous"
         },
         "clue": "still had a spoon in my hand",
-        "why": "The bell interrupted breakfast while it was in progress."
+        "why": "The bell interrupted breakfast while it was in progress.",
+        "formError": {
+          "form": "was ate",
+          "why": "An action in progress needs eating after was."
+        }
       },
       {
         "verb": "disappear",
@@ -966,7 +1324,11 @@
           "was disappearing": "Past Continuous"
         },
         "clue": "By the time I opened the door",
-        "why": "The neighbour was already gone at the moment the door opened."
+        "why": "The neighbour was already gone at the moment the door opened.",
+        "formError": {
+          "form": "had disappear",
+          "why": "Use disappeared after had."
+        }
       },
       {
         "verb": "lose",
@@ -978,7 +1340,11 @@
           "lose": "Present Simple"
         },
         "clue": "so far this week",
-        "why": "The shoes are a running total for the current week."
+        "why": "The shoes are a running total for the current week.",
+        "formError": {
+          "form": "have losed",
+          "why": "The past participle of lose is lost."
+        }
       },
       {
         "verb": "chew",
@@ -990,7 +1356,11 @@
           "was chewing": "Past Continuous"
         },
         "clue": "right now",
-        "why": "The speaker points to something visible as it happens."
+        "why": "The speaker points to something visible as it happens.",
+        "formError": {
+          "form": "is chew",
+          "why": "Use chewing after is for an action in progress."
+        }
       }
     ]
   },
@@ -1010,7 +1380,11 @@
           "has made": "Present Perfect"
         },
         "clue": "every spring",
-        "why": "This is a recurring family tradition that continues today."
+        "why": "This is a recurring family tradition that continues today.",
+        "formError": {
+          "form": "make",
+          "why": "My grandfather is singular, so use makes."
+        }
       },
       {
         "verb": "build",
@@ -1022,7 +1396,11 @@
           "builds": "Present Simple"
         },
         "clue": "Last year",
-        "why": "The dragon belongs to a finished year."
+        "why": "The dragon belongs to a finished year.",
+        "formError": {
+          "form": "builded",
+          "why": "The past form of build is built."
+        }
       },
       {
         "verb": "fly",
@@ -1034,7 +1412,11 @@
           "had flown": "Past Perfect"
         },
         "clue": "a sudden gust",
-        "why": "The wind interrupted a flight that was in progress."
+        "why": "The wind interrupted a flight that was in progress.",
+        "formError": {
+          "form": "were flew",
+          "why": "Use flying after were. Flew is the simple past."
+        }
       },
       {
         "verb": "finish",
@@ -1046,7 +1428,11 @@
           "finish": "Present Simple"
         },
         "clue": "So far",
-        "why": "The finished wings are the current result of this year’s work."
+        "why": "The finished wings are the current result of this year’s work.",
+        "formError": {
+          "form": "have finish",
+          "why": "Have needs the past participle finished."
+        }
       },
       {
         "verb": "paint",
@@ -1058,7 +1444,11 @@
           "was painting": "Past Continuous"
         },
         "clue": "at this very moment",
-        "why": "Grandpa is working on the beak while the speaker talks."
+        "why": "Grandpa is working on the beak while the speaker talks.",
+        "formError": {
+          "form": "is paint",
+          "why": "Use painting after is for an action in progress."
+        }
       },
       {
         "verb": "test",
@@ -1070,7 +1460,11 @@
           "were testing": "Past Continuous"
         },
         "clue": "halfway through our test flight",
-        "why": "Noon is inside tomorrow’s test, before it ends."
+        "why": "Noon is inside tomorrow’s test, before it ends.",
+        "formError": {
+          "form": "will testing",
+          "why": "The future continuous needs be between will and testing."
+        }
       }
     ]
   }
